@@ -1,0 +1,200 @@
+{
+ "game": "SEA@SF",
+ "pass": "sides",
+ "generated_at": "2026-11-29T08:57:25Z",
+ "packet_built_at": "2026-11-29T08:49:01Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "SF +2",
+   "line": 2.0,
+   "price": -112,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:13:45Z",
+   "tier": "PLAY",
+   "basis": "model",
+   "fair_line": -0.9,
+   "edge_pts": 2.9,
+   "edge_prob": null,
+   "playable_to": "SF +1.5 -110 (LEAN at SF +1 or -120 or worse)",
+   "model_prob_raw": 0.554,
+   "model_prob": 0.531,
+   "supercontest_candidate": false,
+   "straight_up_winner": "SF",
+   "pool_confidence": 2,
+   "parlay_leg_ok": false,
+   "standalone_preferred": true,
+   "reasons": [
+    "Fair-lines SF -0.9 vs BKR SF +2 = +2.9 (model-only; W3-10 2+ edges 24-16, unproven)",
+    "Market moved 4.5 pts (SF -2.5 open -> SF +2), roughly the -5.0 Purdy discount already in the model",
+    "SEA OL missing Lucas + Nelson, DT Reed OUT; SF pass rush modest so OL loss partly muted"
+   ],
+   "counter_case": "Market may still underprice Purdy loss vs the best pass defense; at a -6.5 discount the edge falls to 1.6 (LEAN). At -112, shrunk 53.1% vs 52.8% break-even."
+  },
+  {
+   "market": "total",
+   "selection": "Under 42.5",
+   "line": 42.5,
+   "price": -114,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:13:45Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 41.3,
+   "edge_pts": 1.2,
+   "edge_prob": null,
+   "playable_to": "PLAY at u42.5 -105 or better or 43+; LEAN to 41.5; no edge at 40.5",
+   "model_prob_raw": 0.53,
+   "model_prob": 0.522,
+   "supercontest_candidate": false,
+   "straight_up_winner": "SF",
+   "pool_confidence": 2,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Named QB downgrade: Purdy OUT, Mac Jones starts (meets Under gate)",
+    "SEA/SF rank 1st/2nd in yards allowed per play (Sharp Football)",
+    "BKR 42.5 sits 2 pts above BetOnline 40.5 three hours later"
+   ],
+   "counter_case": "Already priced 46.5 -> 42.5/40.5; -114 juice exceeds shrunk 52.2%; W5 meeting went 61 on turnovers and a defensive TD."
+  },
+  {
+   "market": "moneyline",
+   "selection": "SF ML",
+   "line": null,
+   "price": 110,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:13:45Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": -0.9,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "n/a",
+   "model_prob_raw": 0.504,
+   "model_prob": 0.483,
+   "supercontest_candidate": false,
+   "straight_up_winner": "SF",
+   "pool_confidence": 2,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk SF win 48.3% vs 47.6% break-even: ~+0.7, below any threshold"
+   ],
+   "counter_case": "SEA favored by market; backup QB vs elite defense."
+  },
+  {
+   "market": "spread",
+   "selection": "SEA +3 (SuperContest)",
+   "line": 3.0,
+   "price": null,
+   "book": "SuperContest",
+   "captured_at": "2026-11-28T20:49:06Z",
+   "tier": "PLAY",
+   "basis": "model",
+   "fair_line": -0.9,
+   "edge_pts": 2.1,
+   "edge_prob": null,
+   "playable_to": "contest line fixed",
+   "model_prob_raw": 0.557,
+   "model_prob": 0.528,
+   "supercontest_candidate": true,
+   "straight_up_winner": "SF",
+   "pool_confidence": 2,
+   "parlay_leg_ok": false,
+   "standalone_preferred": true,
+   "reasons": [
+    "Contest locked at SF -3 before market fully priced Purdy OUT; fair SF -0.9",
+    "Sim at contest line with margin-adj -2.0: SEA 55.7% excl push (push 8.2%)"
+   ],
+   "counter_case": "SF 3-point home grind pushes (8.2%); SF covers if Jones is efficient behind McCaffrey."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 2.0,
+  "total_adj": -1.0,
+  "reasons": [
+   "Margin +2.0 SF (soft cap): fair-lines halfway implies +2.9 vs BKR; trimmed because part of the model-market gap predates the Purdy news (model healthy SF ~-6.7 vs AN open -2.5)",
+   "Total -1.0: fair total 41.3 vs 42.5 (fair total is not a pick reason)"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line 2 --total 42.5",
+   "home_cover": 0.5,
+   "away_cover": 0.5,
+   "over": 0.5,
+   "under": 0.5,
+   "home_win": 0.451
+  },
+  {
+   "args": "--home-line 2 --total 42.5 --margin-adj 2.0 --total-adj -1.0",
+   "home_cover": 0.554,
+   "away_cover": 0.446,
+   "over": 0.47,
+   "under": 0.53,
+   "home_win": 0.504
+  },
+  {
+   "args": "--home-line 1.5 --total 40.5 --margin-adj 2.0",
+   "home_cover": 0.552,
+   "away_cover": 0.448,
+   "home_win": 0.516
+  },
+  {
+   "args": "--home-line -3 --total 42.5",
+   "home_cover": 0.5,
+   "away_cover": 0.5,
+   "push": 0.083,
+   "home_win": 0.601
+  },
+  {
+   "args": "--home-line -3 --total 42.5 --margin-adj -2.0",
+   "home_cover": 0.443,
+   "away_cover": 0.557,
+   "push": 0.082,
+   "home_win": 0.55
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (SEA@SF packet, built 2026-11-29T08:49Z)",
+  "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+  "reports/intel/w12-model/w12-fair-lines-summary.md",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-seahawks-at-49ers.json (01:16Z)",
+  "data/generated/props/betonline-live-2026-11-29-seahawks-at-49ers.json (04:10Z)",
+  "data/odds/actionnetwork-openers-2026-w12.json (via packet)",
+  "data/supercontest/week-12-lines.json (via packet)",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24)",
+  "data/generated/team-profiles/team-power-ratings-2026.json",
+  "data/archive/2026/season/team-weeks.csv (W5)",
+  "https://www.49ers.com/team/injury-report/ (Week 12 final, fetched 2026-11-29)",
+  "scripts/intel/margin-simulator.mjs"
+ ],
+ "ambiguities": [
+  "W12 team dossiers path missing (data/generated/team-dossiers/2026-w12/)",
+  "Weather file missing; open-air venue, no forecast obtained",
+  "Action Network primer missing; no W12 podcasts/YouTube",
+  "FTN 11-24 DVOA blank; model uses 11-20",
+  "roster_vet BLOCK; latest.json UNKNOWN entries (McCaffrey, K. Allen) are feed noise",
+  "Model docks SEA for Darnold vs Lock on small samples",
+  "Secondary feed still lists released Brandon Aiyuk",
+  "BKR total 42.5 may be stale vs BOL 40.5"
+ ],
+ "delta_checklist": [
+  "Inactives ~11:55 AM PT: Darnold (if out, SF edge grows to +3.4), Evans, Greenlaw, Stout",
+  "BKR spread: PLAY holds at SF +1.5 -110 or better; LEAN at SF +1 or -120+",
+  "BKR total: PLAY if u42.5 -105 or better or 43+; edge gone at 40.5-41",
+  "Weather: rain or wind 15+ km/h makes the Under a PLAY",
+  "SC SEA +3 unaffected by market moves"
+ ],
+ "gate_notes": [
+  "missing_inputs: Action Network primer (also weather, YouTube, W12 dossiers absent)",
+  "roster_vet BLOCK: players unverified; no props this pass",
+  "Kickoff not passed: forward pick",
+  "qb_operator_notes empty; QB facts from ESPN/Rotowire news and official 49ers.com report",
+  "BKR 5:13 PM PT vs BetOnline 8:10 PM PT market split; fair-lines market = BOL",
+  "SuperContest line SF -3 treated separately from market SEA -1.5/-2",
+  "w12 slate drafted by Claude, unconfirmed by Andy"
+ ]
+}

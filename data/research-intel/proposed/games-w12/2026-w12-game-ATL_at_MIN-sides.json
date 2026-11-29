@@ -1,0 +1,165 @@
+{
+  "game": "ATL@MIN",
+  "pass": "sides",
+  "generated_at": "2026-11-29T08:57:00Z",
+  "packet_built_at": "2026-11-29T08:49:01.303982+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "ATL +7",
+      "line": 7.0,
+      "price": -115,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -5.9,
+      "edge_pts": 1.1,
+      "playable_to": "PLAY only at ATL +8 or better; LEAN at +7 to -120; thin LEAN at +6.5",
+      "model_prob_raw": 0.5436,
+      "model_prob": 0.5296,
+      "reasons": [
+        "Fair-lines model MIN -4.8 / fair -5.9 vs BKR -7 (edge 1.1, model-only; W3-10 2+ edges 24-16 not yet proven)",
+        "ATL off a bye vs MIN on a normal week after SNF in Mexico City",
+        "MIN offense -0.145 EPA/play (FTN); LT Darrisaw, WR Addison, CB Rodgers OUT",
+        "Drake London vs MIN secondary with outside CB1 Rodgers OUT (secondary_matchups high vulnerability)",
+        "Price: -115 break-even 53.5% vs stated 53.0%, so LEAN on price as well"
+      ],
+      "counter_case": "MIN defense (1.40 pts/drive) smothers Penix and ATL's league-low 27.4% 3rd-down rate; Cousins at home with Jefferson/Hockenson vs a depleted ATL secondary wins 27-13; a 7 lands 8.7% of the time and a push at -115 hurts.",
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:13:45.756Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "MIN",
+      "pool_confidence": 10,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false
+    },
+    {
+      "market": "total",
+      "selection": "Under 41.5",
+      "line": 41.5,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": 40.8,
+      "edge_pts": 0.7,
+      "playable_to": "No PLAY path (dome, no wind, no named QB downgrade); LEAN to 40.5; coin flip at 40 or lower",
+      "model_prob_raw": 0.5303,
+      "model_prob": 0.5151,
+      "reasons": [
+        "Both offenses bottom-10 by EPA (MIN -0.145, ATL -0.083 per play)",
+        "MIN defense allows a league-low 1.40 pts/drive with an 11.3% sack rate",
+        "ATL WR depth gone (Dotson, Branch OUT); ATL plans a Bijan-heavy run script",
+        "Fair total 40.8 noted, not a reason (fair-total backtest 11-23)"
+      ],
+      "counter_case": "Turnover-driven short fields (ATL 12 INT thrown, MIN 15 takeaways); Cousins exploits an ATL pass D 29th in passing points allowed; the dome takes weather out.",
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:13:45.756Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "MIN",
+      "pool_confidence": 10,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false
+    },
+    {
+      "market": "moneyline",
+      "selection": "PASS (SU MIN)",
+      "line": null,
+      "price": -336,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": "ATL ML only at +330 or better (not offered)",
+      "model_prob_raw": 0.684,
+      "model_prob": 0.7155,
+      "reasons": [
+        "MIN no-vig 74.7% vs stated 71.6%; ATL +283 needs 26.1% vs stated 28.4% after shrink, too thin with key-number variance"
+      ],
+      "counter_case": "ATL ML has a small raw edge (31.6% raw vs 26% no-vig) if Cousins struggles, but the shrunk number does not clear the price.",
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:13:45.756Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "MIN",
+      "pool_confidence": 10,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -1.5,
+    "total_adj": -1.0,
+    "reasons": [
+      "margin -1.5 (home-positive): ATL bye vs MIN Mexico City trip, MIN offense EPA -0.145 with LT Darrisaw OUT, London vs CB1-less MIN; slightly under model -2.2 because the market already shaded juice to ATL",
+      "total -1.0: two bottom-10 offenses, MIN D 1.40 pts/drive, ATL WR depletion and run-first plan; dome so no weather input"
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "baseline",
+      "home_line": -7,
+      "total": 41.5,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "away_cover_excl_push": 0.5,
+      "push": 0.0555,
+      "over_excl_push": 0.5,
+      "home_win_excl_tie": 0.719
+    },
+    {
+      "label": "adjusted",
+      "home_line": -7,
+      "total": 41.5,
+      "margin_adj": -1.5,
+      "total_adj": -1.0,
+      "away_cover_excl_push": 0.5436,
+      "push": 0.0557,
+      "over_excl_push": 0.4697,
+      "home_win_excl_tie": 0.684
+    },
+    {
+      "label": "supercontest",
+      "home_line": -7,
+      "margin_adj": -1.5,
+      "away_cover_excl_push": 0.5436,
+      "note": "contest line equals BKR"
+    }
+  ],
+  "sources": [
+    "scratch/w12-game-synthesis-queue-sides.json (packet ATL@MIN, built 2026-11-29T08:49Z)",
+    "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13:45Z)",
+    "data/generated/props/bookmaker-live-2026-11-28-falcons-at-vikings.json (2026-11-29T01:13:45Z)",
+    "data/generated/props/betonline-live-2026-11-29-falcons-at-vikings.json (2026-11-29T04:10:27Z)",
+    "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+    "reports/intel/w12-model/w12-fair-lines-summary.md",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24T19:39Z)",
+    "https://www.nfl.com/injuries/league/2026/reg12 (fetched 2026-11-29 ~08:53Z)",
+    "scripts/intel/margin-simulator.mjs (selftest PASS)"
+  ],
+  "ambiguities": [
+    "Blake Cashman QUESTIONABLE in ESPN feed (11/28 18:06Z) but absent from the NFL.com report",
+    "Harrison Smith QUESTIONABLE (thigh)",
+    "QB starters (Cousins MIN, Penix ATL) from PFT/ESPN news; qb_operator_notes empty",
+    "W12 team dossiers missing (packet paths do not exist)",
+    "roster_vet BLOCK; slate Claude-drafted, not Andy-confirmed",
+    "FTN DVOA from the 11-20 export; QB ADJ is Claude judgment"
+  ],
+  "delta_checklist": [
+    "Inactives ~8:30 AM PT: Smith+Cashman OUT -> ATL +7 firmer, Under softer",
+    "Murray start instead of Cousins -> ATL +7 firmer",
+    "ATL +8 -> spread PLAY; ATL juice past -120 or +6.5 -> thin LEAN",
+    "Total 40 or lower -> no edge (direction stays Under); 42.5 -> Under improves",
+    "Any new ATL OL scratch (Jake Matthews was limited) -> ATL downgrade"
+  ],
+  "gate_notes": [
+    "missing_inputs: Action Network primer -> side/total capped at LEAN",
+    "weather file missing; moot (fixed-roof dome)",
+    "roster_vet BLOCK -> players unverified; no props this pass",
+    "kickoff not passed at 08:57Z",
+    "final injury report from NFL.com Week 12 page",
+    "secondary_matchups coach names ignored; W12 dossiers missing",
+    "no W12 podcasts / YouTube picks ingested",
+    "splits context only (S6/S13)"
+  ]
+}

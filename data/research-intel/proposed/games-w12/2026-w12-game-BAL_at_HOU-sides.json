@@ -1,0 +1,162 @@
+{
+ "game": "BAL@HOU",
+ "generated_at": "2026-11-29T08:56:27.382953+00:00",
+ "packet_built_at": "2026-11-29T08:49:01.303982+00:00",
+ "recommendations": [
+  {
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:14:08.145Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "HOU",
+   "pool_confidence": 12,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "market": "spread",
+   "selection": "HOU -7",
+   "line": -7.0,
+   "price": 100,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -7.25,
+   "edge_pts": 0.25,
+   "playable_to": "LEAN to HOU -7 at -110 or better; HOU -7.5 flips to LEAN BAL +7.5; PLAY only at HOU -5 or better",
+   "model_prob_raw": 0.515,
+   "model_prob": 0.498,
+   "reasons": [
+    "Fair-lines script: model -7.8, fair -7.4, edge +0.4 vs BKR -7 (reports/intel/w12-model/fair-lines-w12.json)",
+    "Judgment +0.5: HOU 10 days rest after W11 TNF; BAL 15 TO, league-worst -98 2H differential and 54 pts off TO allowed last 7 (Sharp worksheet 11-25)",
+    "BAL defense depleted: DT Madubuike, S Hawkins OUT, S J. Robinson IR; HOU pass offense 0.168 EPA/db (FTN 11-24)",
+    "HOU -7 at +100 is the cheap side at 7; BAL +7 costs -116",
+    "LEAN only: edge well under 2.0, model-only; SC line -6.5 gives HOU about 0.75-0.9 pts (sim 52.7% raw) but supercontest_candidate n"
+   ],
+   "counter_case": "Brissett scored 33 at CAR; HOU 1-4 at home with a weak run game (-0.183 EPA/att), so BAL has back-door chances; Hunter OUT softens the HOU rush; landing exactly on 7 is about 8.3%."
+  },
+  {
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:14:08.145Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "HOU",
+   "pool_confidence": 12,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "market": "total",
+   "selection": "Over 47.5",
+   "line": 47.5,
+   "price": -105,
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 48.0,
+   "edge_pts": 0.5,
+   "playable_to": "LEAN Over to 47.5; 48.5+ flips to LEAN Under",
+   "model_prob_raw": 0.515,
+   "model_prob": 0.504,
+   "reasons": [
+    "Three starting defenders out across both teams (BAL Madubuike, Hawkins; HOU Hunter), plus BAL S Robinson IR",
+    "BAL allows 26.7 pts/g; HOU pass offense efficient (FTN 11-24)",
+    "Not a model reason: script fair total 47.4 (-0.1); expert Over 47.5 (Erickson) is flag_only"
+   ],
+   "counter_case": "HOU D allows 22.2 pts/g; Brissett is a QB downgrade from Lamar; HOU run game and clock with a lead shorten the game; total already up 1.5 from AN open 46."
+  },
+  {
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:14:08.145Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "HOU",
+   "pool_confidence": 12,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "market": "moneyline",
+   "selection": "HOU ML",
+   "line": null,
+   "price": -311,
+   "tier": "PASS",
+   "basis": "market",
+   "fair_line": "HOU ~74%",
+   "edge_pts": null,
+   "playable_to": "PLAY only at about -280 or better",
+   "model_prob_raw": 0.74,
+   "model_prob": 0.737,
+   "reasons": [
+    "No-vig 73.4%; -311 needs 75.7%"
+   ],
+   "counter_case": "BAL upset paths: turnovers by HOU (rare, 6 all season), Henry big day."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 0.5,
+  "total_adj": 0.5,
+  "reasons": [
+   "margin +0.5 home: HOU 10-day rest; BAL turnover/second-half fragility",
+   "total +0.5: defensive absences both sides (Madubuike, Hawkins, Hunter), HOU pass efficiency vs depleted BAL middle"
+  ]
+ },
+ "sim_runs": [
+  {
+   "home_line": -7,
+   "total": 47.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "home_cover_excl_push": 0.5,
+   "push": 0.0555,
+   "over": 0.5,
+   "home_win": 0.729
+  },
+  {
+   "home_line": -7,
+   "total": 47.5,
+   "margin_adj": 0.5,
+   "total_adj": 0.5,
+   "home_cover_excl_push": 0.5147,
+   "push": 0.0553,
+   "over": 0.5152,
+   "home_win": 0.74
+  },
+  {
+   "home_line": -6.5,
+   "total": 47.5,
+   "margin_adj": 1.0,
+   "total_adj": 0.5,
+   "home_cover_excl_push": 0.5275,
+   "push": 0.0,
+   "over": 0.5152,
+   "home_win": 0.729,
+   "note": "SuperContest line"
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (BAL@HOU packet, built 2026-11-29T08:49Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-ravens-at-texans.json (capturedAt 2026-11-29T01:14Z)",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt",
+  "data/generated/props/betonline-live-2026-11-29-ravens-at-texans.json (2026-11-29T04:10Z)",
+  "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24)",
+  "data/generated/team-profiles/team-power-ratings-2026.json",
+  "data/generated/master-intel/w12-roster-vet.json",
+  "https://www.espn.com/nfl/game/_/gameId/401873085/ravens-texans (fetched 2026-11-29 ~08:50Z)",
+  "node scripts/intel/margin-simulator.mjs (selftest PASS)"
+ ],
+ "ambiguities": [
+  "W12 team dossiers missing at data/generated/team-dossiers/2026-w12/",
+  "ESPN shows 6:00 PM (UTC display) vs packet 1:00 PM ET; packet used",
+  "ESPN opener -1.5/45.5 looks like a parse artifact; AN open -6.5/46 used",
+  "Humphrey role uncertain after benching",
+  "FTN DVOA blank in 11-24 export (model uses 11-20)"
+ ],
+ "delta_checklist": [
+  "8:30 AM PT inactives: Henry, Humphrey role, Adisa Isaac (Q), Hummel (Q)",
+  "BKR HOU -7.5: flip to LEAN BAL +7.5",
+  "BKR HOU -7 price worse than -115: value gone",
+  "Total 48.5+: flip to LEAN Under; 46.5 or lower: Over firms"
+ ],
+ "gate_notes": [
+  "missing_inputs: Action Network primer; weather file missing; YouTube file missing; no W12 podcasts",
+  "roster_vet BLOCK (blocking item Aiyuk SF/WSH only, none in this game); players treated as unverified; no props this pass",
+  "W12 slate drafted by Claude, not confirmed by Andy; Supabase pull rebuilt via connector",
+  "W12 team dossiers missing",
+  "kickoff not passed; forward pick"
+ ],
+ "pass": "sides"
+}

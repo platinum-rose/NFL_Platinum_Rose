@@ -1,0 +1,185 @@
+"""Week 12 analytics-first fair lines + margin sim (Sun/MNF, 11 games). Template: reports/intel/w10-model/fair_lines_w10.py
+(W11 json reused the same script on W11 inputs). Run from repo root: python3 reports/intel/w12-model/fair_lines_w12.py
+
+Model margin (home-positive) = 0.40*SRS + 0.40*FTN DVOA diff (pts) + 0.20*net YPP diff (pts) + HFA 1.5 + QB/injury ADJ.
+Fair line = market + 0.50*(model - market). Sim = scripts/intel/margin-simulator.mjs analyzeGame on the market line with the
+fair-line shift; 'blend' = sim probability averaged 50/50 with the BetOnline no-vig probability (W11 v2 main view).
+Inputs (Claude, Sat 11/28 ~10:30 PM PT):
+  - SRS + net YPP from data/archive/2026/season/team-weeks.csv (W1-11, margins capped 24).
+  - FTN Stats IQ: latest export with DVOA populated (11-24 export has a blank DVOA column -> 11-20, thru W10).
+  - Market: BetOnline live capture 2026-11-29T04:10Z (Sat 8:10 PM PT), reports/intel/w12-model/bol-lines-2026-11-28-2010.json.
+    Bookmaker only had NE@LAC + CAR@TB Saturday, so BOL is the market for all 11. DK schedule snapshot (11:00 AM PT) shown as a cross-check.
+  - SuperContest sheet data/supercontest/week-12-lines.json.
+  - Podcasts: none staged for W12 (no Antigravity staging since 11/21) -> expert votes empty.
+ADJ = Claude judgment from nflverse PBP thru W11 (qb_epa per dropback by passer) + availability latest.json (Sat 3:30 PM PT).
+Rule of thumb: starter EPA/db regressed toward a -0.10 backup prior (150-db weight), minus the team's season EPA/db, x ~21 pts
+(35 db x 0.6 pass-through), capped; partial credit where the new starter already played W10-11 (already in season numbers).
+Experts carry ZERO weight. Research context, not picks.
+"""
+import csv, json, glob, os, statistics as st, subprocess, collections, datetime
+
+W_SRS, W_DVOA, W_YPP = 0.40, 0.40, 0.20
+SHRINK = 0.50
+HFA = 1.5
+CAP = 24
+TOTAL_ADJ_SHARE = 0.6
+ADJ = {
+    'SF':  (-5.0, 'Brock Purdy OUT (ankle); Mac Jones starts. Purdy +0.329 EPA/db on 304 db = SF season numbers almost entirely; Jones no 2026 snaps, vet-backup prior. Formula gives ~-8, capped at -5 (W10 used -6 for a Mahomes-out case). Mike Evans Q, Jordan Watkins OUT'),
+    'NE':  (-4.5, 'Drake Maye OUT; Tommy DeVito starts (-0.353 on 37 db, w3/9/10; regressed -0.15 vs NE season +0.083 -> -4.9, capped -4). Romeo Doubs OUT, A.J. Brown + TreVeyon Henderson IR (-0.5). W11 was a bye, so none of this is in the season numbers'),
+    'LV':  (-2.5, 'Fernando Mendoza (-0.092 on 85 db) vs LV season +0.108 built on Cousins W1-9. Formula -4.3; Mendoza started W10-11 so partly priced into season numbers -> -2.5. Bowers Q'),
+    'SEA': (-1.5, 'Sam Darnold expected back off the bye (-0.060 on 228 db) after Drew Lock (+0.303 on 98 db) carried W9-10: -1.0. OT Abraham Lucas + G Quenton Nelson OUT, DT Jarran Reed OUT: -0.5. Milroe scenario below'),
+    'MIA': (-1.5, 'Kyle McCord third start (-0.363 on 71 db; regressed -0.185) vs MIA season -0.123 -> -1.3; Achane IR'),
+    'BAL': (-1.5, 'Jacoby Brissett (2026 blended -0.03 on 411 db incl. ARI) vs BAL season +0.042 -> -1.5. Lamar/Huntley/Thompson IR; Madubuike OUT'),
+    'ARI': (-1.5, 'Josh Johnson second start (-0.113 on 34 db) vs ARI season -0.057 (Brissett) -> -0.9; Beck OUT, Minshew IR; Love, Benson, Wilson, Bourne IR (-0.6)'),
+    'LAC': (-1.0, 'Justin Herbert OUT (concussion); DJ Uiagalelei first NFL start, Lance IR. Herbert was -0.165 EPA/db this season, so the drop is small on paper (-0.8); -1.0 for a first start. Keaton Mitchell OUT, Henley OUT'),
+    'MIN': (-0.5, 'Kirk Cousins (2026 +0.13 incl. LV) vs MIN season -0.071 is +; he started W10-11 so +1.0 credit. LT Christian Darrisaw OUT, Jordan Addison OUT, CB Isaiah Rodgers OUT (-1.5)'),
+    'ATL': (+0.5, 'Michael Penix (-0.051) vs ATL season -0.149 dragged by Rush/Strand W1-2 -> +1.0 credit; Jahan Dotson + Zachariah Branch OUT, G Bergeron OUT (-0.5)'),
+    'IND': (-0.5, 'OT Jalen Travis OUT, CB Charvarius Ward OUT, Alec Pierce IR'),
+    'HOU': (-0.5, 'DE Danielle Hunter OUT, WR Kayshon Boutte OUT, G Keylan Rutledge OUT'),
+    'JAX': (-0.5, 'Travis Hunter OUT, RB Bhayshul Tuten OUT, Parker Washington OUT'),
+    'WAS': (-0.3, 'Terry McLaurin + Laremy Tunsil IR, CB Amik Robertson OUT (partly in season numbers)'),
+    'TB':  (-0.3, 'S Antoine Winfield Jr. OUT'),
+}
+SCEN = {
+    'SEA': [(-3.5, 'Darnold inactive: Jalen Milroe (illness) or Lock status')],
+    'SF':  [(-3.5, 'Smaller Purdy discount: -3.5 instead of -5'), (-6.5, 'Bigger Purdy discount: -6.5')],
+    'NE':  [(-3.0, 'Smaller DeVito discount: -3')],
+    'LAC': [(-2.5, 'Bigger first-start discount for Uiagalelei: -2.5')],
+    'CIN': [(-0.5, 'Tee Higgins OUT (Q)')],
+    'LV':  [(-3.0, 'Brock Bowers OUT (Q)')],
+}
+
+R = os.path.dirname(os.path.abspath(__file__))
+fix = {'LA': 'LAR', 'WSH': 'WAS', 'JAC': 'JAX'}
+TW = list(csv.DictReader(open('data/archive/2026/season/team-weeks.csv', encoding='utf-8')))
+agg = collections.defaultdict(lambda: collections.defaultdict(list)); games_of = collections.defaultdict(list)
+for r in TW:
+    t = fix.get(r['team'], r['team']); o = fix.get(r['opp'], r['opp'])
+    for k in ('pts', 'opp_pts', 'ypp', 'opp_ypp'): agg[t][k].append(float(r[k]))
+    m = max(-CAP, min(CAP, float(r['pts']) - float(r['opp_pts']))); games_of[t].append((o, m))
+WEEKS = max(int(r['week']) for r in TW)
+srs = {t: 0.0 for t in games_of}
+for _ in range(500):
+    new = {t: st.mean(m for _, m in g) + st.mean(srs[o] for o, _ in g) for t, g in games_of.items()}
+    mu = st.mean(new.values()); srs = {t: v - mu for t, v in new.items()}
+net_ppg = {t: st.mean(a['pts']) - st.mean(a['opp_pts']) for t, a in agg.items()}
+pf = {t: st.mean(a['pts']) for t, a in agg.items()}; pa = {t: st.mean(a['opp_pts']) for t, a in agg.items()}
+net_ypp = {t: st.mean(a['ypp']) - st.mean(a['opp_ypp']) for t, a in agg.items()}
+NAME = {'Arizona Cardinals': 'ARI', 'Atlanta Falcons': 'ATL', 'Baltimore Ravens': 'BAL', 'Buffalo Bills': 'BUF', 'Carolina Panthers': 'CAR', 'Chicago Bears': 'CHI',
+        'Cincinnati Bengals': 'CIN', 'Cleveland Browns': 'CLE', 'Dallas Cowboys': 'DAL', 'Denver Broncos': 'DEN', 'Detroit Lions': 'DET', 'Green Bay Packers': 'GB',
+        'Houston Texans': 'HOU', 'Indianapolis Colts': 'IND', 'Jacksonville Jaguars': 'JAX', 'Kansas City Chiefs': 'KC', 'Las Vegas Raiders': 'LV',
+        'Los Angeles Chargers': 'LAC', 'Los Angeles Rams': 'LAR', 'Miami Dolphins': 'MIA', 'Minnesota Vikings': 'MIN', 'New England Patriots': 'NE',
+        'New Orleans Saints': 'NO', 'New York Giants': 'NYG', 'New York Jets': 'NYJ', 'Philadelphia Eagles': 'PHI', 'Pittsburgh Steelers': 'PIT',
+        'San Francisco 49ers': 'SF', 'Seattle Seahawks': 'SEA', 'Tampa Bay Buccaneers': 'TB', 'Tennessee Titans': 'TEN', 'Washington Commanders': 'WAS'}
+def _has_dvoa(d):
+    try: return any(r['DVOA'].strip() for r in csv.DictReader(open(f'{d}/stats-iq-team-offense-efficiency.csv', encoding='utf-8-sig')))
+    except Exception: return False
+_ftn_all = sorted(d for d in glob.glob('data/research-intel/source-evidence/*-ftn-stats-iq') if os.path.isdir(d))
+ftn_dir = [d for d in _ftn_all if _has_dvoa(d)][-1]  # 2026-11-24 export has a blank DVOA column -> falls back to 11-20 (thru W10)
+FTN_NOTE = f'latest export {_ftn_all[-1]} has no DVOA values; using {ftn_dir}' if ftn_dir != _ftn_all[-1] else 'latest export'
+def ftn(tbl):
+    return {NAME[r['Team']]: float(r['DVOA'].replace('%', '')) for r in csv.DictReader(open(f'{ftn_dir}/stats-iq-{tbl}.csv', encoding='utf-8-sig')) if r['Team'] in NAME}
+_off, _def = ftn('team-offense-efficiency'), ftn('team-defense-efficiency')
+dvoa = {t: o - _def[t] for t, o in _off.items()}
+def ols(x):
+    ts = [t for t in net_ppg if t in x]; mx = st.mean(x[t] for t in ts); my = st.mean(net_ppg[t] for t in ts)
+    b = sum((x[t] - mx) * (net_ppg[t] - my) for t in ts) / sum((x[t] - mx) ** 2 for t in ts)
+    return b, st.correlation([x[t] for t in ts], [net_ppg[t] for t in ts])
+K_DVOA, R_DVOA = ols(dvoa); K_YPP, R_YPP = ols(net_ypp)
+
+MKT_P = os.path.join(R, 'bol-lines-2026-11-28-2010.json'); MKT = json.load(open(MKT_P))
+S = {f"{fix.get(g['visitor'], g['visitor'])}@{fix.get(g['home'], g['home'])}": g for g in json.load(open('public/schedule.json', encoding='utf-8')) if g['week'] == 12}
+import re
+BKR_P = sorted(glob.glob('data/generated/props/bookmaker-gamelines-*-week12.raw.txt'))[-1]; BKR = {}
+for _l in open(BKR_P, encoding='utf-8'):
+    _m = re.match(r'^([A-Z]{2,3})@([A-Z]{2,3}) \S+ \S+ \S+ \| \S+ ([+-]?[\d.]+) \S+ \| o([\d.]+)', _l.strip())
+    if _m: BKR[f'{_m.group(1)}@{_m.group(2)}'] = (float(_m.group(3)), float(_m.group(4)))
+SC = {}; sc_p = 'data/supercontest/week-12-lines.json'
+for g in json.load(open(sc_p))['games']:
+    SC[frozenset((g['favorite_abbr'], g['underdog_abbr']))] = (g['favorite_abbr'], float(g['contest_line']))
+DIGP = 'data/podcasts/youtube-extracted-picks-2026-w12.json'
+DIG = json.load(open(DIGP)) if os.path.exists(DIGP) else {'picks': []}
+def side_votes(aw, hm):
+    v = collections.Counter(); seen = set()
+    for p in DIG['picks']:
+        if p.get('game') != f'{aw}@{hm}' or (p.get('raw') or {}).get('market') not in ('spread', 'moneyline'): continue
+        s = str(p.get('pick')).split()[0]
+        if s in (aw, hm) and 'teaser' not in str(p.get('pick')) and (p.get('speaker'), s) not in seen: seen.add((p.get('speaker'), s)); v[s] += 1
+    return v
+def novig(a, b):
+    imp = lambda o: 100 / (o + 100) if o > 0 else -o / (-o + 100)
+    x, y = imp(a), imp(b); return x / (x + y)
+
+def model(aw, hm, adj_h, adj_a, hfa):
+    c_srs = srs[hm] - srs[aw]; c_dvoa = K_DVOA * (dvoa[hm] - dvoa[aw]); c_ypp = K_YPP * (net_ypp[hm] - net_ypp[aw])
+    return c_srs, c_dvoa, c_ypp, W_SRS * c_srs + W_DVOA * c_dvoa + W_YPP * c_ypp + hfa + adj_h - adj_a
+
+rows, jobs = [], []
+for gid, mk in MKT['games'].items():
+    aw, hm = gid.split('@'); line, tot = float(mk['line']), float(mk['total'])
+    adj_h, adj_a = ADJ.get(hm, (0, ''))[0], ADJ.get(aw, (0, ''))[0]
+    c_srs, c_dvoa, c_ypp, mm = model(aw, hm, adj_h, adj_a, HFA)
+    model_line = -mm; fair_line = line + SHRINK * (model_line - line)
+    e_h = (pf[hm] + pa[aw]) / 2 + TOTAL_ADJ_SHARE * min(adj_h, 0); e_a = (pf[aw] + pa[hm]) / 2 + TOTAL_ADJ_SHARE * min(adj_a, 0)
+    base_tot = e_h + e_a; fair_tot = tot + SHRINK * (base_tot - tot)
+    madj, tadj = -(fair_line - line), fair_tot - tot
+    jobs.append(dict(homeLine=line, total=tot, marginAdj=madj, totalAdj=tadj))
+    sc = SC.get(frozenset((aw, hm))); sc_home = None
+    if sc:
+        fav, l = sc; sc_home = l if fav == hm else -l
+        jobs.append(dict(homeLine=sc_home, total=tot, marginAdj=-(fair_line - sc_home), totalAdj=tadj))
+    alts = []
+    for team in (hm, aw):
+        for pts, lab in SCEN.get(team, []):
+            ah, aa = (pts, adj_a) if team == hm else (adj_h, pts)
+            fl2 = line + SHRINK * (-model(aw, hm, ah, aa, HFA)[3] - line)
+            alts.append(dict(team=team, scenario=lab, adj=pts, fair_line=round(fl2, 1), edge_pts=round(line - fl2, 1)))
+    v = side_votes(aw, hm); model_side = hm if fair_line < line else aw
+    sg = S.get(gid, {})
+    rows.append(dict(game=gid, kickoff_utc=sg.get('kickoff_utc'), market_home_line=line, market_total=tot,
+        market_prices=dict(home_spread=mk.get('home_spread_odds'), away_spread=mk.get('away_spread_odds'), over=mk.get('over_odds'), under=mk.get('under_odds'), ml_home=mk.get('ml_home'), ml_away=mk.get('ml_away')),
+        dk_schedule_home_line=sg.get('spread'), dk_schedule_total=sg.get('total'),
+        bkr_home_line=BKR.get(gid, (None, None))[0], bkr_total=BKR.get(gid, (None, None))[1],
+        edge_vs_bkr_pts=(round(BKR[gid][0] - fair_line, 1) if gid in BKR else None),
+        components=dict(srs=round(c_srs, 2), dvoa_pts=round(c_dvoa, 2), ypp_pts=round(c_ypp, 2), hfa=HFA, adj_home=adj_h, adj_away=adj_a),
+        model_line=round(model_line, 1), fair_line=round(fair_line, 1), edge_pts=round(line - fair_line, 1),
+        base_total=round(base_tot, 1), fair_total=round(fair_tot, 1), total_edge=round(fair_tot - tot, 1),
+        sc_home_line=sc_home, scenarios=alts, expert_votes=dict(v),
+        dissent_flag=v.get(aw if model_side == hm else hm, 0) >= 3 and abs(fair_line - line) >= 0.5,
+        model_side=model_side if abs(fair_line - line) >= 0.5 else None))
+
+js = ("import('./scripts/intel/margin-simulator.mjs').then(m=>{const c=m.loadCalibration();const mo=m.solveModel(c);"
+      f"const J={json.dumps(jobs)};console.log(JSON.stringify(J.map(g=>m.analyzeGame(g,c,mo))))}})")
+SIM = json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)
+i = 0
+for row in rows:
+    m = SIM[i]; i += 1; pr = row['market_prices']
+    nv_h = novig(pr['home_spread'], pr['away_spread']) if pr['home_spread'] and pr['away_spread'] else 0.5
+    nv_o = novig(pr['over'], pr['under']) if pr['over'] and pr['under'] else 0.5
+    row['sim_market'] = dict(home_cover=round(m['home_cover_excl_push'], 3), away_cover=round(m['away_cover_excl_push'], 3), push=round(m['side_push'], 3),
+                             over=round(m['over_excl_push'], 3), under=round(m['under_excl_push'], 3), home_win=round(m['home_win_excl_tie'], 3),
+                             mean_margin=round(m['distribution']['mean_margin'], 2), mean_total=round(m['distribution']['mean_total'], 2))
+    row['novig'] = dict(home_cover=round(nv_h, 3), over=round(nv_o, 3))
+    row['blend'] = dict(home_cover=round((m['home_cover_excl_push'] + nv_h) / 2, 3), over=round((m['over_excl_push'] + nv_o) / 2, 3))
+    if row['sc_home_line'] is not None:
+        ms = SIM[i]; i += 1
+        row['sc'] = dict(home_line=row['sc_home_line'], home_cover=round(ms['home_cover_excl_push'], 3), away_cover=round(ms['away_cover_excl_push'], 3), push=round(ms['side_push'], 3))
+rows.sort(key=lambda r: (r['kickoff_utc'] or '', r['game']))
+
+meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), week=12, slate='Sun/MNF (11 games)',
+            weights=dict(srs=W_SRS, dvoa=W_DVOA, ypp=W_YPP), shrink=SHRINK, hfa=HFA, srs_weeks=f'1-{WEEKS}', srs_margin_cap=CAP,
+            calibration=dict(dvoa_pts_per_pct=round(K_DVOA, 3), dvoa_r=round(R_DVOA, 3), ypp_pts_per_yard=round(K_YPP, 3), ypp_r=round(R_YPP, 3)),
+            adjustments={k: dict(pts=v[0], why=v[1]) for k, v in ADJ.items()},
+            scenarios={k: [dict(pts=p, label=l) for p, l in v] for k, v in SCEN.items()},
+            srs={t: round(v, 2) for t, v in sorted(srs.items(), key=lambda kv: -kv[1])},
+            inputs=dict(team_weeks='data/archive/2026/season/team-weeks.csv', ftn=ftn_dir, ftn_note=FTN_NOTE, market=f"BetOnline {MKT['captured_at']} ({MKT_P})",
+                        dk_crosscheck='public/schedule.json week 12 (odds_fetched_at 2026-11-28T19:00Z)', bkr_crosscheck=BKR_P, sc=sc_p,
+                        podcasts=(DIGP if DIG['picks'] else 'none staged for W12'), qb_epa='data/nflverse/2026/play_by_play_2026.csv.gz (thru W11)',
+                        availability='data/player-availability/latest.json (2026-11-28T23:30Z)'),
+            sim='scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with BetOnline no-vig')
+json.dump(dict(meta=meta, games=rows), open(os.path.join(R, 'fair-lines-w12.json'), 'w'), indent=1)
+print(json.dumps(meta['calibration']), 'SRS weeks', meta['srs_weeks'], 'FTN', ftn_dir)
+for o in rows:
+    s = o['sim_market']
+    print(f"{o['game']:8} mkt {o['market_home_line']:+5} (BKR {o['bkr_home_line']}/{o['bkr_total']} eBKR {o['edge_vs_bkr_pts']}) model {o['model_line']:+6} fair {o['fair_line']:+6} edge {o['edge_pts']:+5} side {o['model_side']} | "
+          f"tot {o['market_total']} base {o['base_total']} fair {o['fair_total']} | simH {s['home_cover']} blendH {o['blend']['home_cover']} O {s['over']} | SC {o.get('sc')}")

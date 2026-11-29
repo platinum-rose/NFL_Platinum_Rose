@@ -1,0 +1,192 @@
+{
+  "game": "NYG@IND",
+  "generated_at": "2026-11-29T08:56:24+00:00",
+  "packet_built_at": "2026-11-29T08:49:01.303982+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "IND +5.5",
+      "line": 5.5,
+      "price": -107,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": "NYG -5.1",
+      "edge_pts": 0.4,
+      "playable_to": "LEAN to IND +5; PLAY only at IND +7.5 or better; neutral at +5 or worse",
+      "model_prob_raw": 0.522,
+      "model_prob": 0.51,
+      "supercontest_candidate": true,
+      "straight_up_winner": "NYG",
+      "pool_confidence": 10,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Fair-lines model NYG -4.8 / fair -5.1 vs BKR -5.5 [fair-lines-w12.json]",
+        "NYG power ratings (SRS #18, model #17) lag 6-3-1 record",
+        "IND rest edge (10 days, Thu->Sun)",
+        "NYG DT Shelby Harris OUT, CB Newsome IR not in ADJ"
+      ],
+      "counter_case": "NYG pass rush vs first-start Richardson behind OL without OT Jalen Travis; IND turnovers 16% of possessions can produce a 24-9 type blowout.",
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:14:53.503Z",
+      "edge_prob": null
+    },
+    {
+      "market": "total",
+      "selection": "Under 42",
+      "line": 42,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": "41.0 (model fair 43.4, not a reason)",
+      "edge_pts": 1.0,
+      "playable_to": "LEAN to 41.5; neutral at 40.5 or lower",
+      "model_prob_raw": 0.531,
+      "model_prob": 0.516,
+      "supercontest_candidate": false,
+      "straight_up_winner": "NYG",
+      "pool_confidence": 10,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "IND league-low 1.27 pts/drive past seven games, last in offensive EPA [Sharp Worksheet]",
+        "NYG 30th on 3rd down since W6; McCarthy QB23 pts/dropback",
+        "BKR team totals sum 41 (23.5 + 17.5)",
+        "No PLAY: dome, no wind; Richardson-for-Jones not a named downgrade"
+      ],
+      "counter_case": "Dome; IND without CB1 Ward (Nabers deep), IND allows league-high 13 TDs from outside red zone; Richardson rushing and turnovers create short fields; model fair 43.4.",
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:14:53.503Z",
+      "edge_prob": null
+    },
+    {
+      "market": "moneyline",
+      "selection": "PASS (SU NYG)",
+      "line": null,
+      "price": -255,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": "IND win 31.3% shrunk vs 30.4% no-vig",
+      "edge_pts": null,
+      "playable_to": "IND ML only at +260 or longer",
+      "model_prob_raw": 0.323,
+      "model_prob": 0.313,
+      "supercontest_candidate": false,
+      "straight_up_winner": "NYG",
+      "pool_confidence": 10,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Sim edge on IND ML inside the vig"
+      ],
+      "counter_case": "NYG ~69% SU; IND +219 needs 31.3%.",
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:14:53.503Z",
+      "edge_prob": null
+    },
+    {
+      "market": "spread",
+      "selection": "SuperContest IND +7",
+      "line": 7.0,
+      "price": null,
+      "book": "SuperContest",
+      "captured_at": "2026-11-28T20:49:06Z",
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": "NYG -5.1",
+      "edge_pts": 1.9,
+      "playable_to": "contest line locked at 7",
+      "model_prob_raw": 0.558,
+      "model_prob": 0.529,
+      "edge_prob": null,
+      "supercontest_candidate": true,
+      "straight_up_winner": "NYG",
+      "pool_confidence": 10,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "1.5 pts better than BKR, on key number 7 (push 5.6%)",
+        "Sim +2.0 (capped from 2.3) vs contest line: IND 55.8% excl. push"
+      ],
+      "counter_case": "A 7-point NYG win is the most common outcome near this number; blowout via IND turnovers."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 0.8,
+    "total_adj": -1.0,
+    "reasons": [
+      "model base +0.7 home vs market (4.8 vs 5.5)",
+      "IND QB Richardson first start -0.3 (not in fair-lines ADJ)",
+      "IND rest edge +0.3",
+      "NYG Harris OUT / Newsome IR not in ADJ +0.3",
+      "total -1.0: IND offense 1.27 pts/drive, NYG 3rd-down 30th; offset partly by dome and depleted secondaries",
+      "SC run: +2.3 vs contest line capped at 2.0"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line 5.5 --total 42",
+      "home_cover": 0.5,
+      "away_cover": 0.5,
+      "over_excl_push": 0.5,
+      "under_excl_push": 0.5,
+      "home_win_excl_tie": 0.304
+    },
+    {
+      "args": "--home-line 5.5 --total 42 --margin-adj 0.8 --total-adj -1.0",
+      "home_cover": 0.522,
+      "away_cover": 0.478,
+      "over_excl_push": 0.469,
+      "under_excl_push": 0.531,
+      "home_win_excl_tie": 0.323
+    },
+    {
+      "args": "--home-line 7 --total 42",
+      "home_cover": 0.472,
+      "away_cover": 0.472,
+      "push": 0.056
+    },
+    {
+      "args": "--home-line 7 --total 42 --margin-adj 2.0 --total-adj -1.0",
+      "home_cover": 0.527,
+      "away_cover": 0.417,
+      "push": 0.056,
+      "home_cover_excl_push": 0.558
+    }
+  ],
+  "sources": [
+    "scratch/w12-game-synthesis-queue-sides.json (NYG@IND packet, built 2026-11-29T08:49Z)",
+    "data/generated/props/bookmaker-live-2026-11-28-giants-at-colts.json (capturedAt 2026-11-29T01:14:53Z)",
+    "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13:45Z)",
+    "data/generated/props/betonline-live-2026-11-29-giants-at-colts.json (2026-11-29T04:10:18Z)",
+    "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24T19:39Z)",
+    "data/generated/team-dossiers/2026-w11/NYG.md, IND.md (through W10)",
+    "https://www.nfl.com/injuries/league/2026/REG12 (fetched 2026-11-29 ~01:00 PT)",
+    "https://www.giants.com/news/jaxson-dart-to-miss-rest-of-regular-season-jameis-winston-to-start-quarterback-injury-john-harbaugh (McCarthy acquired 9/28)",
+    "scripts/intel/margin-simulator.mjs (selftest PASS)"
+  ],
+  "ambiguities": [
+    "AN primer and weather file missing; no W12 podcasts/YouTube",
+    "W12 team dossiers not built; W11 dossiers used",
+    "w12 slate operator_confirmed false",
+    "FTN DVOA blank in 11-24 export; model uses 11-20 DVOA",
+    "Richardson 2026 sample tiny; -0.3 QB adj is judgment",
+    "roster_vet BLOCK"
+  ],
+  "delta_checklist": [
+    "Inactives ~8:30 AM PT: Richardson active/starting (else flip spread lean to NYG); Abdul Carter active; Ogletree / Taylor-Britt",
+    "BKR IND +7.5 or better -> spread PLAY; IND +5 or worse -> neutral",
+    "Total 41.5 still LEAN Under; 40.5 or lower neutral",
+    "SC line locked at 7"
+  ],
+  "gate_notes": [
+    "missing_inputs: AN primer -> spread/total capped at LEAN",
+    "roster_vet BLOCK (age 0.0h): no props; availability cross-checked vs nfl.com REG12",
+    "kickoff not passed",
+    "QB facts: McCarthy (NYG) / Richardson (IND) from packet + web",
+    "final injury report fetched from nfl.com",
+    "secondary_matchups coach names (Bradley/Bowen) ignored"
+  ],
+  "pass": "sides"
+}

@@ -1,0 +1,189 @@
+{
+ "game": "NE@LAC",
+ "pass": "sides",
+ "generated_at": "2026-11-29T08:58:00Z",
+ "packet_built_at": "2026-11-29T08:49:01Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "NE -3",
+   "line": -3,
+   "price": -115,
+   "book": "Bookmaker",
+   "captured_at": "2026-11-29T01:15:27.342Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": -3.5,
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "PLAY at NE -1.5 or better; LEAN through -3.5; at -4 flip to LAC +4 LEAN",
+   "model_prob_raw": 0.529,
+   "model_prob": 0.523,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NE",
+   "pool_confidence": 9,
+   "parlay_leg_ok": "n: LEAN, and the key-number-3 push risk (8.2%)",
+   "standalone_preferred": false,
+   "reasons": [
+    "Uiagalelei first NFL start behind a LAC line allowing 43.8% pressure (31st); model -1.0 ADJ understated (view +0.5 on model LAC +3.5)",
+    "LAC defense short Henley (OUT), Mesidor (D), Tuipulotu/Still (Q), Derwin James IR",
+    "Fair-lines model fair LAC +3.2 already leans NE (edge 0.2)"
+   ],
+   "counter_case": "LAC defense better unit (EPA def #14 vs NE #28); NE scored 10 at DET; DeVito -0.353 EPA/db; market already moved 4.5 pts through 3; a 3-pt NE win pushes at -115"
+  },
+  {
+   "market": "total",
+   "selection": "Under 35.5",
+   "line": 35.5,
+   "price": -110,
+   "book": "Bookmaker",
+   "captured_at": "2026-11-29T01:15:27.342Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 34.5,
+   "edge_pts": 1.0,
+   "edge_prob": null,
+   "playable_to": "LEAN Under to 34.5; Under PLAY only if BKR 37+; no edge at 34 or below",
+   "model_prob_raw": 0.56,
+   "model_prob": 0.532,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NE",
+   "pool_confidence": 9,
+   "parlay_leg_ok": "n: LEAN",
+   "standalone_preferred": false,
+   "reasons": [
+    "Two named QB downgrades: DeVito for Maye, Uiagalelei first start for Herbert",
+    "NE without A.J. Brown (IR) and Doubs (IR); LAC offense EPA/play #32 even with Herbert",
+    "BKR 35.5 is 1 pt above BetOnline/DK 34.5"
+   ],
+   "counter_case": "QB news already priced (open 37.5 to 34.5/35.5); NE allowed 2.80 pts/drive over last 4 (30th); backup-QB turnovers make short fields and defensive scores; model base total 41.5"
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (NE -174 / LAC +155)",
+   "line": null,
+   "price": -174,
+   "book": "Bookmaker",
+   "captured_at": "2026-11-29T01:15:27.342Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": -168,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "NE ML worth a look only at -155 or shorter",
+   "model_prob_raw": 0.638,
+   "model_prob": 0.628,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NE",
+   "pool_confidence": 9,
+   "parlay_leg_ok": "n",
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk NE win 62.8% vs 63.5% break-even at -174; LAC 36.2% vs 39.2% at +155"
+   ],
+   "counter_case": "If the 0.5 Uiagalelei discount is too small, NE ML -174 is close to fair"
+  },
+  {
+   "market": "spread",
+   "selection": "SuperContest NE +1.5",
+   "line": 1.5,
+   "price": null,
+   "book": "SuperContest",
+   "captured_at": "2026-11-28T20:49:06Z",
+   "tier": "PLAY",
+   "basis": "market",
+   "fair_line": -3.5,
+   "edge_pts": 5.0,
+   "edge_prob": null,
+   "playable_to": "contest line fixed",
+   "model_prob_raw": 0.578,
+   "model_prob": 0.539,
+   "supercontest_candidate": true,
+   "straight_up_winner": "NE",
+   "pool_confidence": 9,
+   "parlay_leg_ok": "n/a (contest)",
+   "standalone_preferred": true,
+   "reasons": [
+    "Contest line LAC -1.5 set at the AN opener; market LAC +3 now, a 4.5-pt gap through 3",
+    "Sim at contest line with adj capped at -3.0 (true gap -5.5): NE 57.8%; fair-lines model 62.2%"
+   ],
+   "counter_case": "Same as spread; only an LAC outright win by 2+ beats it"
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -1.0,
+  "total_adj": -2.0,
+  "reasons": [
+   "Margin: model LAC +3.5 plus 0.5 heavier first-start discount for Uiagalelei behind a 43.8%-pressure line and a depleted LAC front; view LAC +4.0 vs BKR +3 = -1.0",
+   "Total: two backup QBs, NE top WRs out, LAC offense #32 EPA; view 33.5 vs 35.5 = -2.0 (model fair total 38.0 ignored as an artifact)",
+   "SC run: view LAC -4.0 vs contest +1.5 = -5.5, capped at -3.0"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line 3 --total 35.5",
+   "away_cover_excl_push": 0.5,
+   "push": 0.0827,
+   "under": 0.5,
+   "home_win": 0.3987
+  },
+  {
+   "args": "--home-line 3 --total 35.5 --margin-adj -1.0 --total-adj -2.0",
+   "away_cover_excl_push": 0.5287,
+   "push": 0.0824,
+   "under": 0.5599,
+   "home_win": 0.3734,
+   "home_win_excl_tie": 0.3619
+  },
+  {
+   "args": "--home-line -1.5 --total 35.5",
+   "away_cover_excl_push": 0.5,
+   "home_win": 0.5365
+  },
+  {
+   "args": "--home-line -1.5 --total 35.5 --margin-adj -3.0 --total-adj -2.0",
+   "away_cover_excl_push": 0.5782,
+   "home_win": 0.4579
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (packet NE@LAC, built 2026-11-29T08:49Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-patriots-at-chargers.json (capturedAt 2026-11-29T01:15:27.342Z)",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13:45Z)",
+  "data/generated/props/betonline-live-2026-11-29-patriots-at-chargers.json (2026-11-29T04:10Z)",
+  "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+  "reports/intel/w12-model/w12-fair-lines-summary.md",
+  "data/generated/team-dossiers/2026-w11/NE.md, LAC.md (through W10)",
+  "data/supercontest/week-12-lines.json (2026-11-28T20:49Z)",
+  "https://www.chargers.com/team/injury-report.html (fetched 2026-11-29 ~08:55Z)",
+  "https://www.chargers.com/news/2026-week-12-patriots-where-to-watch-listen-livestream (kickoff 1:05 PM PT, CBS)",
+  "scripts/intel/margin-simulator.mjs (selftest PASS)"
+ ],
+ "ambiguities": [
+  "Action Network primer missing",
+  "Weather file missing (moot: SoFi dome)",
+  "No W12 team dossiers; W11 dossiers used",
+  "Slate drafted by Claude, not Andy-confirmed",
+  "SuperContest sheet kickoff 8:20 PM ET is stale (flexed to 1:05 PM PT)",
+  "NE final designations from the packet feed; the official team page showed none",
+  "VSiN Cohen 'Chargers -3.5' (11-26) ambiguous, not counted",
+  "Erickson 'Over 1.5' article_selection is a parse error; dropped",
+  "Stefon Diggs NE/WAS notes are from a prior season; dropped",
+  "Supabase pull has 0 expert rows; no W12 podcasts or YouTube"
+ ],
+ "delta_checklist": [
+  "Inactives 11:35 AM PT: LAC Tuipulotu, Still, Njoku, Tomlinson, Williamson; NE Barmore, Vera-Tucker, Rouse",
+  "BKR spread NE -1.5 or better = PLAY; -3.5 LEAN; -4 flip to LAC +4 LEAN; watch juice past -120 at -3",
+  "BKR total to 34.5 kills the edge; Under PLAY only at 37+",
+  "Browning replacing Uiagalelei: no change",
+  "NE ML only at -155 or shorter"
+ ],
+ "gate_notes": [
+  "missing_inputs: AN primer, so spread and total capped at LEAN",
+  "roster_vet BLOCK (3 MISMATCH/4 UNVERIFIED): player roles marked unverified; no props",
+  "Kickoff not passed",
+  "Final injury report: LAC official via web; NE from the packet feed",
+  "SuperContest kickoff time stale (flex); 1:05 PM PT verified",
+  "Splits and expert sides context_only (S6/S13); model fair total not used"
+ ]
+}

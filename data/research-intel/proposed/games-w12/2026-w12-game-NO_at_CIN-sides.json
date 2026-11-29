@@ -1,0 +1,168 @@
+{
+ "game": "NO@CIN",
+ "pass": "sides",
+ "generated_at": "2026-11-29T08:57:34Z",
+ "packet_built_at": "2026-11-29T08:49:01.303982+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "CIN -10",
+   "line": -10.0,
+   "price": -101,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:14:30.635Z",
+   "tier": "PLAY",
+   "basis": "model",
+   "fair_line": -12.1,
+   "edge_pts": 2.1,
+   "edge_prob": null,
+   "playable_to": "PLAY at -10 to -110; LEAN at -10.5 or worse",
+   "model_prob_raw": 0.562,
+   "model_prob": 0.523,
+   "supercontest_candidate": true,
+   "straight_up_winner": "CIN",
+   "pool_confidence": 15,
+   "parlay_leg_ok": true,
+   "standalone_preferred": true,
+   "reasons": [
+    "Fair-lines model CIN -15.2 / fair -12.6 (+2.6 vs BKR); Higgins-out scenario fair -12.3 (+2.3) [reports/intel/w12-model/fair-lines-w12.json 2026-11-29T06:19Z]",
+    "My adj +2.1 after -0.25 expected Higgins cost and -0.25 for CIN's Mon-to-Sun turnaround; sim 56.2% excl push at -10",
+    "FTN: CIN offense +0.157 EPA/play, 30.9 pts/g vs NO offense -0.076 EPA/play, 17 TO [FTN 2026-11-24]",
+    "Model-only edge; W3-10 2+ edge backtest 24-16, not yet proven"
+   ],
+   "counter_case": "The edge leans on an 11-20 DVOA export. CIN lost to WAS on MNF and was outgained 428-297, plays on a short week with Higgins Q and Risner out. NO is 3-0 ATS as a road dog, and Shough's scrambles attack CIN's weakest trait. Juice has moved to NO +10 at both books."
+  },
+  {
+   "market": "total",
+   "selection": "Under 49",
+   "line": 49.0,
+   "price": -112,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:14:30.635Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "fair_line": 48.6,
+   "edge_pts": 0.4,
+   "edge_prob": null,
+   "playable_to": "Lean holds to 48; no lean at 47.5 or lower",
+   "model_prob_raw": 0.513,
+   "model_prob": 0.511,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "BKR 49 is the highest number on the board (BOL 48, DK 48.5; AN open 51.5)",
+    "Rain 75% at an open-air stadium; NO TE1 Juwan Johnson out; Higgins Q",
+    "Fair total is not a reason (backtest 11-23); no wind data and no QB downgrade, so the Under PLAY gate is not met"
+   ],
+   "counter_case": "CIN averages 30.9 pts with a 51% scoring-drive rate, and NO allows 25.7. One non-offensive score clears 49, and the market may have overcorrected from 51.5."
+  },
+  {
+   "market": "moneyline",
+   "selection": "CIN ML",
+   "line": null,
+   "price": -537,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:14:30.635Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "Value only at -470 or better (approx.)",
+   "model_prob_raw": 0.827,
+   "model_prob": 0.822,
+   "supercontest_candidate": null,
+   "straight_up_winner": "CIN",
+   "pool_confidence": 15,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk win prob 82.2% vs 84.3% break-even at -537 (no-vig 81.7%)"
+   ],
+   "counter_case": "Not applicable (PASS)."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 2.1,
+  "total_adj": -0.4,
+  "reasons": [
+   "margin: +2.6 fair-lines shift, -0.25 expected Higgins (Q, Fri DNP) cost, -0.25 for CIN's Mon-to-Sun turnaround in Thanksgiving week",
+   "total: rain 75% (weather widget forecast, Paycor Stadium), NO TE1 out, Higgins Q"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line -10 --total 49",
+   "home_cover": 0.4874,
+   "away_cover": 0.4874,
+   "push": 0.0253,
+   "over": 0.4848,
+   "under": 0.4848,
+   "home_win": 0.7958
+  },
+  {
+   "args": "--home-line -10 --total 49 --margin-adj 2.1 --total-adj -0.4",
+   "home_cover": 0.5483,
+   "away_cover": 0.427,
+   "push": 0.0247,
+   "home_cover_excl_push": 0.5622,
+   "over": 0.4727,
+   "under": 0.497,
+   "under_excl_push": 0.5125,
+   "home_win": 0.8343,
+   "home_win_excl_tie": 0.8269
+  },
+  {
+   "args": "--home-line -10 --total 49 --margin-adj 2.6",
+   "home_cover": 0.5628,
+   "away_cover": 0.4127,
+   "push": 0.0245,
+   "home_win": 0.8428
+  },
+  {
+   "args": "--home-line -10.5 --total 49 --margin-adj 1.6",
+   "home_cover": 0.5465,
+   "away_cover": 0.4535,
+   "push": 0.0
+  },
+  {
+   "note": "SuperContest line -10 equals BKR; SC run identical to the adjusted run"
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (NO@CIN packet, built 2026-11-29T08:49Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-saints-at-bengals.json (capturedAt 2026-11-29T01:14:30.635Z)",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13:45Z)",
+  "reports/intel/w12-model/bol-lines-2026-11-28-2010.json (BetOnline 2026-11-29T04:10Z)",
+  "reports/intel/w12-model/fair-lines-w12.json + w12-fair-lines-summary.md (2026-11-29T06:19Z)",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (FTN 2026-11-24 capture)",
+  "data/supercontest/week-12-lines.json (2026-11-28T20:49Z)",
+  "data/generated/master-intel/w12-roster-vet.json",
+  "Weather widget forecast, Paycor Stadium, fetched 2026-11-29 (rain 75%, high 51F, no wind)"
+ ],
+ "ambiguities": [
+  "Friday official injury reports not verified by web search (only 2025 pages returned); designations come from the packet feed (known misclassification bugs)",
+  "W12 team dossiers missing on disk (data/generated/team-dossiers/2026-w12/)",
+  "AN primer and Open-Meteo weather file missing; no wind figure",
+  "FTN DVOA from the 11-20 export (11-24 DVOA column blank)",
+  "Slate operator_confirmed false; pick_signals 'VSiN Cohen Bengals -5.5' dropped as wrong number / likely W11"
+ ],
+ "delta_checklist": [
+  "Inactives ~8:30 AM PT: Higgins OUT keeps the PLAY (fair -12.3); Fuaga + Richards both OUT strengthens CIN",
+  "CIN -10.5 or worse, or -10 priced worse than -110: spread drops to LEAN; -9.5: stronger PLAY",
+  "Total 47.5 or lower: drop the Under lean; measured wind 15+ km/h with rain: Under can become a PLAY",
+  "Any Burrow limitation news: re-run the sim"
+ ],
+ "gate_notes": [
+  "missing_inputs: Action Network primer (context only; no market depends on it)",
+  "roster_vet BLOCK: blocking rows are Aiyuk SF/WSH (other game); players here treated as unverified",
+  "Kickoff not passed (Sun 10:00 AM PT)",
+  "Final injury report web search failed to return 2026 W12; packet feed used",
+  "Weather null in packet; Under PLAY gate not met (no wind data, no QB downgrade)",
+  "secondary_matchups coverage-note coach names ignored as stale",
+  "Spread PLAY is model-only (2+ edge backtest 24-16)"
+ ]
+}

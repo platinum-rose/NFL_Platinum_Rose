@@ -1,0 +1,148 @@
+{
+  "game": "CAR@TB",
+  "pass": "sides",
+  "generated_at": "2026-11-29T08:56:54Z",
+  "packet_built_at": "2026-11-29T08:49:01Z",
+  "recommendations": [
+    {
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:17:02Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 6,
+      "edge_prob": null,
+      "market": "spread",
+      "selection": "TB -3",
+      "line": -3.0,
+      "price": -113,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -3.8,
+      "edge_pts": 0.8,
+      "playable_to": "LEAN TB to -3 -120; coin flip at -3.5 (lean CAR +3.5 only at -110 or better); PLAY would need TB -1.5 or better",
+      "model_prob_raw": 0.523,
+      "model_prob": 0.517,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Fair-lines model TB -4.1 / fair -3.6 (SRS +4.35, DVOA +4.61, YPP -3.41, HFA 1.5)",
+        "+0.5 judgment: CAR LB Okereke + OLB Patrick Jones II OUT, Phillips Q; not in ADJ table",
+        "TB #1 defensive EPA, 19 takeaways; TB 1-6 one-score vs .538 Pythag"
+      ],
+      "counter_case": "TB offense -0.157 EPA/db and 9.2% sack rate can't separate; push risk 8.3% at 3; YPP component favours CAR; the line already moved 2.5 -> 3 toward TB."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:17:02Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 6,
+      "edge_prob": null,
+      "market": "total",
+      "selection": "Under 44",
+      "line": 44.0,
+      "price": -111,
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": 43.0,
+      "edge_pts": -1.0,
+      "playable_to": "LEAN to 43.5; no edge at 43 or lower; PLAY only with wind 15+ km/h or a QB inactive",
+      "model_prob_raw": 0.531,
+      "model_prob": 0.519,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "TB scores 1.38 pts/drive at home (31st) and allows 1.32 at home (2nd); CAR road D allows 1.44 (3rd) [Sharp worksheet 11-27]",
+        "TB home totals through W9: 42, 39, 31, 45, 16",
+        "TB slow tempo (29.8 s/play), 46% rush rate, 9.2% sack rate"
+      ],
+      "counter_case": "CAR games average 52.3 combined points; CAR allows a league-high 75.9% RZ TD rate; Winfield OUT; model base total 47.6 / fair 45.5 (excluded by rule); W7 meeting went 56."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-11-29T01:17:02Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 6,
+      "edge_prob": null,
+      "market": "moneyline",
+      "selection": "PASS (TB -164)",
+      "line": null,
+      "price": -164,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": -154,
+      "edge_pts": null,
+      "playable_to": "Re-check at TB -150 or better",
+      "model_prob_raw": 0.61,
+      "model_prob": 0.606,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "TB win 61.0% (adjusted sim, ties excluded) vs 60.1% no-vig: no edge"
+      ],
+      "counter_case": "CAR +142 is live if TB's offense stalls again; CAR has won close games behind Young's late drives."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 0.8,
+    "total_adj": -1.0,
+    "reasons": [
+      "margin +0.8 = half of (my view -4.6 minus market -3): model -4.1 plus 0.5 for CAR front-seven absences",
+      "total -1.0: TB home scoring environment / CAR road defense split (matchup basis); model fair-total edge (+2.0) ignored per S-rule backtest 11-23"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line -3 --total 44",
+      "home_cover_excl_push": 0.5,
+      "side_push": 0.083,
+      "under_excl_push": 0.5,
+      "home_win": 0.601
+    },
+    {
+      "args": "--home-line -3 --total 44 --margin-adj 0.8 --total-adj -1.0",
+      "home_cover_excl_push": 0.523,
+      "side_push": 0.082,
+      "under_excl_push": 0.531,
+      "home_win": 0.622,
+      "home_win_excl_tie": 0.61,
+      "note": "SC line = BKR -3; same run"
+    }
+  ],
+  "sources": [
+    "scratch/w12-game-synthesis-queue-sides.json (CAR@TB packet, built 2026-11-29T08:49Z)",
+    "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13Z)",
+    "data/generated/props/bookmaker-live-2026-11-28-panthers-at-buccaneers.json (2026-11-29T01:17Z)",
+    "data/generated/props/betonline-live-2026-11-29-panthers-at-buccaneers.json (2026-11-29T04:10Z)",
+    "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24)",
+    "data/generated/team-dossiers/2026-w11/{CAR,TB}.md (W12 dossiers missing)",
+    "data/generated/master-intel/w12-roster-vet.json",
+    "buccaneers.com/team/injury-report/week/REG-12 and panthers.com/team/injury-report (fetched 2026-11-29)",
+    "scripts/intel/margin-simulator.mjs (selftest PASS)"
+  ],
+  "ambiguities": [
+    "Weather file missing; outdoor venue; no dated forecast obtained (Open-Meteo blocked)",
+    "W12 team dossiers missing; used W11 (data through W10)",
+    "CB Benjamin Morrison (TB, DNP/DNP) status not in packet",
+    "Official team pages still UNSPECIFIED; Phillips/Incoom/Kuwatch Q from feeds flagged needs_human_review",
+    "FTN DVOA through W10 (11-24 export blank); slate not operator-confirmed; AN primer missing"
+  ],
+  "delta_checklist": [
+    "Monday's injury report is not out yet: check final designations and the 3:45 PM PT inactives (McMillan, Phillips, Incoom, Tez Johnson, Morrison, Dennis)",
+    "Either QB inactive -> re-run; Under becomes a PLAY candidate",
+    "Kickoff wind 15+ km/h -> Under can be upgraded to PLAY",
+    "TB -3.5 -> drop the TB lean; CAR +3.5 only at -110 or better",
+    "Total 43 or lower -> no Under edge",
+    "ML TB -150 or better -> re-check (fair -154)"
+  ],
+  "gate_notes": [
+    "missing_inputs: Action Network primer; weather file and W12 dossiers are also missing",
+    "roster_vet BLOCK; no CAR/TB rows affected",
+    "kickoff not passed; forward pick",
+    "qb_operator_notes empty; both QBs FP/FP on official practice reports",
+    "final designations from packet ESPN feeds 11-28; team pages still UNSPECIFIED; Monday's report not out yet",
+    "no W12 podcasts/YouTube/expert pull; splits and expert sides are context only, expert totals flag only"
+  ]
+}

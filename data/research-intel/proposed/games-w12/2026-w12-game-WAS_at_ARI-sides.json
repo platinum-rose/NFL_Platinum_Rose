@@ -1,0 +1,187 @@
+{
+ "game": "WAS@ARI",
+ "pass": "sides",
+ "generated_at": "2026-11-29T08:58:00Z",
+ "packet_built_at": "2026-11-29T08:49:01Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "ARI +6.5",
+   "line": 6.5,
+   "price": -109,
+   "book": "Bookmaker",
+   "captured_at": "2026-11-29T01:16:31.269Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": 5.75,
+   "edge_pts": 0.75,
+   "edge_prob": null,
+   "playable_to": "PLAY at ARI +8 or better; LEAN +6.5 to +7.5; no edge at +6",
+   "model_prob_raw": 0.541,
+   "model_prob": 0.522,
+   "supercontest_candidate": true,
+   "straight_up_winner": "WAS",
+   "pool_confidence": 11,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Coordinator fair-lines model ARI +4.8 (fair +5.6) already includes ARI -1.5 Johnson/injury ADJ",
+    "WAS missing McLaurin, Tunsil, Payne (IR) and CB Robertson OUT",
+    "WAS on 6 days rest after MNF with cross-country travel",
+    "Line moved 7 -> 6.5 toward ARI"
+   ],
+   "counter_case": "Johnson-led ARI scored 7 at KC and ranks bottom-3 in efficiency; Daniels vs a 0.108 EPA/play defense missing its FS can produce a 27-10 type blowout; move off 7 may mean the number is already fair."
+  },
+  {
+   "market": "spread",
+   "selection": "ARI +7.5 (SuperContest)",
+   "line": 7.5,
+   "price": null,
+   "book": "SuperContest",
+   "captured_at": "2026-11-28T20:49:06Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": 5.75,
+   "edge_pts": 1.75,
+   "edge_prob": null,
+   "playable_to": "contest line fixed",
+   "model_prob_raw": 0.556,
+   "model_prob": 0.528,
+   "supercontest_candidate": true,
+   "straight_up_winner": "WAS",
+   "pool_confidence": 11,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Contest line 1 point above BKR and through the 7 (sim exact-7 ~8.6%)",
+    "Same view as BKR side; margin-adj capped at soft cap 2.0 (uncapped 2.5)"
+   ],
+   "counter_case": "Same as BKR side; a WAS margin of 8+ on a Johnson-led home dog is very plausible."
+  },
+  {
+   "market": "total",
+   "selection": "Under 41.5",
+   "line": 41.5,
+   "price": -108,
+   "book": "Bookmaker",
+   "captured_at": "2026-11-29T01:16:31.269Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 41.0,
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "LEAN to 41; no edge at 40.5 or lower",
+   "model_prob_raw": 0.53,
+   "model_prob": 0.515,
+   "supercontest_candidate": false,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Josh Johnson second start (Beck OUT, Minshew IR); ARI has fewest 30+ yd pass plays (4)",
+    "ARI scored 3, 6, 7 in last three games",
+    "WAS without McLaurin",
+    "BKR ARI team total 17.5 shaded Under -122",
+    "Not a PLAY: QB downgrade is already priced (second start, total unmoved from 41.5 open); retractable roof so no weather support"
+   ],
+   "counter_case": "Both defenses bad (24.8 and 29.4 PPG allowed), Payne out for WAS, coordinator fair total 43.4, roof removes weather help."
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (ARI +253 / WAS -300)",
+   "line": null,
+   "price": 253,
+   "book": "Bookmaker",
+   "captured_at": "2026-11-29T01:16:31.269Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "n/a",
+   "model_prob_raw": 0.329,
+   "model_prob": 0.302,
+   "supercontest_candidate": false,
+   "straight_up_winner": "WAS",
+   "pool_confidence": 11,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk ARI win 30.2% vs no-vig 27.4% / break-even 28.3% at +253: under 2 pts and model-only"
+   ],
+   "counter_case": "If ARI keeps it close as a 6.5-pt dog, +253 has small value; not robust enough on a Johnson start."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 1.5,
+  "total_adj": -1.0,
+  "reasons": [
+   "Margin +1.5 home-positive vs BKR -6.5 (view ARI +5.0): model ARI +4.8 includes Johnson ADJ; WAS missing McLaurin/Tunsil/Payne; WAS 6-day rest + travel; tempered by ARI 0-5 home",
+   "Total -1.0: Johnson offense with no explosives, ARI 3/6/7 last three, WAS without McLaurin",
+   "SuperContest run: margin-adj +2.0 vs 7.5 (soft cap; uncapped +2.5)"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line 6.5 --total 41.5",
+   "home_cover": 0.5,
+   "over": 0.5,
+   "home_win": 0.294
+  },
+  {
+   "args": "--home-line 6.5 --total 41.5 --margin-adj 1.5 --total-adj -1.0",
+   "home_cover": 0.541,
+   "over": 0.47,
+   "under": 0.53,
+   "home_win": 0.329
+  },
+  {
+   "args": "--home-line 7.5 --total 41.5",
+   "home_cover": 0.5,
+   "home_win": 0.249
+  },
+  {
+   "args": "--home-line 7.5 --total 41.5 --margin-adj 2.0 --total-adj -1.0",
+   "home_cover": 0.556,
+   "home_win": 0.294
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (packet WAS@ARI, built 2026-11-29T08:49Z)",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-commanders-at-cardinals.json (2026-11-29T01:16:31.269Z)",
+  "data/generated/props/betonline-live-2026-11-29-commanders-at-cardinals.json (2026-11-29T04:10Z)",
+  "data/supercontest/week-12-lines.json (2026-11-28T20:49Z)",
+  "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+  "reports/intel/w12-model/w12-fair-lines-summary.md",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24)",
+  "data/generated/team-dossiers/2026-w11/WAS.md, ARI.md (W11; W12 dossiers missing)",
+  "data/generated/master-intel/w12-roster-vet.json",
+  "https://www.espn.com/nfl/odds/_/gameId/401873092 (fetched 2026-11-29)",
+  "scripts/intel/margin-simulator.mjs"
+ ],
+ "ambiguities": [
+  "W12 team dossiers missing; W11 used for identity only",
+  "projected_starters stale (lists Brissett at ARI; he is with BAL per fair-lines meta)",
+  "AN primer, weather file, podcasts/YouTube missing",
+  "Slate file Claude-drafted, not confirmed by Andy",
+  "ESPN shows kickoff 9:25 PM ET (appears to be UTC); packet 21:25Z / 1:25 PM PT used",
+  "All availability rows needs_human_review; roster_vet BLOCK"
+ ],
+ "delta_checklist": [
+  "BKR ARI +8 or better -> spread becomes PLAY; +6 -> no edge",
+  "11:55 AM PT inactives: Johnson (Slovis start -> drop ARI lean), Diggs, Daniels, McBride (McBride out -> ARI lean neutral)",
+  "Total 42.5+ improves Under; 40.5 or lower -> no edge",
+  "Roof moot"
+ ],
+ "gate_notes": [
+  "missing_inputs: Action Network primer (no pick depends on it)",
+  "roster_vet BLOCK (Aiyuk SF->WAS mismatch); players treated as unverified, none in picks",
+  "qb_operator_notes empty; QB from ESPN/PFT news and ESPN game page",
+  "Final designations from ESPN game page; a 2024 SI article from search was discarded",
+  "Weather file missing; retractable roof",
+  "Expert spread/ML/best bets context_only, expert totals flag_only (S6/S13); W11 CIN@WAS signals dropped as prior-week",
+  "SC sim margin-adj at soft cap 2.0"
+ ]
+}

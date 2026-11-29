@@ -1,34 +1,34 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Fri 2026-11-27 ~11:50 AM PT (Claude Team 2, W12 Wed/Thu wrap). Another session was active in the repo 11-27 AM (logged FDP 2H ticket, rebuilt mobile state) — reconcile live git first.
+Updated: Sun 2026-11-29 ~11:20 AM PT (Claude). Handoff: handoffs/2026-11-29-1120-claude-w12-sunday-model-synthesis-tickets-START-HERE.md Reconcile live git first.
 
 ## Repo
-- Branch `claude/w5-prop-cards-2026-10-11`. This session's commit is LOCAL ONLY (device push blocked) — Andy pushes. Commit named paths only (temp-index method; see STATE.md.bak-claude-20261126-close).
-- Device VM can't reach ESPN; settle from `public/live-tracker-mobile-state.json` (built 11-27 11:21 PT by the other session) via `python3 scripts/settle_from_mobile_state.py` (dry run, then --apply).
+- Branch `claude/w5-prop-cards-2026-10-11`; HEAD d73f1943 pushed (DKP-as-cash bankroll rule). Device push blocked: Andy pushes. Commit named paths only; device `git commit` times out on this mount, so Andy commits from his terminal.
+- Another session's ~10 files are still staged (HANDOFF.md, pick'em JSONs, paper-wagers) — leave them.
 
-## W12 Wed/Thu — SETTLED 11-27 (32 by settler + 5 by hand)
-- Finals: LAR 26-13 GB; CHI 39-35 DET; PHI 39-38 DAL; BUF 13-10 KC.
-- Cashed: FDP 3-leg +$19.20; BKR CHI@DET SGP 742375974 +$224.60; BKR KC+3.5/U47.5 742416836 +$86. RR 742351627: 5 of 8 legs → 5 combos, returned $83.12 (net -$21.88). Everything else lost.
-- Net W12 so far (thru Fri): official bankroll +$164.33; all books incl. DKP/FDP/Pick6 -$71.06.
-- Hand-graded losses: BOL 1019155914-1 (DAL ML), BOL 1019185837, DKP Andy 10-pick, Pick6 8-pick, FDP 2H 4-sel (other session's row).
-- Alejandro: Wed split and Thu split both lost (he owes $5 each). The DKP 6-pick ATD "split" was never placed → moved to Imaginary (`paper_w12_thu_alejandro_6pick_atd_not_placed`); copy kept at `data/official-picks/unconfirmed-w12-alejandro-6pick-atd.json`. Andy runs `npm run tracker:alejandro:publish`.
+## Decisions this session
+- Bankroll (Andy 11-27 3:57 PM PT): DKP winnings used up → DKP counts as cash vs official bankroll until further notice (`DKP_CASH_FROM` in scripts/lib/bankroll.mjs; earlier DKP, Pick6, FDP stay exempt). DKP starting balance $0.15 (book-balances-manual-2026.csv, 11-28). Open W12 M1 alt 8-pick stays exempt.
+- SuperContest W12: no picks entered yet (holiday games missed). Sheet saved `data/supercontest/week-12-lines.json`. Leans: `reports/intel/2026-w12-sunday-supercontest-intel.md` — NE +1.5, SEA +3, NYJ −3.5, then ARI +7.5 / IND +7 / CLE −4.5 (BKR −5.5) for slot 5; MIN −7 best no-value. Andy picks Sunday after inactives (check Darnold); then write locked-card-week-12.json.
 
-## Fri DEN@PIT — SETTLED 11-27 (PIT 27-5, total 32)
-- Cashed: BKR live 2-leg 742458858 PIT +5 / o30.5 +$85.20. Lost: DKP 5-pick, 4-pick, 6-pick x2, FDP 6-leg, Pick6 4-pick (-$54.82, all off bankroll). Coleman 0 TD / 26 rush yds sank most.
+## Inputs status (Sat 6:30 PM)
+- Lines/props FRESH: BOL 2:15 PM (1440 rows); BKR 5:13 PM PASS (2212 rows; NE@LAC + CAR@TB lines only, no props); DKP feed 5:18-5:27 PM 10/11 PASS — WAS@ARI FAIL (54 rows, no ATD) → rerun Sun AM.
+- Injuries `data/player-availability/latest.json` 3:30 PM Sat. QBs: NE DeVito, LAC Uiagalelei (Herbert OUT), SF Mac Jones (Purdy OUT), MIA McCord, ARI Josh Johnson, BAL Brissett, SEA Darnold expected back.
+- Articles review 6:00 PM Sat (541 since 11-24; 40 unresolved pick-oriented; 41 suspected ingest caps).
+- Matchup splits `reports/bets/2026-w12-matchup-splits.md` (11-24); nflverse PBP thru 11-24.
+- BUILT 10:45 PM: `reports/intel/w12-model/` (fair_lines_w12.py, fair-lines-w12.json, w12-fair-lines-summary.md, bol-lines-2026-11-28-2010.json). Market = BOL 8:10 PM; BKR 5:13 PM had all 11 main lines (cross-check column). 2+ edges: CIN, SF (vs SEA −1.5), JAX. SC sims: NE +1.5 62%, CIN −10 58%, SEA +3 56%. FTN 11-24 export has BLANK DVOA → used 11-20.
+- BUILT: `scratch/w12-game-synthesis-queue-sides.json` (11 packets). Slate `data/generated/team-dossiers/w12-slate.json` drafted by Claude, operator_confirmed=false (Andy to confirm). roster_vet = BLOCK (3 mismatch, 4 unverified).
+- PULL: `data/generated/master-intel/w12-pull.json` rebuilt via Supabase MCP connector (read-only; 232 signals, 771 notes, 16 splits, 0 expert, 0 podcasts; Gemini feeds billing_depleted). Queue rebuilt; only missing input = AN primer (+ weather file; no network). Pre-pull queue kept as .bak-claude-20261128-prepull.
+- MISSING: W12 podcasts (nothing staged since 11-21). CLV sync still needs Andy OK (TheOddsAPI credits).
+- DONE (Sun ~1:20 AM PT): 11/11 sides syntheses COMPLETE (RUNLOG 11 lines). Roll-up `reports/intel/2026-w12-sides-synthesis-rollup.md`. PLAYs: CIN −10, SF +2, LV@CLE U38.5. SC: NE +1.5, SEA +3, CIN −10 PLAY; IND +7, ARI +7.5 LEAN. Model fixes owed: IND QB = Anthony Richardson (first start; no QB ADJ), JAX Travis Hunter row possibly stale 2025.
 
 ## Still PENDING (W12)
-- DKP 8-pick M1 alt ($10→$525): Thu legs all WON (Cook TD, Cook 117 rush, Kelce 4 rec); Sun: WAS -6.5, LV +6.5, NYG -5.5, MIN ML, BAL/HOU o42.5.
-- Imaginary/paper W12 tickets not graded.
-
-## Tracker change this session
-- `scripts/generate-live-tracker.mjs`: Round Robins ignore manual card burns; they go to Burnt only when zero combos are alive (Andy 11-26). Backup `.bak-rr-burn-20261126`.
-- Ledger conventions: 2H legs use market second_half_spread/second_half_total (check-wager-legs warns "missing player" — harmless). Allen 3+ pass+rush TD (`pass_rush_td`) and Pick6 rush_rec_td legs need hand grading.
-
-## W12 rules
-- R11-1 ($60/game) enforcement deferred to W13; W11 card rule waived for W12 holiday tickets.
+- 7 official tickets today (BKR 6-leg #742583721; DKP 3/4/4/5-pick + 8-pick M1 alt; Pick6 7-pick) — logged, desktop tracker rebuilt; mobile tracker needs Andy's terminal (ESPN). Afternoon DKP stacks A–E proposed, not placed.
+- Weather review: CIN −10 dropped from SC; SC = NE +1.5, SEA +3, + IND +7 / ARI +7.5.
 
 ## NEXT SESSION GOAL
-- Sunday: build stacks from Sunday slate after Fri injury reports (edge_w12.py-style usage + hit-rate checks first). Grade M1 alt Sunday legs.
-- Backlog: schedule.json W12 kickoff times wrong (TEN@JAX is 1:05 PM, NE@LAC, LV@CLE); paper W9/W10/W12 grading; season-recap half-sack grading; roster_vet plain-name gap.
+1. Log afternoon/SNF slips as Andy sends them; settle finished tickets from finals.
+2. Props pass + Master Intel / SuperContest Intel reports (if still useful for SNF/MNF).
+3. Model fixes (IND Richardson, JAX Hunter row); confirm w12-slate.
+- Backlog: paper W9/W10/W12 grading; season-recap half-sack grading; roster_vet plain-name gap.
 
 ## Where older context lives
-- `HANDOFF.md`, `handoffs/`, `docs/CLAUDE_REFERENCE.md` (grep), `docs/MOBILE_LIVE_TRACKER.md`, `STATE.md.bak-claude-20261126-close`, `STATE.md.bak-claude-20261127`.
+- `STATE.md.bak-claude-20261128` (prior state), `HANDOFF.md`, `handoffs/`, `docs/OPERATIONS_MAP.md`, `docs/CLAUDE_REFERENCE.md` (grep).

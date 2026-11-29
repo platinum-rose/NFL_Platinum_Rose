@@ -1,0 +1,199 @@
+{
+ "game": "LV@CLE",
+ "pass": "sides",
+ "generated_at": "2026-11-29T08:56:52+00:00",
+ "packet_built_at": "2026-11-29T08:49:01Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "LV +5.5",
+   "line": 5.5,
+   "price": 101,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:13:45Z",
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": -5.0,
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "LEAN at +6 through +5; no edge at +4.5; flips to CLE lean if Bowers inactive",
+   "model_prob_raw": 0.527,
+   "model_prob": 0.504,
+   "supercontest_candidate": false,
+   "straight_up_winner": "CLE",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Wet game at 38.5 makes +5.5 worth more to the dog; CLE offense 18.8 PPG, 1.54 pts/drive [W11 CLE dossier; FTN 11-24]",
+    "CLE 6-2 in one-score games, +1.92 wins over Pythag; SRS LV -2.9 vs CLE -4.8 [power_ratings]",
+    "Fair-lines model -5.2 model line already near the market (edge +0.1) [fair-lines-w12.json]"
+   ],
+   "counter_case": "CLE pass rush vs rookie Mendoza (11 sacks in 2 starts) in rain can create a multi-turnover blowout; LV two starting DTs out; LV 0-6 vs winning teams; line moved toward CLE from -4.5."
+  },
+  {
+   "market": "total",
+   "selection": "Under 38.5",
+   "line": 38.5,
+   "price": -105,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:13:45Z",
+   "tier": "PLAY",
+   "basis": "news",
+   "fair_line": 37.5,
+   "edge_pts": 1.0,
+   "edge_prob": null,
+   "playable_to": "PLAY to 38; LEAN at 37.5 or lower",
+   "model_prob_raw": 0.56,
+   "model_prob": 0.527,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "reasons": [
+    "Weather: 100% rain all game, sustained wind 10-11 mph (16-18 km/h) with NWS gusts to ~37 mph [overunderweather.com; Yahoo Sports 2026-11-29T00:51Z]",
+    "Named QB downgrade: rookie Fernando Mendoza (model ADJ -2.5 vs Cousins-built season numbers) [fair-lines-w12.json meta]",
+    "Two pass-heavy offenses (62-64% dropback) with high sack exposure; CLE sack rate allowed 10.5% [FTN 11-24]"
+   ],
+   "counter_case": "Total already down 3 from 41.5 open; rain without strong wind is a weaker Under signal; LV defense allows 29.7/g and wet-game turnovers create short fields and non-offensive TDs."
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (SU: CLE)",
+   "line": null,
+   "price": -277,
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:13:45Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": null,
+   "model_prob_raw": 0.65,
+   "model_prob": 0.681,
+   "supercontest_candidate": false,
+   "straight_up_winner": "CLE",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "CLE no-vig 0.712 vs shrunk 0.681: no CLE value; LV +236 about +2 pts value, too thin"
+   ],
+   "counter_case": "LV upset path requires Bowers active plus turnover luck; CLE one-score luck may regress."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -1.0,
+  "total_adj": -2.0,
+  "reasons": [
+   "margin: rain-compressed total makes the points worth more to the dog; CLE offense cannot separate; CLE record ahead of underlying numbers",
+   "total: steady rain, 16-18 km/h sustained wind with gusts, two pass-first offenses with high sack rates, rookie QB"
+  ]
+ },
+ "sim_runs": [
+  {
+   "label": "baseline",
+   "home_line": -5.5,
+   "total": 38.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "home_cover": 0.5,
+   "away_cover": 0.5,
+   "over": 0.5,
+   "under": 0.5,
+   "home_win": 0.674
+  },
+  {
+   "label": "my_view",
+   "home_line": -5.5,
+   "total": 38.5,
+   "margin_adj": -1.0,
+   "total_adj": -2.0,
+   "home_cover": 0.473,
+   "away_cover": 0.527,
+   "over": 0.44,
+   "under": 0.56,
+   "home_win": 0.65
+  },
+  {
+   "label": "supercontest_line",
+   "home_line": -4.5,
+   "total": 38.5,
+   "margin_adj": 0,
+   "total_adj": -2.0,
+   "home_cover": 0.5,
+   "away_cover": 0.5,
+   "over": 0.44,
+   "under": 0.56,
+   "home_win": 0.652
+  },
+  {
+   "label": "bowers_out",
+   "home_line": -5.5,
+   "total": 38.5,
+   "margin_adj": 0.5,
+   "total_adj": -2.0,
+   "home_cover": 0.514,
+   "away_cover": 0.486,
+   "over": 0.44,
+   "under": 0.56,
+   "home_win": 0.686
+  },
+  {
+   "label": "betonline",
+   "home_line": -6,
+   "total": 39,
+   "margin_adj": -1.5,
+   "total_adj": -2.5,
+   "home_cover": 0.447,
+   "away_cover": 0.528,
+   "side_push": 0.025,
+   "over": 0.41,
+   "under": 0.56,
+   "total_push": 0.03,
+   "home_win": 0.648
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (LV@CLE packet, built 2026-11-29T08:49Z)",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13:45Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-raiders-at-browns.json (2026-11-29T01:16:53Z)",
+  "data/generated/props/betonline-live-2026-11-29-raiders-at-browns.json (2026-11-29T04:10:54Z)",
+  "data/odds/actionnetwork-openers-2026-w12.json (AN open 11/22)",
+  "data/supercontest/week-12-lines.json (2026-11-28T20:49Z)",
+  "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+  "reports/intel/w12-model/w12-fair-lines-summary.md",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24T19:39Z)",
+  "data/generated/team-dossiers/2026-w11/LV.md, CLE.md (built 2026-11-20; W12 dossiers absent)",
+  "data/generated/master-intel/w12-roster-vet.json",
+  "https://sports.yahoo.com/nfl/articles/raiders-browns-sunday-night-game-005110122.html (2026-11-29T00:51Z)",
+  "https://overunderweather.com/nfl/sunday-night-football-weather (issue time not stated)"
+ ],
+ "ambiguities": [
+  "Weather sources disagree on gusts (13-14 mph vs NWS up to 37 mph); packet weather file missing",
+  "Bowers Q: optimistic Wednesday, DNP/not spotted Friday",
+  "Tonka Hemingway / JJ Pegues team assignment unverified (availability feed misclassification risk)",
+  "raiders.com W12 injury page served a stale 2025 table; final designations from packet ESPN/Rotowire feed",
+  "W12 team dossiers missing; W11 dossiers used",
+  "SuperContest file kickoff label 'Sun 1:00 pm ET' does not match the SNF slot",
+  "Slate not yet confirmed by Andy"
+ ],
+ "delta_checklist": [
+  "Bowers inactive (3:50 PM PT): spread lean flips to CLE -5.5 (~0 edge); Under strengthens",
+  "Boston inactive: Under and LV slightly stronger",
+  "BKR total 37.5 or lower: Under drops to LEAN",
+  "BKR LV +4.5: no edge; LV +6 or better: LEAN holds",
+  "Forecast sustained wind 15+ mph or lightning: Under stronger; rain dropped from forecast: Under to LEAN",
+  "CLE OT Austin Barber inactive: CLE sack risk up, small LV/Under help"
+ ],
+ "gate_notes": [
+  "missing_inputs: Action Network primer (no market depends on it)",
+  "roster_vet BLOCK (age 0h); blocking rows are SF/WSH, none LV/CLE; players treated as unverified",
+  "weather file missing -> web fallback; W12 dossiers missing -> W11 fallback",
+  "kickoff not passed; inactives 3:50 PM PT",
+  "final injury report web search returned stale/undated pages; packet feed used",
+  "secondary_matchups coach names ignored (W11 dossier: CLE HC Todd Monken)"
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "game": "NYJ@MIA",
+ "pass": "sides",
+ "generated_at": "2026-11-29T08:56:54Z",
+ "packet_built_at": "2026-11-29T08:49:01.303982+00:00",
+ "recommendations": [
+  {
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:15:16.664Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NYJ",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "market": "spread",
+   "selection": "MIA +5.5",
+   "line": 5.5,
+   "price": -104,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": 4.5,
+   "edge_pts": 1.0,
+   "playable_to": "LEAN MIA to +4.5; PLAY only at +6.5 or better; flip to NYJ lean at +4 or shorter",
+   "model_prob_raw": 0.527,
+   "model_prob": 0.509,
+   "reasons": [
+    "Fair-lines model MIA +2.8 / fair +4.1 (edge 1.4); trimmed to 1.0 for McCord/pass-rush mismatch",
+    "Market moved 3.5->5.5 on Willis IR (priced)",
+    "Edge below 2.0 PLAY threshold; model-only"
+   ],
+   "counter_case": "NYJ run game vs MIA DT depletion (Sieler/Phillips/Biggers IR) and Bailey vs MIA 17.2% QB-sack rate can produce a 9-14 pt NYJ win; McCord 71-db sample may be real."
+  },
+  {
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:15:16.664Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NYJ",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "market": "total",
+   "selection": "Under 39.5",
+   "line": 39.5,
+   "price": -107,
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 39.0,
+   "edge_pts": 0.5,
+   "playable_to": "LEAN Under to 39; take BOL 40 if executable; no lean at 38.5 or lower",
+   "model_prob_raw": 0.515,
+   "model_prob": 0.507,
+   "reasons": [
+    "Backup QB McCord (Willis IR) - named downgrade but already priced (41.5->39.5), so LEAN not PLAY",
+    "Expected run-heavy NYJ script (Hribar note)",
+    "Weather unverified so wind gate not met"
+   ],
+   "counter_case": "Both defenses 27th-28th in points/drive allowed; NYJ has allowed QB1 games six straight; MIA punter out can create short fields."
+  },
+  {
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:15:16.664Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NYJ",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "market": "moneyline",
+   "selection": "PASS (MIA +220 / NYJ -256)",
+   "line": null,
+   "price": 220,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": null,
+   "edge_pts": null,
+   "playable_to": "MIA ML only at +250 or better",
+   "model_prob_raw": 0.328,
+   "model_prob": 0.316,
+   "reasons": [
+    "Shrunk MIA win 31.6% vs breakeven 31.25% at +220: no edge",
+    "SU pick NYJ for pools"
+   ],
+   "counter_case": "MIA won W7 meeting 28-25; home dog upsets of a 3-8 road favorite are plausible."
+  }
+ ],
+ "supercontest": {
+  "contest_line": "NYJ -3.5",
+  "side": "NYJ -3.5",
+  "sim_cover_raw": 0.527,
+  "sim_cover_shrunk": 0.51,
+  "edge_pts": 1.0,
+  "supercontest_candidate": false,
+  "note": "Correct side at contest number but only 1.0 pt edge; filler only"
+ },
+ "adjustments": {
+  "margin_adj": 1.0,
+  "total_adj": -0.5,
+  "reasons": [
+   "margin +1.0 home (MIA): model fair edge 1.4 trimmed 0.4 for McCord raw -0.363 EPA/db and NYJ pass rush vs MIA pass pro",
+   "total -0.5: backup QB + run-heavy NYJ script; small because both defenses rank 27-28 in pts/drive"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line 5.5 --total 39.5",
+   "home_cover": 0.5,
+   "over": 0.5,
+   "home_win": 0.315
+  },
+  {
+   "args": "--home-line 5.5 --total 39.5 --margin-adj 1.0 --total-adj -0.5",
+   "home_cover": 0.527,
+   "away_cover": 0.473,
+   "over": 0.485,
+   "under": 0.515,
+   "home_win": 0.339,
+   "home_win_excl_tie": 0.328
+  },
+  {
+   "args": "--home-line 3.5 --total 39.5",
+   "home_cover": 0.5,
+   "home_win": 0.359
+  },
+  {
+   "args": "--home-line 3.5 --total 39.5 --margin-adj -1.0",
+   "home_cover": 0.473,
+   "away_cover": 0.527,
+   "home_win": 0.335
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (packet NYJ@MIA, built 2026-11-29T08:49Z)",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13:45Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-jets-at-dolphins.json (2026-11-29T01:15:16Z)",
+  "reports/intel/w12-model/fair-lines-w12.json + w12-fair-lines-summary.md (2026-11-29T06:19Z; BOL 04:10Z)",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24T19:39Z)",
+  "data/generated/team-dossiers/2026-w11/{NYJ,MIA}.md (W11, identity/coaches only)",
+  "data/generated/master-intel/w12-roster-vet.json (BLOCK, no NYJ/MIA rows)",
+  "https://www.espn.com/nfl/team/injuries/_/name/mia (fetched 2026-11-29)",
+  "https://www.espn.com/nfl/team/injuries/_/name/nyj (fetched 2026-11-29; last update Nov 23)"
+ ],
+ "ambiguities": [
+  "Official NYJ Friday injury report not retrieved; Cooper OUT (FantasyPros) and Sweat IR-return unconfirmed",
+  "Weather file missing and no forecast retrieved",
+  "W12 team dossiers absent; W11 used for identity only",
+  "w12 slate operator_confirmed=false; Supabase pull rebuilt via connector",
+  "FTN DVOA from 11-20 export (11-24 blank)",
+  "MIA specialist situation: P Pinion OUT, K Carlson elevated"
+ ],
+ "delta_checklist": [
+  "Inactives ~8:30 AM PT: NYJ DT Phillips/Sweat, WR Cooper, RB Davis; MIA McCord active, kicker/punter",
+  "MIA +6.5 or better -> spread PLAY; +4.5 -> no edge; +4 or shorter -> flip lean to NYJ",
+  "Total 40+ strengthens Under LEAN; 38.5 or lower drop lean",
+  "Gametime wind 15+ km/h -> Under PLAY-eligible",
+  "MIA ML only at +250 or better"
+ ],
+ "gate_notes": [
+  "missing_inputs: Action Network primer (no dependent market); weather missing -> total capped at LEAN",
+  "roster_vet BLOCK: all blocking rows are other games; no props in this pass",
+  "Kickoff not passed (~9h out at run time)",
+  "One web search for final injury reports returned 2020 pages; ESPN team injury pages used instead",
+  "availability latest.json misclassification: Sweat tagged ACTIVE_NEWS but ESPN lists IR",
+  "secondary_matchups coach names (Weaver, Saleh) stale; dossiers: MIA HC Jeff Hafley, NYJ HC Aaron Glenn",
+  "Expert spread/ML picks (Tuley, Erickson, PFT) context_only per S6; splits context_only per S13"
+ ]
+}

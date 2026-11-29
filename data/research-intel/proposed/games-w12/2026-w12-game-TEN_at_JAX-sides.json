@@ -1,0 +1,161 @@
+{
+ "game": "TEN@JAX",
+ "pass": "sides",
+ "generated_at": "2026-11-29T08:55:37Z",
+ "packet_built_at": "2026-11-29T08:49:01Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "JAX -14",
+   "line": -14,
+   "price": -108,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -15.5,
+   "edge_pts": 1.5,
+   "edge_prob": null,
+   "playable_to": "PLAY at -13.5 or better; LEAN at -14 to -15; very thin beyond -15",
+   "model_prob_raw": 0.546,
+   "model_prob": 0.523,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines model -17.9 / fair -16.0 (+2.0 vs BKR) [reports/intel/w12-model/fair-lines-w12.json]",
+    "Extra -0.5 for JAX OL Mekari OUT, DE B.J. Green OUT, C Hainsey Q not in model adj -> fair -15.5",
+    "TEN defense 0.120 EPA/play, allowed 43/40/51 last three; CB Flott and S Burgess OUT",
+    "JAX beat TEN 40-23 in W10 as -10.5"
+   ],
+   "counter_case": "Double-digit home favorites are bad bets for spread backers; JAX scored 18 at NYG and is missing Washington, Tuten and Mekari; TEN is 3-2 ATS as a road dog; backdoor garbage-time TD risk at 14.",
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:15:48.449Z",
+   "supercontest_candidate": false,
+   "straight_up_winner": "JAX",
+   "pool_confidence": 16
+  },
+  {
+   "market": "total",
+   "selection": "Under 48.5",
+   "line": 48.5,
+   "price": -117,
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": 48.0,
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "Value only at Under 49+ or -110 or better; at 47.5 or lower drop to a minimal lean",
+   "model_prob_raw": 0.515,
+   "model_prob": 0.518,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "JAX skill/OL depletion (Washington, Tuten, Mekari OUT; Hainsey Q) and 'simplifying' offense after an 18-point game",
+    "Slow JAX tempo (29.7 sec/play, 30:20 TOP) in a likely run-heavy blowout script",
+    "Possible backup TEN kicker (Slye personal; Wright elevated)",
+    "Not an Under PLAY: wind about 6 mph (~10 km/h) and no named QB downgrade"
+   ],
+   "counter_case": "TEN allowed 44.7 PPG over the last three and is missing a starting CB and S; the W10 meeting went 63; JAX defensive-front cluster-injury flag; Over +101 is the better price.",
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:15:48.449Z",
+   "supercontest_candidate": false,
+   "straight_up_winner": "JAX",
+   "pool_confidence": 16
+  },
+  {
+   "market": "moneyline",
+   "selection": "JAX ML",
+   "line": null,
+   "price": -876,
+   "tier": "PASS",
+   "basis": "market",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "n/a",
+   "model_prob_raw": 0.874,
+   "model_prob": 0.872,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "reasons": [
+    "Sim 87.4% vs no-vig 87.0%: no price edge; usable only as a SU/pool anchor"
+   ],
+   "counter_case": "TEN +644 needs JAX turnovers or an offensive collapse like the NYG game; about 13% event.",
+   "book": "BKR",
+   "captured_at": "2026-11-29T01:15:48.449Z",
+   "supercontest_candidate": false,
+   "straight_up_winner": "JAX",
+   "pool_confidence": 16
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 1.5,
+  "total_adj": -0.5,
+  "reasons": [
+   "margin: half of model gap (+2.0) less 0.5 for JAX OL/DL injuries (Mekari, Green OUT; Hainsey Q) not in model adj",
+   "total: matchup (depleted JAX offense, slow tempo, blowout script, possible TEN backup K); model fair total not used as a reason"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line -14 --total 48.5",
+   "home_cover_excl_push": 0.5,
+   "over": 0.5,
+   "home_win_excl_tie": 0.851
+  },
+  {
+   "args": "--home-line -14 --total 48.5 --margin-adj 1.5 --total-adj -0.5",
+   "home_cover_excl_push": 0.546,
+   "over": 0.485,
+   "home_win_excl_tie": 0.874
+  },
+  {
+   "args": "--home-line -14.5 --total 48.5 --margin-adj 1.0 --total-adj -0.5",
+   "home_cover_excl_push": 0.53,
+   "over": 0.485,
+   "home_win_excl_tie": 0.873,
+   "note": "SuperContest line"
+  },
+  {
+   "args": "--home-line -13.5 --total 48.5 --margin-adj 2.0",
+   "home_cover_excl_push": 0.56,
+   "note": "play-to check"
+  }
+ ],
+ "sources": [
+  "scratch/w12-game-synthesis-queue-sides.json (TEN@JAX, built 2026-11-29T08:49Z)",
+  "data/generated/props/bookmaker-gamelines-2026-11-28-week12.raw.txt (2026-11-29T01:13Z)",
+  "data/generated/props/bookmaker-live-2026-11-28-titans-at-jaguars.json (2026-11-29T01:15Z)",
+  "data/generated/props/betonline-live-2026-11-29-titans-at-jaguars.json (2026-11-29T04:10Z)",
+  "reports/intel/w12-model/fair-lines-w12.json (2026-11-29T06:19Z)",
+  "reports/intel/w12-model/w12-fair-lines-summary.md",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-11-24)",
+  "data/archive/2026/season/team-weeks.csv",
+  "data/generated/team-dossiers/2026-w11/TEN.md",
+  "data/generated/team-dossiers/2026-w11/JAX.md",
+  "https://www.foxsports.com/nfl/week-12-tennessee-titans-vs-jacksonville-jaguars-nov-29-2026-game-boxscore-11292?tab=matchupv2 (fetched 2026-11-29)"
+ ],
+ "ambiguities": [
+  "Joey Slye (personal) status unconfirmed; Matthew Wright elevated",
+  "SuperContest file kickoff '4:05 pm ET' conflicts with packet/Fox 18:00Z",
+  "W12 team dossiers missing; W11 used for coach names",
+  "Travis Hunter (CB) OUT row dated 2025-04-03 is stale; model JAX -0.5 adj may overcount",
+  "roster_vet BLOCK: player roles unverified",
+  "Action Network primer and weather file missing; weather from Fox page"
+ ],
+ "delta_checklist": [
+  "JAX -13.5 or better -> spread PLAY; -15 or worse -> very thin LEAN",
+  "Hainsey inactive -> JAX lean ~+1.0; Moore Jr. (TEN T) inactive -> ~+2.0",
+  "Slye inactive -> small tilt to Under/JAX",
+  "Total 49+ or Under -110 or better -> Under gains value; 47.5 or lower -> minimal lean",
+  "Inactives ~8:30 AM PT"
+ ],
+ "gate_notes": [
+  "missing_inputs: Action Network primer; weather file missing (Fox page used)",
+  "roster_vet BLOCK (3 MISMATCH, 4 UNVERIFIED): players unverified",
+  "kickoff not passed",
+  "qb_operator_notes empty; QBs from projected_starters",
+  "final designations from Fox Sports matchup page",
+  "FTN 11-24 export DVOA blank; model uses 11-20 DVOA",
+  "no W12 podcasts; Supabase pull rebuilt via connector",
+  "slate drafted by Claude, not confirmed by Andy"
+ ]
+}
