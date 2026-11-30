@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Sun 2026-11-29 ~11:20 AM PT (Claude). Handoff: handoffs/2026-11-29-1120-claude-w12-sunday-model-synthesis-tickets-START-HERE.md Reconcile live git first.
+Updated: Sun 2026-11-29 ~8:35 PM PT (Claude, W12 Sunday fully settled). Handoff: handoffs/2026-11-29-1120-claude-w12-sunday-model-synthesis-tickets-START-HERE.md Reconcile live git first.
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; HEAD d73f1943 pushed (DKP-as-cash bankroll rule). Device push blocked: Andy pushes. Commit named paths only; device `git commit` times out on this mount, so Andy commits from his terminal.
@@ -20,11 +20,16 @@ Updated: Sun 2026-11-29 ~11:20 AM PT (Claude). Handoff: handoffs/2026-11-29-1120
 - MISSING: W12 podcasts (nothing staged since 11-21). CLV sync still needs Andy OK (TheOddsAPI credits).
 - DONE (Sun ~1:20 AM PT): 11/11 sides syntheses COMPLETE (RUNLOG 11 lines). Roll-up `reports/intel/2026-w12-sides-synthesis-rollup.md`. PLAYs: CIN −10, SF +2, LV@CLE U38.5. SC: NE +1.5, SEA +3, CIN −10 PLAY; IND +7, ARI +7.5 LEAN. Model fixes owed: IND QB = Anthony Richardson (first start; no QB ADJ), JAX Travis Hunter row possibly stale 2025.
 
-## Still PENDING (W12)
-- 7 official tickets today (BKR 6-leg #742583721; DKP 3/4/4/5-pick + 8-pick M1 alt; Pick6 7-pick) — logged, desktop tracker rebuilt; mobile tracker needs Andy's terminal (ESPN). Afternoon DKP stacks A–E proposed, not placed.
-- Weather review: CIN −10 dropped from SC; SC = NE +1.5, SEA +3, + IND +7 / ARI +7.5.
+## W12 Sunday SETTLED (8:35 PM PT, ESPN finals via desktop browser)
+- All Sun tickets graded from finals (scratch/w12_settle_from_box.py + scratch/w12-box-{10am,10am-b,1pm,snf}.json; full re-grade check scratch/w12_regrade_all.py). Only open W12 item: legacy BKR #731063264 (LV +6 fill WON; $200.84 locked; 1 open spot, must be a TOTAL). Today's open parlay #742587754 died on CLE ML.
+- Holiday weekend W12: official bankroll +$312.02; off-bankroll -$275.39; all-in +$36.63. Jeanty: Pick6 7-pick lost on last leg; Kalshi + Polymarket NO hedges +$87.76 (Polymarket treated as cash; "to win" read as total payout, confirm).
+- SuperContest W12 card (Andy): SEA +3 / NE +1.5 / NYJ -3.5 / IND +7 / MIN -7 = 4-0-1 (SEA push). Written: data/supercontest/locked-card-week-12.json.
+- DKP RULE (Andy 11-29 8:56 PM PT): withdrew his $100 DKP deposit -> DKP back on winnings footing; DKP tickets placed at/after DKP_CASH_UNTIL (scripts/lib/bankroll.mjs) are OFF the bankroll again. Cash window = 11/27 3:57 PM to 11/29 8:56 PM. DKP balance after withdrawal ~$159.40 (estimate; confirm). Season bankroll thru W12: -$744.76.
+- Fixes today: INT legs were logged market=pass_int (tracker showed 0) -> normalized to pass_interceptions + tracker regex patched (3 branches); 'zonovan knight'->'bam knight' alias in both trackers; rushing-attempt legs use market rushing_attempts/target carries.
+- MNF CAR@TB: no positions.
 
 ## NEXT SESSION GOAL
+0. Before building any card, read `reports/bets/2026-wNN-orphan-legs.md` (pending legs on busted tickets; Andy rule 11-29). Auto: `toolbox --cadence orphans`, task NFL_Dashboard_Toolbox_Orphans Fri + Sat 21:30 (registered 11-29 12:28 PM).
 1. Log afternoon/SNF slips as Andy sends them; settle finished tickets from finals.
 2. Props pass + Master Intel / SuperContest Intel reports (if still useful for SNF/MNF).
 3. Model fixes (IND Richardson, JAX Hunter row); confirm w12-slate.

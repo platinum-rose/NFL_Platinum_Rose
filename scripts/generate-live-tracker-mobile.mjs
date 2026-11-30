@@ -158,6 +158,8 @@ function findPlayer(players, leg) {
   if (!players) return null;
   const k = nameKey(leg.player || String(leg.selection || '').replace(/\(.*?\).*$/, '').replace(/\s(over|under|\d).*$/i, ''));
   if (players.has(k)) return players.get(k);
+  const ALIAS = { 'zonovan knight': 'bam knight', 'cameron skattebo': 'cam skattebo', 'chigoziem okonkwo': 'chig okonkwo' };
+  if (ALIAS[k] && players.has(ALIAS[k])) return players.get(ALIAS[k]);
   const [first, ...rest] = k.split(' ');
   const last = rest.join(' ');
   for (const [pk, p] of players) {
@@ -754,11 +756,16 @@ if (WEEK === 'auto' || !SEASON) {
 SEASON = Number(SEASON);
 if (!Number.isInteger(SEASON)) throw new Error('invalid --season; pass a season year such as 2026');
 WEEK = Number(WEEK);
-const weekTickets = await prepareTrackerWagers(wagers.filter((w) => Number(w.week) === WEEK && !w.is_paper && (w.legs || []).length), ROOT);
+// Cross-week tickets (Andy 2026-11-23): a ticket shows in every week one of its legs is played,
+// keyed off the leg game_id (nfl_<season>_2_wNN_...); its other weeks' events are loaded too.
+const legWeek = (l) => { const m = String(l?.game_id || '').match(/_w(\d{2})_/); return m ? Number(m[1]) : null; };
+const touchesWeek = (w) => Number(w.week) === WEEK || (w.legs || []).some((l) => legWeek(l) === WEEK);
+const weekTickets = await prepareTrackerWagers(wagers.filter((w) => touchesWeek(w) && !w.is_paper && (w.legs || []).length), ROOT);
 const pending = weekTickets.filter((w) => String(w.status).toUpperCase() === 'PENDING');
 const paperWagers = NO_PAPER ? [] : JSON.parse(await readFile(path.join(ROOT, 'data/official-picks/paper-wagers-2026.json'), 'utf8'));
-const paperAll = paperWagers.filter((w) => Number(w.week) === WEEK && (w.legs || []).length && String(w.status).toUpperCase() === 'PENDING');
-const events = await loadEvents([WEEK - 1, WEEK]);
+const paperAll = paperWagers.filter((w) => touchesWeek(w) && (w.legs || []).length && String(w.status).toUpperCase() === 'PENDING');
+const extraWeeks = [...new Set([...weekTickets, ...paperAll].flatMap((w) => (w.legs || []).map(legWeek)).filter((n) => n && n > WEEK))];
+const events = await loadEvents([WEEK - 1, WEEK, ...extraWeeks]);
 if (!events.some((event) => event.week === WEEK) && (pending.length || paperAll.length)) {
   throw new Error(`ESPN returned no events for Week ${WEEK} while tickets are pending; refusing to write a CHECK-only tracker`);
 }

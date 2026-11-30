@@ -138,7 +138,7 @@ function playerNameKey(name) {
     .trim();
   // Ticket/book full legal names -> the name ESPN's box score uses. Kept inside the function body
   // because playerNameKey.toString() is injected into the client script. Add new pairs here.
-  const PLAYER_NAME_ALIASES = { 'chigoziem okonkwo': 'chig okonkwo', 'cameron skattebo': 'cam skattebo' };
+  const PLAYER_NAME_ALIASES = { 'chigoziem okonkwo': 'chig okonkwo', 'cameron skattebo': 'cam skattebo', 'zonovan knight': 'bam knight' };
   return PLAYER_NAME_ALIASES[key] || key;
 }
 
@@ -6670,7 +6670,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
               currentVal = stats.passYds || 0;
             } else if (market.includes('pass') && (market.includes('td') || market.includes('touchdown'))) {
               currentVal = stats.passTd || 0;
-            } else if (market.includes('interception') && (market.includes('thrown') || market.includes('pass'))) {
+            } else if ((market.includes('interception') && (market.includes('thrown') || market.includes('pass'))) || /pass_?ints?\b/.test(market)) {
               currentVal = stats.passInt || 0;
             } else if (market.includes('interception')) {
               // Bare "interceptions" market (e.g. BEO "Penix 1+ Pass Interceptions" stored as
@@ -6834,7 +6834,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
             currentVal = stats.passYds || 0;
           } else if (market.includes('pass') && (market.includes('td') || market.includes('touchdown'))) {
             currentVal = stats.passTd || 0;
-          } else if (market.includes('interception') && (market.includes('thrown') || market.includes('pass'))) {
+          } else if ((market.includes('interception') && (market.includes('thrown') || market.includes('pass'))) || /pass_?ints?\b/.test(market)) {
             currentVal = stats.passInt || 0;
           } else if (market.includes('interception')) {
             // Bare "interceptions" market (e.g. BEO "Penix 1+ Pass Interceptions" stored as
@@ -7932,7 +7932,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
               currentVal = stats.passYds || 0;
             } else if (rawMarket.includes('pass') && (rawMarket.includes('td') || rawMarket.includes('touchdown'))) {
               currentVal = stats.passTd || 0;
-            } else if (rawMarket.includes('interception') && (rawMarket.includes('thrown') || rawMarket.includes('pass'))) {
+            } else if ((rawMarket.includes('interception') && (rawMarket.includes('thrown') || rawMarket.includes('pass'))) || /pass_?ints?\b/.test(rawMarket)) {
               currentVal = stats.passInt || 0;
             } else if (rawMarket.includes('interception')) {
               // Bare "interceptions" market (e.g. BEO "Penix 1+ Pass Interceptions" stored as

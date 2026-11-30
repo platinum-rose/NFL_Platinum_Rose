@@ -7,6 +7,9 @@
 //     Predictions tickets placed after that moment count as cash against the bankroll until further
 //     notice. DKP_CASH_FROM is the cutoff: placed_at at/after it, or a date after 2026-11-27, counts;
 //     counts_against_bankroll: true forces a ticket to count (e.g. a date-only 11/27 ticket placed later).
+//     WINDOW CLOSED (Andy, 2026-11-29 8:56 PM PT): Andy withdrew the $100 he had deposited, which puts
+//     DKP back on a winnings-balance footing, so DKP tickets placed at/after DKP_CASH_UNTIL are exempt
+//     again (moonshots no longer draw from the bankroll). Only 11/27 3:57 PM to 11/29 8:56 PM counts.
 //   - or the ticket carries bankroll_exempt / exclude_from_bankroll / exclude_from_andy_bankroll
 //     (legacy NCAA open-spot fills, BetOnline Bills bonus bets, and similar hand-flagged tickets).
 // A counted ticket contributes profit_usd x Andy's share. Andy's share comes from
@@ -18,13 +21,15 @@
 export const EXEMPT_BOOKS = new Set(['DraftKings Predictions', 'DraftKings Pick6', 'FanDuel Predicts']);
 export const DKP_BOOK = 'DraftKings Predictions';
 export const DKP_CASH_FROM = '2026-11-27T15:57:00-08:00';
+export const DKP_CASH_UNTIL = '2026-11-29T20:56:00-08:00';
 
 // True when a DKP ticket falls after the winnings balance ran out (counts as cash on the bankroll).
 export function isDkpCashEra(w) {
   if (w.book !== DKP_BOOK) return false;
   if (w.counts_against_bankroll === true) return true;
-  if (w.placed_at) { const t = Date.parse(w.placed_at); if (!Number.isNaN(t)) return t >= Date.parse(DKP_CASH_FROM); }
-  return typeof w.date === 'string' && w.date.slice(0, 10) > DKP_CASH_FROM.slice(0, 10);
+  if (w.placed_at) { const t = Date.parse(w.placed_at); if (!Number.isNaN(t)) return t >= Date.parse(DKP_CASH_FROM) && t < Date.parse(DKP_CASH_UNTIL); }
+  const day = typeof w.date === 'string' ? w.date.slice(0, 10) : '';
+  return day > DKP_CASH_FROM.slice(0, 10) && day <= DKP_CASH_UNTIL.slice(0, 10);
 }
 
 const num = (x) => (x === null || x === undefined || x === '' || Number.isNaN(Number(x)) ? null : Number(x));
@@ -91,7 +96,7 @@ export function summarizeBankroll(ledger, { throughWeek = Infinity } = {}) {
     .sort((a, b) => (a.week ?? 99) - (b.week ?? 99));
   const sum = (f) => round2(weeks.reduce((s, b) => s + f(b), 0));
   return {
-    rule: 'Andy 2026-11-17: DKP, Pick6 and FDP off the bankroll (solo and split, any funding); Andy 2026-11-27: DKP placed after 3:57 PM PT 11/27 counts as cash (winnings used up); counted tickets at profit_usd x Andy share',
+    rule: 'Andy 2026-11-17: DKP, Pick6 and FDP off the bankroll (solo and split, any funding); Andy 2026-11-27: DKP placed 11/27 3:57 PM to 11/29 8:56 PM PT counts as cash (winnings used up; window closed when Andy withdrew his $100 deposit); counted tickets at profit_usd x Andy share',
     weeks,
     season: { bankroll: sum((b) => b.bankroll), counted_tickets: sum((b) => b.counted_tickets), exempt_andy: sum((b) => b.exempt_andy), exempt_tickets: sum((b) => b.exempt_tickets) },
     open_tickets: entries.filter((e) => !e.settled).map((e) => e.id),

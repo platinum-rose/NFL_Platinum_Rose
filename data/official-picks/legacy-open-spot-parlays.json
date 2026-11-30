@@ -42,7 +42,7 @@
       "stake_usd": 20,
       "placed_at": "2026-03-26T14:44:00-07:00",
       "total_legs": 6,
-      "open_spots": 2,
+      "open_spots": 1,
       "locked_legs": [
         {
           "selection": "Texas +9 vs Purdue",
@@ -65,12 +65,22 @@
           "status": "WON"
         }
       ],
-      "locked_multiplier": 5.021,
-      "locked_value_usd": 100.42,
-      "book_displayed_returns_usd": 365.99,
+      "locked_multiplier": 10.042,
+      "locked_value_usd": 200.84,
+      "book_displayed_returns_usd": 383.42,
       "book_display_assumption": "-110 per open spot",
       "status": "open_spots_available",
-      "fills": []
+      "fills": [
+        {
+          "fill": "Las Vegas Raiders +6 EV (+100), live 1Q 9:01, NFL W12 SNF LV@CLE",
+          "filled_at": "2026-11-29T17:33:00-08:00",
+          "price": 100,
+          "decimal": 2.0,
+          "status": "WON"
+        }
+      ],
+      "locked_value_if_fill_wins_usd": 200.84,
+      "remaining_spot_note": "Two-spot rule (side + total): the remaining open spot must be a TOTAL."
     },
     {
       "ticket_number": "731062665",
