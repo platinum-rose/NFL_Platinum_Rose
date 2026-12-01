@@ -15,13 +15,13 @@ Updated: Tue 2026-12-01 ~2:45 PM PT (Claude, W13 prep base done). Reconcile live
 ## W13 prep done (12/1)
 - Tuesday cadence 10 AM: odds/usage/starters OK. Byes BAL, IND, LV, NYJ — fantasy bye holes in its report (logs/cadence-reports/2026-w13-tuesday.md); rosters last synced 11/25.
 - No W13 orphan legs (reports/bets/2026-w13-orphan-legs.md is empty).
-- data/generated/team-dossiers/w13-slate.json drafted from schedule (operator_confirmed false — Andy to confirm); team refresh --week 12 rebuilt profiles + 32 W13 dossiers / 14 matchups (WAS ESPN status >36h warning).
+- data/generated/team-dossiers/w13-slate.json confirmed by Andy 12/1; team refresh --week 12 rebuilt profiles + 32 W13 dossiers / 14 matchups (WAS ESPN status >36h warning).
 - TNF: **KC @ LAR Thu 12/3 5:15 PM PT** (open LAR +2.5 / 43.5). BEO 30% Prop Shop TNF boost applies (Prop Shop "Same Game Parlay" slips).
 
 ## Open / needs Andy
 - Open: legacy BKR #731063264 (1 spot, must be a TOTAL), saved for an opposite-ML hedge.
-- OK needed: Supabase sync (`node scripts/sync-placed-wagers-to-bankroll.mjs`) — ledger/public/trackers local-only since 11/30.
-- Confirm: Polymarket "to win" = total payout; DKP $35 gap (needs DKP Predictions history 11/27-11/29); w13 slate.
+- Supabase user_bankroll_bets synced 12/1 2:30 PM (Andy OK): 473 rows, 0 pending, profit sum $508.00 = ledger. Device shell can't resolve supabase.co, so the script only wrote public/; rows went up via the Supabase connector (execute_sql upsert, same row mapping).
+- Confirm: Polymarket "to win" = total payout; DKP $35 gap (needs DKP Predictions history 11/27-11/29).
 - BEO promo fine print: is the "Future/Prop" slip eligible?
 
 ## NEXT SESSION GOAL
