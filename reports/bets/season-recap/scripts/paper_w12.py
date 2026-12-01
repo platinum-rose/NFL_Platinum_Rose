@@ -37,4 +37,4 @@ for name,ls in PAPER.items():
         r=grade_spec(s); gl.append(dict(label=s['label'],result=r['result'],actual=r.get('actual'),margin=r.get('margin'),kind=s['kind'],key=s.get('key'),thr=s.get('thr',s.get('line')),player=s.get('player')))
     out.append(dict(name=name,paper=True,legs=gl))
     print(f"{sum(l['result']=='W' for l in gl)}/{len(gl)} {name} :: "+'; '.join(f"{l['label'][:24]}={l['result']}({l['actual']})" for l in gl if l['result']!='W'))
-json.dump(out,open(os.path.expanduser(f'~/scratch/w{WEEK}paper.json'),'w'),default=str,indent=1)
+json.dump(out,open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),f'w{WEEK}paper.json'),'w'),default=str,indent=1)

@@ -22,7 +22,7 @@ UV=[l for l in U.values() if l['kind']!='cfb']
 bucket=CFG.bucket
 B=collections.OrderedDict((k,[0,0,0]) for k in CFG.BUCKETS)
 for t in cash:
-    b=B[bucket(t)]; b[0]+=t['stake']; b[1]+=RET.get(t['id'],0); b[2]+=1
+    b=B.setdefault(bucket(t),[0,0,0]); b[0]+=t['stake']; b[1]+=RET.get(t['id'],0); b[2]+=1
 # category table
 cat=collections.defaultdict(lambda:[0,0])
 for l in UV: cat[(l['group'],l['cat'])][0 if l['result']=='W' else 1]+=1
