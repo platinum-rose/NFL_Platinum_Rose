@@ -9,5 +9,41 @@
   "actual": "ARI 3-17 (lost by 14)",
   "filled": false,
   "why": "SC 5-team open spot was meant to be ARI +12.5 (live) but was never filled. Andy 11/10: record it as ARI +12.5, which would have lost, for season accuracy analysis. Ticket result unchanged (already lost on NYJ +9.5)."
+ },
+ "bet_20261122_dkp_6pick_bonitto_sack_gay2fg_coleman_atd_coleman60_herbert_int_hall_atd#1": {
+  "result": "WON",
+  "why": "Nik Bonitto 0.5+ sacks W11 LV@DEN: nflverse PBP Q2 1:17 'sack split by 99-Z.Allen and 15-N.Bonitto' = 0.5 sacks, meets 0.5+. lib.py reads half sack as short. Claude 2026-11-24."
+ },
+ "bet_20261126_beo_1019185837_5leg_sgp_kcbuf_cook_td_shakir3_rice_td_allen3passrushtd_downs4#4": {
+  "result": "LOST",
+  "why": "Josh Allen 0 pass TD + 0 rush TD (need 3+). ESPN box 401873082 (W12 KC@BUF). Claude 2026-12-01."
+ },
+ "bet_20261126_pick6_8pick_kcbuf_allen_td_bolton9ta_cook_td_ejohnson_td_kelce4rec_mahomes2ptd_moore40_rice46#1": {
+  "result": "LOST",
+  "why": "Josh Allen 0 rush TD, 0 rec TD. ESPN box 401873082 (W12 KC@BUF). Claude 2026-12-01."
+ },
+ "bet_20261126_pick6_8pick_kcbuf_allen_td_bolton9ta_cook_td_ejohnson_td_kelce4rec_mahomes2ptd_moore40_rice46#3": {
+  "result": "WON",
+  "why": "James Cook III 1 rush TD. ESPN box 401873082 (W12 KC@BUF). Claude 2026-12-01."
+ },
+ "bet_20261126_pick6_8pick_kcbuf_allen_td_bolton9ta_cook_td_ejohnson_td_kelce4rec_mahomes2ptd_moore40_rice46#4": {
+  "result": "WON",
+  "why": "Emmett Johnson (KC) 1 rush TD. ESPN box 401873082 (W12 KC@BUF). Claude 2026-12-01."
+ },
+ "bet_20261129_dkp_6pick_burks245_knight_u85att_darnold_int_cmc_td_dju_int_jeanty_td#2": {
+  "result": "WON",
+  "why": "ESPN lists Zonovan Knight as \"Bam Knight\" (ARI, box 401873092): 8 rush att, under 8.5. Recap grader missed the name -> DNP. Stored WON stands; ticket lost anyway (Burks, Jeanty). Claude 2026-12-01."
+ },
+ "bet_20261129_kalshi_jeanty_1td_no_hedge#1": {
+  "result": "WON",
+  "why": "Jeanty 0 TD -> NO wins. recap grade.py inverts NO markets. Claude 2026-12-01."
+ },
+ "bet_20261129_polymarket_jeanty_1td_no_hedge#1": {
+  "result": "WON",
+  "why": "Jeanty 0 TD -> NO wins. recap grade.py inverts NO markets. Claude 2026-12-01."
+ },
+ "bet_20261129_dkp_3pick_snf_koonce_sack_judkins_td_watson2ptd#1": {
+  "result": "WON",
+  "why": "Koonce 0.5 sacks meets 0.5+ (same half-sack lib.py bug as Bonitto W11). Claude 2026-12-01."
  }
 }
