@@ -242,6 +242,24 @@
       "dashboard_why": "KC -3.5, SF -4.5 and JAX -10.5 covered. BAL -4.5 was 7.5 short and ARI +9.5 was completely off (18.5 short).",
       "amanda_why": "KC -3.5, SF -4.5, JAX -10.5 and BUF -7.5 covered. IND -3 was a near-miss (1 point short).",
       "source": "data/fantasy/boxscores ESPN Week 10 finals via scripts/master-intel/sc_review.py; data/supercontest/locked-card-week-10.json; reports/bets/2026-w10-card.md (Saturday re-rank AI five, Andy OK 11/14); graded by Claude 2026-11-21"
+    },
+    {
+      "week": 12,
+      "status": "graded_official_only",
+      "ai_score": null,
+      "official_score": 4.5,
+      "ai_picks": [],
+      "official_picks": [
+        "SEA +3",
+        "NE +1.5",
+        "NYJ -3.5",
+        "IND +7",
+        "MIN -7"
+      ],
+      "review": "Official card went 4–0–1 (4.5 pts): SEA +3 push (SEA 17–SF 20); NE +1.5 win (NE 35–LAC 10); NYJ -3.5 win (NYJ 23–MIA 12); IND +7 win (NYG 34–IND 30); MIN -7 win (ATL 14–MIN 28). No Dashboard AI SuperContest five was frozen for Week 12, so there is no AI comparison. Week 11 entry is also still missing (backlog).",
+      "dashboard_why": "No AI five frozen for Week 12.",
+      "amanda_why": "SEA +3 pushed (lost 20-17); NE +1.5, NYJ -3.5, IND +7 and MIN -7 covered.",
+      "source": "data/supercontest/locked-card-week-12.json graded via scripts/master-intel/sc_review.py against data/fantasy/boxscores ESPN Week 12 finals; graded by Claude 2026-12-01"
     }
   ]
 }
