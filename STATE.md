@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Tue 2026-12-01 ~3:30 PM PT (Claude, W12 FULLY CLOSED; W13 analytics collected). Reconcile live git first (`git log -3` only).
+Updated: Tue 2026-12-01 ~8:45 PM PT (Claude: paper W12 graded, SC W12 recorded; waiting on Andy's standings paste). Reconcile live git first (`git log -3` only).
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
@@ -22,11 +22,12 @@ Updated: Tue 2026-12-01 ~3:30 PM PT (Claude, W12 FULLY CLOSED; W13 analytics col
 
 ## NEXT SESSION GOAL: finish W12 close-out + W13 ingest checklist BEFORE any TNF card (Andy 12/1)
 W12 still open:
-- [ ] Paper W12: 7 PENDING (paper_w12_holiday_v7_s2,s6-s10; paper_w12_thu_alejandro_6pick_atd_not_placed) -> grade from cached ESPN boxes.
-- [ ] SuperContest W12 graded 4-0-1 (SEA +3 push 17-20; NE +1.5, NYJ -3.5, IND +7, MIN -7 won) -> record; standings need Andy's leaderboard paste (latest file is W11).
+- [x] Paper W12 graded 12/1 (184906e5): holiday v9 slip #2 HIT 8/8 (+$995 paper); s6-s10 + Thu 6-pick ATD lost (Giants -6.5 x3, Pickens 67 yds x2, Love 17 cmp, Barkley/Kelce no TD). Live tracker HTML not regenerated.
+- [x] SC W12 4-0-1 (4.5 pts) recorded in dashboard-ai-review-2026.json (official only; no AI five frozen W12; W11 entry still missing, as_of_week left 10).
+- [ ] SC standings W12: need Andy's leaderboard paste (latest file standings-week-11).
 - [ ] Pools: duma 2 (simplysportsware) + CBS standings still "W11 final"; Yahoo W12 done. Need W12 captures (Andy/browser).
-- [ ] Futures: portfolio ledger last updated 11/19; BetOnline 12/1 snapshot imported but backfill not run; no W12 futures review.
-- [ ] Commit pending STATE edits. Leave HANDOFF.md/other sessions' files; Supabase writes via connector (device can't reach supabase.co/ESPN).
+- [ ] Futures: Andy runs `node scripts/backfill-futures-imports.js` on Windows (Supabase; device can't reach). Portfolio ledger last 11/19; no W12 futures review.
+- [x] STATE edits committed (86e93c3b). Leave HANDOFF.md/other sessions' files; Supabase writes via connector (device can't reach supabase.co/ESPN). Never run plain `git status`/`git diff` here (times out, leaves index.lock).
 W13 ingest status:
 - [x] Tuesday cadence, slate (confirmed), dossiers, PBP thru W12, matchup intel, availability (12/1 3:30 PM), starters (12/1 10 AM).
 - [ ] ESPN full rosters 11/30 (>24h) -> roster vet --fetch needs ESPN; device shell can't reach ESPN, run on Andy's machine (or Chrome).
