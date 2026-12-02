@@ -3,11 +3,10 @@ Updated: Wed 2026-12-02 ~3:35 PM PT (Claude: BKR 3:18 PM lines into line-movemen
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
-- Device: no plain `git status`/`git commit`; commit via temp index (GIT_INDEX_FILE). Device push = 403; Andy pushes. ALWAYS build the temp index with `git read-tree HEAD` first (a stale .git/index copy dropped 36 files on 12/2; fixed by re-commit 6f769dd5; .git/index now synced to HEAD). Commit = commit-tree + update-ref. Stale locks moved aside: .git/stale-HEAD-lock-20261201*, -20261202* (safe to delete).
+- Device: no plain `git status`/`git commit`; commit via temp index (GIT_INDEX_FILE). Device push = 403; Andy pushes. ALWAYS build the temp index with `git read-tree HEAD` first (a stale .git/index copy dropped 36 files on 12/2; fixed by re-commit 6f769dd5; .git/index now synced to HEAD). Commit = commit-tree + update-ref. Stale locks moved aside: .git/stale-HEAD-lock-20261201*, -20261202* (safe to delete). Leave HANDOFF.md/other sessions' files; Supabase writes via connector (device can't reach supabase.co/ESPN/Yahoo). Never run plain `git status`/`git diff` (times out, leaves index.lock).
 
 ## W12 — CLOSED
-- Official +$376.82 (38 tickets); season official **-$679.96**. All-cash view 73 tickets, +$802.43. DKP $35 gap DROPPED (Andy 12/1).
-- Supabase user_bankroll_bets synced 12/1 (Andy OK): 473 rows, 0 pending, profit sum $508.00 = ledger.
+- Official +$376.82 (38 tickets); season official **-$679.96**. All-cash view 73 tickets, +$802.43. DKP $35 gap DROPPED (Andy 12/1). Supabase user_bankroll_bets synced 12/1 (Andy OK): 473 rows, 0 pending, profit sum $508.00 = ledger.
 - Alejandro owes $14.98; W12 page copied to ../alejandro-tickets — **Andy: commit + push that repo**.
 - Season-recap post-mortem complete: week12-post-mortem.html (cfg_w12/recaps_w12 AUTO DRAFT, edit before sharing), work/w12/scorecard_w12.md, rules_w12.md, crosscheck 0 blocking (8 adjudicated). Fixes: paper_w12.py writes to season-recap/ (was ~/scratch); gen_week.py tolerates 'mixed'-funded promo bucket.
 - Rules broken W12: C3 17 tickets (-$164.83), S1 34 (-$127.53), S5 48 (+$77.14). **No W13 rules proposed yet** (max 3, Andy accepts).
@@ -27,7 +26,6 @@ W12 still open:
 - [x] SC standings W12 captured (standings-week-12-2026-12-02.md): Amanda Rose 30 total (T-33rd), qtr 12.5 (T-11th, leader Hackmann 16; quarter ends W13).
 - [x] Pools W12 final (pools-2026.json + captures): duma 2 1131.5, 21st of 93 (W12 94, 64th of 93; Quattro W9-12 428, 30th, no prize; full 93-entry table); CBS 119 YTD, T-8th (6 tied), 5 back of greg barrows. Browser pane now signed in to all three sites.
 - [x] Futures backfill by Andy 12/2: 45/46 persisted (09-03 = known dup). W12 futures review -> backlog.
-- [x] STATE edits committed (86e93c3b). Leave HANDOFF.md/other sessions' files; Supabase writes via connector (device can't reach supabase.co/ESPN). Never run plain `git status`/`git diff` here (times out, leaves index.lock).
 W13 ingest status:
 - [x] Tuesday cadence, slate (confirmed), dossiers, PBP thru W12, matchup intel, availability (12/1 3:30 PM), starters (12/1 10 AM).
 - [x] ESPN rosters 12/2 11:11 AM via browser pane (diff vs 11/30: +45/-52; Watson IR, Nacua/Adams IR, Lock IR, Aiyuk WSH PS, Jennings off MIN, Tucker KC active). Depth -> data/nfl-rosters/espn-depth-2026-12-02.json; seeds rebuilt (secondary +11, receiver -4/+8); secondary-matchups rebuilt W13. Roster vet --strict PASS (0 blocking). Method: page fetches ESPN, diffs vs FNV hashes of old snapshot; reuse for refreshes.
