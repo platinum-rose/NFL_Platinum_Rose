@@ -25,7 +25,7 @@ W12 still open:
 - [x] Paper W12 graded 12/1 (184906e5): holiday v9 slip #2 HIT 8/8 (+$995 paper); s6-s10 + Thu 6-pick ATD lost (Giants -6.5 x3, Pickens 67 yds x2, Love 17 cmp, Barkley/Kelce no TD). Live tracker HTML not regenerated.
 - [x] SC W12 4-0-1 (4.5 pts) recorded in dashboard-ai-review-2026.json (official only; no AI five frozen W12; W11 entry still missing, as_of_week left 10).
 - [x] SC standings W12 captured (standings-week-12-2026-12-02.md): Amanda Rose 30 total (T-33rd), qtr 12.5 (T-11th, leader Hackmann 16; quarter ends W13).
-- [x] Pools W12 final (pools-2026.json + captures): duma 2 1131.5, 21st of 93 (W12 94; Quattro W9-12 428, ~22nd, no prize); CBS 119 YTD, T-8th (6 tied), 5 back of greg barrows. Browser pane now signed in to all three sites.
+- [x] Pools W12 final (pools-2026.json + captures): duma 2 1131.5, 21st of 93 (W12 94, 64th of 93; Quattro W9-12 428, 30th, no prize; full 93-entry table); CBS 119 YTD, T-8th (6 tied), 5 back of greg barrows. Browser pane now signed in to all three sites.
 - [ ] Futures: Andy runs `node scripts/backfill-futures-imports.js` on Windows (Supabase; device can't reach). Portfolio ledger last 11/19; no W12 futures review.
 - [x] STATE edits committed (86e93c3b). Leave HANDOFF.md/other sessions' files; Supabase writes via connector (device can't reach supabase.co/ESPN). Never run plain `git status`/`git diff` here (times out, leaves index.lock).
 W13 ingest status:
