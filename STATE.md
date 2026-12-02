@@ -3,7 +3,7 @@ Updated: Wed 2026-12-02 ~11:40 AM PT (Claude: futures backfill confirmed; W13 ro
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
-- Device: no plain `git status`/`git commit`; commit via temp index (GIT_INDEX_FILE). Device push = 403; Andy pushes. Stale locks moved aside: .git/stale-HEAD-lock-20261201, -20261201b (safe to delete).
+- Device: no plain `git status`/`git commit`; commit via temp index (GIT_INDEX_FILE). Device push = 403; Andy pushes. ALWAYS build the temp index with `git read-tree HEAD` first (a stale .git/index copy dropped 36 files on 12/2; fixed by re-commit 6f769dd5; .git/index now synced to HEAD). Commit = commit-tree + update-ref. Stale locks moved aside: .git/stale-HEAD-lock-20261201*, -20261202* (safe to delete).
 
 ## W12 — CLOSED
 - Official +$376.82 (38 tickets); season official **-$679.96**. All-cash view 73 tickets, +$802.43. DKP $35 gap DROPPED (Andy 12/1).
