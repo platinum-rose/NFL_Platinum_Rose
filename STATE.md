@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Wed 2026-12-02 ~10:50 AM PT (Claude: W12 standings captured for SC, duma 2, CBS via browser pane). Reconcile live git first (`git log -3` only).
+Updated: Wed 2026-12-02 ~11:40 AM PT (Claude: futures backfill confirmed; W13 rosters+vet, fair-line model v1). Reconcile live git first (`git log -3` only).
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
@@ -26,16 +26,15 @@ W12 still open:
 - [x] SC W12 4-0-1 (4.5 pts) recorded in dashboard-ai-review-2026.json (official only; no AI five frozen W12; W11 entry still missing, as_of_week left 10).
 - [x] SC standings W12 captured (standings-week-12-2026-12-02.md): Amanda Rose 30 total (T-33rd), qtr 12.5 (T-11th, leader Hackmann 16; quarter ends W13).
 - [x] Pools W12 final (pools-2026.json + captures): duma 2 1131.5, 21st of 93 (W12 94, 64th of 93; Quattro W9-12 428, 30th, no prize; full 93-entry table); CBS 119 YTD, T-8th (6 tied), 5 back of greg barrows. Browser pane now signed in to all three sites.
-- [ ] Futures: Andy runs `node scripts/backfill-futures-imports.js` on Windows (Supabase; device can't reach). Portfolio ledger last 11/19; no W12 futures review.
+- [x] Futures backfill run by Andy 12/2: 45/46 files persisted (betonline-2026-09-03 = known dup of 08-29, excluded). [ ] W12 futures REVIEW still open (portfolio ledger last 11/19).
 - [x] STATE edits committed (86e93c3b). Leave HANDOFF.md/other sessions' files; Supabase writes via connector (device can't reach supabase.co/ESPN). Never run plain `git status`/`git diff` here (times out, leaves index.lock).
 W13 ingest status:
 - [x] Tuesday cadence, slate (confirmed), dossiers, PBP thru W12, matchup intel, availability (12/1 3:30 PM), starters (12/1 10 AM).
-- [ ] ESPN full rosters 11/30 (>24h) -> roster vet --fetch needs ESPN; device shell can't reach ESPN, run on Andy's machine (or Chrome).
-- [ ] Wednesday cadences (scheduled 12/2): podcasts/YouTube, articles + review (latest 11/28), X bookmarks, Action Network openers; wednesday-pm: availability, starters, Kalshi/Polymarket, alpha packet.
-- [ ] W13 fair-line model: copy reports/intel/w12-model -> w13-model, rebuild QB/injury ADJ table (IND bye; CLE Watson, SF Purdy, NE Maye, LAC Herbert, MIN QB flags).
+- [x] ESPN rosters 12/2 11:11 AM via browser pane (diff vs 11/30: +45/-52; Watson IR, Nacua/Adams IR, Lock IR, Aiyuk WSH PS, Jennings off MIN, Tucker KC active). Depth -> data/nfl-rosters/espn-depth-2026-12-02.json; seeds rebuilt (secondary +11, receiver -4/+8); secondary-matchups rebuilt W13. Roster vet --strict PASS (0 blocking). Method: page fetches ESPN, diffs vs FNV hashes of old snapshot; reuse for refreshes.
+- [~] Wednesday AM cadence ran 9 AM (report logs/cadence-reports/2026-w13-wednesday.md): **Gemini credits depleted (402) + AssemblyAI balance negative -> no W13 podcast/bookmark picks; Andy to top up**; article review 80% unresolved (blocked). AN openers saved. [ ] wednesday-pm (3 PM scheduler): availability, starters, Kalshi/Polymarket, alpha packet.
+- [x] W13 fair-line model v1 (reports/intel/w13-model, summary md): DK-via-ESPN market 12/2 11:16 AM. 2+ pt sides: JAX +3, TB -7, MIA +16.5, ARI +4.5. TNF KC@LAR fair LAR +2.1 (no edge). [ ] Re-run after wednesday-pm availability + BOL/BKR/SC W13 lines; FTN DVOA still 11-20 export (refresh FTN capture).
 - [ ] Line/prop captures (Andy runs): BOL props/ladders, BKR, DKP; pick'em odds file for duma 2.
 - [ ] Fantasy rosters re-sync (last 11/25) + bye holes.
 Then: TNF KC@LAR card, W13 rules (max 3), pools, SC five, Sunday card. Backlog: paper W9/W10, half-sack grading, roster_vet plain-name gap, publish-alejandro --week, paper_wNN ~/scratch path.
 
-## Where older context lives
-- `STATE.md.bak-claude-20261201b`, `HANDOFF.md`, `docs/OPERATIONS_MAP.md`, `docs/CLAUDE_REFERENCE.md` (grep).
+Older context: `STATE.md.bak-claude-20261201b`, `HANDOFF.md`, `docs/OPERATIONS_MAP.md`, `docs/CLAUDE_REFERENCE.md` (grep).
