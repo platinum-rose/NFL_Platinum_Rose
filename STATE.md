@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Wed 2026-12-02 ~12:05 PM PT (Claude: W13 rosters+vet, FTN capture thru W12, fair-line model v2 on EPA/play). Reconcile live git first (`git log -3` only).
+Updated: Wed 2026-12-02 ~3:15 PM PT (Claude: W13 rosters+vet, FTN thru W12, fair-line v2 on EPA/play, line-movement tracker; HEAD e21ce7a6). Reconcile live git first (`git log -3` only).
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
@@ -26,15 +26,16 @@ W12 still open:
 - [x] SC W12 4-0-1 (4.5 pts) recorded in dashboard-ai-review-2026.json (official only; no AI five frozen W12; W11 entry still missing, as_of_week left 10).
 - [x] SC standings W12 captured (standings-week-12-2026-12-02.md): Amanda Rose 30 total (T-33rd), qtr 12.5 (T-11th, leader Hackmann 16; quarter ends W13).
 - [x] Pools W12 final (pools-2026.json + captures): duma 2 1131.5, 21st of 93 (W12 94, 64th of 93; Quattro W9-12 428, 30th, no prize; full 93-entry table); CBS 119 YTD, T-8th (6 tied), 5 back of greg barrows. Browser pane now signed in to all three sites.
-- [x] Futures backfill run by Andy 12/2: 45/46 files persisted (betonline-2026-09-03 = known dup of 08-29, excluded). [ ] W12 futures REVIEW still open (portfolio ledger last 11/19).
+- [x] Futures backfill by Andy 12/2: 45/46 persisted (09-03 = known dup). W12 futures review -> backlog.
 - [x] STATE edits committed (86e93c3b). Leave HANDOFF.md/other sessions' files; Supabase writes via connector (device can't reach supabase.co/ESPN). Never run plain `git status`/`git diff` here (times out, leaves index.lock).
 W13 ingest status:
 - [x] Tuesday cadence, slate (confirmed), dossiers, PBP thru W12, matchup intel, availability (12/1 3:30 PM), starters (12/1 10 AM).
 - [x] ESPN rosters 12/2 11:11 AM via browser pane (diff vs 11/30: +45/-52; Watson IR, Nacua/Adams IR, Lock IR, Aiyuk WSH PS, Jennings off MIN, Tucker KC active). Depth -> data/nfl-rosters/espn-depth-2026-12-02.json; seeds rebuilt (secondary +11, receiver -4/+8); secondary-matchups rebuilt W13. Roster vet --strict PASS (0 blocking). Method: page fetches ESPN, diffs vs FNV hashes of old snapshot; reuse for refreshes.
-- [~] Wednesday AM cadence ran 9 AM (report logs/cadence-reports/2026-w13-wednesday.md): **Gemini credits depleted (402) + AssemblyAI balance negative -> no W13 podcast/bookmark picks; Andy to top up**; article review 80% unresolved (blocked). AN openers saved. [ ] wednesday-pm (3 PM scheduler): availability, starters, Kalshi/Polymarket, alpha packet.
+- [x] Wednesday AM (9 AM; Gemini 402 + AssemblyAI negative -> no W13 podcast/bookmark picks until Andy tops up) + PM (3 PM: availability, starters, prediction markets refreshed; alpha packet needs Friday inputs, expected).
 - [x] W13 fair-line model v2 (reports/intel/w13-model, summary md): DK-via-ESPN market 12/2 11:16 AM; FTN team EPA/play replaces DVOA (DVOA locked to FTN premium; Andy chose the swap 12/2; FTN_METRIC=dvoa keeps the old run). 2+ pt sides: JAX +3, MIA +16.5, TB -7, CAR +7 (ARI fell to 1.5). TNF KC@LAR fair LAR +2.6 (no edge). [ ] Re-run after wednesday-pm availability + BOL/BKR/SC W13 lines.
 - [x] FTN Stats iQ captured 12/2 (thru W12, 39 tables) -> source-evidence/2026-12-02-ftn-stats-iq. Download CSV is locked for Andy's tier, so the pull goes through FTN's table API in Chrome (one JSON download) + scripts/ftn-api-to-export.py + normalize. Leftover API JSONs in Downloads can be deleted.
-- [ ] Line/prop captures (Andy runs): BOL props/ladders, BKR, DKP; pick'em odds file for duma 2.
+- [~] Line movement: `python3 scripts/odds/line_movement.py --week 13` -> data/odds/line-movement/2026-w13.{md,json} (AN open, DK x2, BOL x3; keeps snapshots across overwritten captures). BOL props run 2:37 PM gate-failed (312 rows, expected midweek), lines captured. **BKR capture failed: logged out -> Andy signs in to BKR Chrome (9222), reruns runbkrprops.cmd**, then `python3 scripts/props/bkr-gamelines-from-live.py` + tracker. [ ] DKP, BOL ladders, duma 2 pick'em odds.
+- [ ] NEXT: re-run W13 model with 3 PM availability (check Burrow/Caleb/Herbert/Purdy/Kyren/Beck) + BOL 2:37 PM prices as market (data/odds/line-movement json).
 - [ ] Fantasy rosters re-sync (last 11/25) + bye holes.
-Then: TNF KC@LAR card, W13 rules (max 3), pools, SC five, Sunday card. Backlog: paper W9/W10, half-sack grading, roster_vet plain-name gap, publish-alejandro --week, paper_wNN ~/scratch path.
+Then: TNF KC@LAR card, W13 rules (max 3), pools, SC five, Sunday card. Backlog: W12 futures review, paper W9/W10, half-sack grading, roster_vet plain-name gap, publish-alejandro --week.
 Older context: `STATE.md.bak-claude-20261201b`, `HANDOFF.md`, `docs/OPERATIONS_MAP.md`, `docs/CLAUDE_REFERENCE.md` (grep).
