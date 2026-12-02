@@ -2,7 +2,7 @@
 Updated: Tue 2026-12-01 ~3:30 PM PT (Claude, W12 FULLY CLOSED; W13 analytics collected). Reconcile live git first (`git log -3` only).
 
 ## Repo
-- Branch `claude/w5-prop-cards-2026-10-11`; 7f19eff7 + this session's commits are local until Andy pushes.
+- Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
 - Device: no plain `git status`/`git commit`; commit via temp index (GIT_INDEX_FILE). Device push = 403; Andy pushes. Stale locks moved aside: .git/stale-HEAD-lock-20261201, -20261201b (safe to delete).
 - Leave HANDOFF.md + other session's staged files; commit named paths only. Not mine, left unstaged: rules-2026.json, w10games.json, player-usage files.
 - Device shell can't resolve supabase.co (or ESPN live). Supabase writes go through the Supabase connector (execute_sql).
@@ -15,7 +15,7 @@ Updated: Tue 2026-12-01 ~3:30 PM PT (Claude, W12 FULLY CLOSED; W13 analytics col
 - Season-recap post-mortem complete: week12-post-mortem.html (cfg_w12/recaps_w12 AUTO DRAFT, edit before sharing), work/w12/scorecard_w12.md, rules_w12.md, crosscheck 0 blocking (8 adjudicated). Fixes: paper_w12.py writes to season-recap/ (was ~/scratch); gen_week.py tolerates 'mixed'-funded promo bucket.
 - Rules broken W12: C3 17 tickets (-$164.83), S1 34 (-$127.53), S5 48 (+$77.14). **No W13 rules proposed yet** (max 3, Andy accepts).
 - Matchup post-mortem: reports/analysis/week12-postmortem/w12-matchup-postmortem.md (grades, season ratings, W13 model-vs-DK board). nflverse PBP refreshed through W12 (16 games).
-- Ledger: BKR #731063264 recorded WON, 0 open spots ($363.42) — STATE previously said 1 open TOTAL spot saved for a hedge. **Andy to confirm which is right.**
+- BKR #731063264 REOPENED 12/1 6:50 PM (Andy's screen): 5/6 won, 1 open spot (must be a TOTAL), saved for an opposite-ML hedge; $20 wager, returns $383.42. Off bankroll. Ledger + public/ fixed (open_slot leg added); **Supabase row still says won (+$363.42) — needs Andy OK to correct**.
 
 ## W13 prep (collected 12/1)
 - Slate confirmed (data/generated/team-dossiers/w13-slate.json); byes BAL, IND, LV, NYJ. 32 dossiers + 14 matchups. No orphan legs.
