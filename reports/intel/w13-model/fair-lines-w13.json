@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T19:16:22+00:00",
+  "generated_at": "2026-12-02T19:59:03+00:00",
   "week": 13,
   "slate": "TNF + Sun/MNF (14 games)",
   "weights": {
@@ -13,8 +13,8 @@
   "srs_weeks": "1-12",
   "srs_margin_cap": 24,
   "calibration": {
-   "dvoa_pts_per_pct": 0.316,
-   "dvoa_r": 0.913,
+   "dvoa_pts_per_pct": 47.988,
+   "dvoa_r": 0.951,
    "ypp_pts_per_yard": 6.67,
    "ypp_r": 0.791
   },
@@ -174,8 +174,8 @@
   },
   "inputs": {
    "team_weeks": "data/archive/2026/season/team-weeks.csv",
-   "ftn": "data/research-intel/source-evidence/2026-11-20-ftn-stats-iq",
-   "ftn_note": "latest export data/research-intel/source-evidence/2026-11-24-ftn-stats-iq has no DVOA values; using data/research-intel/source-evidence/2026-11-20-ftn-stats-iq",
+   "ftn": "data/research-intel/source-evidence/2026-12-02-ftn-stats-iq",
+   "ftn_note": "EPA/PLY from data/research-intel/source-evidence/2026-12-02-ftn-stats-iq",
    "market": "DK via ESPN 2026-12-02T19:16:00Z (/sessions/rcw-01xzkg9agh7wpg1duk1sfeun/mnt/dev/projects/NFL_Dashboard/reports/intel/w13-model/dk-lines-2026-12-02-1115.json; no prices -> novig 0.5)",
    "dk_crosscheck": "public/schedule.json week 13 (odds_fetched_at 2026-12-01T18:00Z)",
    "bkr_crosscheck": null,
@@ -207,15 +207,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -2.09,
-    "dvoa_pts": 0.6,
+    "dvoa_pts": -2.21,
     "ypp_pts": -5.28,
     "hfa": 1.5,
     "adj_home": -1.5,
     "adj_away": 0
    },
-   "model_line": 1.7,
-   "fair_line": 2.1,
-   "edge_pts": 0.4,
+   "model_line": 2.8,
+   "fair_line": 2.6,
+   "edge_pts": -0.1,
    "base_total": 41.4,
    "fair_total": 42.0,
    "total_edge": -0.5,
@@ -225,21 +225,21 @@
      "team": "LAR",
      "scenario": "Kyren Williams also OUT (Q)",
      "adj": -2.5,
-     "fair_line": 2.6,
-     "edge_pts": -0.1
+     "fair_line": 3.1,
+     "edge_pts": -0.6
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": null,
    "sim_market": {
-    "home_cover": 0.511,
-    "away_cover": 0.489,
+    "home_cover": 0.496,
+    "away_cover": 0.504,
     "push": 0,
     "over": 0.484,
     "under": 0.516,
-    "home_win": 0.438,
-    "mean_margin": -1.62,
+    "home_win": 0.424,
+    "mean_margin": -2.1,
     "mean_total": 41.98
    },
    "novig": {
@@ -247,7 +247,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.506,
+    "home_cover": 0.498,
     "over": 0.492
    }
   },
@@ -271,15 +271,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -11.3,
-    "dvoa_pts": -13.21,
+    "dvoa_pts": -8.49,
     "ypp_pts": -3.03,
     "hfa": 1.5,
     "adj_home": -0.5,
     "adj_away": 0
    },
-   "model_line": 9.4,
-   "fair_line": 8.2,
-   "edge_pts": -1.2,
+   "model_line": 7.5,
+   "fair_line": 7.3,
+   "edge_pts": -0.3,
    "base_total": 44.2,
    "fair_total": 43.3,
    "total_edge": 0.8,
@@ -289,21 +289,21 @@
      "team": "CIN",
      "scenario": "Joe Burrow OUT (Q) -> Joe Flacco",
      "adj": -5.0,
-     "fair_line": 5.7,
-     "edge_pts": 1.3
+     "fair_line": 4.8,
+     "edge_pts": 2.2
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
-   "model_side": "CIN",
+   "model_side": null,
    "sim_market": {
-    "home_cover": 0.465,
-    "away_cover": 0.535,
+    "home_cover": 0.492,
+    "away_cover": 0.508,
     "push": 0.055,
     "over": 0.525,
     "under": 0.475,
-    "home_win": 0.235,
-    "mean_margin": -9.17,
+    "home_win": 0.255,
+    "mean_margin": -8.29,
     "mean_total": 43.34
    },
    "novig": {
@@ -311,7 +311,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.482,
+    "home_cover": 0.496,
     "over": 0.513
    }
   },
@@ -335,15 +335,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -8.77,
-    "dvoa_pts": -5.53,
+    "dvoa_pts": -8.59,
     "ypp_pts": -7.7,
     "hfa": 1.5,
     "adj_home": 0.5,
     "adj_away": 0
    },
-   "model_line": 5.3,
-   "fair_line": 5.4,
-   "edge_pts": 0.1,
+   "model_line": 6.5,
+   "fair_line": 6.0,
+   "edge_pts": -0.5,
    "base_total": 49.2,
    "fair_total": 51.9,
    "total_edge": -2.6,
@@ -353,13 +353,13 @@
    "dissent_flag": false,
    "model_side": null,
    "sim_market": {
-    "home_cover": 0.503,
-    "away_cover": 0.497,
+    "home_cover": 0.487,
+    "away_cover": 0.513,
     "push": 0,
     "over": 0.42,
     "under": 0.58,
-    "home_win": 0.307,
-    "mean_margin": -6.21,
+    "home_win": 0.293,
+    "mean_margin": -6.76,
     "mean_total": 51.87
    },
    "novig": {
@@ -367,7 +367,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.502,
+    "home_cover": 0.493,
     "over": 0.46
    }
   },
@@ -391,15 +391,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -4.99,
-    "dvoa_pts": -9.95,
+    "dvoa_pts": -6.24,
     "ypp_pts": -9.03,
     "hfa": 1.5,
     "adj_home": -2.5,
     "adj_away": 0
    },
-   "model_line": 8.8,
-   "fair_line": 7.4,
-   "edge_pts": -1.4,
+   "model_line": 7.3,
+   "fair_line": 6.6,
+   "edge_pts": -0.6,
    "base_total": 43.3,
    "fair_total": 43.4,
    "total_edge": -0.1,
@@ -409,21 +409,21 @@
      "team": "NO",
      "scenario": "Bigger Rattler discount: -3.5",
      "adj": -3.5,
-     "fair_line": 7.9,
-     "edge_pts": -1.9
+     "fair_line": 7.1,
+     "edge_pts": -1.1
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": "GB",
    "sim_market": {
-    "home_cover": 0.461,
-    "away_cover": 0.539,
-    "push": 0.024,
+    "home_cover": 0.482,
+    "away_cover": 0.518,
+    "push": 0.025,
     "over": 0.497,
     "under": 0.503,
-    "home_win": 0.263,
-    "mean_margin": -7.99,
+    "home_win": 0.279,
+    "mean_margin": -7.31,
     "mean_total": 43.42
    },
    "novig": {
@@ -431,7 +431,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.48,
+    "home_cover": 0.491,
     "over": 0.499
    }
   },
@@ -455,15 +455,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -1.88,
-    "dvoa_pts": -6.19,
+    "dvoa_pts": -8.59,
     "ypp_pts": -7.09,
     "hfa": 1.5,
     "adj_home": 0,
     "adj_away": -0.5
    },
-   "model_line": 2.6,
-   "fair_line": -0.2,
-   "edge_pts": -2.8,
+   "model_line": 3.6,
+   "fair_line": 0.3,
+   "edge_pts": -3.3,
    "base_total": 47.2,
    "fair_total": 46.3,
    "total_edge": 0.8,
@@ -473,21 +473,21 @@
      "team": "CHI",
      "scenario": "Caleb Williams OUT (Q) -> Tyson Bagent (-0.064 on 70 db)",
      "adj": -3.5,
-     "fair_line": 1.6,
-     "edge_pts": -4.6
+     "fair_line": 2.1,
+     "edge_pts": -5.1
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": "JAX",
    "sim_market": {
-    "home_cover": 0.42,
-    "away_cover": 0.58,
-    "push": 0.082,
+    "home_cover": 0.407,
+    "away_cover": 0.593,
+    "push": 0.081,
     "over": 0.525,
     "under": 0.475,
-    "home_win": 0.516,
-    "mean_margin": 0.92,
+    "home_win": 0.503,
+    "mean_margin": 0.51,
     "mean_total": 46.33
    },
    "novig": {
@@ -495,7 +495,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.46,
+    "home_cover": 0.453,
     "over": 0.513
    }
   },
@@ -519,15 +519,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": 11.02,
-    "dvoa_pts": 13.02,
+    "dvoa_pts": 10.08,
     "ypp_pts": 2.61,
     "hfa": 1.5,
     "adj_home": 0,
     "adj_away": -1.3
    },
-   "model_line": -12.9,
-   "fair_line": -10.0,
-   "edge_pts": 3.0,
+   "model_line": -11.8,
+   "fair_line": -9.4,
+   "edge_pts": 2.4,
    "base_total": 43.3,
    "fair_total": 41.9,
    "total_edge": 1.4,
@@ -537,28 +537,28 @@
      "team": "LAC",
      "scenario": "Herbert returns (Q)",
      "adj": -0.3,
-     "fair_line": -9.5,
-     "edge_pts": 2.5
+     "fair_line": -8.9,
+     "edge_pts": 1.9
     },
     {
      "team": "LAC",
      "scenario": "Bigger Uiagalelei discount: -2.5",
      "adj": -2.5,
-     "fair_line": -10.6,
-     "edge_pts": 3.6
+     "fair_line": -10.0,
+     "edge_pts": 3.0
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": "TB",
    "sim_market": {
-    "home_cover": 0.587,
-    "away_cover": 0.413,
-    "push": 0.053,
+    "home_cover": 0.57,
+    "away_cover": 0.43,
+    "push": 0.054,
     "over": 0.542,
     "under": 0.458,
-    "home_win": 0.783,
-    "mean_margin": 10.84,
+    "home_win": 0.771,
+    "mean_margin": 10.28,
     "mean_total": 41.9
    },
    "novig": {
@@ -566,7 +566,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.543,
+    "home_cover": 0.535,
     "over": 0.521
    }
   },
@@ -590,15 +590,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -10.64,
-    "dvoa_pts": -16.4,
+    "dvoa_pts": -10.7,
     "ypp_pts": -11.34,
     "hfa": 1.5,
     "adj_home": 0,
     "adj_away": -5.0
    },
-   "model_line": 6.6,
-   "fair_line": 6.5,
-   "edge_pts": -0.0,
+   "model_line": 4.3,
+   "fair_line": 5.4,
+   "edge_pts": 1.1,
    "base_total": 45.3,
    "fair_total": 45.4,
    "total_edge": -0.1,
@@ -608,28 +608,28 @@
      "team": "SF",
      "scenario": "Purdy returns (Q): small rust discount only",
      "adj": -1.0,
-     "fair_line": 8.5,
-     "edge_pts": -2.0
+     "fair_line": 7.4,
+     "edge_pts": -0.9
     },
     {
      "team": "SF",
      "scenario": "Bigger Mac Jones discount: -6.5",
      "adj": -6.5,
-     "fair_line": 5.8,
-     "edge_pts": 0.7
+     "fair_line": 4.7,
+     "edge_pts": 1.8
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
-   "model_side": null,
+   "model_side": "NYG",
    "sim_market": {
-    "home_cover": 0.499,
-    "away_cover": 0.501,
+    "home_cover": 0.53,
+    "away_cover": 0.47,
     "push": 0,
     "over": 0.497,
     "under": 0.503,
-    "home_win": 0.283,
-    "mean_margin": -7.17,
+    "home_win": 0.309,
+    "mean_margin": -6.14,
     "mean_total": 45.42
    },
    "novig": {
@@ -637,7 +637,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.499,
+    "home_cover": 0.515,
     "over": 0.499
    }
   },
@@ -661,15 +661,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -8.69,
-    "dvoa_pts": -4.96,
+    "dvoa_pts": -8.16,
     "ypp_pts": -5.82,
     "hfa": 1.5,
     "adj_home": 0,
     "adj_away": -0.5
    },
-   "model_line": 4.6,
-   "fair_line": 4.6,
-   "edge_pts": -0.1,
+   "model_line": 5.9,
+   "fair_line": 5.2,
+   "edge_pts": -0.7,
    "base_total": 47.4,
    "fair_total": 45.9,
    "total_edge": 1.4,
@@ -677,15 +677,15 @@
    "scenarios": [],
    "expert_votes": {},
    "dissent_flag": false,
-   "model_side": null,
+   "model_side": "WAS",
    "sim_market": {
-    "home_cover": 0.498,
-    "away_cover": 0.502,
+    "home_cover": 0.481,
+    "away_cover": 0.519,
     "push": 0,
     "over": 0.544,
     "under": 0.456,
-    "home_win": 0.324,
-    "mean_margin": -5.56,
+    "home_win": 0.309,
+    "mean_margin": -6.13,
     "mean_total": 45.95
    },
    "novig": {
@@ -693,7 +693,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.499,
+    "home_cover": 0.491,
     "over": 0.522
    }
   },
@@ -717,15 +717,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": 9.41,
-    "dvoa_pts": 9.76,
+    "dvoa_pts": 6.33,
     "ypp_pts": 1.21,
     "hfa": 1.5,
     "adj_home": 0,
     "adj_away": -1.5
    },
-   "model_line": -10.9,
-   "fair_line": -13.7,
-   "edge_pts": -2.8,
+   "model_line": -9.5,
+   "fair_line": -13.0,
+   "edge_pts": -3.5,
    "base_total": 40.9,
    "fair_total": 38.7,
    "total_edge": 2.2,
@@ -735,13 +735,13 @@
    "dissent_flag": false,
    "model_side": "MIA",
    "sim_market": {
-    "home_cover": 0.417,
-    "away_cover": 0.583,
+    "home_cover": 0.397,
+    "away_cover": 0.603,
     "push": 0,
     "over": 0.566,
     "under": 0.434,
-    "home_win": 0.841,
-    "mean_margin": 13.89,
+    "home_win": 0.829,
+    "mean_margin": 13.21,
     "mean_total": 38.73
    },
    "novig": {
@@ -749,7 +749,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.458,
+    "home_cover": 0.448,
     "over": 0.533
    }
   },
@@ -773,15 +773,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -2.98,
-    "dvoa_pts": 2.4,
+    "dvoa_pts": -0.24,
     "ypp_pts": -2.36,
     "hfa": 1.5,
     "adj_home": -1.5,
     "adj_away": -0.3
    },
-   "model_line": 0.4,
-   "fair_line": 2.5,
-   "edge_pts": 2.0,
+   "model_line": 1.5,
+   "fair_line": 3.0,
+   "edge_pts": 1.5,
    "base_total": 44.0,
    "fair_total": 41.3,
    "total_edge": 2.8,
@@ -791,13 +791,13 @@
    "dissent_flag": false,
    "model_side": "ARI",
    "sim_market": {
-    "home_cover": 0.555,
-    "away_cover": 0.445,
+    "home_cover": 0.541,
+    "away_cover": 0.459,
     "push": 0,
     "over": 0.583,
     "under": 0.417,
-    "home_win": 0.376,
-    "mean_margin": -3.71,
+    "home_win": 0.363,
+    "mean_margin": -4.17,
     "mean_total": 41.28
    },
    "novig": {
@@ -805,7 +805,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.527,
+    "home_cover": 0.52,
     "over": 0.542
    }
   },
@@ -829,15 +829,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": -7.62,
-    "dvoa_pts": -7.77,
+    "dvoa_pts": -7.82,
     "ypp_pts": -6.12,
     "hfa": 1.5,
     "adj_home": -4.5,
     "adj_away": 0
    },
    "model_line": 10.4,
-   "fair_line": 9.9,
-   "edge_pts": -0.4,
+   "fair_line": 10.0,
+   "edge_pts": -0.5,
    "base_total": 45.1,
    "fair_total": 43.8,
    "total_edge": 1.3,
@@ -860,8 +860,8 @@
     "push": 0,
     "over": 0.54,
     "under": 0.46,
-    "home_win": 0.196,
-    "mean_margin": -11.05,
+    "home_win": 0.195,
+    "mean_margin": -11.06,
     "mean_total": 43.82
    },
    "novig": {
@@ -893,15 +893,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": 5.18,
-    "dvoa_pts": 1.52,
+    "dvoa_pts": -2.88,
     "ypp_pts": -2.85,
     "hfa": 1.5,
     "adj_home": 0.5,
     "adj_away": 0
    },
-   "model_line": -4.1,
-   "fair_line": -5.6,
-   "edge_pts": -1.4,
+   "model_line": -2.4,
+   "fair_line": -4.7,
+   "edge_pts": -2.3,
    "base_total": 44.1,
    "fair_total": 44.3,
    "total_edge": -0.2,
@@ -911,13 +911,13 @@
    "dissent_flag": false,
    "model_side": "CAR",
    "sim_market": {
-    "home_cover": 0.458,
-    "away_cover": 0.542,
+    "home_cover": 0.433,
+    "away_cover": 0.567,
     "push": 0.056,
     "over": 0.494,
     "under": 0.506,
-    "home_win": 0.685,
-    "mean_margin": 6.74,
+    "home_win": 0.664,
+    "mean_margin": 5.95,
     "mean_total": 44.31
    },
    "novig": {
@@ -925,7 +925,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.479,
+    "home_cover": 0.466,
     "over": 0.497
    }
   },
@@ -949,15 +949,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": 0.56,
-    "dvoa_pts": -1.86,
+    "dvoa_pts": -2.35,
     "ypp_pts": -2.18,
     "hfa": 1.5,
     "adj_home": -1.0,
     "adj_away": 0
    },
-   "model_line": 0.5,
-   "fair_line": 1.5,
-   "edge_pts": 1.0,
+   "model_line": 0.7,
+   "fair_line": 1.6,
+   "edge_pts": 0.9,
    "base_total": 43.8,
    "fair_total": 41.2,
    "total_edge": 2.7,
@@ -967,21 +967,21 @@
      "team": "PIT",
      "scenario": "Aaron Rodgers returns",
      "adj": 0.0,
-     "fair_line": 1.0,
-     "edge_pts": 1.5
+     "fair_line": 1.1,
+     "edge_pts": 1.4
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": "PIT",
    "sim_market": {
-    "home_cover": 0.527,
-    "away_cover": 0.473,
+    "home_cover": 0.524,
+    "away_cover": 0.476,
     "push": 0,
     "over": 0.58,
     "under": 0.42,
-    "home_win": 0.454,
-    "mean_margin": -1.11,
+    "home_win": 0.451,
+    "mean_margin": -1.19,
     "mean_total": 41.16
    },
    "novig": {
@@ -989,7 +989,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.513,
+    "home_cover": 0.512,
     "over": 0.54
    }
   },
@@ -1013,15 +1013,15 @@
    "edge_vs_bkr_pts": null,
    "components": {
     "srs": 5.13,
-    "dvoa_pts": 7.3,
+    "dvoa_pts": 1.92,
     "ypp_pts": 10.52,
     "hfa": 1.5,
     "adj_home": -1.0,
     "adj_away": 0
    },
-   "model_line": -7.6,
-   "fair_line": -7.0,
-   "edge_pts": 0.5,
+   "model_line": -5.4,
+   "fair_line": -6.0,
+   "edge_pts": -0.5,
    "base_total": 49.4,
    "fair_total": 50.5,
    "total_edge": -1.0,
@@ -1029,15 +1029,15 @@
    "scenarios": [],
    "expert_votes": {},
    "dissent_flag": false,
-   "model_side": "SEA",
+   "model_side": "DAL",
    "sim_market": {
-    "home_cover": 0.515,
-    "away_cover": 0.485,
+    "home_cover": 0.485,
+    "away_cover": 0.515,
     "push": 0,
     "over": 0.468,
     "under": 0.532,
-    "home_win": 0.708,
-    "mean_margin": 7.62,
+    "home_win": 0.683,
+    "mean_margin": 6.64,
     "mean_total": 50.46
    },
    "novig": {
@@ -1045,7 +1045,7 @@
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.507,
+    "home_cover": 0.493,
     "over": 0.484
    }
   }

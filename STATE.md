@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Wed 2026-12-02 ~11:40 AM PT (Claude: futures backfill confirmed; W13 rosters+vet, fair-line model v1). Reconcile live git first (`git log -3` only).
+Updated: Wed 2026-12-02 ~12:05 PM PT (Claude: W13 rosters+vet, FTN capture thru W12, fair-line model v2 on EPA/play). Reconcile live git first (`git log -3` only).
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
@@ -32,9 +32,9 @@ W13 ingest status:
 - [x] Tuesday cadence, slate (confirmed), dossiers, PBP thru W12, matchup intel, availability (12/1 3:30 PM), starters (12/1 10 AM).
 - [x] ESPN rosters 12/2 11:11 AM via browser pane (diff vs 11/30: +45/-52; Watson IR, Nacua/Adams IR, Lock IR, Aiyuk WSH PS, Jennings off MIN, Tucker KC active). Depth -> data/nfl-rosters/espn-depth-2026-12-02.json; seeds rebuilt (secondary +11, receiver -4/+8); secondary-matchups rebuilt W13. Roster vet --strict PASS (0 blocking). Method: page fetches ESPN, diffs vs FNV hashes of old snapshot; reuse for refreshes.
 - [~] Wednesday AM cadence ran 9 AM (report logs/cadence-reports/2026-w13-wednesday.md): **Gemini credits depleted (402) + AssemblyAI balance negative -> no W13 podcast/bookmark picks; Andy to top up**; article review 80% unresolved (blocked). AN openers saved. [ ] wednesday-pm (3 PM scheduler): availability, starters, Kalshi/Polymarket, alpha packet.
-- [x] W13 fair-line model v1 (reports/intel/w13-model, summary md): DK-via-ESPN market 12/2 11:16 AM. 2+ pt sides: JAX +3, TB -7, MIA +16.5, ARI +4.5. TNF KC@LAR fair LAR +2.1 (no edge). [ ] Re-run after wednesday-pm availability + BOL/BKR/SC W13 lines; FTN DVOA still 11-20 export (refresh FTN capture).
+- [x] W13 fair-line model v2 (reports/intel/w13-model, summary md): DK-via-ESPN market 12/2 11:16 AM; FTN team EPA/play replaces DVOA (DVOA locked to FTN premium; Andy chose the swap 12/2; FTN_METRIC=dvoa keeps the old run). 2+ pt sides: JAX +3, MIA +16.5, TB -7, CAR +7 (ARI fell to 1.5). TNF KC@LAR fair LAR +2.6 (no edge). [ ] Re-run after wednesday-pm availability + BOL/BKR/SC W13 lines.
+- [x] FTN Stats iQ captured 12/2 (thru W12, 39 tables) -> source-evidence/2026-12-02-ftn-stats-iq. Download CSV is locked for Andy's tier, so the pull goes through FTN's table API in Chrome (one JSON download) + scripts/ftn-api-to-export.py + normalize. Leftover API JSONs in Downloads can be deleted.
 - [ ] Line/prop captures (Andy runs): BOL props/ladders, BKR, DKP; pick'em odds file for duma 2.
 - [ ] Fantasy rosters re-sync (last 11/25) + bye holes.
 Then: TNF KC@LAR card, W13 rules (max 3), pools, SC five, Sunday card. Backlog: paper W9/W10, half-sack grading, roster_vet plain-name gap, publish-alejandro --week, paper_wNN ~/scratch path.
-
 Older context: `STATE.md.bak-claude-20261201b`, `HANDOFF.md`, `docs/OPERATIONS_MAP.md`, `docs/CLAUDE_REFERENCE.md` (grep).

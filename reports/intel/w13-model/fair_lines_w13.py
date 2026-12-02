@@ -77,10 +77,13 @@ def _has_dvoa(d):
     try: return any(r['DVOA'].strip() for r in csv.DictReader(open(f'{d}/stats-iq-team-offense-efficiency.csv', encoding='utf-8-sig')))
     except Exception: return False
 _ftn_all = sorted(d for d in glob.glob('data/research-intel/source-evidence/*-ftn-stats-iq') if os.path.isdir(d))
-ftn_dir = [d for d in _ftn_all if _has_dvoa(d)][-1]  # 2026-11-24 export has a blank DVOA column -> falls back to 11-20 (thru W10)
-FTN_NOTE = f'latest export {_ftn_all[-1]} has no DVOA values; using {ftn_dir}' if ftn_dir != _ftn_all[-1] else 'latest export'
+# W13 (Andy 12/2): DVOA is locked to FTN's premium tier since 11/24 -> default term is FTN team EPA/play (off - def allowed),
+# current thru W12, weight refit by OLS like DVOA. FTN_METRIC=dvoa reruns the old 11-20 DVOA version for the side-by-side.
+FTN_METRIC = os.environ.get('FTN_METRIC', 'epa').lower(); FCOL = 'EPA/PLY' if FTN_METRIC == 'epa' else 'DVOA'
+ftn_dir = _ftn_all[-1] if FTN_METRIC == 'epa' else [d for d in _ftn_all if _has_dvoa(d)][-1]
+FTN_NOTE = f'{FCOL} from {ftn_dir}' + ('' if FTN_METRIC == 'epa' else ' (DVOA locked in later exports)')
 def ftn(tbl):
-    return {NAME[r['Team']]: float(r['DVOA'].replace('%', '')) for r in csv.DictReader(open(f'{ftn_dir}/stats-iq-{tbl}.csv', encoding='utf-8-sig')) if r['Team'] in NAME}
+    return {NAME[r['Team']]: float(r[FCOL].replace('%', '')) for r in csv.DictReader(open(f'{ftn_dir}/stats-iq-{tbl}.csv', encoding='utf-8-sig')) if r['Team'] in NAME}
 _off, _def = ftn('team-offense-efficiency'), ftn('team-defense-efficiency')
 dvoa = {t: o - _def[t] for t, o in _off.items()}
 def ols(x):
@@ -179,7 +182,7 @@ meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(
                         podcasts=(DIGP if DIG['picks'] else 'none staged for W13 (AssemblyAI balance negative 12/2)'), qb_epa='data/nflverse/2026/play_by_play_2026.csv.gz (thru W12)',
                         availability='data/player-availability/latest.json (2026-12-01T23:30Z) + ESPN depth/roster 2026-12-02T19:11Z'),
             sim='scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with BetOnline no-vig')
-json.dump(dict(meta=meta, games=rows), open(os.path.join(R, 'fair-lines-w13.json'), 'w'), indent=1)
+json.dump(dict(meta=meta, games=rows), open(os.path.join(R, 'fair-lines-w13.json' if FTN_METRIC == 'epa' else 'fair-lines-w13-dvoa1120.json'), 'w'), indent=1)
 print(json.dumps(meta['calibration']), 'SRS weeks', meta['srs_weeks'], 'FTN', ftn_dir)
 for o in rows:
     s = o['sim_market']

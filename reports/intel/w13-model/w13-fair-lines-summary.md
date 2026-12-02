@@ -1,7 +1,7 @@
-# W13 fair lines: first pass, Wed 12/2 11:30 AM PT
+# W13 fair lines: v2, Wed 12/2 12:05 PM PT (FTN EPA/play replaces DVOA)
 Script `reports/intel/w13-model/fair_lines_w13.py` -> `fair-lines-w13.json`. Model: 0.40 SRS + 0.40 FTN DVOA + 0.20 net YPP + HFA 1.5 + QB/injury ADJ, shrunk 50% to market.
 Market: DK via ESPN scoreboard 12/2 11:16 AM (no prices, so no-vig = 0.5). No BOL/BKR full-slate W13 capture yet, no SC W13 sheet, no W13 podcasts (AssemblyAI out of credit). **Re-run once those land.**
-Caveats: FTN DVOA is still the 11-20 export (thru W10; newer exports have a blank DVOA column). Weather (JAX@CHI, CIN@CLE, WAS@TEN rain/gusts) is not in the model.
+**v2 (Andy 12/2):** FTN DVOA is locked to the premium tier, so the 40% team-strength term now uses FTN team EPA/play (offense minus defense allowed), current thru W12 (fresh 12/2 capture). Fit vs net points/game r=0.951 (DVOA 11-20 was 0.913). The DVOA run is kept as fair-lines-w13-dvoa1120.json (`FTN_METRIC=dvoa`); the table below is that v1 run, so see the v2 table at the end. Weather (JAX@CHI, CIN@CLE, WAS@TEN rain/gusts) is not in the model.
 
 | Game | DK home | Fair | Edge | Model side | DK total | Fair total |
 |---|---|---|---|---|---|---|
@@ -23,3 +23,22 @@ Caveats: FTN DVOA is still the 11-20 export (thru W10; newer exports have a blan
 The 2+ pt side gate is passed by JAX +3, TB -7, MIA +16.5 and ARI +4.5. The rest are leans only. Model fair totals are not a reason to bet (W11-18 rules).
 Swing scenarios are in the json: Burrow OUT -> CIN fair drops about 2.5; Caleb OUT -> CHI about 1.8; Purdy back -> SF about 2; Herbert back; Rodgers back.
 ADJ table (QB EPA/db thru W12 + ESPN depth 12/2): SF -5 (Mac Jones), NE -4.5 (DeVito), NO -2.5 (Rattler), LAR -1.5 (Nacua + Adams out), MIA -1.5, ARI -1.5 (Beck D), LAC -1.3, PIT -1.0 (Rudolph QB1), SEA -1.0, CLE -0.5 (Shedeur), WAS -0.5, JAX -0.5, PHI -0.3, MIN +0.5, ATL +0.5.
+
+## v2 (EPA/play), the current primary
+| Game | DK home | Fair v1 (DVOA) | Fair v2 (EPA) | Edge v2 |
+|---|---|---|---|---|
+| KC@LAR (TNF) | +2.5 | +2.1 | +2.6 | -0.1 |
+| CIN@CLE | +7 | +8.2 | +7.3 | -0.3 |
+| DET@ATL | +5.5 | +5.4 | +6.0 | -0.5 |
+| GB@NO | +6 | +7.4 | +6.6 | -0.6 |
+| JAX@CHI | -3 | -0.2 | +0.3 | **-3.3 (JAX)** |
+| LAC@TB | -7 | -10.0 | -9.4 | **+2.4 (TB)** |
+| SF@NYG | +6.5 | +6.5 | +5.4 | +1.1 (NYG) |
+| WAS@TEN | +4.5 | +4.6 | +5.2 | -0.7 |
+| MIA@DEN | -16.5 | -13.7 | -13.0 | **-3.5 (MIA)** |
+| PHI@ARI | +4.5 | +2.5 | +3.0 | +1.5 (ARI) |
+| BUF@NE | +9.5 | +9.9 | +10.0 | -0.5 |
+| CAR@MIN | -7 | -5.6 | -4.7 | **-2.3 (CAR)** |
+| HOU@PIT | +2.5 | +1.5 | +1.6 | +0.9 |
+| DAL@SEA | -6.5 | -7.0 | -6.0 | -0.5 |
+2+ pt sides under v2: JAX +3, MIA +16.5, TB -7, CAR +7. ARI +4.5 drops below the gate (1.5). TNF has no side edge under either version. Fair totals are unchanged (the totals path doesn't use the DVOA/EPA term). Note: the json's calibration keys still say dvoa_* but hold the EPA fit when FTN_METRIC=epa.
