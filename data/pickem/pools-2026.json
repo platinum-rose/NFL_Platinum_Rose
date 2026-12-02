@@ -1,7 +1,7 @@
 {
   "schema": "pickem_pools_v1",
   "season": 2026,
-  "updated_at": "2026-11-24T21:40:00Z",
+  "updated_at": "2026-12-02T18:40:47Z",
   "notes": "Andy's pick'em / confidence pools. Games lock at each game's kickoff in all three. Strategy profiles drive scripts/pickem-card.mjs; standings are filled in from Andy's leaderboard screenshots.",
   "pools": [
     {
@@ -21,6 +21,66 @@
       "strategy": "market",
       "strategy_note": "Two of three prizes are cumulative (rolling 4-week, season) -> maximize expected points; evidence nudges of 1 slot only, placed by hand.",
       "standings": {
+        "as_of": "2026-12-02 Week 12 final",
+        "rank_row": 21,
+        "site_rank": 21,
+        "pts": 1131.5,
+        "leader": "BrockTua 1179.5",
+        "gap_to_leader": 48.0,
+        "games": 178,
+        "wins": 120,
+        "losses": 57,
+        "ties": 1,
+        "by_week": {
+          "1": 95,
+          "2": 85,
+          "3": 75,
+          "4": 91,
+          "5": 83.5,
+          "6": 80,
+          "7": 90,
+          "8": 104,
+          "9": 135,
+          "10": 98,
+          "11": 101,
+          "12": 94
+        },
+        "week12_rank_row": 40,
+        "week12_pts": 94,
+        "week12_leader_page1": "Howlin Wolf 118",
+        "rolling_9_12": {
+          "pts": 428.0,
+          "rank": 22,
+          "top3": [
+            "Robo53 456",
+            "Tahopeful 454",
+            "YoungGunHaaken 454"
+          ],
+          "final": true,
+          "note": "Quattro W9-12 from WeeklyBreakdown page 1 of 2"
+        },
+        "rolling_6_9": {
+          "pts": 409,
+          "rank": 3,
+          "leader": "Fredzone 424",
+          "second": "Robo53 417",
+          "final": true,
+          "prize_usd": 25
+        },
+        "rolling_7_10": {
+          "pts": 427,
+          "rank": 6,
+          "leader": "Robo53 457",
+          "second": "Tahopeful 445",
+          "third": "Fredzone 444 / Dr Zod 444 (tied)",
+          "final": true,
+          "note": "computed from WeeklyBreakdown weeks 7-10"
+        },
+        "source": "data/pickem/simplysportsware-duma2-2026-w12.json"
+      },
+      "url": "https://www.simplysportsware.com/pool-home",
+      "entry_name": "Fat Lazy American",
+      "prior_standings": {
         "as_of": "2026-11-24 Week 11 final",
         "rank_row": 18,
         "site_rank": 18,
@@ -71,38 +131,6 @@
         "week10_record": "10-4",
         "week10_leader": "NowInOakland 127 (13-1); Cobra Kai 15 120 second",
         "rolling_9_12_so_far": "334 thru W11, 8th of top-50 page; leader Robo53 350"
-      },
-      "url": "https://www.simplysportsware.com/pool-home",
-      "entry_name": "Fat Lazy American",
-      "prior_standings": {
-        "as_of": "2026-11-07 ~12:30 PT, overall after Week 8 + Week 9 TNF",
-        "rank_row": 19,
-        "site_rank": 19,
-        "pts": 719.5,
-        "leader": "BrockTua 758.5",
-        "gap_to_leader": 39,
-        "games": 121,
-        "by_week": {
-          "6": 80,
-          "7": 90,
-          "8": 104,
-          "9_tnf": 16
-        },
-        "week8_rank_row": 39,
-        "week8_leader": "Robo53 122",
-        "rolling_6_9": {
-          "pts_so_far": 290,
-          "rank": 7,
-          "leader": "Bloodydamn Goblin 306",
-          "gap": 16
-        },
-        "rolling_7_10": {
-          "pts_so_far": 210,
-          "rank": 10,
-          "leader": "Fredzone 225",
-          "gap": 15
-        },
-        "source": "data/pickem/simplysportsware-duma2-2026-w09-partial.json"
       },
       "prizes_note": "Rolling 4-week prize (Andy, 2026-10-29 2:15 PM PT): each week, that week plus the previous three form a window and the top window total is paid weekly. The \"quarterly\" and \"four-game segment\" prizes are this same prize.",
       "prior_standings_w8pre": {
@@ -163,11 +191,11 @@
         "max_ev_cost": 2.5
       },
       "standings": {
-        "as_of": "2026-11-24 Week 11 final",
+        "as_of": "2026-12-01 Week 12 final",
         "rank": 19,
-        "pts": 845,
-        "leader": "Ditka's Bears 893",
-        "gap_to_leader": 48,
+        "pts": 941,
+        "leader": "Ditka’s Bears 981",
+        "gap_to_leader": 40,
         "by_week": {
           "1": 90,
           "2": 85,
@@ -179,11 +207,12 @@
           "8": 88,
           "9": 119,
           "10": 77,
-          "11": 74
+          "11": 74,
+          "12": 96
         },
         "dropped_pts": 61,
-        "dropped_note": "Yahoo drops one lowest week; Week 7 (61) is the dropped week. by_week sum 832 - 61 = 771 season total.",
-        "source": "data/pickem/yahoo-472-g-4087-2026-w11.json",
+        "dropped_note": "Yahoo drops one lowest week; Week 7 (61) is the dropped week. by_week sum 1002 - 61 = 941 season total (matches API).",
+        "source": "data/pickem/yahoo-472-g-4087-2026-w12.json",
         "week8_rank": 11,
         "week8_pts": 88,
         "week8_record": "11-3",
@@ -195,7 +224,11 @@
         "week10_rank": 44,
         "week10_pts": 77,
         "week10_record": "10-4",
-        "week10_leader": "It's Always Runny in Phila 98"
+        "week10_leader": "It's Always Runny in Phila 98",
+        "week12_rank": 23,
+        "week12_pts": 96,
+        "week12_record": "9-7",
+        "week12_leader": "I love milk 120"
       },
       "entry_name": "Fat Lazy American",
       "url": "https://football.fantasysports.yahoo.com/pickem/4087/12",
@@ -243,6 +276,32 @@
         "max_tier": 2
       },
       "standings": {
+        "as_of": "2026-12-02 Week 12 final",
+        "rank": 8,
+        "tied": 6,
+        "ytd": 119,
+        "leader": "greg barrows 124",
+        "gap_to_leader_picks": 5,
+        "by_week": {
+          "1": 12,
+          "2": 10,
+          "3": 8,
+          "4": 10,
+          "5": 7,
+          "6": 8,
+          "7": 9,
+          "8": 10,
+          "9": 13,
+          "10": 12,
+          "11": 9,
+          "12": 11
+        },
+        "week12_pts": 11,
+        "week12_pts_note": "derived from YTD (W12 weekly tab gone)",
+        "source": "data/pickem/cbs-bukbuk-2026-w12.json"
+      },
+      "url": "https://picks.cbssports.com/football/pickem/pools/kbxw63b2ge3dknzyheytg===",
+      "prior_standings": {
         "as_of": "2026-11-24 Week 11 final",
         "rank": 6,
         "tied": 8,
@@ -271,25 +330,6 @@
         "week10_pts": 12,
         "week10_record": "12-2",
         "week10_leader": "Kellen Smith 12 (5 entries at 12, ranked by tiebreaker; Andy 3rd, TB 38 vs actual 43)"
-      },
-      "url": "https://picks.cbssports.com/football/pickem/pools/kbxw63b2ge3dknzyheytg===",
-      "prior_standings": {
-        "as_of": "2026-10-29 13:21 PT, overall standings; before Week 8",
-        "rank": 23,
-        "tied": 7,
-        "ytd": 64,
-        "leader": "greg barrows 70",
-        "gap_to_leader_picks": 6,
-        "by_week": {
-          "1": 12,
-          "2": 10,
-          "3": 8,
-          "4": 10,
-          "5": 7,
-          "6": 8,
-          "7": 9
-        },
-        "source": "reports/engineering/week8-pool-standings-2026-10-29.md"
       }
     }
   ]
