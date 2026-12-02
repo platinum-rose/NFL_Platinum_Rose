@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T19:59:03+00:00",
+  "generated_at": "2026-12-02T23:23:04+00:00",
   "week": 13,
   "slate": "TNF + Sun/MNF (14 games)",
   "weights": {
@@ -20,8 +20,8 @@
   },
   "adjustments": {
    "SF": {
-    "pts": -5.0,
-    "why": "Brock Purdy (Q on ESPN depth, OUT per 12/1 flags) - assume Mac Jones 3rd start. Purdy +0.359 EPA/db on 325 db carries SF season +0.323; Jones +0.015 on 38 db (W11-12). Formula ~-6.5 less two Jones starts already in season numbers -> -5 (same cap as W12)"
+    "pts": -3.0,
+    "why": "12/2 3 PM: Purdy (ankle) LIMITED Wed, Mac Jones (ankle) also limited -> ~50/50 Purdy; blend of -1 (Purdy) and -5 (Jones) = -3. Old basis: assume Mac Jones 3rd start. Purdy +0.359 EPA/db on 325 db carries SF season +0.323; Jones +0.015 on 38 db (W11-12). Formula ~-6.5 less two Jones starts already in season numbers -> -5 (same cap as W12)"
    },
    "NE": {
     "pts": -4.5,
@@ -33,7 +33,7 @@
    },
    "LAR": {
     "pts": -1.5,
-    "why": "Puka Nacua (out for season) and Davante Adams (IR) both out: WR room is Mumpfield / CJ Daniels / X. Smith. Nacua absence partly in W12 numbers -> -1.5. Kyren Williams Q (limited, on track)"
+    "why": "Puka Nacua (out for season) and Davante Adams (IR) both out: WR room is Mumpfield / CJ Daniels / X. Smith. Nacua absence partly in W12 numbers -> -1.5. Kyren Williams: NO injury designation for TNF (Schefter 12/2)"
    },
    "MIA": {
     "pts": -1.5,
@@ -41,11 +41,11 @@
    },
    "ARI": {
     "pts": -1.5,
-    "why": "Carson Beck DOUBTFUL (ESPN QB1); Kedon Slovis (+0.049 on 13 db) / Josh Johnson (-0.302 on 51 db) vs ARI season -0.073 (Brissett W1-8) -> -1.7; Love, Benson, Wilson, Bourne IR -> -1.5 net (mostly priced)"
+    "why": "12/2 3 PM: Beck DNP Wed, LaFleur preparing Kedon Slovis to start (unchanged -1.5). Carson Beck DOUBTFUL (ESPN QB1); Kedon Slovis (+0.049 on 13 db) / Josh Johnson (-0.302 on 51 db) vs ARI season -0.073 (Brissett W1-8) -> -1.7; Love, Benson, Wilson, Bourne IR -> -1.5 net (mostly priced)"
    },
    "LAC": {
-    "pts": -1.3,
-    "why": "Justin Herbert Q (concussion); DJ Uiagalelei (-0.243 on 45 db) 2nd start. Herbert was -0.140 so the QB drop is small on paper (-1.0 first-starts discount); S Derwin James IR (-0.3)"
+    "pts": -0.8,
+    "why": "12/2 3 PM: Herbert (concussion) practiced Wed (protocol) -> ~50/50; blend of -0.3 (Herbert) and -1.3 (DJU) = -0.8. Old basis: DJ Uiagalelei (-0.243 on 45 db) 2nd start. Herbert was -0.140 so the QB drop is small on paper (-1.0 first-starts discount); S Derwin James IR (-0.3)"
    },
    "PIT": {
     "pts": -1.0,
@@ -84,33 +84,27 @@
    "SF": [
     {
      "pts": -1.0,
-     "label": "Purdy returns (Q): small rust discount only"
+     "label": "Purdy plays: small rust discount only"
     },
     {
-     "pts": -6.5,
-     "label": "Bigger Mac Jones discount: -6.5"
+     "pts": -5.0,
+     "label": "Mac Jones starts (old base -5)"
     }
    ],
    "CIN": [
     {
      "pts": -5.0,
-     "label": "Joe Burrow OUT (Q) -> Joe Flacco"
-    }
-   ],
-   "CHI": [
-    {
-     "pts": -3.5,
-     "label": "Caleb Williams OUT (Q) -> Tyson Bagent (-0.064 on 70 db)"
+     "label": "Joe Burrow OUT (Q; practicing Wed 12/2, Taylor says \"good\") -> Joe Flacco"
     }
    ],
    "LAC": [
     {
      "pts": -0.3,
-     "label": "Herbert returns (Q)"
+     "label": "Herbert plays"
     },
     {
-     "pts": -2.5,
-     "label": "Bigger Uiagalelei discount: -2.5"
+     "pts": -1.3,
+     "label": "Uiagalelei starts (old base -1.3)"
     }
    ],
    "PIT": [
@@ -129,12 +123,6 @@
     {
      "pts": -3.0,
      "label": "Smaller DeVito discount: -3"
-    }
-   ],
-   "LAR": [
-    {
-     "pts": -2.5,
-     "label": "Kyren Williams also OUT (Q)"
     }
    ]
   },
@@ -176,13 +164,13 @@
    "team_weeks": "data/archive/2026/season/team-weeks.csv",
    "ftn": "data/research-intel/source-evidence/2026-12-02-ftn-stats-iq",
    "ftn_note": "EPA/PLY from data/research-intel/source-evidence/2026-12-02-ftn-stats-iq",
-   "market": "DK via ESPN 2026-12-02T19:16:00Z (/sessions/rcw-01xzkg9agh7wpg1duk1sfeun/mnt/dev/projects/NFL_Dashboard/reports/intel/w13-model/dk-lines-2026-12-02-1115.json; no prices -> novig 0.5)",
+   "market": "BetOnline live capture (pregate raw; props gate failed, game lines OK) 2026-12-02T22:37:16.273Z (bol-lines-2026-12-02-1437.json)",
    "dk_crosscheck": "public/schedule.json week 13 (odds_fetched_at 2026-12-01T18:00Z)",
-   "bkr_crosscheck": null,
+   "bkr_crosscheck": "data/generated/props/bookmaker-gamelines-2026-12-02-week13.raw.txt",
    "sc": "data/supercontest/week-13-lines.json",
    "podcasts": "none staged for W13 (AssemblyAI balance negative 12/2)",
    "qb_epa": "data/nflverse/2026/play_by_play_2026.csv.gz (thru W12)",
-   "availability": "data/player-availability/latest.json (2026-12-01T23:30Z) + ESPN depth/roster 2026-12-02T19:11Z"
+   "availability": "data/player-availability/latest.json (2026-12-02T23:00Z, Wed 3 PM) + ESPN depth/roster 2026-12-02T19:11Z"
   },
   "sim": "scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with BetOnline no-vig"
  },
@@ -191,20 +179,20 @@
    "game": "KC@LAR",
    "kickoff_utc": "2026-12-04T01:15:00.000Z",
    "market_home_line": 2.5,
-   "market_total": 42.5,
+   "market_total": 43.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -115.0,
+    "away_spread": -105.0,
+    "over": -108.0,
+    "under": -112.0,
+    "ml_home": 115.0,
+    "ml_away": -135.0
    },
    "dk_schedule_home_line": 2.5,
    "dk_schedule_total": 43.5,
-   "bkr_home_line": null,
-   "bkr_total": null,
-   "edge_vs_bkr_pts": null,
+   "bkr_home_line": 2.0,
+   "bkr_total": 43.0,
+   "edge_vs_bkr_pts": -0.6,
    "components": {
     "srs": -2.09,
     "dvoa_pts": -2.21,
@@ -217,18 +205,10 @@
    "fair_line": 2.6,
    "edge_pts": -0.1,
    "base_total": 41.4,
-   "fair_total": 42.0,
-   "total_edge": -0.5,
+   "fair_total": 42.2,
+   "total_edge": -0.8,
    "sc_home_line": null,
-   "scenarios": [
-    {
-     "team": "LAR",
-     "scenario": "Kyren Williams also OUT (Q)",
-     "adj": -2.5,
-     "fair_line": 3.1,
-     "edge_pts": -0.6
-    }
-   ],
+   "scenarios": [],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": null,
@@ -236,33 +216,33 @@
     "home_cover": 0.496,
     "away_cover": 0.504,
     "push": 0,
-    "over": 0.484,
-    "under": 0.516,
+    "over": 0.475,
+    "under": 0.525,
     "home_win": 0.424,
     "mean_margin": -2.1,
-    "mean_total": 41.98
+    "mean_total": 42.23
    },
    "novig": {
-    "home_cover": 0.5,
-    "over": 0.5
+    "home_cover": 0.511,
+    "over": 0.496
    },
    "blend": {
-    "home_cover": 0.498,
-    "over": 0.492
+    "home_cover": 0.504,
+    "over": 0.485
    }
   },
   {
    "game": "CIN@CLE",
    "kickoff_utc": "2026-12-06T18:00:00.000Z",
    "market_home_line": 7.0,
-   "market_total": 42.5,
+   "market_total": 42.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -110.0,
+    "away_spread": -110.0,
+    "over": -110.0,
+    "under": -110.0,
+    "ml_home": 280.0,
+    "ml_away": -350.0
    },
    "dk_schedule_home_line": 7,
    "dk_schedule_total": 43.5,
@@ -281,13 +261,13 @@
    "fair_line": 7.3,
    "edge_pts": -0.3,
    "base_total": 44.2,
-   "fair_total": 43.3,
-   "total_edge": 0.8,
+   "fair_total": 43.1,
+   "total_edge": 1.1,
    "sc_home_line": null,
    "scenarios": [
     {
      "team": "CIN",
-     "scenario": "Joe Burrow OUT (Q) -> Joe Flacco",
+     "scenario": "Joe Burrow OUT (Q; practicing Wed 12/2, Taylor says \"good\") -> Joe Flacco",
      "adj": -5.0,
      "fair_line": 4.8,
      "edge_pts": 2.2
@@ -300,11 +280,11 @@
     "home_cover": 0.492,
     "away_cover": 0.508,
     "push": 0.055,
-    "over": 0.525,
-    "under": 0.475,
+    "over": 0.534,
+    "under": 0.466,
     "home_win": 0.255,
     "mean_margin": -8.29,
-    "mean_total": 43.34
+    "mean_total": 43.09
    },
    "novig": {
     "home_cover": 0.5,
@@ -312,21 +292,21 @@
    },
    "blend": {
     "home_cover": 0.496,
-    "over": 0.513
+    "over": 0.517
    }
   },
   {
    "game": "DET@ATL",
    "kickoff_utc": "2026-12-06T18:00:00.000Z",
    "market_home_line": 5.5,
-   "market_total": 54.5,
+   "market_total": 55.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -110.0,
+    "away_spread": -110.0,
+    "over": -108.0,
+    "under": -112.0,
+    "ml_home": 207.0,
+    "ml_away": -250.0
    },
    "dk_schedule_home_line": 5.5,
    "dk_schedule_total": 52.5,
@@ -345,8 +325,8 @@
    "fair_line": 6.0,
    "edge_pts": -0.5,
    "base_total": 49.2,
-   "fair_total": 51.9,
-   "total_edge": -2.6,
+   "fair_total": 52.1,
+   "total_edge": -2.9,
    "sc_home_line": null,
    "scenarios": [],
    "expert_votes": {},
@@ -356,33 +336,33 @@
     "home_cover": 0.487,
     "away_cover": 0.513,
     "push": 0,
-    "over": 0.42,
-    "under": 0.58,
+    "over": 0.41,
+    "under": 0.59,
     "home_win": 0.293,
     "mean_margin": -6.76,
-    "mean_total": 51.87
+    "mean_total": 52.12
    },
    "novig": {
     "home_cover": 0.5,
-    "over": 0.5
+    "over": 0.496
    },
    "blend": {
     "home_cover": 0.493,
-    "over": 0.46
+    "over": 0.453
    }
   },
   {
    "game": "GB@NO",
    "kickoff_utc": "2026-12-06T18:00:00.000Z",
    "market_home_line": 6.0,
-   "market_total": 43.5,
+   "market_total": 43.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -116.0,
+    "away_spread": -104.0,
+    "over": -115.0,
+    "under": -105.0,
+    "ml_home": 222.0,
+    "ml_away": -270.0
    },
    "dk_schedule_home_line": 7,
    "dk_schedule_total": 44.5,
@@ -401,8 +381,8 @@
    "fair_line": 6.6,
    "edge_pts": -0.6,
    "base_total": 43.3,
-   "fair_total": 43.4,
-   "total_edge": -0.1,
+   "fair_total": 43.2,
+   "total_edge": 0.2,
    "sc_home_line": null,
    "scenarios": [
     {
@@ -420,19 +400,19 @@
     "home_cover": 0.482,
     "away_cover": 0.518,
     "push": 0.025,
-    "over": 0.497,
-    "under": 0.503,
+    "over": 0.505,
+    "under": 0.495,
     "home_win": 0.279,
     "mean_margin": -7.31,
-    "mean_total": 43.42
+    "mean_total": 43.17
    },
    "novig": {
-    "home_cover": 0.5,
-    "over": 0.5
+    "home_cover": 0.513,
+    "over": 0.511
    },
    "blend": {
-    "home_cover": 0.491,
-    "over": 0.499
+    "home_cover": 0.497,
+    "over": 0.508
    }
   },
   {
@@ -441,12 +421,12 @@
    "market_home_line": -3.0,
    "market_total": 45.5,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -107.0,
+    "away_spread": -113.0,
+    "over": -114.0,
+    "under": -106.0,
+    "ml_home": -160.0,
+    "ml_away": 140.0
    },
    "dk_schedule_home_line": -3.5,
    "dk_schedule_total": 47.5,
@@ -468,15 +448,7 @@
    "fair_total": 46.3,
    "total_edge": 0.8,
    "sc_home_line": null,
-   "scenarios": [
-    {
-     "team": "CHI",
-     "scenario": "Caleb Williams OUT (Q) -> Tyson Bagent (-0.064 on 70 db)",
-     "adj": -3.5,
-     "fair_line": 2.1,
-     "edge_pts": -5.1
-    }
-   ],
+   "scenarios": [],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": "JAX",
@@ -491,26 +463,26 @@
     "mean_total": 46.33
    },
    "novig": {
-    "home_cover": 0.5,
-    "over": 0.5
+    "home_cover": 0.494,
+    "over": 0.509
    },
    "blend": {
-    "home_cover": 0.453,
-    "over": 0.513
+    "home_cover": 0.45,
+    "over": 0.517
    }
   },
   {
    "game": "LAC@TB",
    "kickoff_utc": "2026-12-06T18:00:00.000Z",
-   "market_home_line": -7.0,
+   "market_home_line": -6.5,
    "market_total": 40.5,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -112.0,
+    "away_spread": -108.0,
+    "over": -110.0,
+    "under": -110.0,
+    "ml_home": -310.0,
+    "ml_away": 252.0
    },
    "dk_schedule_home_line": -7,
    "dk_schedule_total": 40.5,
@@ -523,51 +495,51 @@
     "ypp_pts": 2.61,
     "hfa": 1.5,
     "adj_home": 0,
-    "adj_away": -1.3
+    "adj_away": -0.8
    },
-   "model_line": -11.8,
-   "fair_line": -9.4,
+   "model_line": -11.3,
+   "fair_line": -8.9,
    "edge_pts": 2.4,
-   "base_total": 43.3,
-   "fair_total": 41.9,
-   "total_edge": 1.4,
+   "base_total": 43.6,
+   "fair_total": 42.0,
+   "total_edge": 1.5,
    "sc_home_line": null,
    "scenarios": [
     {
      "team": "LAC",
-     "scenario": "Herbert returns (Q)",
+     "scenario": "Herbert plays",
      "adj": -0.3,
-     "fair_line": -8.9,
-     "edge_pts": 1.9
+     "fair_line": -8.6,
+     "edge_pts": 2.1
     },
     {
      "team": "LAC",
-     "scenario": "Bigger Uiagalelei discount: -2.5",
-     "adj": -2.5,
-     "fair_line": -10.0,
-     "edge_pts": 3.0
+     "scenario": "Uiagalelei starts (old base -1.3)",
+     "adj": -1.3,
+     "fair_line": -9.1,
+     "edge_pts": 2.6
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": "TB",
    "sim_market": {
-    "home_cover": 0.57,
-    "away_cover": 0.43,
-    "push": 0.054,
-    "over": 0.542,
-    "under": 0.458,
-    "home_win": 0.771,
-    "mean_margin": 10.28,
-    "mean_total": 41.9
+    "home_cover": 0.565,
+    "away_cover": 0.435,
+    "push": 0,
+    "over": 0.546,
+    "under": 0.454,
+    "home_win": 0.749,
+    "mean_margin": 9.32,
+    "mean_total": 42.05
    },
    "novig": {
-    "home_cover": 0.5,
+    "home_cover": 0.504,
     "over": 0.5
    },
    "blend": {
     "home_cover": 0.535,
-    "over": 0.521
+    "over": 0.523
    }
   },
   {
@@ -576,12 +548,12 @@
    "market_home_line": 6.5,
    "market_total": 45.5,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -112.0,
+    "away_spread": -108.0,
+    "over": -113.0,
+    "under": -107.0,
+    "ml_home": 237.0,
+    "ml_away": -290.0
    },
    "dk_schedule_home_line": 6.5,
    "dk_schedule_total": 46.5,
@@ -594,65 +566,65 @@
     "ypp_pts": -11.34,
     "hfa": 1.5,
     "adj_home": 0,
-    "adj_away": -5.0
+    "adj_away": -3.0
    },
-   "model_line": 4.3,
-   "fair_line": 5.4,
-   "edge_pts": 1.1,
-   "base_total": 45.3,
-   "fair_total": 45.4,
-   "total_edge": -0.1,
+   "model_line": 6.3,
+   "fair_line": 6.4,
+   "edge_pts": 0.1,
+   "base_total": 46.5,
+   "fair_total": 46.0,
+   "total_edge": 0.5,
    "sc_home_line": null,
    "scenarios": [
     {
      "team": "SF",
-     "scenario": "Purdy returns (Q): small rust discount only",
+     "scenario": "Purdy plays: small rust discount only",
      "adj": -1.0,
      "fair_line": 7.4,
      "edge_pts": -0.9
     },
     {
      "team": "SF",
-     "scenario": "Bigger Mac Jones discount: -6.5",
-     "adj": -6.5,
-     "fair_line": 4.7,
-     "edge_pts": 1.8
+     "scenario": "Mac Jones starts (old base -5)",
+     "adj": -5.0,
+     "fair_line": 5.4,
+     "edge_pts": 1.1
     }
    ],
    "expert_votes": {},
    "dissent_flag": false,
-   "model_side": "NYG",
+   "model_side": null,
    "sim_market": {
-    "home_cover": 0.53,
-    "away_cover": 0.47,
+    "home_cover": 0.503,
+    "away_cover": 0.497,
     "push": 0,
-    "over": 0.497,
-    "under": 0.503,
-    "home_win": 0.309,
-    "mean_margin": -6.14,
-    "mean_total": 45.42
+    "over": 0.515,
+    "under": 0.485,
+    "home_win": 0.286,
+    "mean_margin": -7.04,
+    "mean_total": 46.02
    },
    "novig": {
-    "home_cover": 0.5,
-    "over": 0.5
+    "home_cover": 0.504,
+    "over": 0.506
    },
    "blend": {
-    "home_cover": 0.515,
-    "over": 0.499
+    "home_cover": 0.503,
+    "over": 0.511
    }
   },
   {
    "game": "WAS@TEN",
    "kickoff_utc": "2026-12-06T18:00:00.000Z",
-   "market_home_line": 4.5,
-   "market_total": 44.5,
+   "market_home_line": 4.0,
+   "market_total": 45.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -110.0,
+    "away_spread": -110.0,
+    "over": -108.0,
+    "under": -112.0,
+    "ml_home": 186.0,
+    "ml_away": -220.0
    },
    "dk_schedule_home_line": 5.5,
    "dk_schedule_total": 47.5,
@@ -668,47 +640,47 @@
     "adj_away": -0.5
    },
    "model_line": 5.9,
-   "fair_line": 5.2,
-   "edge_pts": -0.7,
+   "fair_line": 5.0,
+   "edge_pts": -1.0,
    "base_total": 47.4,
-   "fair_total": 45.9,
-   "total_edge": 1.4,
+   "fair_total": 46.2,
+   "total_edge": 1.2,
    "sc_home_line": null,
    "scenarios": [],
    "expert_votes": {},
    "dissent_flag": false,
    "model_side": "WAS",
    "sim_market": {
-    "home_cover": 0.481,
-    "away_cover": 0.519,
-    "push": 0,
-    "over": 0.544,
-    "under": 0.456,
-    "home_win": 0.309,
-    "mean_margin": -6.13,
-    "mean_total": 45.95
+    "home_cover": 0.474,
+    "away_cover": 0.526,
+    "push": 0.024,
+    "over": 0.537,
+    "under": 0.463,
+    "home_win": 0.314,
+    "mean_margin": -5.95,
+    "mean_total": 46.2
    },
    "novig": {
     "home_cover": 0.5,
-    "over": 0.5
+    "over": 0.496
    },
    "blend": {
-    "home_cover": 0.491,
-    "over": 0.522
+    "home_cover": 0.487,
+    "over": 0.516
    }
   },
   {
    "game": "MIA@DEN",
    "kickoff_utc": "2026-12-06T21:05:00.000Z",
    "market_home_line": -16.5,
-   "market_total": 36.5,
+   "market_total": 35.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -115.0,
+    "away_spread": -105.0,
+    "over": -116.0,
+    "under": -104.0,
+    "ml_home": -1700.0,
+    "ml_away": 945.0
    },
    "dk_schedule_home_line": -14.5,
    "dk_schedule_total": 35.5,
@@ -727,8 +699,8 @@
    "fair_line": -13.0,
    "edge_pts": -3.5,
    "base_total": 40.9,
-   "fair_total": 38.7,
-   "total_edge": 2.2,
+   "fair_total": 38.0,
+   "total_edge": 3.0,
    "sc_home_line": null,
    "scenarios": [],
    "expert_votes": {},
@@ -738,33 +710,33 @@
     "home_cover": 0.397,
     "away_cover": 0.603,
     "push": 0,
-    "over": 0.566,
-    "under": 0.434,
+    "over": 0.591,
+    "under": 0.409,
     "home_win": 0.829,
     "mean_margin": 13.21,
-    "mean_total": 38.73
+    "mean_total": 37.97
    },
    "novig": {
-    "home_cover": 0.5,
-    "over": 0.5
+    "home_cover": 0.511,
+    "over": 0.513
    },
    "blend": {
-    "home_cover": 0.448,
-    "over": 0.533
+    "home_cover": 0.454,
+    "over": 0.552
    }
   },
   {
    "game": "PHI@ARI",
    "kickoff_utc": "2026-12-06T21:05:00.000Z",
    "market_home_line": 4.5,
-   "market_total": 38.5,
+   "market_total": 38.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -110.0,
+    "away_spread": -110.0,
+    "over": -110.0,
+    "under": -110.0,
+    "ml_home": 192.0,
+    "ml_away": -230.0
    },
    "dk_schedule_home_line": 4.5,
    "dk_schedule_total": 38.5,
@@ -783,8 +755,8 @@
    "fair_line": 3.0,
    "edge_pts": 1.5,
    "base_total": 44.0,
-   "fair_total": 41.3,
-   "total_edge": 2.8,
+   "fair_total": 41.0,
+   "total_edge": 3.0,
    "sc_home_line": null,
    "scenarios": [],
    "expert_votes": {},
@@ -794,11 +766,11 @@
     "home_cover": 0.541,
     "away_cover": 0.459,
     "push": 0,
-    "over": 0.583,
-    "under": 0.417,
+    "over": 0.593,
+    "under": 0.407,
     "home_win": 0.363,
     "mean_margin": -4.17,
-    "mean_total": 41.28
+    "mean_total": 41.02
    },
    "novig": {
     "home_cover": 0.5,
@@ -806,21 +778,21 @@
    },
    "blend": {
     "home_cover": 0.52,
-    "over": 0.542
+    "over": 0.547
    }
   },
   {
    "game": "BUF@NE",
    "kickoff_utc": "2026-12-06T21:25:00.000Z",
    "market_home_line": 9.5,
-   "market_total": 42.5,
+   "market_total": 43.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -110.0,
+    "away_spread": -110.0,
+    "over": -110.0,
+    "under": -110.0,
+    "ml_home": 370.0,
+    "ml_away": -480.0
    },
    "dk_schedule_home_line": 9.5,
    "dk_schedule_total": 42.5,
@@ -839,8 +811,8 @@
    "fair_line": 10.0,
    "edge_pts": -0.5,
    "base_total": 45.1,
-   "fair_total": 43.8,
-   "total_edge": 1.3,
+   "fair_total": 44.1,
+   "total_edge": 1.1,
    "sc_home_line": null,
    "scenarios": [
     {
@@ -858,11 +830,11 @@
     "home_cover": 0.487,
     "away_cover": 0.513,
     "push": 0,
-    "over": 0.54,
-    "under": 0.46,
+    "over": 0.533,
+    "under": 0.467,
     "home_win": 0.195,
     "mean_margin": -11.06,
-    "mean_total": 43.82
+    "mean_total": 44.07
    },
    "novig": {
     "home_cover": 0.5,
@@ -870,21 +842,21 @@
    },
    "blend": {
     "home_cover": 0.494,
-    "over": 0.52
+    "over": 0.517
    }
   },
   {
    "game": "CAR@MIN",
    "kickoff_utc": "2026-12-06T21:25:00.000Z",
    "market_home_line": -7.0,
-   "market_total": 44.5,
+   "market_total": 44.0,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -113.0,
+    "away_spread": -107.0,
+    "over": -110.0,
+    "under": -110.0,
+    "ml_home": -335.0,
+    "ml_away": 270.0
    },
    "dk_schedule_home_line": -6.5,
    "dk_schedule_total": 43.5,
@@ -903,8 +875,8 @@
    "fair_line": -4.7,
    "edge_pts": -2.3,
    "base_total": 44.1,
-   "fair_total": 44.3,
-   "total_edge": -0.2,
+   "fair_total": 44.0,
+   "total_edge": 0.0,
    "sc_home_line": null,
    "scenarios": [],
    "expert_votes": {},
@@ -914,19 +886,19 @@
     "home_cover": 0.433,
     "away_cover": 0.567,
     "push": 0.056,
-    "over": 0.494,
-    "under": 0.506,
+    "over": 0.501,
+    "under": 0.499,
     "home_win": 0.664,
     "mean_margin": 5.95,
-    "mean_total": 44.31
+    "mean_total": 44.06
    },
    "novig": {
-    "home_cover": 0.5,
+    "home_cover": 0.506,
     "over": 0.5
    },
    "blend": {
-    "home_cover": 0.466,
-    "over": 0.497
+    "home_cover": 0.47,
+    "over": 0.501
    }
   },
   {
@@ -935,12 +907,12 @@
    "market_home_line": 2.5,
    "market_total": 38.5,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -115.0,
+    "away_spread": -105.0,
+    "over": -116.0,
+    "under": -104.0,
+    "ml_home": 115.0,
+    "ml_away": -135.0
    },
    "dk_schedule_home_line": 2.5,
    "dk_schedule_total": 40.5,
@@ -985,12 +957,12 @@
     "mean_total": 41.16
    },
    "novig": {
-    "home_cover": 0.5,
-    "over": 0.5
+    "home_cover": 0.511,
+    "over": 0.513
    },
    "blend": {
-    "home_cover": 0.512,
-    "over": 0.54
+    "home_cover": 0.518,
+    "over": 0.546
    }
   },
   {
@@ -999,12 +971,12 @@
    "market_home_line": -6.5,
    "market_total": 51.5,
    "market_prices": {
-    "home_spread": null,
-    "away_spread": null,
-    "over": null,
-    "under": null,
-    "ml_home": null,
-    "ml_away": null
+    "home_spread": -110.0,
+    "away_spread": -110.0,
+    "over": -114.0,
+    "under": -106.0,
+    "ml_home": -295.0,
+    "ml_away": 241.0
    },
    "dk_schedule_home_line": -6.5,
    "dk_schedule_total": 51.5,
@@ -1042,11 +1014,11 @@
    },
    "novig": {
     "home_cover": 0.5,
-    "over": 0.5
+    "over": 0.509
    },
    "blend": {
     "home_cover": 0.493,
-    "over": 0.484
+    "over": 0.489
    }
   }
  ]

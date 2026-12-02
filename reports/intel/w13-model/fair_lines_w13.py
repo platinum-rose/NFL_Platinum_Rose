@@ -24,13 +24,13 @@ HFA = 1.5
 CAP = 24
 TOTAL_ADJ_SHARE = 0.6
 ADJ = {
-    'SF':  (-5.0, 'Brock Purdy (Q on ESPN depth, OUT per 12/1 flags) - assume Mac Jones 3rd start. Purdy +0.359 EPA/db on 325 db carries SF season +0.323; Jones +0.015 on 38 db (W11-12). Formula ~-6.5 less two Jones starts already in season numbers -> -5 (same cap as W12)'),
+    'SF':  (-3.0, '12/2 3 PM: Purdy (ankle) LIMITED Wed, Mac Jones (ankle) also limited -> ~50/50 Purdy; blend of -1 (Purdy) and -5 (Jones) = -3. Old basis: assume Mac Jones 3rd start. Purdy +0.359 EPA/db on 325 db carries SF season +0.323; Jones +0.015 on 38 db (W11-12). Formula ~-6.5 less two Jones starts already in season numbers -> -5 (same cap as W12)'),
     'NE':  (-4.5, 'Drake Maye OUT; Tommy DeVito (-0.110 on 66 db, regressed -0.08) vs NE season +0.129 -> -4.4; A.J. Brown + TreVeyon Henderson IR. Same as W12 (DeVito W12 start now partly priced, offset by Maye-era season numbers)'),
     'NO':  (-2.5, 'Tyler Shough OUT indefinitely (AC joint, IR); Spencer Rattler starts (1 db 2026; vet-backup prior -0.12) vs NO season +0.021 (all Shough) -> -2.9, -2.5 for a known NFL starter'),
-    'LAR': (-1.5, 'Puka Nacua (out for season) and Davante Adams (IR) both out: WR room is Mumpfield / CJ Daniels / X. Smith. Nacua absence partly in W12 numbers -> -1.5. Kyren Williams Q (limited, on track)'),
+    'LAR': (-1.5, 'Puka Nacua (out for season) and Davante Adams (IR) both out: WR room is Mumpfield / CJ Daniels / X. Smith. Nacua absence partly in W12 numbers -> -1.5. Kyren Williams: NO injury designation for TNF (Schefter 12/2)'),
     'MIA': (-1.5, 'Kyle McCord 4th start (-0.318 on 121 db; regressed -0.20) vs MIA season -0.087 (Willis W1-9) -> -2.4, three starts already priced -> -1.5. Achane, Malik Washington IR'),
-    'ARI': (-1.5, 'Carson Beck DOUBTFUL (ESPN QB1); Kedon Slovis (+0.049 on 13 db) / Josh Johnson (-0.302 on 51 db) vs ARI season -0.073 (Brissett W1-8) -> -1.7; Love, Benson, Wilson, Bourne IR -> -1.5 net (mostly priced)'),
-    'LAC': (-1.3, 'Justin Herbert Q (concussion); DJ Uiagalelei (-0.243 on 45 db) 2nd start. Herbert was -0.140 so the QB drop is small on paper (-1.0 first-starts discount); S Derwin James IR (-0.3)'),
+    'ARI': (-1.5, '12/2 3 PM: Beck DNP Wed, LaFleur preparing Kedon Slovis to start (unchanged -1.5). Carson Beck DOUBTFUL (ESPN QB1); Kedon Slovis (+0.049 on 13 db) / Josh Johnson (-0.302 on 51 db) vs ARI season -0.073 (Brissett W1-8) -> -1.7; Love, Benson, Wilson, Bourne IR -> -1.5 net (mostly priced)'),
+    'LAC': (-0.8, '12/2 3 PM: Herbert (concussion) practiced Wed (protocol) -> ~50/50; blend of -0.3 (Herbert) and -1.3 (DJU) = -0.8. Old basis: DJ Uiagalelei (-0.243 on 45 db) 2nd start. Herbert was -0.140 so the QB drop is small on paper (-1.0 first-starts discount); S Derwin James IR (-0.3)'),
     'PIT': (-1.0, 'Mason Rudolph is ESPN QB1 (Rodgers off the depth chart; Rudolph took W12 snaps). Rudolph -0.065 on 22 db vs PIT season -0.053 -> ~0 on paper, -1.0 backup discount. DT Derrick Harmon IR'),
     'SEA': (-1.0, 'Sam Darnold (-0.029 on 274 db) vs SEA season +0.066 boosted by Drew Lock (+0.320 on 102 db, now IR) -> -2.0, Darnold W11-12 starts partly priced -> -1.0'),
     'CLE': (-0.5, 'Deshaun Watson IR; Shedeur Sanders starts (+0.036 on 47 db) vs CLE season +0.026 -> ~0 on paper; -0.5 for a rookie first start of the year. Market already moved CLE +5.5 -> +7'),
@@ -41,14 +41,12 @@ ADJ = {
     'ATL': (+0.5, 'Michael Penix (-0.056) vs ATL season -0.144 dragged by Rush/Strand W1-2 -> +1.0 credit; defensive IR list (Walker, Ebukam, Hand) -0.5'),
 }
 SCEN = {
-    'SF':  [(-1.0, 'Purdy returns (Q): small rust discount only'), (-6.5, 'Bigger Mac Jones discount: -6.5')],
-    'CIN': [(-5.0, 'Joe Burrow OUT (Q) -> Joe Flacco')],
-    'CHI': [(-3.5, 'Caleb Williams OUT (Q) -> Tyson Bagent (-0.064 on 70 db)')],
-    'LAC': [(-0.3, 'Herbert returns (Q)'), (-2.5, 'Bigger Uiagalelei discount: -2.5')],
+    'SF':  [(-1.0, 'Purdy plays: small rust discount only'), (-5.0, 'Mac Jones starts (old base -5)')],
+    'CIN': [(-5.0, 'Joe Burrow OUT (Q; practicing Wed 12/2, Taylor says "good") -> Joe Flacco')],
+    'LAC': [(-0.3, 'Herbert plays'), (-1.3, 'Uiagalelei starts (old base -1.3)')],
     'PIT': [(0.0, 'Aaron Rodgers returns')],
     'NO':  [(-3.5, 'Bigger Rattler discount: -3.5')],
     'NE':  [(-3.0, 'Smaller DeVito discount: -3')],
-    'LAR': [(-2.5, 'Kyren Williams also OUT (Q)')],
 }
 
 R = os.path.dirname(os.path.abspath(__file__))
@@ -92,7 +90,7 @@ def ols(x):
     return b, st.correlation([x[t] for t in ts], [net_ppg[t] for t in ts])
 K_DVOA, R_DVOA = ols(dvoa); K_YPP, R_YPP = ols(net_ypp)
 
-MKT_P = os.path.join(R, 'dk-lines-2026-12-02-1115.json'); MKT = json.load(open(MKT_P))
+MKT_P = os.path.join(R, os.environ.get('MKT_FILE', 'bol-lines-2026-12-02-1437.json')); MKT = json.load(open(MKT_P))
 S = {f"{fix.get(g['visitor'], g['visitor'])}@{fix.get(g['home'], g['home'])}": g for g in json.load(open('public/schedule.json', encoding='utf-8')) if g['week'] == 13}
 import re
 BKR_P = (sorted(glob.glob('data/generated/props/bookmaker-gamelines-*-week13.raw.txt')) or [None])[-1]; BKR = {}
@@ -177,10 +175,10 @@ meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(
             adjustments={k: dict(pts=v[0], why=v[1]) for k, v in ADJ.items()},
             scenarios={k: [dict(pts=p, label=l) for p, l in v] for k, v in SCEN.items()},
             srs={t: round(v, 2) for t, v in sorted(srs.items(), key=lambda kv: -kv[1])},
-            inputs=dict(team_weeks='data/archive/2026/season/team-weeks.csv', ftn=ftn_dir, ftn_note=FTN_NOTE, market=f"DK via ESPN {MKT['captured_at']} ({MKT_P}; no prices -> novig 0.5)",
+            inputs=dict(team_weeks='data/archive/2026/season/team-weeks.csv', ftn=ftn_dir, ftn_note=FTN_NOTE, market=f"{MKT['source']} {MKT['captured_at']} ({os.path.basename(MKT_P)})",
                         dk_crosscheck='public/schedule.json week 13 (odds_fetched_at 2026-12-01T18:00Z)', bkr_crosscheck=BKR_P, sc=sc_p,
                         podcasts=(DIGP if DIG['picks'] else 'none staged for W13 (AssemblyAI balance negative 12/2)'), qb_epa='data/nflverse/2026/play_by_play_2026.csv.gz (thru W12)',
-                        availability='data/player-availability/latest.json (2026-12-01T23:30Z) + ESPN depth/roster 2026-12-02T19:11Z'),
+                        availability='data/player-availability/latest.json (2026-12-02T23:00Z, Wed 3 PM) + ESPN depth/roster 2026-12-02T19:11Z'),
             sim='scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with BetOnline no-vig')
 json.dump(dict(meta=meta, games=rows), open(os.path.join(R, 'fair-lines-w13.json' if FTN_METRIC == 'epa' else 'fair-lines-w13-dvoa1120.json'), 'w'), indent=1)
 print(json.dumps(meta['calibration']), 'SRS weeks', meta['srs_weeks'], 'FTN', ftn_dir)

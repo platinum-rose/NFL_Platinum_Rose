@@ -1,5 +1,24 @@
 # W13 fair lines: v2, Wed 12/2 12:05 PM PT (FTN EPA/play replaces DVOA)
 Script `reports/intel/w13-model/fair_lines_w13.py` -> `fair-lines-w13.json`. Model: 0.40 SRS + 0.40 FTN DVOA + 0.20 net YPP + HFA 1.5 + QB/injury ADJ, shrunk 50% to market.
+
+## Re-run Wed 12/2 ~3:25 PM PT (market BOL 2:37 PM, availability 3 PM)
+Market: `bol-lines-2026-12-02-1437.json` (BetOnline, with prices; from the line-movement BOL snapshot). The 11:16 AM DK run is kept as `fair-lines-w13-dk1115.json`. `MKT_FILE=dk-lines-2026-12-02-1115.json` reproduces it.
+Availability changes applied: **SF -5 -> -3** (Purdy LIMITED Wed, Mac Jones also limited; ~50/50). **LAC -1.3 -> -0.8** (Herbert practiced Wed, concussion protocol). CHI scenario dropped (Caleb FULL). LAR Kyren scenario dropped (no designation for TNF). ARI unchanged (Beck DNP, Slovis prepping). CIN: Burrow Q but practicing (scenario only, base 0). Not modelled: HOU Danielle Hunter DNP, MIN CB Isaiah Rodgers DNP, JAX RB Tuten DNP.
+| Game | BOL home | Fair | Edge | Side | Total / fair | Blend home cover / over |
+|---|---|---|---|---|---|---|
+| KC@LAR (TNF) | +2.5 | +2.6 | -0.1 | — | 43 / 42.2 | .504 / .485 |
+| JAX@CHI | -3 | +0.3 | 3.3 | JAX | 45.5 / 46.3 | .450 / .517 |
+| MIA@DEN | -16.5 | -13.0 | 3.5 | MIA | 35 / 38.0 | .454 / .552 |
+| LAC@TB | -6.5 | -8.9 | 2.4 | TB | 40.5 / 42.0 | .535 / .523 |
+| CAR@MIN | -7 | -4.7 | 2.3 | CAR | 44 / 44.0 | .470 / .501 |
+| PHI@ARI | +4.5 | +3.0 | 1.5 | ARI | 38 / 41.0 | .520 / .547 |
+| WAS@TEN | +4 | +5.0 | 1.0 | WAS | 45 / 46.2 | .487 / .516 |
+| HOU@PIT | +2.5 | +1.6 | 0.9 | PIT | 38.5 / 41.2 | .518 / .546 |
+| SF@NYG | +6.5 | +6.4 | 0.1 | — (was SF 1.1 on Jones base) | 45.5 / 46.0 | .503 / .511 |
+Others within 0.6 pts: CIN@CLE, DET@ATL (total 55 vs fair 52.1), GB@NO, BUF@NE, DAL@SEA.
+Moves from the DK run: TB edge unchanged at 2.4 (BOL -6.5 vs DK -7). WAS 0.7 -> 1.0 (BOL +4). SF side gone. TNF still no edge (BKR 3:18 PM KC -2 / 43; line-movement AN open +1.5 -> +2.5).
+Totals lean over on low numbers (MIA@DEN, PHI@ARI, HOU@PIT +2.7 to +3). The totals model is the weaker half; context only.
+
 Market: DK via ESPN scoreboard 12/2 11:16 AM (no prices, so no-vig = 0.5). No BOL/BKR full-slate W13 capture yet, no SC W13 sheet, no W13 podcasts (AssemblyAI out of credit). **Re-run once those land.**
 **v2 (Andy 12/2):** FTN DVOA is locked to the premium tier, so the 40% team-strength term now uses FTN team EPA/play (offense minus defense allowed), current thru W12 (fresh 12/2 capture). Fit vs net points/game r=0.951 (DVOA 11-20 was 0.913). The DVOA run is kept as fair-lines-w13-dvoa1120.json (`FTN_METRIC=dvoa`); the table below is that v1 run, so see the v2 table at the end. Weather (JAX@CHI, CIN@CLE, WAS@TEN rain/gusts) is not in the model.
 
