@@ -38,3 +38,16 @@ The 2026 effect does show up, about the size WalrusQuant reported, and the close
 - Early-week partial pooling: value = (n*cur + 4*0.6*prior)/(n+4), with prior = the previous season's full-year rating (40% regressed). Week 1 = 0.6*prior. These weights were not tuned.
 - ATS is measured against the closing line. Andy's tickets are bet at earlier numbers, and CLV is a separate question.
 Files: fair-line-backtest-coefs-2026.json (coefs, lambda grid, rest checks), *-2026-table.csv, *-2025-table.csv, fair-line-backtest-bootstrap-2026.json.
+
+## HFA-only test: hand weights with HFA 2.2 vs 1.5 (run 2026-12-02 ~8:55 PM PT, Andy's request)
+Same script (model `a_hand_hfa22`, `HFA_ALT = 2.2`), same 2026 W1-12 out-of-sample set (n=179), same bootstrap (2000, seed 13), same decision rule.
+
+| model | RMSE margin | RMSE vs close | ATS >=1 | ATS >=2 | ATS >=3 |
+|---|---|---|---|---|---|
+| a hand, HFA 1.5 | **12.43** | **3.16** | 58-70-5 (-13.0%) | **46-44-4 (-2.3%)** | **32-27-4 (+3.3%)** |
+| a hand, HFA 2.2 | 12.51 | 3.21 | 63-72-4 (-10.6%) | 42-51-4 (-13.2%) | 27-29-4 (-7.4%) |
+
+Bootstrap (2.2 minus 1.5; negative = better): RMSE +0.08 [-0.01, +0.18]; RMSE-vs-close +0.05 [-0.04, +0.15]; ATS units at |edge|>=2 **-10.6 [-19.8, -1.9]** (significantly worse).
+2025 walk-forward: RMSE 13.02 vs 13.05 (a hair better), RMSE-vs-close 3.24 vs 3.20 (worse), ATS >=2 51-70 vs 55-68 (worse).
+
+**Verdict: KEEP HFA 1.5.** HFA 2.2 is worse on both decision measures and significantly worse ATS. Reason: 2026 home teams are winning by only +0.58 a game (non-neutral, n=170) against +1.7 to +2.7 in 2022-25, while closes still price about +1.8. The fitted 2.2 reflects 2023-25 and is too high this season. Re-test at season end; if 2026 home edge stays under 1, consider testing HFA 1.0 for 2027.

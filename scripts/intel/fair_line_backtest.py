@@ -10,6 +10,7 @@ R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = lambda *a: os.path.join(R, *a)
 K0, RHO, CAP, HFA, W = 4, 0.6, 24, 1.5, (0.40, 0.40, 0.20)
 SHRINK, REST_CLIP, NBOOT = 0.50, 7, 2000
+HFA_ALT = 2.2  # HFA-only test (Andy 12/2): hand weights with the fitted 2023-25 HFA
 rng = np.random.default_rng(13)
 
 G = pd.read_csv(P('data/nflverse/games/games-2026-12-02.csv'))
@@ -58,12 +59,12 @@ for g in G[G.season >= 2023].itertuples():
 D = pd.DataFrame(rows)
 
 # Baseline (a): fair_lines_w13 recipe. K = slope of net pts/game on the metric across 32 teams, from the same pregame (blended) ratings.
-def base_pred(df):
+def base_pred(df, hfa=HFA):
     out = []
     for r in df.itertuples():
         f = feat[(r.season, r.week)]
         ke = np.polyfit(f.epa, f.srs, 1)[0]; ky = np.polyfit(f.ypp, f.srs, 1)[0]
-        out.append(W[0] * r.srs + W[1] * ke * r.epa + W[2] * ky * r.ypp + HFA * r.hfa)
+        out.append(W[0] * r.srs + W[1] * ke * r.epa + W[2] * ky * r.ypp + hfa * r.hfa)
     return np.array(out)
 
 def fit(df, cols, lam):
@@ -84,10 +85,10 @@ def pick(cols):
 L3, sc3 = pick(C3); LR, scR = pick(CR); LQ, scQ = pick(CQ)
 M = {'a_hand': None, 'b_ols': fit(TR, C3, 0), 'c_ridge': fit(TR, C3, L3), 'd1_ols_rest': fit(TR, CR, 0), 'd2_ridge_rest': fit(TR, CR, LR),
      'f_ridge_rest_qb': fit(TR, CQ, LQ)}
-P26 = {k: (base_pred(TE) if v is None else pred(TE, v)) for k, v in M.items()}; P26['e_market'] = TE.line.to_numpy(float)
+P26 = {k: (base_pred(TE) if v is None else pred(TE, v)) for k, v in M.items()}; P26['a_hand_hfa22'] = base_pred(TE, HFA_ALT); P26['e_market'] = TE.line.to_numpy(float)
 # 2025 walk-forward (fit 2023-24) as a second out-of-sample look (lambda was tuned on 2025, so ridge is mildly favoured there)
 V25 = VA[VA.line.notna()].reset_index(drop=True)
-P25 = {'a_hand': base_pred(V25), 'b_ols': pred(V25, fit(VA_FIT, C3, 0)), 'c_ridge': pred(V25, fit(VA_FIT, C3, L3)),
+P25 = {'a_hand': base_pred(V25), 'a_hand_hfa22': base_pred(V25, HFA_ALT), 'b_ols': pred(V25, fit(VA_FIT, C3, 0)), 'c_ridge': pred(V25, fit(VA_FIT, C3, L3)),
        'd1_ols_rest': pred(V25, fit(VA_FIT, CR, 0)), 'd2_ridge_rest': pred(V25, fit(VA_FIT, CR, LR)), 'f_ridge_rest_qb': pred(V25, fit(VA_FIT, CQ, LQ)),
        'e_market': V25.line.to_numpy(float)}
 
@@ -143,7 +144,7 @@ xc = TE.merge(cm, on=['week', 'home', 'away'], how='inner'); xc['diff'] = xc.lin
 XCHK = dict(matched=len(xc), of=len(TE), mean_abs_diff=round(float(xc['diff'].abs().mean()), 2), n_diff_gt_1=int((xc['diff'].abs() > 1).sum()))
 
 os.makedirs(P('reports/intel/backtest'), exist_ok=True)
-coefs = dict(generated='2026-12-02', params=dict(K0=K0, RHO=RHO, CAP=CAP, HFA_hand=HFA, W_hand=W, shrink=SHRINK, rest_clip=REST_CLIP, nboot=NBOOT),
+coefs = dict(generated='2026-12-02', params=dict(K0=K0, RHO=RHO, CAP=CAP, HFA_hand=HFA, HFA_alt=HFA_ALT, W_hand=W, shrink=SHRINK, rest_clip=REST_CLIP, nboot=NBOOT),
              lambda_choice={'c_ridge': [L3, sc3], 'd2_ridge_rest': [LR, scR], 'f_ridge_rest_qb': [LQ, scQ]},
              fitted_2023_25={k: ({c: round(float(b), 4) for c, b in v.items()} if v else 'hand') for k, v in M.items()},
              rest_checks=RC, spread_line_xcheck=XCHK, n_train=len(TR), n_test_2026=len(TE))
