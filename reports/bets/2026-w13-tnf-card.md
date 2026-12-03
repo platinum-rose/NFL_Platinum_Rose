@@ -32,3 +32,6 @@ Recheck after Thursday's final injury report and the ~3:45 PM inactives (Kyren t
 | 4 | Higbee U 29.5 rec yds | BKR -108 | 50.0% | 61% | +11 | PLAY $10 |
 Expert picks reviewed and passed: VSiN Rams ML +120, Stafford O1.5 TD +188; Prop Guru Mumpfield O44.5 (pass), Walker O14.5 rec yds (LEAN, no price captured).
 All four plays lean the same way (low LAR pass volume); $40 total exposure on one script. If trimming, drop #2 (attempts) first: it has the thinnest season support.
+
+## 12/2 ~5:45 PM: @LateRoundQB W12 data dump (reports/intel/w13-lateroundqb-w12-data-dump-digest.md)
+Supports the card, no changes: Rams ran zero plays trailing by 7+ in 5 of 6, 8.3% second-half pass rate vs GB, Stafford had the lowest aDOT of W12, and two-RB sets (24% of plays) cut into TE snaps. Watch: Mumpfield 71% route share / 24% TS is the one live Rams target; Kelce 10+ xPPR in 6 of 7 (no Kelce unders).
