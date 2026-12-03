@@ -1,0 +1,54 @@
+{
+ "season": 2026,
+ "week": 13,
+ "proposals": [
+  {
+   "id": "w13-tnf-s1",
+   "title": "TNF single: Stafford U 20.5 completions",
+   "family": "single",
+   "funding": "cash",
+   "source_doc": "reports/bets/2026-w13-tnf-card.md",
+   "book": "BKR",
+   "price": "+109",
+   "stake": 10,
+   "status": "proposed",
+   "note": "S20 PLAY: no-vig 46.0%, shrunk 52%, +6 pts. Post-Nacua/Adams IR sample 18 and 16 cmp.",
+   "legs": [
+    {
+     "game": "KC @ LAR",
+     "kind": "prop",
+     "player": "Matthew Stafford",
+     "key": "completions",
+     "line": 20.5,
+     "dir": "under",
+     "price": "+109"
+    }
+   ],
+   "created_at": "2026-12-03T00:46:40+00:00"
+  },
+  {
+   "id": "w13-tnf-s2",
+   "title": "TNF single: Stafford U 31.5 pass attempts (BEO Prop Shop 30% boost if single eligible)",
+   "family": "single",
+   "funding": "cash",
+   "source_doc": "reports/bets/2026-w13-tnf-card.md",
+   "book": "BOL",
+   "price": "+100",
+   "stake": 10,
+   "status": "proposed",
+   "note": "S20 PLAY: no-vig 46.9%, shrunk 55%, +8 pts. Boosted +130 if Prop Shop single qualifies; else BOL main +100.",
+   "legs": [
+    {
+     "game": "KC @ LAR",
+     "kind": "prop",
+     "player": "Matthew Stafford",
+     "key": "pass_att",
+     "line": 31.5,
+     "dir": "under",
+     "price": "+100"
+    }
+   ],
+   "created_at": "2026-12-03T00:46:40+00:00"
+  }
+ ]
+}
