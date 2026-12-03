@@ -43,11 +43,18 @@ Sources: Supabase research_intel_notes 15185-15270 (94 new records; 12 on TNF: A
 - **Cuts against the card:** AN (Picks/Props article) Parkinson **Over** 21.5 rec yds -113 and ATD +425, the opposite of our Parkinson U2.5 rec. Our basis stands (2 or fewer catches in 8 of 11; W10/W12 2 and 2). DK/BOV price the Under at about +130 to +140 (O2.5 -164/-170), so BKR +136 is still the best number. Keep the PLAY.
 - **Walker O14.5 rec yds** is now named by three outlets (Prop Guru, BettingPros primer, PFF SGP 15+ -124). DK -117/-109 = 51.5% no-vig Over. Season: over 14.5 in 5 of 8 games played (18, 61, 3, 2, 11, 21, 15, 41 yds) = 62%; shrunk 57%, so +5.5 on paper. **Stays a LEAN**: first game back from the groin, and Emmett Johnson took the screen work in W10-12, so the 8-game rate overstates his role. It becomes a PLAY ($10) only if KC's first-half usage or a beat report confirms the full role. An Over needs a named volume reason (S20): Rams allow 41.1 RB rec yds/g (29th).
 - **Passed:** Kelce 4+ rec -166, Kyren 15+ rec yds -176, Mahomes O9.5 rush yds -114 (AN x2), Corum first TD +500, Kelce ATD +220, Kyren longest rec U10.5, Noah Gray 2+ rec, Emmett Johnson 15+ rec yds. All are context-only expert props (S6) with no edge test passed.
-- **W13 rules check:** Stafford is already on 2 tickets (cmp, att), so any 3rd Stafford leg (e.g., the BettingPros U1.5 TD) goes to paper (R12-3). Game exposure $40 of the $60 cap (R11-1); $20 room. No 7+ leg tickets (R12-1).
+- Rules (R11-1, R12-1..3) apply only once tickets are placed (Andy 12/3); proposals are unconstrained.
 
 ## Thu 12/3 ~12:40 PM PT: X bookmarks (data/tweet-drops/processed/2026-12-03/x-bookmarks-2026-12-03-1235.json)
 - **Availability (Fantasy Couch, Wed night):** Walker good to go; Mahomes and Stafford FULL, no designation; Kyren LP (turf toe), no designation; Adams out (IR). Nothing changes the card; inactives still to check at ~3:45 PM.
 - **Stafford O0.5 INT (core four), from Big Dog plus 99% of BetMGM money (the money is context only, S6).** Our data: INT in 9 of 11 games and 6 straight (W7-12); 11 INT on 413 attempts (2.66%); KC defense 2.28% (league 2.10%). At about 28 attempts (our low-pass script), P(1+) is about 51%; the season hit rate is 82%. Raw ~60% after blending. **PLAY at +100 or better (no-vig ~47%: shrunk 53.5%, +6.5); LEAN at -130 or shorter.** No INT price captured on BKR/DK/BOV boards yet.
-- **R12-3 conflict:** Stafford is already on 2 tickets (U20.5 cmp, U31.5 att), so an INT ticket would be his 3rd and goes to paper. **Option: swap #2 (U31.5 attempts, the thinnest support on the card) for the INT Over** if it's +100 or better. That also cuts the card's one-script correlation, because the INT Over doesn't need LAR to throw little.
+- **Proposal s5: Stafford O0.5 INT, $10, PLAY at +100 or better** (standalone; it doesn't need LAR to throw little, so it offsets the card's one-script correlation). Rules are checked only at placement; if all five Stafford-related plays get placed, R12-3 will flag Stafford on 3 tickets then.
+
+## Thu 12/3 ~12:30 PM PT: Rams sack proposals (KC RG Trey Smith + RT Jaylon Moore OUT)
+Source nugget also claimed Aaron Donald plays for LAR: false (retired, on no roster). Data: KC sack rate allowed 3.5% (rk 1, mostly with both starters); LAR 5.7%. Byron Young 7 sacks, a sack in 5/11 games; Garrett 3 (all W9); Fiske 3.
+- **s6 Byron Young O0.5 sacks: PLAY at +130 or longer** (raw ~50%; LEAN shorter). Volume reason: two OL starters out.
+- **s7 Mahomes sacked O1.5 / LAR team sacks O1.5: PLAY at -105 or better** (expect ~1.8 sacks; P(2+) ~54%).
+- s8 Garrett O0.5 sacks: LEAN only, +200 or longer (one sack game in 11).
+No sack prices captured (BKR 12/2 3 PM board and OddsPapi had none); Andy to quote.
 - Passed: Rice ATD (TD props), Walker O60.5 rush and Emmett Johnson Overs (BetMGM money % only), Downs O36.5 rec yds (no basis).
 - **Sunday note:** JAX@CHI forecast 15 mph wind / 26 mph gusts, 97% rain (Fantasy Forecasts, Wed night). That clears S22's 15+ km/h wind bar for an Under PLAY; check again Friday/Saturday.
