@@ -2,14 +2,15 @@
 
 ## Lean Session Rules (approved 2026-11-22)
 Token burn is driven by step count x standing context (~150-170k tokens re-read per request in claude.ai chats). Follow these in every session:
-1. One goal per session. Hand off at ~60 tool calls, not 150.
+1. One goal per session. Switch to a fresh chat at each approved milestone, at ~60 tool calls, or once the conversation itself (explain-usage, excluding the standing instructions) passes ~100k tokens, whichever comes first. Before switching, rewrite STATE.md and give Andy a short paste-in summary for the new chat.
 2. Batch related commands into one call. No task-list ticks or status messages for routine steps.
 3. Quiet output by default: cap every command at ~40 lines (`| tail -n 40`). Git: counts or path-filtered status only. Long scripts (build.py, roster vet, site diag) go through `scripts/quiet.sh <label> -- <cmd>` (full log saved, summary printed).
 4. No whole-file reads over ~5 KB; grep/sed the section needed.
-5. One START-HERE handoff per session, under 3 KB, and read only that one.
-6. Write the handoff to project docs once, at session close. Keep only the latest 2 handoffs in the claude.ai project; older ones live in `handoffs/`.
-7. Screenshots only when a visual check is the point.
-8. Moved reference material is in `docs/CLAUDE_REFERENCE.md` - grep it for the section you need; never load it whole.
+5. `STATE.md` (repo root, max 40 lines) is the single current-state file: what is done/approved, what is left, decisions, next step. Rewrite it at every milestone. New sessions read STATE.md first and nothing else to orient. Do not write a new dated START-HERE each session; `handoffs/` is only for H2C2 cross-team packages.
+6. Mirror STATE.md to the claude.ai project doc `claude/nfl-dashboard-state.md` once, at session close (overwrite; no new dated handoff docs). Each project-doc or memory write reloads context for new chats, so write rarely.
+7. Screenshots only when a visual check is the point. For two or more images (X thread images, Props Builder screens, PDF pages), analyze them in a subagent that returns text only; a single image can be read inline once.
+8. Never fork a session to continue; a fresh session starts from STATE.md.
+9. Moved reference material is in `docs/CLAUDE_REFERENCE.md` - grep it for the section you need; never load it whole.
 
 ## Project Overview
 NFL betting analytics and line shopping dashboard (React + Vite + Tailwind CSS).
