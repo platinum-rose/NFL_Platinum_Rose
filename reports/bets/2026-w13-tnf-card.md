@@ -24,3 +24,11 @@ Risk: both tickets lose together if LAR trails early and has to throw. Total exp
 Fine print says Prop Shop SGP slips; single Prop Shop wagers unconfirmed. If a single is eligible, place #2 there (U 31.5 att; boosted +100 -> +130, EV ~+27%). Otherwise take #2 at the BOL main +100 and skip the boost: no 3-4 leg core-four SGP reaches 4+ pts on every leg (S1 + "a LEAN is never a cash parlay leg").
 
 Recheck after Thursday's final injury report and the ~3:45 PM inactives (Kyren toe, Walker groin).
+
+## Added 12/2 ~5:30 PM after article/Twitter review (reports/intel/w13-tnf-article-twitter-review-2026-12-02.md)
+| # | Bet | Book / price | No-vig | Shrunk | Edge | Call |
+|---|---|---|---|---|---|---|
+| 3 | Parkinson U 2.5 receptions | BKR +136 | 40.7% | 51% | +10 | PLAY $10 |
+| 4 | Higbee U 29.5 rec yds | BKR -108 | 50.0% | 61% | +11 | PLAY $10 |
+Expert picks reviewed and passed: VSiN Rams ML +120, Stafford O1.5 TD +188; Prop Guru Mumpfield O44.5 (pass), Walker O14.5 rec yds (LEAN, no price captured).
+All four plays lean the same way (low LAR pass volume); $40 total exposure on one script. If trimming, drop #2 (attempts) first: it has the thinnest season support.
