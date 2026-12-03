@@ -73,6 +73,7 @@ def chk_max_legs(T, rule, week, W):
         if is_rr(w) and not p.get('rr_by_combo'): continue
         n = combo_size(w) if p.get('rr_by_combo') else lib.n_legs(w)
         lim = p.get('dkp_max', mx) if w.get('book') == 'DraftKings Predictions' else mx
+        if n >= 7 and week >= 13 and w['id'] in longshot_ok(T): continue  # inside the R12-1 allowance; R12-1 grades the rest too
         if n > lim: out[w['id']] = f'{n} legs{" per combination" if is_rr(w) else ""} (limit {lim}{" on DKP" if lim != mx else ""})'
     return out
 
@@ -82,6 +83,7 @@ def chk_player_cap(T, rule, week, W):
     Slate = game day of the leg. Tickets past the cap, in placement order, are the violators."""
     mx = rule['params'].get('max', 2); seen = collections.defaultdict(list)
     for w in sorted(T, key=lambda w: str(w.get('placed_at') or w.get('date') or '')):
+        if rule['params'].get('exempt_hedges') and is_hedge(w): continue
         keys = set()
         for l in lib.real_legs(w):
             n = lib.norm_leg(l, w)
@@ -144,7 +146,34 @@ def chk_shaky_qb(T, rule, week, W):
 def chk_no_master_rr(T, rule, week, W): return {w['id']: '4-team master RR' for w in T if lib.family(w) == '4-team master RR'}
 
 
-CHECKS = dict(max_legs=chk_max_legs, player_cap=chk_player_cap, read_reuse=chk_read_reuse, lane_pref=chk_lane_pref, shaky_qb=chk_shaky_qb, no_master_rr=chk_no_master_rr)
+
+def is_hedge(w):
+    """R12-3 (2026-12-02): hedge tickets (id or title marks them as a hedge) do not count toward the player/total cap."""
+    return 'hedge' in str(w.get('id', '')).lower() or 'hedge' in str(w.get('title') or w.get('description') or '').lower()
+
+
+def chk_longshot_cap(T, rule, week, W):
+    """R12-1 (2026-12-02): at most params.max_tickets cash tickets per week with params.min_legs+ legs (round robins by
+    combination size), each staked at most params.max_stake. Extra or over-stake tickets, in placement order, are violators."""
+    p = rule['params']; ml = p.get('min_legs', 7); mt = p.get('max_tickets', 2); ms = p.get('max_stake', 10); out = {}; k = 0
+    for w in sorted(T, key=lambda w: str(w.get('placed_at') or w.get('date') or '')):
+        n = combo_size(w) if is_rr(w) else lib.n_legs(w)
+        if n < ml: continue
+        k += 1; st = lib.cash_stake(w); why = []
+        if k > mt: why.append(f'{n}-leg longshot #{k} (allowance {mt})')
+        if st > ms + 0.01: why.append(f'stake ${st:.2f} (max ${ms})')
+        if why: out[w['id']] = '; '.join(why)
+    return out
+
+
+def longshot_ok(T, p=None):
+    """Ticket ids inside the R12-1 allowance (S1 skips them from W13)."""
+    p = p or dict(min_legs=7, max_tickets=2, max_stake=10)
+    bad = chk_longshot_cap(T, dict(params=p), 0, None)
+    return {w['id'] for w in T if (combo_size(w) if is_rr(w) else lib.n_legs(w)) >= p['min_legs'] and w['id'] not in bad}
+
+
+CHECKS = dict(max_legs=chk_max_legs, player_cap=chk_player_cap, read_reuse=chk_read_reuse, lane_pref=chk_lane_pref, shaky_qb=chk_shaky_qb, no_master_rr=chk_no_master_rr, longshot_cap=chk_longshot_cap)
 
 
 def money(ws):
