@@ -30,7 +30,10 @@ MKT = [  # (regex on OddsPapi marketName without '(incl. overtime)', our key); f
     (r'first td', 'ftd'), (r'to score td|anytime', 'atd')]
 
 ap = argparse.ArgumentParser()
-ap.add_argument('--week', type=int, required=True); ap.add_argument('--game', default=None, help='only fixtures whose teams contain this')
+ap.add_argument('--week', type=int, default=None, help='NFL week; default = next week with games, from data/nflverse/games/games-*.csv')
+ap.add_argument('--game', default=None, help='only fixtures whose teams contain this')
+ap.add_argument('--window-hours', type=float, default=None, help='only games kicking off within this many hours (scheduled daily run)')
+ap.add_argument('--fixture-id', default=None, help='pull one fixture from the fixtures cache, no /fixtures request (island-game run)')
 ap.add_argument('--books', default='draftkings,bovada.lv,betonline.ag'); ap.add_argument('--days', type=int, default=7)
 ap.add_argument('--cap', type=int, default=200, help='monthly request ceiling for this script'); ap.add_argument('--dry-run', action='store_true')
 a = ap.parse_args()
@@ -76,13 +79,33 @@ cat = cat if isinstance(cat, list) else cat.get('data', [])
 M = {int(m.get('marketId', m.get('id'))): m for m in cat}
 ONAME = {(int(m.get('marketId', m.get('id'))), str(o.get('outcomeId'))): o.get('outcomeName') for m in cat for o in m.get('outcomes', [])}
 
-fx = get('fixtures', tournamentId=NFL, **{'from': now.strftime('%Y-%m-%d'), 'to': (now + dt.timedelta(days=a.days)).strftime('%Y-%m-%d')}) or []
-fx = fx if isinstance(fx, list) else fx.get('data', [])
+if a.week is None:  # next NFL week with a game today or later (ET dates in the nflverse schedule)
+    import csv, glob
+    gp = sorted(glob.glob(os.path.join(R, 'data', 'nflverse', 'games', 'games-*.csv')))
+    today_et = (now - dt.timedelta(hours=5)).strftime('%Y-%m-%d')
+    wk = [int(g['week']) for g in csv.DictReader(open(gp[-1], encoding='utf-8')) if gp and g['season'] == str(now.year if now.month > 2 else now.year - 1)
+          and g['gameday'] >= today_et] if gp else []
+    if not wk: sys.exit('--week not given and no upcoming game in data/nflverse/games/games-*.csv')
+    a.week = min(wk)
+
+FC = os.path.join(EXT, 'fixtures-nfl.json')  # cache of upcoming NFL fixtures; the island-game ticker reads it
+if a.fixture_id:
+    cache = json.load(open(FC)) if os.path.exists(FC) else {'fixtures': []}
+    fx = [f for f in cache['fixtures'] if str(f.get('fixtureId')) == str(a.fixture_id)]
+    if not fx: sys.exit(f'fixture {a.fixture_id} not in {os.path.relpath(FC, R)}; run without --fixture-id first')
+else:
+    fx = get('fixtures', tournamentId=NFL, **{'from': now.strftime('%Y-%m-%d'), 'to': (now + dt.timedelta(days=a.days)).strftime('%Y-%m-%d')}) or []
+    fx = fx if isinstance(fx, list) else fx.get('data', [])
+    keep = ('fixtureId', 'participant1Name', 'participant2Name', 'startTime', 'statusName')
+    json.dump(dict(fetchedAt=now.isoformat(timespec='seconds'), fixtures=[{k: f.get(k) for k in keep} for f in fx]), open(FC, 'w'), indent=1)
 fx = [f for f in fx if str(f.get('startTime', '')) > now.isoformat()[:19] and (not a.game or a.game.lower() in f"{f.get('participant1Name')} {f.get('participant2Name')}".lower())]
+if a.window_hours is not None:
+    lim = (now + dt.timedelta(hours=a.window_hours)).isoformat()[:19]
+    fx = [f for f in fx if str(f['startTime'])[:19] <= lim]
 fx.sort(key=lambda f: f['startTime'])
-print(f'{len(fx)} upcoming NFL fixture(s); {usage[month]} requests used in {month} so far (cap {a.cap})')
-if a.dry_run:
-    print(f'dry run: would make {len(fx)} /odds requests'); save_usage(); sys.exit(0)
+print(f'week {a.week}: {len(fx)} NFL fixture(s) to price; {usage[month]} requests used in {month} so far (cap {a.cap})')
+if a.dry_run or not fx:
+    print(f'dry run: would make {len(fx)} /odds requests' if a.dry_run else 'nothing to price in this window'); save_usage(); sys.exit(0)
 
 def american(d):
     d = float(d)
@@ -134,8 +157,10 @@ for f in fx:
     print(f"  {event}: {sum(1 for r in rows if r['fixtureId'] == f['fixtureId'])} prop prices")
 save_usage()
 
-day = dt.datetime.now(dt.timezone(dt.timedelta(hours=-8))).strftime('%Y-%m-%d')
-stem = os.path.join(OUTD, f'oddspapi-props-{day}-week{a.week}' + (f"-{re.sub(r'[^a-z]+', '-', a.game.lower()).strip('-')}" if a.game else ''))
+pt = dt.datetime.now(dt.timezone(dt.timedelta(hours=-8)))
+slug = lambda s: re.sub(r'[^a-z]+', '-', s.lower()).strip('-')
+tag = (f"-{slug(fx[0]['participant2Name'])}-at-{slug(fx[0]['participant1Name'])}" if a.fixture_id else f'-{slug(a.game)}' if a.game else '')
+stem = os.path.join(OUTD, f"oddspapi-props-{pt.strftime('%Y-%m-%d-%H%M')}-week{a.week}{tag}")
 doc = dict(schema='bookmaker_live_markets_v1', source='oddspapi', capturedAt=cap_at, week=a.week, books=[CODE.get(b, b) for b in books],
            games=len(fx), requests_used_this_month=usage[month], rows=rows)
 json.dump(doc, open(stem + '.json', 'w', encoding='utf-8'), indent=1)
@@ -144,7 +169,8 @@ json.dump(doc, open(stem + '.json', 'w', encoding='utf-8'), indent=1)
 shop = defaultdict(dict)
 for r in rows:
     if r['available'] and r['side'] in ('Over', 'Under'):
-        shop[(r['event'], r['player'], r['market'], r['line'], r['side'])][r['book']] = r['odds']
+        mk = r['market'] + (f" ({r['threshold']:g}+ ladder)" if r.get('threshold') else '')
+        shop[(r['event'], r['player'], mk, r['line'], r['side'])][r['book']] = r['odds']
 bks = [CODE.get(b, b) for b in books]
 md = [f"# OddsPapi props, week {a.week} ({cap_at} UTC; prices change, check the book before placing)", '',
       f"Books: {', '.join(bks)}. Rows with 2+ books only. Best price in bold.", '',
