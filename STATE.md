@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Wed 2026-12-02 ~5:35 PM PT (Claude: TNF card + article/Twitter review, s3/s4 added). Reconcile live git first (`git log -3` only).
+Updated: Wed 2026-12-02 ~5:35 PM PT (Claude: TNF card + article/Twitter review, s3/s4 added). Reconcile live git first (`git log -3` only). HEAD 1434a10f = 17 commits ahead of origin; device push 403 -> **Andy: `git push origin claude/w5-prop-cards-2026-10-11` from E:\dev\projects\NFL_Dashboard** (tmp/w13-push.bundle is a leftover, delete).
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; commits through this STATE are local until Andy pushes (device push blocked: Cowork allows clone/fetch only).
