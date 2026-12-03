@@ -46,3 +46,16 @@ Six tickets with 11 open slots, $162.50 risked, $3,327 potential (expire ~March 
 - Ledger last updated 11/19. If any futures were placed after that, the numbers above miss them.
 - Super Bowl matchup ("exacta") prices aren't on the BEO board scrape; fair prices only.
 - The SB-winner split between two finalists is derived from their outright prices (same method as W10/W11).
+
+## Addendum Thu 12/3 8:00 AM PT: Kalshi Super Bowl matchup market (KXNFLMATCHUP-27SB)
+Snapshot: `data/futures-imports/kalshi/kxnflmatchup-27sb-2026-12-03-0800.json` (public API, 256 matchups, whole-cent ticks). Fair = BEO 12/1 no-vig AFC x NFC.
+| Matchup | Fair | Fair price | Bid / Ask | At 5c | At the 6c ask |
+|---|---:|---:|---|---|---|
+| JAX/SF | 5.71% | +1653 | 5c / 6c | +1900, **+14% EV** | +1567, -11% (fee incl.) |
+| CIN/SF | 5.46% | +1732 | 5c / 6c | +1900, **+9% EV** | -15% |
+| KC/SF | 5.46% | +1732 | 7c / 8c | n/a | -36% |
+| DEN/SF | 3.49% | +2765 | 3c / 4c | n/a | -18% |
+- **Proposal: resting limit BUY Yes at 5c, $20 each (400 contracts) on JAX/SF and CIN/SF.** Don't lift the 6c ask. If both fill: portfolio EV +$17.59 -> +$22.24; SF branch -$113 -> -$21; JAX -$272 -> -$177; CIN -$335 -> -$239. JAX/SF alone: EV +$20.41, JAX branch -$157. Our ratings rate JAX above the market, which makes JAX/SF the stronger of the two.
+- Book depth at 5c: JAX/SF ~2.9k contracts and CIN/SF ~14.7k already bid ahead of us, so fills need the price to come to us (a SF or JAX/CIN wobble).
+- The 1c longshots that screen +EV (JAX/SEA, KC/SEA, CIN/SEA, DEN/LAR) are tick-size noise on BEO tail prices; skip them.
+- Andy places on Kalshi; nothing entered by Claude. Log any fill in the ledger (market superbowl_matchup, book kalshi).
