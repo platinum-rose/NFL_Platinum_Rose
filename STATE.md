@@ -13,6 +13,8 @@ Updated: Wed 2026-12-02 ~9:15 PM PT (Claude: W13 rules accepted + BKR refresh). 
 - Matchup post-mortem: reports/analysis/week12-postmortem/w12-matchup-postmortem.md (grades, season ratings, W13 model-vs-DK board). nflverse PBP refreshed through W12 (16 games).
 - BKR #731063264 REOPENED 12/1 6:50 PM (Andy's screen): 5/6 won, 1 open spot (must be a TOTAL), saved for an opposite-ML hedge; $20 wager, returns $383.42. Off bankroll. Ledger + public/ fixed (open_slot leg added); Supabase row corrected 12/1 7:05 PM (Andy OK): pending, 1 open slot.
 
+- **PODCASTS (Andy 12/3): Antigravity-only.** W13 Pass 2 prompt ready: agents/dev/ANTIGRAVITY_W13_PASS2_PODCAST_SWEEP.md (**Andy: paste into a fresh Antigravity session; due Sat 12:00 PM**). Generator scripts/master-intel/make_antigravity_sweep_prompt.py (Tue pass 1, Thu/Fri pass 2; docs/NFL_WEEKLY_CARD_PROCESS.md). agents/podcast-ingest.js now zero-spend by default (Groq only, no picks; PODCAST_ALLOW_PAID=1 restores). W12 had no podcast sweep. Investigation: reports/engineering/podcast-ingest-investigation-2026-12-03.md.
+
 ## W13 prep (collected 12/1)
 - Slate confirmed (data/generated/team-dossiers/w13-slate.json); byes BAL, IND, LV, NYJ. 32 dossiers + 14 matchups. No orphan legs.
 - TNF **KC @ LAR Thu 5:15 PM PT** (DK open KC -2.5 / 43.5; model LAR by 1.1). BEO 30% Prop Shop TNF boost.

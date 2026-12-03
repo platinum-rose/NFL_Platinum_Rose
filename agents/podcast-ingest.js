@@ -79,7 +79,13 @@ const TRANSCRIBE_URL   = GROQ_KEY
   : 'https://api.openai.com/v1/audio/transcriptions';
 const TRANSCRIBE_KEY   = GROQ_KEY ?? OPENAI_KEY;
 const TRANSCRIBE_MODEL = GROQ_KEY ? 'whisper-large-v3' : 'whisper-1';
-const USE_ASSEMBLYAI   = !!ASSEMBLYAI_KEY && !GROQ_KEY; // only use if Groq unavailable
+// ZERO-SPEND MODE (default since 2026-12-03, Andy): the canonical podcast pick source is the Antigravity $0 sweep
+// (scripts/master-intel/make_antigravity_sweep_prompt.py). This job only stores free Groq transcripts: no Gemini audio,
+// no AssemblyAI, no OpenAI Whisper, no paid pick extraction. Set PODCAST_ALLOW_PAID=1 to restore the old paid chain.
+// Why: diarized feeds (9 of 11) went Gemini (402) -> AssemblyAI (negative balance) and failed every run from 11/23.
+// See reports/engineering/podcast-ingest-investigation-2026-12-03.md.
+const ZERO_SPEND       = process.env.PODCAST_ALLOW_PAID !== '1';
+const USE_ASSEMBLYAI   = !!ASSEMBLYAI_KEY && !GROQ_KEY && !ZERO_SPEND; // only use if Groq unavailable
 
 // ─── Supabase client ──────────────────────────────────────────────────────────
 
@@ -596,6 +602,14 @@ async function reextractStored(supabase) {
 async function run() {
   const startedAt = Date.now();
 
+  if (ZERO_SPEND) {
+    console.log('💲 Zero-spend mode: free Groq transcription only, no paid transcription or extraction (PODCAST_ALLOW_PAID=1 to change).');
+    if (!GROQ_KEY) {
+      console.log('   No GROQ_API_KEY: nothing free to run. Podcast picks come from the Antigravity $0 sweep. Exiting cleanly.');
+      return;
+    }
+  }
+
   // Need at least one extraction provider, or every transcription we pay for is wasted.
   if (liveProviderCount(ORDERED_EXTRACTION_PROVIDERS, deadExtractionProviders) === 0) {
     console.error('❌ No extraction provider key set (GEMINI_API_KEY / ANTHROPIC_API_KEY / OPENAI_API_KEY)');
@@ -844,7 +858,7 @@ async function run() {
       // change, diarized shows were AssemblyAI-only with NO fallback, which
       // is what left 5 shows fully blocked when AssemblyAI's balance went
       // negative on 2026-09-21.
-      const wantsDiarization = feed.needs_diarization === true;
+      const wantsDiarization = feed.needs_diarization === true && !ZERO_SPEND; // zero-spend: diarized feeds use free Groq (no speaker labels)
 
       let tmpFile  = null;
       let modelUsed = 'whisper'; // transcription leg only; extraction model appended after step 5d
@@ -920,7 +934,7 @@ async function run() {
             const wordCount = transcript.split(/\s+/).length;
             console.log(`    ✍ ${wordCount.toLocaleString()} words transcribed`);
           } catch (err) {
-            if (err instanceof RateLimitError && ASSEMBLYAI_KEY) {
+            if (err instanceof RateLimitError && ASSEMBLYAI_KEY && !ZERO_SPEND) {
               console.warn(`    ⚠ Groq rate-limited — falling back to AssemblyAI`);
               modelUsed  = 'assemblyai';
               transcript = (await transcribeWithAssemblyAI(ep.audio_url)).text;
@@ -940,9 +954,9 @@ async function run() {
         // Gemini if a provider is down or out of credits (see
         // extractPicksAndIntel's fallback chain above, wired 2026-09-14).
         console.log(`    🤖 Extracting picks + intel...`);
-        const { picks, intel, extractionModel } = await fetchWithRetry(
-          () => extractPicksAndIntel(transcript, feed.expert)
-        );
+        const { picks, intel, extractionModel } = ZERO_SPEND
+          ? { picks: [], intel: [], extractionModel: 'skipped-zero-spend' }
+          : await fetchWithRetry(() => extractPicksAndIntel(transcript, feed.expert));
         console.log(`    ✅ ${picks.length} picks, ${intel.length} intel items (via ${extractionModel})`);
         // modelUsed so far is just the transcription leg (e.g.
         // 'groq-whisper-large-v3'); append which extraction model actually

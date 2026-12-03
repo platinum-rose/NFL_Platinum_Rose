@@ -20,3 +20,9 @@ Gemini Flash audio ~$0.006 per 30-min episode (~$2 per season); AssemblyAI + GPT
 A. **Antigravity-only (recommended):** make the $0 sweep a fixed cadence step (Tue night pass 1, Fri pass 2), generated from one template so no hand-written weekly prompt is needed; put the legacy task in $0 mode (no AssemblyAI fallback; diarized feeds via free Groq without speaker labels, or skipped) so it stops failing and alerting.
 B. **Keep the automated pipeline as well:** top up Gemini (~$10 covers the season at spec rates and also fixes bookmark pick extraction), drop the AssemblyAI fallback so it can't go negative again, raise MAX_PER_RUN.
 C. Both: A plus a small Gemini top-up for the bookmarks agent only.
+
+## Decision and changes (Andy 2026-12-03: option A, Antigravity-only)
+- `scripts/master-intel/make_antigravity_sweep_prompt.py`: one template for Pass 1 (Tue) / Pass 2 (Thu/Fri); slate, byes, TNF, deadline and lookback filled from data. First output: `agents/dev/ANTIGRAVITY_W13_PASS2_PODCAST_SWEEP.md`.
+- `agents/podcast-ingest.js`: zero-spend by default (`PODCAST_ALLOW_PAID=1` restores the old chain). Diarized feeds use free Groq without speaker labels; no Gemini audio, AssemblyAI or OpenAI Whisper; pick extraction skipped (`model_used ...+skipped-zero-spend`); exits cleanly if no GROQ_API_KEY. Backup: `agents/podcast-ingest.js.bak-claude-20261203-zerospend`. Tests: extractionMerge, extractionProviders, podcastDiarizeBackfill 30/30 pass. Not exercised live (device can't reach supabase.co); first real check is the 2:30 PM / next 6:30 AM Windows task run.
+- Cadence: new section in docs/NFL_WEEKLY_CARD_PROCESS.md; STATE.md carries the weekly pass status.
+- Not changed: Twitter bookmarks agent still uses Gemini for OCR/pick extraction (dead while credits are 0); bookmarks are read by hand in the browser instead. The AssemblyAI negative balance is still owed on that account; topping it up is optional now.

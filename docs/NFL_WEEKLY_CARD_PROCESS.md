@@ -123,6 +123,17 @@ Andy's decision after Week 3 (single $25.08 5-team parlay, #739360142): split th
    that week's tickets are in — never write to `public/`, Supabase, or any `data/futures-imports/*` file
    directly.
 
+## Podcast intel: Antigravity $0 sweep, twice a week (Andy 2026-12-03)
+The only podcast pick source. Claude generates each prompt; Andy pastes it into a fresh Antigravity session.
+- **Pass 1, Tuesday night** (early lines + TNF, due Wed 12:00 PM PT):
+  `python3 scripts/master-intel/make_antigravity_sweep_prompt.py --week N --pass 1 --today <Tue date>`
+- **Pass 2, Thursday/Friday** (Sunday + MNF, due Sat 12:00 PM PT):
+  `python3 scripts/master-intel/make_antigravity_sweep_prompt.py --week N --pass 2 --today <date>`
+- Output: `agents/dev/ANTIGRAVITY_W<NN>_PASS<P>_PODCAST_SWEEP.md` -> staging JSONs -> `data/podcasts/youtube-extracted-picks-2026-w<NN>.json`.
+- `agents/podcast-ingest.js` (Windows task NFL_Dashboard_Podcast_Ingestion_Sync) runs in zero-spend mode: free Groq transcripts only,
+  no picks. AssemblyAI/Gemini failures in cadence reports are no longer expected; if they appear, PODCAST_ALLOW_PAID was set.
+- Track both passes in STATE.md every week. Background: reports/engineering/podcast-ingest-investigation-2026-12-03.md.
+
 ## Sourcing tier — check once per leg, before it goes in a card
 
 1. **Matchup-data hit** (`data/secondary-matchups/latest.json` vulnerability tier + weakness tags) — strongest.
