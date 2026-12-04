@@ -4,7 +4,7 @@ Updated: Thu 2026-12-03 ~8:35 PM PT (Claude Team 2 / H2C2: TNF W13 closed). Reco
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`. origin at 0de70c6f (Andy pushed 12/3 1:26 PM). Local ahead: 9dd9ad97 (Andy's CLAUDE.md/GAME_SYNTHESIS edits) + this session's TNF commit. **Andy: `git push origin claude/w5-prop-cards-2026-10-11` from Windows.**
 - Device git: commit via temp index only (`GIT_INDEX_FILE`; `git read-tree HEAD` first; commit-tree + update-ref); never plain `git status`/`git diff`; move `.git/HEAD.lock` aside (rm not permitted).
-- Supabase: connector in claude.ai is now bound to a DIFFERENT account (rosietherobotrose; no NFL project aambmuzfcojxqvbzhngp) and the device gets "fetch failed" (logs/research-intel-sync.log). research_intel_notes + user_bankroll_bets NOT updated 12/3. **Andy: reconnect the Supabase connector to the NFL project account.**
+- Supabase OK (verified 12/3 8:40 PM via re-authorized connector, Platinum Rose Media org): user_bankroll_bets 486 rows = ledger, all 13 W13 tickets synced (sync script reaches Supabase from the device); research_intel_notes current (80 new since 12:30 PM, last 8:33 PM). Earlier 'fetch failed' log lines were stale.
 
 ## Standing decisions (12/3)
 - Rules (R11-1, R12-1..3) grade OFFICIAL placed tickets only; proposals are a wide menu, conflicts flagged after placement. Podcasts = Antigravity $0 sweep only.
