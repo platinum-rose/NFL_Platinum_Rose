@@ -52,7 +52,7 @@ Generated 2026-12-04T05:18. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (S
 **Unused funding:** beo-bills-credit-freebet-1011560847 $17.39 (available); kalshi_bonus_credit $25.01 (available, expires 2026-12-14T18:30-08:00)
 
 ## Discrepancies for Andy to confirm (from book screens)
-1. **Ledger is stale** (as_of 10-22, last update 11-19). Did you place any futures, exactas or BEO reload tickets from 11-19 to 12-03? None show up in the wagers file.
+1. ~~Ledger stale~~ **RESOLVED (Andy 12-03 21:32):** last BEO futures bet was #1016773387 CHI–JAX exacta, 11/19, $34.87 @ +2300, to win $802.01, Pending. Matches the ledger exactly. No BEO futures since then.
 2. **Ticket #994540980 is on two positions:** bills_sb ($50 @ +1000) and bills_packers_exacta ($45 @ +8300). One of the two numbers is wrong.
 3. **Ticket #995676044 is on two positions:** BUF Over 10.5 wins ($20 @ -135) and GB make playoffs Yes ($20 @ -120). Are these two separate tickets?
 4. **Several exactas share one ticket number** (994659710 x3, 994658662 x4, 1000995399 x5, 1003471850 x2, 1005664263 x2, 1007917596 x3, 1009963278 x3). Confirm each is a separately settled selection on a multi-pick BEO slip.

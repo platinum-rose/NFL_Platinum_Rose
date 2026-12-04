@@ -9,7 +9,7 @@ Updated: 2026-12-03 ~21:40 PT. Owner: futures-endgame track (separate from Team 
 - Scripts: scripts/reconcile.py, scripts/render_table.py (re-runnable, read-only on sources).
 
 ## Waiting on Andy
-- Sign-off on 13 discrepancies in reconciliation.md (dup ticket #s, stale ledger, #730685358, Kalshi sizes, $17.39).
+- #1 resolved (no BEO futures after 11/19; CHI–JAX #1016773387 matches). Sign-off on remaining 12 discrepancies in reconciliation.md (dup ticket #s, stale ledger, #730685358, Kalshi sizes, $17.39).
 - OK (or not) to write confirmed corrections back to the master ledger. Nothing written yet.
 
 ## Next (fresh chat)
