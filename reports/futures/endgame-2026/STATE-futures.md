@@ -34,6 +34,8 @@ Updated: 2026-12-03 ~23:15 PT. Owner: futures-endgame track (separate from Team 
 ## 12-04 PM: Andy placed NO M3 fills yet. M4 step 1 done: m4/EXACTA-GAPS.md (scripts/m4_bracket.py, bracket on M2 sims).
 - 46.8% of worlds = full loss; top holes SF-KC 11%, SF-JAX 10%, SF-CIN 6%. Andy's idea: DKP $400 -> those exactas (~$190 at fair).
 - Web 12/4: GB -7 @NO (DK), NO ML ~+250-270; Jacobs (hand) Q/out, Shough (NO QB) Q. Check SF NFC market price vs model 44%.
+- 12-04 4 PM price check (m4/PRICE-CHECK-2026-12-04.md): Kalshi only has matchups (ordered); asks too rich except JAX>SF 3.1c;
+  market SF NFC 35.5 vs model 44.4. Options: resting bids at model fair, or SF wins NFC 36c.
 ## Next — Milestone 3+
 - Re-run after W13 Sunday/MNF (m2_fetch_espn -> m2_probs -> m2_sim x4 -> m2_analyze); refresh injury ADJ in m2_probs.py.
 - Map positions-reconciled.json to sim outcomes (SB-matchup paths need playoff-bracket sim) -> M4 hedges via playoff_hedge_planner.py.
