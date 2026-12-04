@@ -1,17 +1,22 @@
 # STATE-futures (endgame-2026 track) — max 40 lines
-Updated: 2026-12-03 ~21:40 PT. Owner: futures-endgame track (separate from Team 2 / root STATE.md).
+Updated: 2026-12-03 ~22:30 PT. Owner: futures-endgame track (separate from Team 2 / root STATE.md).
 
-## Done
-- M1 draft reconciliation: positions-reconciled.json (43 rows: BEO 35, Kalshi 2, BKR 6) + reconciliation.md.
-- Sources: ledger (stale 11-19), legacy-open-spot-parlays.json (authoritative BKR paste 11-15), Kalshi snapshot 12-03 08:00, wagers file (read-only).
-- Cash outlay $503.27; bankroll-exempt $226.62 (legacy BKR $125 + BEO promo $101.62).
-- Unused funding: Kalshi bonus $25.01 (expires ~12/14 6:30 PM PT); BEO Bills free-bet $17.39 (unconfirmed).
-- Scripts: scripts/reconcile.py, scripts/render_table.py (re-runnable, read-only on sources).
+## Milestone 1 — DONE, signed off by Andy 2026-12-03 22:15 PT
+- Portfolio = 43 positions: BEO 35 (pending paste 12-03 matches ledger), Kalshi 2, BKR 6 open-spot parlays.
+- Cash outlay $513.27 (counts vs bankroll). Exempt $226.62 = legacy NCAA BKR $125 + BEO promo $101.62.
+- No positions at Polymarket, DKP or BetUS.
+- Hedge funding: Kalshi bonus $25.01 (EXPIRES ~12/14 6:30 PM PT); BEO free-bet cash $17.39 (confirmed in balance).
+- Open spots: legacy BKR 9 (731063264's 1 spot must be a TOTAL); 742743614 has 2 more if its 7 legs win thru MNF 12/7.
+- Receipt for the unlogged GB SB +2800 $10 cash ticket #996867475 (9/17): beo-pending-paste-raw-2026-12-03.txt.
 
-## Waiting on Andy
-- Resolved: #1 (no BEO futures after 11/19), #9 (Kalshi confirmed), #10-13 (BKR open bets = 6 tickets, match table); no Polymarket/DKP positions. BEO paste 12-03: items 2-6 resolved; GB SB +2800 $10 #996867475 = confirmed live CASH, missing from ledger (in reconciled; raw paste kept as receipt). Open: #7 exempt flag, #8 $17.39, ledger write-back OK in reconciliation.md (dup ticket #s, stale ledger, #730685358, Kalshi sizes, $17.39).
-- OK (or not) to write confirmed corrections back to the master ledger. Nothing written yet.
+## Ledger write-back (approved) — done 12-03
+- andy-portfolio-ledger-2026.json: +GB 996867475 cash (GB cash $70, blended +3714); promo tickets bankroll_exempt;
+  +Kalshi DET SB and BUF–CHI positions; funding $17.39 + Kalshi bonus; open_parlays refreshed; as_of 12-03.
+- legacy-open-spot-parlays.json: 9-team marked dead, +742743614. open-parlays-2026.json marked superseded.
+- Backups: *.bak-claude-20261203-futures-m1. Preflight "ledger (live exposure)" passes.
+- scripts/futures/playoff_hedge_planner.py: selftest pins the 10-22 review, so it now excludes the
+  two tickets added today (selftest PASS). The planner reads the ledger (incl. Kalshi) for SB/conf/middle plans; reuse in M4.
 
-## Next (fresh chat)
-- M2: standings + W14-W18 schedule, NFL tiebreaker engine + tests, 20k Monte Carlo, buckets.
-- Use the Kalshi bonus on a hedge before 12/14 (plan it in M4; may need to fast-track).
+## Next (fresh chat) — Milestone 2
+- Standings + W14-W18 schedule (official), NFL tiebreaker engine + 2025 tests, 20k Monte Carlo, buckets.
+- Plan a hedge for the Kalshi $25.01 bonus before 12/14 (W14 games); $17.39 BEO cash also available.

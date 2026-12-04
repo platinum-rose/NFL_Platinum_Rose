@@ -86,8 +86,9 @@ def am(d):
 
 # ---------------------------------------------------------------- portfolio
 class Portfolio:
-    def __init__(self, ledger=LEDGER, promo_stake_returned=True, max_date=None):
-        """max_date (YYYY-MM-DD): ignore tickets accepted after it (for reproducing dated reviews)."""
+    def __init__(self, ledger=LEDGER, promo_stake_returned=True, max_date=None, exclude_tickets=()):
+        """max_date (YYYY-MM-DD): ignore tickets accepted after it (for reproducing dated reviews).
+        exclude_tickets: ticket numbers to skip (tickets found after a dated review was made)."""
         d = json.load(open(ledger))
         self.as_of = d.get("as_of")
         self.sb, self.matchups, self.total_stake = [], [], 0.0
@@ -100,6 +101,8 @@ class Portfolio:
                     if t.get("result_status", "pending") != "pending":
                         continue
                     if max_date and str(t.get("accepted_date", "")) > max_date:
+                        continue
+                    if str(t.get("ticket_number")) in exclude_tickets:
                         continue
                     self._add(self.sb, t_, t, p["id"], promo_stake_returned)
             elif p["market"] == "superbowl_matchup":
@@ -418,7 +421,7 @@ def print_middle(r):
 
 # ---------------------------------------------------------------- selftest
 def selftest():
-    pf = Portfolio(max_date="2026-10-22")  # the Week 8 review matrix is as of the Oct 22 ledger
+    pf = Portfolio(max_date="2026-10-22", exclude_tickets={"996867475", "KXSB-27-DET"})  # Week 8 review = Oct 22 BEO ledger; GB SB 996867475 found 2026-12-03, Kalshi DET added to ledger 2026-12-03
     checks = [
         (("BUF", "GB", "GB"), 8800.29), (("BUF", "GB", "BUF"), 6454.70),
         (("BUF", "SEA", "SEA"), 617.97), (("BUF", "SEA", "BUF"), 1263.42),

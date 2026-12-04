@@ -9,7 +9,8 @@
       "730846806 (1 spot) FILLED 2026-11-15 with PIT/CIN Over 45.5 live -146 -> see user-placed-wagers-2026.json.",
       "730685358 is in NCAA my_futures.json as open but NOT in Andy's 11/15 BKR open list: presumed expired/settled; confirm with Andy.",
       "Andy 2026-11-16: legacy NCAA open-spot parlays (and any fills on them) are OFF the 2026 NFL bankroll. New 2026-season open-spot parlays count toward the 2026 bankroll even if they carry into 2027."
-    ]
+    ],
+    "reconciled_2026_12_03": "Andy BKR open-bets paste 2026-12-03 21:37 PT: 6 open tickets (5 legacy + 742743614). 730685358 not open (gone). Returns match this file."
   },
   "tickets": [
     {
@@ -213,7 +214,19 @@
       "locked_legs_pending": 8,
       "book_displayed_returns_usd": 1214.5,
       "book_display_assumption": "-110 for the open spot",
-      "status": "legs pending (W10 MNF + W11)"
+      "status": "dead (JAX -6 and CIN ML lost; not open at BKR 2026-12-03)"
+    },
+    {
+      "ticket_number": "742743614",
+      "stake_usd": 20.0,
+      "open_spots": 2,
+      "counts_toward_bankroll": "2026",
+      "locked_legs_won": 1,
+      "locked_legs_pending": 7,
+      "book_displayed_returns_usd": 1515.4,
+      "book_display_assumption": "-110 per open spot",
+      "status": "legs pending through W13 MNF 12/7; open spots held for season hedges",
+      "source": "Andy BKR open-bets paste 2026-12-03"
     }
   ]
 }
