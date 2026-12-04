@@ -1,6 +1,6 @@
 # Futures reconciliation — Milestone 1 (DRAFT, awaiting Andy sign-off)
 
-Generated 2026-12-04T05:51. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (STALE). Not written back to master ledger.
+Generated 2026-12-04T06:13. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (STALE). Not written back to master ledger.
 
 | # | id | book | market | selection | stake | price | to-win | status | Kalshi bid/ask |
 |---|---|---|---|---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Generated 2026-12-04T05:51. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (S
 1. ~~Ledger stale~~ **RESOLVED (Andy 12-03 21:32):** last BEO futures bet was #1016773387 CHI–JAX exacta, 11/19, $34.87 @ +2300, to win $802.01, Pending. Matches the ledger exactly. No BEO futures since then.
 2–5. **RESOLVED (Andy BEO pending paste 12-03 21:50, saved as beo-pending-2026-12-03.json):** BEO shows 35 pending futures, $524.71 staked. Shared ticket numbers (#994540980, #995676044 and the multi-pick slips) are real multi-selection slips, and every repeated pair is a separate wager. All 34 ledger rows match the paste on ticket, stake, price and to-win.
 6. **RESOLVED:** CHI–BUF is +5400, $20 to win $1,080. CHI–KC is +5500, $20 to win $1,100. The Kalshi note's "$1,100" was the wrong pair.
-NEW. **Missing from the ledger:** GB Super Bowl +2800, $10 to win $280, ticket #996867475, accepted 9/17. Now added to positions-reconciled.json (not the ledger). Note: the ledger's packers_sb current_stake_usd says $60, but its tickets add up to $69.12, or $79.12 with this one.
+NEW. **CONFIRMED by Andy 12-03 22:13 as a live CASH ticket in his BEO account, pending a ledger write. Raw paste saved as receipt in beo-pending-paste-raw-2026-12-03.txt.** Missing from the ledger: GB Super Bowl +2800, $10 to win $280, ticket #996867475, accepted 9/17. Now added to positions-reconciled.json (not the ledger). Note: the ledger's packers_sb current_stake_usd says $60, but its tickets add up to $69.12, or $79.12 with this one.
 7. **Bankroll-exempt flag:** only sea_buf #1009963278 is flagged. Promo-funded SF–BUF ($38.54), GB SB #1006468476 ($9.12) and CHI–JAX ($34.87) are treated as exempt here, per the free-reload rule.
 8. **$17.39 BEO Bills free-bet winnings** (beo-bills-credit-freebet-1011560847) are still marked "available" and never confirmed as posted. Are they in your BEO balance?
 9. ~~Kalshi~~ **RESOLVED (Andy 12-03 21:34):** both held at full size. BUF–CHI Yes 566 @ 5.33¢ ($30.18), now 7¢, worth $39.62 (+$9.44). DET SB Yes 937 @ 4.27¢ ($40.00), now 4¢, worth $37.48 (−$2.52). The **$25.01 bonus still expires about 12/14 at 6:30 PM PT.**

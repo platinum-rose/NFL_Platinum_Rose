@@ -9,7 +9,7 @@ Updated: 2026-12-03 ~21:40 PT. Owner: futures-endgame track (separate from Team 
 - Scripts: scripts/reconcile.py, scripts/render_table.py (re-runnable, read-only on sources).
 
 ## Waiting on Andy
-- Resolved: #1 (no BEO futures after 11/19), #9 (Kalshi confirmed), #10-13 (BKR open bets = 6 tickets, match table); no Polymarket/DKP positions. BEO paste 12-03: items 2-6 resolved; GB SB +2800 $10 #996867475 missing from ledger (added to reconciled). Open: #7 exempt flag, #8 $17.39, ledger write-back OK in reconciliation.md (dup ticket #s, stale ledger, #730685358, Kalshi sizes, $17.39).
+- Resolved: #1 (no BEO futures after 11/19), #9 (Kalshi confirmed), #10-13 (BKR open bets = 6 tickets, match table); no Polymarket/DKP positions. BEO paste 12-03: items 2-6 resolved; GB SB +2800 $10 #996867475 = confirmed live CASH, missing from ledger (in reconciled; raw paste kept as receipt). Open: #7 exempt flag, #8 $17.39, ledger write-back OK in reconciliation.md (dup ticket #s, stale ledger, #730685358, Kalshi sizes, $17.39).
 - OK (or not) to write confirmed corrections back to the master ledger. Nothing written yet.
 
 ## Next (fresh chat)
