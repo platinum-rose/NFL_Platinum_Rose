@@ -26,6 +26,14 @@ Updated: 2026-12-03 ~23:15 PT. Owner: futures-endgame track (separate from Team 
 - W14 hedge flag (m2/W14-HEDGE-FLAG.md): Kalshi bonus -> GB make playoffs NO ~73c (~34 contracts) preferred;
   alt BUF ML vs GB on Kalshi 61c. Not placed. Bonus expires ~12/14 6:30 PM PT.
 
+## Milestone 3 (drafted 12-04 ~1 AM, awaiting Andy): m3/OPEN-SPOT-AND-DKP-PLAN.md
+- $400+ = DKP winnings, off-bankroll; goal = recapture outlay. GB hedges via legacy open spots (NO ML W13, BUF ML W14),
+  bank 731063264 ($401.68, TOTAL) with a live near-lock total; DKP ~$150 on GB-miss NO if listed, keep ~$250 for January.
+- Git: commit 5e413df0 landed but .git/HEAD.lock is stale (bridge can't delete) -> Andy: del .git\HEAD.lock; git reset -q -- reports/futures/endgame-2026
+
+## 12-04 PM: Andy placed NO M3 fills yet. M4 step 1 done: m4/EXACTA-GAPS.md (scripts/m4_bracket.py, bracket on M2 sims).
+- 46.8% of worlds = full loss; top holes SF-KC 11%, SF-JAX 10%, SF-CIN 6%. Andy's idea: DKP $400 -> those exactas (~$190 at fair).
+- Web 12/4: GB -7 @NO (DK), NO ML ~+250-270; Jacobs (hand) Q/out, Shough (NO QB) Q. Check SF NFC market price vs model 44%.
 ## Next — Milestone 3+
 - Re-run after W13 Sunday/MNF (m2_fetch_espn -> m2_probs -> m2_sim x4 -> m2_analyze); refresh injury ADJ in m2_probs.py.
 - Map positions-reconciled.json to sim outcomes (SB-matchup paths need playoff-bracket sim) -> M4 hedges via playoff_hedge_planner.py.
