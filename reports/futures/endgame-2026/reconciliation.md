@@ -61,7 +61,8 @@ Generated 2026-12-04T05:18. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (S
 7. **Bankroll-exempt flag:** only sea_buf #1009963278 is flagged. Promo-funded SF–BUF ($38.54), GB SB #1006468476 ($9.12) and CHI–JAX ($34.87) are treated as exempt here, per the free-reload rule.
 8. **$17.39 BEO Bills free-bet winnings** (beo-bills-credit-freebet-1011560847) are still marked "available" and never confirmed as posted. Are they in your BEO balance?
 9. ~~Kalshi~~ **RESOLVED (Andy 12-03 21:34):** both held at full size. BUF–CHI Yes 566 @ 5.33¢ ($30.18), now 7¢, worth $39.62 (+$9.44). DET SB Yes 937 @ 4.27¢ ($40.00), now 4¢, worth $37.48 (−$2.52). The **$25.01 bonus still expires about 12/14 at 6:30 PM PT.**
-10. **open-parlays-2026.json is stale** (verified 10-28). It still shows #730846806 with 1 open slot (cashed 11-15 for $399.43) and #731063264 with 2 open (now 1, which must be a TOTAL). The table uses legacy-open-spot-parlays.json (your BKR paste from 11-15 plus the 11-29 fill).
-11. **NCAA my_futures.json (03-23) lists #730685358** ($25, 2 open, $859.19), but your 11-15 BKR paste doesn't have it. Did it lose or expire?
-12. **Legacy file lists the 11-16 9-team open-spot ticket ($15) as live.** The wagers file shows JAX -6 and CIN ML lost, so it's dead. The file also leaves out **#742743614** (12-03, $20, 2 open spots held for hedges), which is live only if its 7 pending legs win through MNF 12/7.
-13. **Displayed returns** differ between files (e.g. 730888303 $1,109.46 vs $1,139.46; 731536472 $255.68 vs $280.68). This table uses the 11-15 BKR-paste values.
+10. ~~open-parlays-2026.json stale~~ **RESOLVED (Andy BKR open-bets paste 12-03 21:37):** BKR shows exactly 6 unsettled parlays: 742743614, 731536472, 731063264, 731062665, 730888303, 730737412. Open spots and returns match this table. #730846806 is cashed, and #731063264 has 1 open spot left.
+11. **RESOLVED:** #730685358 is not among the open BKR bets, so it's gone and isn't a hedge resource.
+12. **RESOLVED:** the 11/16 9-team ticket is not open at BKR, so it's dead. #742743614 is live: KC +3 won; CIN, GB, TB, BUF, SEA ML, JAX–CHI u44.5 and MIA +18 are pending; 2 open spots; $20 to return $1,515.40.
+13. **RESOLVED:** BKR returns match the 11-15 paste values ($280.68 / $383.42 / $380.21 / $1,139.46 / $870.71 / $1,515.40).
+14. **Confirmed (Andy 12-03):** no open positions at Polymarket or DK Predictions.
