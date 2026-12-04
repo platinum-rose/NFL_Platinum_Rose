@@ -1,6 +1,6 @@
 # Futures reconciliation — Milestone 1 (DRAFT, awaiting Andy sign-off)
 
-Generated 2026-12-04T05:18. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (STALE). Not written back to master ledger.
+Generated 2026-12-04T05:51. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (STALE). Not written back to master ledger.
 
 | # | id | book | market | selection | stake | price | to-win | status | Kalshi bid/ask |
 |---|---|---|---|---|---|---|---|---|---|
@@ -38,26 +38,25 @@ Generated 2026-12-04T05:18. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (S
 | 32 | sea_cin_exacta_1009963278 | BEO | superbowl_matchup | Seattle Seahawks vs Cincinnati Bengals | $13.0 | 7700 | $1001.0 | open | 0.0000/0.0100 |
 | 33 | sea_buf_exacta_1009963278 | BEO | superbowl_matchup | Seattle Seahawks vs Buffalo Bills | $19.09 (exempt) | 3400 | $649.06 | open | 0.0100/0.0200 |
 | 34 | chi_jax_exacta_1016773387 | BEO | superbowl_matchup | Chicago Bears vs Jacksonville Jaguars | $34.87 (exempt) | 2300 | $802.01 | open | 0.0400/0.0500 |
-| 35 | kalshi_det_sb | KALSHI | superbowl | Detroit Lions (Yes) | $40.0 | 4.27c x937 | $897.0 | open |  |
-| 36 | kalshi_buf_chi_matchup | KALSHI | superbowl_matchup | Buffalo vs Chicago (Yes) | $30.18 | 5.33c x566 | $535.82 | open | 0.0700/0.0800 |
-| 37 | bkr_legacy_731536472 | BKR | open_spot_parlay_legacy | 4-leg, 2 open (locked x3.08) | $25 (exempt) | locked x3.08 | $280.68 | open_spots_available |  |
-| 38 | bkr_legacy_731063264 | BKR | open_spot_parlay_legacy | 6-leg, 1 open (locked x10.042) | $20 (exempt) | locked x10.042 | $383.42 | open_spots_available |  |
-| 39 | bkr_legacy_731062665 | BKR | open_spot_parlay_legacy | 6-leg, 2 open (locked x3.477) | $30 (exempt) | locked x3.477 | $380.21 | open_spots_available |  |
-| 40 | bkr_legacy_730888303 | BKR | open_spot_parlay_legacy | 6-leg, 2 open (locked x10.421) | $30 (exempt) | locked x10.421 | $1139.46 | open_spots_available |  |
-| 41 | bkr_legacy_730737412 | BKR | open_spot_parlay_legacy | 7-leg, 2 open (locked x11.945) | $20 (exempt) | locked x11.945 | $870.71 | open_spots_available |  |
-| 42 | bkr_2026_742743614 | BKR | open_spot_parlay_2026 | 10-leg W13 card ticket: 0 won, 0 pending, 2 open | $20 | +7477 | $1515.4 | legs_pending_thru_MNF |  |
+| 35 | packers_sb#996867475 | BEO | superbowl | Green Bay Packers | $10.0 | 2800 | $280.0 | open |  |
+| 36 | kalshi_det_sb | KALSHI | superbowl | Detroit Lions (Yes) | $40.0 | 4.27c x937 | $897.0 | open |  |
+| 37 | kalshi_buf_chi_matchup | KALSHI | superbowl_matchup | Buffalo vs Chicago (Yes) | $30.18 | 5.33c x566 | $535.82 | open | 0.0700/0.0800 |
+| 38 | bkr_legacy_731536472 | BKR | open_spot_parlay_legacy | 4-leg, 2 open (locked x3.08) | $25 (exempt) | locked x3.08 | $280.68 | open_spots_available |  |
+| 39 | bkr_legacy_731063264 | BKR | open_spot_parlay_legacy | 6-leg, 1 open (locked x10.042) | $20 (exempt) | locked x10.042 | $383.42 | open_spots_available |  |
+| 40 | bkr_legacy_731062665 | BKR | open_spot_parlay_legacy | 6-leg, 2 open (locked x3.477) | $30 (exempt) | locked x3.477 | $380.21 | open_spots_available |  |
+| 41 | bkr_legacy_730888303 | BKR | open_spot_parlay_legacy | 6-leg, 2 open (locked x10.421) | $30 (exempt) | locked x10.421 | $1139.46 | open_spots_available |  |
+| 42 | bkr_legacy_730737412 | BKR | open_spot_parlay_legacy | 7-leg, 2 open (locked x11.945) | $20 (exempt) | locked x11.945 | $870.71 | open_spots_available |  |
+| 43 | bkr_2026_742743614 | BKR | open_spot_parlay_2026 | 10-leg W13 card ticket: 0 won, 0 pending, 2 open | $20 | +7477 | $1515.4 | legs_pending_thru_MNF |  |
 
-**Totals:** 42 rows · cash outlay $503.27 · bankroll-exempt outlay $226.62
+**Totals:** 43 rows · cash outlay $513.27 · bankroll-exempt outlay $226.62
 
 **Unused funding:** beo-bills-credit-freebet-1011560847 $17.39 (available); kalshi_bonus_credit $25.01 (available, expires 2026-12-14T18:30-08:00)
 
 ## Discrepancies for Andy to confirm (from book screens)
 1. ~~Ledger stale~~ **RESOLVED (Andy 12-03 21:32):** last BEO futures bet was #1016773387 CHI–JAX exacta, 11/19, $34.87 @ +2300, to win $802.01, Pending. Matches the ledger exactly. No BEO futures since then.
-2. **Ticket #994540980 is on two positions:** bills_sb ($50 @ +1000) and bills_packers_exacta ($45 @ +8300). One of the two numbers is wrong.
-3. **Ticket #995676044 is on two positions:** BUF Over 10.5 wins ($20 @ -135) and GB make playoffs Yes ($20 @ -120). Are these two separate tickets?
-4. **Several exactas share one ticket number** (994659710 x3, 994658662 x4, 1000995399 x5, 1003471850 x2, 1005664263 x2, 1007917596 x3, 1009963278 x3). Confirm each is a separately settled selection on a multi-pick BEO slip.
-5. **Pairs held more than once** (stacked on purpose?): GB–KC x4, BUF–SEA x3, and GB–BUF, GB–BAL, GB–CIN, GB–PIT and BUF–CHI (BEO + Kalshi) x2 each.
-6. **BUF–CHI exacta pay:** the Kalshi note says "$20 → $1,100", but the ledger has CHI–BUF at $20 @ +5400 = $1,080. CHI–KC is the one at +5500 = $1,100.
+2–5. **RESOLVED (Andy BEO pending paste 12-03 21:50, saved as beo-pending-2026-12-03.json):** BEO shows 35 pending futures, $524.71 staked. Shared ticket numbers (#994540980, #995676044 and the multi-pick slips) are real multi-selection slips, and every repeated pair is a separate wager. All 34 ledger rows match the paste on ticket, stake, price and to-win.
+6. **RESOLVED:** CHI–BUF is +5400, $20 to win $1,080. CHI–KC is +5500, $20 to win $1,100. The Kalshi note's "$1,100" was the wrong pair.
+NEW. **Missing from the ledger:** GB Super Bowl +2800, $10 to win $280, ticket #996867475, accepted 9/17. Now added to positions-reconciled.json (not the ledger). Note: the ledger's packers_sb current_stake_usd says $60, but its tickets add up to $69.12, or $79.12 with this one.
 7. **Bankroll-exempt flag:** only sea_buf #1009963278 is flagged. Promo-funded SF–BUF ($38.54), GB SB #1006468476 ($9.12) and CHI–JAX ($34.87) are treated as exempt here, per the free-reload rule.
 8. **$17.39 BEO Bills free-bet winnings** (beo-bills-credit-freebet-1011560847) are still marked "available" and never confirmed as posted. Are they in your BEO balance?
 9. ~~Kalshi~~ **RESOLVED (Andy 12-03 21:34):** both held at full size. BUF–CHI Yes 566 @ 5.33¢ ($30.18), now 7¢, worth $39.62 (+$9.44). DET SB Yes 937 @ 4.27¢ ($40.00), now 4¢, worth $37.48 (−$2.52). The **$25.01 bonus still expires about 12/14 at 6:30 PM PT.**

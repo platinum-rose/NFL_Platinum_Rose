@@ -27,6 +27,10 @@ for p in L['positions']:
             a,b=[AB.get(s.strip()) for s in p['selection'].split(' vs ')]
             r['teams']=[a,b]; r['kalshi_ticker'],r['kalshi_bid'],r['kalshi_ask']=kal(a,b)
         rows.append(r)
+# BEO ticket confirmed by Andy's 12-03 pending paste but missing from the ledger
+rows.append(dict(id='packers_sb#996867475',group='packers_sb',venue='BEO',market='superbowl',selection='Green Bay Packers',ticket='996867475',
+    stake=10.0,price=2800,to_win=280.0,status='open',funding='cash/unspecified',bankroll_exempt=False,accepted='2026-09-17',
+    source='Andy BEO pending paste 2026-12-03 (NOT in ledger)'))
 tk,bid,ask=kal('BUF','CHI')
 rows+= [dict(id='kalshi_det_sb',venue='KALSHI',market='superbowl',selection='Detroit Lions (Yes)',ticket='KXSB-27-DET',stake=40.00,mark='4c',mark_value=37.48,unrealized=-2.52,mark_source='Andy Kalshi screen 2026-12-03 21:34',
             price='4.27c x937',to_win=round(937-40.00,2),status='open',funding='cash',bankroll_exempt=False,source='Andy Kalshi screen 2026-12-03 (confirmed)'),
