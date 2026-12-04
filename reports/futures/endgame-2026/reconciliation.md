@@ -60,7 +60,7 @@ Generated 2026-12-04T05:18. Ledger as_of 2026-10-22 / last_updated 2026-11-19 (S
 6. **BUF–CHI exacta pay:** the Kalshi note says "$20 → $1,100", but the ledger has CHI–BUF at $20 @ +5400 = $1,080. CHI–KC is the one at +5500 = $1,100.
 7. **Bankroll-exempt flag:** only sea_buf #1009963278 is flagged. Promo-funded SF–BUF ($38.54), GB SB #1006468476 ($9.12) and CHI–JAX ($34.87) are treated as exempt here, per the free-reload rule.
 8. **$17.39 BEO Bills free-bet winnings** (beo-bills-credit-freebet-1011560847) are still marked "available" and never confirmed as posted. Are they in your BEO balance?
-9. **Kalshi:** DET SB Yes 937 @ 4.27¢ ($40.00) and BUF–CHI Yes 566 @ 5.33¢ ($30.18). Are both still held at those sizes? The **$25.01 bonus expires about 12/14 at 6:30 PM PT.**
+9. ~~Kalshi~~ **RESOLVED (Andy 12-03 21:34):** both held at full size. BUF–CHI Yes 566 @ 5.33¢ ($30.18), now 7¢, worth $39.62 (+$9.44). DET SB Yes 937 @ 4.27¢ ($40.00), now 4¢, worth $37.48 (−$2.52). The **$25.01 bonus still expires about 12/14 at 6:30 PM PT.**
 10. **open-parlays-2026.json is stale** (verified 10-28). It still shows #730846806 with 1 open slot (cashed 11-15 for $399.43) and #731063264 with 2 open (now 1, which must be a TOTAL). The table uses legacy-open-spot-parlays.json (your BKR paste from 11-15 plus the 11-29 fill).
 11. **NCAA my_futures.json (03-23) lists #730685358** ($25, 2 open, $859.19), but your 11-15 BKR paste doesn't have it. Did it lose or expire?
 12. **Legacy file lists the 11-16 9-team open-spot ticket ($15) as live.** The wagers file shows JAX -6 and CIN ML lost, so it's dead. The file also leaves out **#742743614** (12-03, $20, 2 open spots held for hedges), which is live only if its 7 pending legs win through MNF 12/7.

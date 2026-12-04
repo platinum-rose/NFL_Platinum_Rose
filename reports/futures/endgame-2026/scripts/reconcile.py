@@ -28,11 +28,11 @@ for p in L['positions']:
             r['teams']=[a,b]; r['kalshi_ticker'],r['kalshi_bid'],r['kalshi_ask']=kal(a,b)
         rows.append(r)
 tk,bid,ask=kal('BUF','CHI')
-rows+= [dict(id='kalshi_det_sb',venue='KALSHI',market='superbowl',selection='Detroit Lions (Yes)',ticket='KXSB DET',stake=40.00,
-            price='4.27c x937',to_win=round(937-40.00,2),status='open',funding='cash',bankroll_exempt=False,source='memory/Andy 2026-11-14'),
+rows+= [dict(id='kalshi_det_sb',venue='KALSHI',market='superbowl',selection='Detroit Lions (Yes)',ticket='KXSB-27-DET',stake=40.00,mark='4c',mark_value=37.48,unrealized=-2.52,mark_source='Andy Kalshi screen 2026-12-03 21:34',
+            price='4.27c x937',to_win=round(937-40.00,2),status='open',funding='cash',bankroll_exempt=False,source='Andy Kalshi screen 2026-12-03 (confirmed)'),
         dict(id='kalshi_buf_chi_matchup',venue='KALSHI',market='superbowl_matchup',selection='Buffalo vs Chicago (Yes)',ticket=tk,stake=30.18,
             price='5.33c x566',to_win=round(566-30.18,2),status='open',funding='cash',bankroll_exempt=False,teams=['BUF','CHI'],kalshi_ticker=tk,
-            kalshi_bid=bid,kalshi_ask=ask,source='memory/Andy 2026-11-14')]
+            kalshi_bid=bid,kalshi_ask=ask,mark='7c',mark_value=39.62,unrealized=9.44,mark_source='Andy Kalshi screen 2026-12-03 21:34',source='Andy Kalshi screen 2026-12-03 (confirmed)')]
 for x in LEG['tickets']:
     rows.append(dict(id=f"bkr_legacy_{x['ticket_number']}",venue='BKR',market='open_spot_parlay_legacy',selection=f"{x['total_legs']}-leg, {x['open_spots']} open (locked x{x['locked_multiplier']})",
         ticket=x['ticket_number'],stake=x['stake_usd'],price=f"locked x{x['locked_multiplier']}",to_win=x['book_displayed_returns_usd'],
