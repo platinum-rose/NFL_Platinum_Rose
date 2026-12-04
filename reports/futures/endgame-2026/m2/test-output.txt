@@ -1,0 +1,21 @@
+  2025 AFC tiebreak log:
+    (('NE', 'DEN'), 'common games pct (min 4)', ('DEN',))
+    (('BUF', 'HOU'), 'head-to-head', ('HOU',))
+  2025 NFC tiebreak log:
+    (('DET', 'MIN'), 'head-to-head', ('MIN',))
+    (('ATL', 'CAR', 'TB'), 'head-to-head', ('CAR',))
+    (('ATL', 'TB'), 'common games pct', ('TB',))
+    (('LAR', 'SF'), 'common games pct', ('LAR',))
+    (('PHI', 'CHI'), 'head-to-head', ('CHI',))
+PASS test_2025_logs
+  NFC South 2025 path: [(('CAR', 'TB', 'ATL'), 'head-to-head', ('CAR',))]
+PASS test_2025_nfc_south_three_way
+PASS test_2025_official_seeds
+PASS test_combined_ranking_shared_rank
+PASS test_one_club_per_division_reduction
+PASS test_three_club_div_restart_two_club
+PASS test_two_club_div_h2h
+PASS test_wc_common_games_minimum_four
+PASS test_wc_sweep_and_swept
+PASS test_wc_two_club_no_h2h_goes_to_conference
+10/10 passed
