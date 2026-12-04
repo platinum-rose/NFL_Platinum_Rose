@@ -1,5 +1,7 @@
 # Andy's Weekly Card-Building Process — v1 (locked 2026-09-15, drafted 2026-09-13)
 
+> **Single-book stacks (Andy 2026-12-03):** every parlay/stack proposal uses ONE book for all its legs (Andy can't combine legs across books). Shop prices per stack, not per leg; a leg only available elsewhere goes on a separate ticket.
+
 This is the repeatable process for building Andy's Sunday card, based on his standing tendencies. Each
 section is a template slot to fill in fresh every week, not something to rebuild from scratch. Promoted out
 of `scratch/` on 2026-09-15 — this is the standing Sunday template going forward, not a draft.
