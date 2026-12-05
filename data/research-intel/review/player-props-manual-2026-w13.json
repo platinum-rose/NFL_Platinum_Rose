@@ -1118,6 +1118,66 @@
     ],
     "positive_correlations": []
    }
+  },
+  {
+   "id": "prop__manual15447__malachi_fields__receiving_yards",
+   "player": "Malachi Fields",
+   "team": "NYG",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "40+",
+   "side": "over",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Ian Undery (Action Network)",
+   "source_article_id": 15447,
+   "source_url": "https://www.actionnetwork.com/nfl/",
+   "rationale": "Undery: prop angle that stands out, Fields 40+ receiving yards (pairs with SF cover + Under 46.5)",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "NYG_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manualAN__jordan_addison__anytime_td",
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+170 to +205",
+   "book": "n/a (Action Network expert feed)",
+   "analyst": "Action Network expert feed (Gallant +205, TAN Pod +170, Neiffer +205)",
+   "source_article_id": null,
+   "source_url": null,
+   "rationale": "3 AN experts: Addison anytime TD. Added by hand: Addison is missing from the roster map (NFL.com Fri report lists him MIN, questionable, thumb).",
+   "flag": "Q (thumb)",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "MIN_offense"
+    ],
+    "positive_correlations": []
+   }
   }
  ]
 }

@@ -3,6 +3,7 @@ import {
   calculateParlayOdds,
   extractCuratedPlayerProps,
   buildCuratedParlayCards,
+  actionNetworkExpertProps,
   renderMarkdown,
   renderHtml,
 } from '../../scripts/build-player-props-intel.js';
@@ -275,5 +276,52 @@ describe('player props intelligence and parlay builder', () => {
       'Jayden Daniels|interceptions|over|0.5|+171',
     ]);
     expect(props.find((p) => p.player === 'Bucky Irving' && p.category === 'rush_attempts').rationale).toMatch(/Irving has only gone Over/);
+  });
+  it('turns Action Network expert-feed custom picks into props (initial + last name resolved per game)', () => {
+    const rosterMap = new Map([
+      ['Tony Pollard', { team: 'TEN', position: 'RB' }],
+      ['Jayden Daniels', { team: 'WSH', position: 'QB' }],
+      ['Rhamondre Stevenson', { team: 'NE', position: 'RB' }],
+      ['Marvin Harrison Jr.', { team: 'HOU', position: 'WR' }],
+      ['DJ Moore', { team: 'BUF', position: 'WR' }],
+      ['Dalton Moore', { team: 'NE', position: 'WR' }],
+    ]);
+    const teamGameMap = new Map([
+      ['WAS', { game: 'WAS @ TEN', game_slate: 'Sunday Early Window' }], ['TEN', { game: 'WAS @ TEN', game_slate: 'Sunday Early Window' }],
+      ['BUF', { game: 'BUF @ NE', game_slate: 'Sunday Late Window' }], ['NE', { game: 'BUF @ NE', game_slate: 'Sunday Late Window' }],
+      ['HOU', { game: 'HOU @ PIT', game_slate: 'Sunday Night' }], ['PIT', { game: 'HOU @ PIT', game_slate: 'Sunday Night' }],
+    ]);
+    const picks = [
+      { pick_id: 1, game: 'WAS@TEN', expert: 'Nick Giffen', play: 'T.Pollard u16.5 Longest Rush', odds: -124, units: 1.24, type: 'custom', period: 'game', expert_record: { units_net: 12.06 } },
+      { pick_id: 2, game: 'WAS@TEN', expert: 'Ryan Minion', play: 'J.Daniels Anytime TD Scorer Yes', odds: 250, units: 1, type: 'custom', period: 'game' },
+      { pick_id: 3, game: 'BUF@NE', expert: 'Action Pod', play: 'R.Stevenson 40+ Receiving Yards Yes', odds: 525, units: 0.19, type: 'custom', period: 'game' },
+      { pick_id: 4, game: 'HOU@PIT', expert: 'Derek Carty', play: 'M.Harrison u1.5 Recs', odds: 135, units: 1, type: 'custom', period: 'game' },
+      { pick_id: 5, game: 'BUF@NE', expert: 'Grant Neiffer', play: 'D.Moore Anytime TD Scorer Yes', odds: 235, units: 0.5, type: 'custom', period: 'game' },
+      { pick_id: 6, game: 'GB@NO', expert: 'Action Pod', play: 'Packers To Lead After Every Quarter', odds: 155, units: 0.65, type: 'custom', period: 'game' },
+      { pick_id: 7, game: 'WAS@TEN', expert: 'X', play: 'WAS -3.5', odds: -110, units: 1, type: 'spread_away', period: 'game' },
+    ];
+    const { props, unresolved } = actionNetworkExpertProps(picks, { rosterMap, teamGameMap, week: 13 });
+    const key = (p) => `${p.player}|${p.category}|${p.side}|${p.line}|${p.price}`;
+    expect(props.map(key).sort()).toEqual([
+      'Jayden Daniels|anytime_td|yes|null|+250',
+      'Marvin Harrison Jr.|receptions|under|1.5|+135',
+      'Rhamondre Stevenson|receiving_yards|over|40+|+525',
+      'Tony Pollard|longest_play|under|16.5|-124',
+    ]);
+    expect(props.find((p) => p.player === 'Tony Pollard').analyst).toBe('Nick Giffen (Action Network expert feed)');
+    expect(props.find((p) => p.player === 'Tony Pollard').game).toBe('WAS @ TEN');
+    // D.Moore is ambiguous in BUF@NE (DJ Moore BUF, Dalton Moore NE); the team-level pick has no player
+    expect(unresolved.map((u) => u.play).sort()).toEqual(['D.Moore Anytime TD Scorer Yes', 'Packers To Lead After Every Quarter']);
+  });
+
+  it('parses stat-first prop lines with a book inside the price (AN Giffen W13 format)', () => {
+    const rosterMap = new Map([['Tony Pollard', { team: 'TEN', position: 'RB' }], ['Rhamondre Stevenson', { team: 'NE', position: 'RB' }]]);
+    const teamGameMap = new Map([['TEN', { game: 'WAS @ TEN', game_slate: 'Sunday Early Window' }], ['NE', { game: 'BUF @ NE', game_slate: 'Sunday Late Window' }]]);
+    const body = 'Pick: Tony Pollard Longest Rush Under 16.5 Yards (-120 at bet365)\nI have Stevenson at 12.5.\nPick: Rhamondre Stevenson Longest Rush Under 14.5 Yards (-108 at FanDuel)';
+    const props = extractCuratedPlayerProps([{ id: 15545, author: 'Nick Giffen', source: 'Action Network', body }], { rosterMap, teamGameMap, week: 13 });
+    expect(props.map((p) => `${p.player}|${p.category}|${p.side}|${p.line}|${p.price}`).sort()).toEqual([
+      'Rhamondre Stevenson|longest_play|under|14.5|-108',
+      'Tony Pollard|longest_play|under|16.5|-120',
+    ]);
   });
 });

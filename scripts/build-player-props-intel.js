@@ -236,8 +236,13 @@ const HEADLINE_NAME = String.raw`[A-Z][a-zA-Z.'-]*(?:\s+[A-Z][a-zA-Z.'-]*){0,3}`
 const HEADLINE_TAGGED_RE = new RegExp(String.raw`^(${HEADLINE_NAME})\s*\((?:[A-Z]{2,3})\)\s+(.*)$`);
 const HEADLINE_STAT_LEAD_RE = /^(Longest|Rush|Rushing|Receiving|Passing|Pass|Total|Alt|Alternate|Anytime|First|Last|Tackles|Sacks|Receptions|Completions|Interceptions)\b/;
 const HEADLINE_OWN_NAME_RE = new RegExp(String.raw`^${HEADLINE_NAME}\s+(?:Over|Under|\d+\+)`);
+// Stat-first lines (Action Network, Nick Giffen W13): "Tony Pollard Longest Rush Under 16.5 Yards (-120 at bet365)"
+// -> "• Tony Pollard Under 16.5 Longest Rush Yards (-120 at bet365)". The name group is lazy so it stops at the first
+// stat word ("Tony Pollard" + "Longest Rush", not "Tony Pollard Longest" + "Rush").
+const STAT_FIRST_RE = new RegExp(String.raw`([A-Z][a-zA-Z.'-]*(?:\s+[A-Z][a-zA-Z.'-]*){0,3}?)\s+((?:Longest|Rushing|Receiving|Passing|Kicking|Rush|Pass|Total)\b[A-Za-z +]{0,30}?)\s+(Over|Under)\s*(\d+(?:\.\d+)?)`, 'g');
 export function normalizeHeadlineProps(raw = '') {
-  return String(raw || '').split(/\r?\n/).map((line) => {
+  return String(raw || '').split(/\r?\n/).map((line0) => {
+    const line = /\(\s*[+-]\d{3,5}/.test(line0) ? line0.replace(STAT_FIRST_RE, (m, name, stat, side, num) => `• ${name} ${side} ${num} ${stat.trim()}`) : line0;
     if (!/\(\s*[+-]\d{3,5}\s*\)/.test(line) || !/\((?:[A-Z]{2,3})\)/.test(line)) return line;
     let current = null;
     let changed = false;
@@ -255,6 +260,104 @@ export function normalizeHeadlineProps(raw = '') {
     });
     return changed ? out.join('; ') : line;
   }).join('\n');
+}
+
+// Action Network expert-picks feed (scripts/intel/an-expert-picks-capture.mjs week ledger). Its "custom" picks are player
+// props ("T.Pollard u16.5 Longest Rush", "J.Daniels Anytime TD Scorer Yes", "R.Stevenson 40+ Receiving Yards Yes").
+// Names are initial + last name, resolved against the roster map within the pick's two teams; ambiguous or missing
+// names (kickers are not on the roster map) and team-level picks go to `unresolved` instead of being guessed.
+const AN_TEAM_FIX = { JAC: 'JAX', LA: 'LAR', WSH: 'WAS' };
+const NAME_SUFFIX_RE = /\s+(Jr\.?|Sr\.?|II|III|IV|V)$/i;
+const AN_STATS = [
+  [/^longest/i, 'longest_play', 'Longest Play', 'other'],
+  [/rush\w*\s*att/i, 'rush_attempts', 'Rush Attempts', 'rushing'],
+  [/pass\w*\s*att/i, 'pass_attempts', 'Pass Attempts', 'passing'],
+  [/rush\w*\s*(yds|yards)/i, 'rushing_yards', 'Rushing Yards', 'rushing'],
+  [/rec\w*\s*(yds|yards)/i, 'receiving_yards', 'Receiving Yards', 'receiving'],
+  [/pass\w*\s*(yds|yards)/i, 'passing_yards', 'Passing Yards', 'passing'],
+  [/^(recs|receptions)/i, 'receptions', 'Receptions', 'receiving'],
+  [/^int/i, 'interceptions', 'Interceptions', 'passing'],
+  [/kicking/i, 'kicking_points', 'Kicking Points', 'other'],
+  [/^tds?$|touchdowns/i, 'multi_td', 'Touchdowns', 'touchdown'],
+  [/complet/i, 'completions', 'Completions', 'passing'],
+];
+export function actionNetworkExpertProps(picks = [], ctx = {}) {
+  const rosterMap = ctx.rosterMap || new Map();
+  const teamGameMap = ctx.teamGameMap || new Map();
+  const idx = new Map();
+  for (const [name, info] of rosterMap) {
+    const parts = name.replace(NAME_SUFFIX_RE, '').trim().split(/\s+/);
+    if (parts.length < 2) continue;
+    const k = `${parts[0][0].toUpperCase()}.${parts.slice(1).join(' ').toLowerCase()}`;
+    if (!idx.has(k)) idx.set(k, []);
+    idx.get(k).push({ name, team: AN_TEAM_FIX[info.team] || info.team, position: info.position });
+  }
+  const props = [];
+  const unresolved = [];
+  const seen = new Set();
+  for (const p of picks) {
+    if (p.type !== 'custom' || (p.period && p.period !== 'game')) continue;
+    const play = String(p.play || '').trim();
+    const brief = { expert: p.expert, game: p.game, play };
+    const teams = String(p.game || '').split('@').map((t) => AN_TEAM_FIX[t] || t);
+    const m = play.match(/^([A-Z])\.\s?(\S+)\s+(.*)$/);
+    if (!m) { unresolved.push({ ...brief, reason: 'no player name' }); continue; }
+    let last = m[2];
+    let rest = m[3];
+    let cands = (idx.get(`${m[1]}.${last.toLowerCase()}`) || []).filter((c) => teams.includes(c.team));
+    if (cands.length === 0) { // two-word last names ("A.St. Brown")
+      const two = rest.match(/^(\S+)\s+(.*)$/);
+      if (two) {
+        const c2 = (idx.get(`${m[1]}.${`${last} ${two[1]}`.toLowerCase()}`) || []).filter((c) => teams.includes(c.team));
+        if (c2.length) { cands = c2; last = `${last} ${two[1]}`; rest = two[2]; }
+      }
+    }
+    // Same initial + last name in one game (C.Williams = Caleb, QB, vs CJ, WR): a passing stat picks the QB.
+    if (cands.length > 1 && /pass|int|complet/i.test(rest)) {
+      const qbs = cands.filter((c) => c.position === 'QB');
+      if (qbs.length === 1) cands = qbs;
+    }
+    if (cands.length !== 1) { unresolved.push({ ...brief, reason: cands.length ? 'ambiguous name' : 'not on roster map for this game' }); continue; }
+    const { name: player, team } = cands[0];
+    let category; let label; let statType; let side; let line = null;
+    let d;
+    if ((d = rest.match(/^([ou])(\d+(?:\.\d+)?)\s+(.+)$/i))) {
+      side = d[1].toLowerCase() === 'o' ? 'over' : 'under'; line = d[2];
+      const hit = AN_STATS.find(([re]) => re.test(d[3].trim()));
+      if (!hit) { unresolved.push({ ...brief, reason: `unknown stat "${d[3]}"` }); continue; }
+      [, category, label, statType] = hit;
+    } else if (/^anytime td/i.test(rest)) {
+      category = 'anytime_td'; label = 'Anytime Touchdown Scorer'; statType = 'touchdown'; side = 'yes';
+    } else if (/^first td/i.test(rest)) {
+      category = 'first_td'; label = 'First Touchdown Scorer'; statType = 'touchdown'; side = 'yes';
+    } else if ((d = rest.match(/^(\d+)\+\s+(.+?)(?:\s+Yes)?$/i))) {
+      side = 'over'; line = `${d[1]}+`;
+      const hit = AN_STATS.find(([re]) => re.test(d[2].trim()));
+      if (!hit) { unresolved.push({ ...brief, reason: `unknown stat "${d[2]}"` }); continue; }
+      [, category, label, statType] = hit;
+    } else { unresolved.push({ ...brief, reason: 'unparsed market' }); continue; }
+    const g = teamGameMap.get(team);
+    if (!g) { unresolved.push({ ...brief, reason: `no Week game for ${team}` }); continue; }
+    const key = `${p.expert}|${player}|${category}|${side}|${line}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const odds = Number(p.odds);
+    const price = Number.isFinite(odds) ? (odds > 0 ? `+${odds}` : `${odds}`) : 'n/a';
+    const units = Number(p.units) || 0;
+    const tier = units >= 1 ? 1 : units >= 0.5 ? 2 : 3;
+    const net = p.expert_record?.units_net;
+    props.push({
+      id: `prop__an${p.pick_id ?? 'x'}__${player.toLowerCase().replace(/[^a-z0-9]+/g, '_')}__${category}`,
+      player, team, game: g.game, game_slate: g.game_slate, category, category_label: label, stat_type: statType,
+      line, side, price, book: 'n/a (Action Network expert feed)',
+      analyst: `${p.expert} (Action Network expert feed)`, source_article_id: null, source_url: null,
+      rationale: `${p.expert}: ${play} (${price}, ${units}u${Number.isFinite(net) ? `; last-month ${net >= 0 ? '+' : ''}${net.toFixed(1)}u` : ''})`,
+      week: ctx.week ?? null, tier, tier_label: tier === 1 ? 'Tier 1: Featured Pick' : tier === 2 ? 'Tier 2: Secondary Pick' : 'Tier 3: Depth Pick',
+      weight: tier === 1 ? 1.0 : tier === 2 ? 0.7 : 0.4, source_lane: 'action_network_expert_feed',
+      parlay_utility: { role: 'Expert feed', synergy_tags: [category, `${team}_offense`], positive_correlations: [] },
+    });
+  }
+  return { props, unresolved };
 }
 
 /**
@@ -284,7 +387,7 @@ export function extractCuratedPlayerProps(articles = [], ctx = {}) {
   // Action Network/Walter Football/Sharp Football all use for single-prop callouts,
   // e.g. "Jameson Williams 60+ Yards ( -112 )" or "DJ Moore First Touchdown Scorer ( +1000 )".
   // Player name: 1-4 Title-Case words (allows initials like "A.J.", apostrophes, hyphens).
-  const PROP_LINE_RE = /([A-Z][a-zA-Z.'-]*(?:\s+[A-Z][a-zA-Z.'-]*){0,3})\s+((?:Over|Under|\d+\+|First Touchdown Scorer|Anytime Touchdown Scorer|Last Touchdown Scorer|To Score \d)[^(]{0,90}?)\(\s*([+-]\d{3,5})\s*\)/g;
+  const PROP_LINE_RE = /([A-Z][a-zA-Z.'-]*(?:\s+[A-Z][a-zA-Z.'-]*){0,3})\s+((?:Over|Under|\d+\+|First Touchdown Scorer|Anytime Touchdown Scorer|Last Touchdown Scorer|To Score \d)[^(]{0,90}?)\(\s*([+-]\d{3,5})(?:\s+at\s+[^)]{1,25})?\s*\)/g;
 
   const CATEGORY_RULES = [
     // Longest-play first: "Longest Rush Yards" would otherwise hit the rushing-yards rule.
@@ -1186,6 +1289,20 @@ async function main() {
     }
     console.log(`✍️  Manual props merged: ${added} of ${extra.length} (${path.relative(ROOT, manualPath)})`);
   }
+  // Action Network expert-feed props (local ledger from scripts/intel/an-expert-picks-capture.mjs).
+  const anPath = path.join(ROOT, 'data', 'research-intel', 'action-network-picks', `an-expert-picks-${currentSeason}-week${currentWeek}.json`);
+  let anUnresolved = [];
+  if (fs.existsSync(anPath)) {
+    const raw = JSON.parse(fs.readFileSync(anPath, 'utf8'));
+    const list = Array.isArray(raw) ? raw : Array.isArray(raw.picks) ? raw.picks : Object.values(raw.picks || {});
+    const now = Date.now();
+    const upcoming = list.filter((x) => !x.starts_at || Date.parse(x.starts_at) > now);
+    const an = actionNetworkExpertProps(upcoming, { rosterMap, teamGameMap: weekGames.teamGameMap, week: currentWeek });
+    props.push(...an.props);
+    anUnresolved = an.unresolved;
+    console.log(`📡 Action Network expert-feed props: ${an.props.length} added, ${an.unresolved.length} unresolved (${path.relative(ROOT, anPath)})`);
+  }
+
 
   const summary = {
     articles_scanned: loaded.rows.length,
@@ -1204,6 +1321,7 @@ async function main() {
     summary,
     parlayCards,
     props,
+    an_feed_unresolved: anUnresolved,
   };
 
   fs.mkdirSync(OUT_DIR_DATA, { recursive: true });
