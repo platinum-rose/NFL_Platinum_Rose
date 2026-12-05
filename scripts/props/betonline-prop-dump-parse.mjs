@@ -27,6 +27,8 @@ const DEFAULT_STOP_LABELS = new Set([
 ]);
 
 export const MARKET_PATTERNS = [
+  // 2026-12-05 W13: BEO added 'Jacory Croskey-Merritt Fantasy Points Std ESPN PPR'; it failed the acceptance gate as 'unknown'.
+  ['fantasy_points', /\bfantasy points\b/i],
   ['rush_rec_yds', /\brushing\s*(?:\+|and)\s*receiving yards$/i],
   ['pass_yds', /\bpassing yards$/i],
   ['pass_cmp', /\bcompletions$/i],

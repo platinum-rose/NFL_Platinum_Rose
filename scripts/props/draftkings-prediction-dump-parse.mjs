@@ -163,6 +163,21 @@ export function resolveTeamForPlayer(playerName, awayTeam, homeTeam) {
         }
       }
     }
+    // 3b. 2026-12-05: short/long first names ("Gregory Desrosiers Jr." on DKP = "Greg Desrosiers Jr." on the roster).
+    // Same last name (suffix ignored), first names share a 3+ letter prefix, and the team is in THIS game. Exactly one hit only.
+    const strip = (n) => suffixes.reduce((x, suf) => (x.endsWith(suf) ? x.slice(0, -suf.length) : x), n).trim();
+    const [pf, ...pl] = strip(playerName).split(/\s+/);
+    const pLast = pl.join(' ').toLowerCase();
+    const inGame = new Set([awayTeam, homeTeam].filter(Boolean).map((t) => normalizeTeamAbbr(TEAM_ABBR_MAP[t] || t)));
+    if (pf && pLast && inGame.size) {
+      const hits = Object.entries(ROSTER_MAP).filter(([n, v]) => {
+        const [rf, ...rl] = strip(n).split(/\s+/);
+        if (!rf || rl.join(' ').toLowerCase() !== pLast || !inGame.has(normalizeTeamAbbr(v?.team))) return false;
+        const k = Math.min(rf.length, pf.length);
+        return k >= 3 && rf.slice(0, k).toLowerCase() === pf.slice(0, k).toLowerCase();
+      });
+      if (hits.length === 1) return normalizeTeamAbbr(hits[0][1].team);
+    }
   }
 
   // 4. ESPN full rosters (every player, depth included). Added 2026-11-04: roster-map-latest.json only carries ~845
@@ -342,16 +357,20 @@ export function parseGameLinesSection(rawText, weekNum = null, seasonYear = 2026
         }
       }
 
-      const spreadAway = lines[i+3];
-      const spreadAwayProb = lines[i+4];
-      const totalOverLine = lines[i+6];
-      const totalOverProb = lines[i+7];
-      const mlAwayProb = lines[i+8];
-      const spreadHome = lines[i+9];
-      const spreadHomeProb = lines[i+10];
-      const totalUnderLine = lines[i+12];
-      const totalUnderProb = lines[i+13];
-      const mlHomeProb = lines[i+14];
+      // 2026-12-05: DK now prints the 'Spread / Total Points / To Win' header between the team names and the prices
+      // for every game after the first, which shifted every fixed offset below. Skip it when present.
+      let o = i + 3;
+      while (['Spread', 'Total Points', 'To Win'].includes(lines[o])) o++;
+      const spreadAway = lines[o];
+      const spreadAwayProb = lines[o+1];
+      const totalOverLine = lines[o+3];
+      const totalOverProb = lines[o+4];
+      const mlAwayProb = lines[o+5];
+      const spreadHome = lines[o+6];
+      const spreadHomeProb = lines[o+7];
+      const totalUnderLine = lines[o+9];
+      const totalUnderProb = lines[o+10];
+      const mlHomeProb = lines[o+11];
 
       const awayAbbr = TEAM_ABBR_MAP[away] || away;
       const homeAbbr = TEAM_ABBR_MAP[home] || home;
