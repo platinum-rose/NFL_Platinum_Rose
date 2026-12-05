@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Thu 2026-12-03 ~8:35 PM PT (Claude Team 2 / H2C2: TNF W13 closed). Reconcile live git first (`git log -3` only).
+Updated: Sat 2026-12-05 ~12:40 PM PT (Claude Team 2 / H2C2: SC five Friday update done; waiting on Antigravity Pass 2). Reconcile live git first (`git log -3` only).
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`. origin at 0de70c6f (Andy pushed 12/3 1:26 PM). Local ahead: 9dd9ad97 (Andy's CLAUDE.md/GAME_SYNTHESIS edits) + this session's TNF commit. **Andy: `git push origin claude/w5-prop-cards-2026-10-11` from Windows.**
@@ -21,8 +21,9 @@ Updated: Thu 2026-12-03 ~8:35 PM PT (Claude Team 2 / H2C2: TNF W13 closed). Reco
 - Model: KC side PLAY (s9) won; BKR moved KC -1.5 -> KC +1 on Thu. Card: reports/bets/2026-w13-tnf-card.md (all deltas, inactives, LB narrative). AI record: data/official-picks/ai-proposals/2026-w13.json (22 proposals).
 
 ## NEXT (Claude Team 2 owns through MNF 12/7)
-1. **SC five:** lines data/supercontest/week-13-lines.json; first-look JAX +3.5, MIA +16.5, TB -7, CAR +6.5, ARI +4.5. Recompute after Friday availability; Andy confirms lock time.
-2. **Antigravity W13 Pass 2** running (Andy pasted 12/3 ~2:54 PM; due Sat noon) -> fold data/podcasts/youtube-extracted-picks-2026-w13.json into the Sunday card.
+0. **Thu 12/3 9:30 PM readiness audit:** Friday gate RED 9 (was 12). Refreshed w13-pull.json, projected starters, alpha packet, BKR public gamelines (14 games). Remaining: L1 BKR SGP capture (Windows), Q3 FTN W13, E2 Grok threads, E6 podcasts (YT file pending review, Pass 2 Sat), E8 bookmark sync, E9 media queue, S1 queue (build last), M-news/M-qb (Fri). Report: reports/intel/gates/w13-final-gate-friday.md
+1. **SC five DONE (pending Andy/Amanda + lock time):** MIA +16.5, JAX +3.5, CAR +6.5, ARI +4.5, PIT +2.5 (PIT replaces TB -7: Herbert full Fri, mkt TB -6). reports/bets/2026-w13-sc-five.md; fair re-run reports/intel/w13-model/fair-lines-w13-fri1205.json (DK 12/5 + Fri report ADJ); proposals w13-sc-1..5.
+2. **Antigravity W13 Pass 2 NOT LANDED as of Sat 12:35 PM** (youtube-extracted-picks-2026-w13.json is still Pass 1, Wed 3:19 PM, pending_andy_review). Fold in when it lands, then Sunday card. Fri flags: CIN Burrow Q, ATL Penix Q (DNP), GB long Q list; DAL/SEA statuses Sat.
 3. **Sunday card after Fri injury report:** fair-line re-run (reports/intel/w13-model), BKR refresh `NODE_USE_ENV_PROXY=1 node scripts/props/bkr-public-lines.mjs --league nfl --week 13 --gamelines` (12/3 3:48 PM file has KC +1/43), OddsPapi props (usage 12/3 ~12 of 250), per-game synthesis; JAX@CHI wind (Under 44.5 is on the live weekend parlay); KC LBs Bolton/Tranquill hit 11 T+A each (narrative held).
 4. BKR logged-in prop capture needs Windows: `npm run props:bkr:launch` then `runbkrprops.cmd` (CDP 9222; device can't reach).
 5. Backlog: fix rules.py R12-2 main-line check; podcast-ingest.log not written since 10/14 (Windows task?); schedule bkr-public-lines.mjs; roster_vet plain-name gap; paper W9/W10; publish-alejandro --week; register-oddspapi-cadence.ps1; Yahoo waivers.
