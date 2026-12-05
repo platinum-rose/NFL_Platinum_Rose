@@ -1,0 +1,153 @@
+{
+ "schema": "twitter_media_queue_v1",
+ "season": 2026,
+ "week": 13,
+ "built_at": "2026-12-05T20:42:48+00:00",
+ "sources": [
+  "data/research-intel/twitter-video-queue.json (bookmarks agent)",
+  "data/research-intel/grok-thread-prompt-latest.md (thread scanner 12/5 12:04 PM)",
+  ".nfl/reports/twitter-bookmarks/"
+ ],
+ "note": "Built Sat 12/5 by Claude Team 2 after the bookmark sweep. Gemini Vision is HTTP 402 (out of credit), so image items use tweet text; 3 image/link items stay pending.",
+ "counts": {
+  "video:skipped": 1,
+  "thread_text:done": 5,
+  "image_or_chart:done": 3,
+  "image_or_chart:pending": 2,
+  "linked_article:pending": 1
+ },
+ "items": [
+  {
+   "kind": "video",
+   "author": "thepropguru_",
+   "tweet_url": "https://x.com/thepropguru_/status/2128111957890789474",
+   "target_game": "KC@LAR",
+   "stated_reason": "",
+   "status": "skipped",
+   "method": "post-game",
+   "processed_at": "2026-12-05",
+   "result": "TNF picks thread; game final (KC 17-10). No Sunday value."
+  },
+  {
+   "kind": "thread_text",
+   "author": "thepropguru_",
+   "tweet_url": "https://x.com/thepropguru_/status/2128920688857870781",
+   "target_game": "WAS@TEN + 2 more",
+   "stated_reason": "",
+   "status": "done",
+   "method": "bookmark vault thread text (8 tweets)",
+   "processed_at": "2026-12-05",
+   "result": "Sunday 3 picks; #1 Commanders WR with Antonio Williams OUT vs TEN pass D (32nd vs WR rec yds). Video not reviewed."
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "Fantasy4Casts",
+   "tweet_url": "https://x.com/Fantasy4Casts/status/2128910746553557009",
+   "target_game": "JAX@CHI, CIN@CLE, WAS@TEN",
+   "stated_reason": "",
+   "status": "done",
+   "method": "tweet text (Gemini OCR 402)",
+   "processed_at": "2026-12-05",
+   "result": "Weather #3: CHI 52F rain 91%, 10->13 mph, gusts 18->25. CLE 97% heavy rain, 15->21 mph, gusts 27->36. TEN 98% storms, 16 mph, gusts 29."
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "Fantasy4Casts",
+   "tweet_url": "https://x.com/Fantasy4Casts/status/2129004546454114600",
+   "target_game": "SF@NYG, CIN@CLE, ATL, LAC@TB",
+   "stated_reason": "",
+   "status": "done",
+   "method": "tweet text (Gemini OCR 402)",
+   "processed_at": "2026-12-05",
+   "result": "Sat injury update: Purdy did not travel, Q (personal); Burrow left Fri practice early, downgraded to limited, Q (Taylor confident); Penix Q (back, DNP)."
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "RotoWireNFL",
+   "tweet_url": "https://x.com/RotoWireNFL/status/2129009650318139888",
+   "target_game": "all",
+   "stated_reason": "",
+   "status": "done",
+   "method": "tweet text (Gemini OCR 402)",
+   "processed_at": "2026-12-05",
+   "result": "Purdy did not travel/Q personal; Cook off report; Burrow Q expected to play; Herbert full, Q; Aiyuk undecided."
+  },
+  {
+   "kind": "thread_text",
+   "author": "salbets_",
+   "tweet_url": "https://x.com/salbets_/status/2128851084495974440",
+   "target_game": "MIA@DEN + TD parlay",
+   "stated_reason": "",
+   "status": "done",
+   "method": "bookmark vault thread text (14 tweets)",
+   "processed_at": "2026-12-05",
+   "result": "TD parlay incl. Jonah Coleman 2+ TD (DEN -16.5)."
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "CodyBrownBets",
+   "tweet_url": "https://x.com/CodyBrownBets/status/2128874727053660199",
+   "target_game": "multiple",
+   "stated_reason": "",
+   "status": "pending",
+   "method": "images not OCR (Gemini 402)",
+   "processed_at": "2026-12-05",
+   "result": "Coach-quote thread; slides are images. Needs a visual pass."
+  },
+  {
+   "kind": "linked_article",
+   "author": "thepropdealer",
+   "tweet_url": "https://x.com/thepropdealer/status/2128982056235393189",
+   "target_game": "multiple",
+   "stated_reason": "",
+   "status": "pending",
+   "method": "link card only",
+   "processed_at": "2026-12-05",
+   "result": "10-prop parlay behind a load link; legs not in tweet text."
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "ParlayAnalyzer",
+   "tweet_url": "https://x.com/ParlayAnalyzer/status/2128895638247199153",
+   "target_game": "8 games",
+   "stated_reason": "",
+   "status": "pending",
+   "method": "image not OCR (Gemini 402)",
+   "processed_at": "2026-12-05",
+   "result": "8-leg ATD parlay slip image."
+  },
+  {
+   "kind": "thread_text",
+   "author": "BFawkes22",
+   "tweet_url": "https://x.com/BFawkes22/status/2128871804794261636",
+   "target_game": "slate",
+   "stated_reason": "",
+   "status": "done",
+   "method": "tweet text",
+   "processed_at": "2026-12-05",
+   "result": "Sharp (books): NE +10.5/+10, TEN +6/+5.5, MIN -6/-6.5, JAX +4/+3.5/+3, PIT +3/+2.5."
+  },
+  {
+   "kind": "thread_text",
+   "author": "PatrickE_Vegas",
+   "tweet_url": "https://x.com/PatrickE_Vegas/status/2128524544893927534",
+   "target_game": "slate",
+   "stated_reason": "",
+   "status": "done",
+   "method": "tweet text",
+   "processed_at": "2026-12-05",
+   "result": "Caesars sharp: KC -1.5, PHI -3.5, TEN +6/+5.5, NO +7, DET@ATL Over 52.5/53.5, JAX@CHI Under 49 -> 46."
+  },
+  {
+   "kind": "thread_text",
+   "author": "BFawkes22",
+   "tweet_url": "https://x.com/BFawkes22/status/2128886530932432982",
+   "target_game": "slate",
+   "stated_reason": "",
+   "status": "done",
+   "method": "tweet text",
+   "processed_at": "2026-12-05",
+   "result": "BetMGM most-bet sides: DET -5, CHI -3, GB -6, WAS -3.5, NYG +6.5."
+  }
+ ]
+}
