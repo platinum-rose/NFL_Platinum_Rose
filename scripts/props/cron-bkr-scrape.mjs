@@ -154,14 +154,36 @@ function saveBoardUrl(url) {
   try { fs.mkdirSync(path.dirname(BOARD_URL_CACHE), { recursive: true }); fs.writeFileSync(BOARD_URL_CACHE, JSON.stringify({ url, saved_at: new Date().toISOString() }, null, 2)); } catch {}
 }
 
-async function openNflBoard(page) {
+// 2026-12-05 (W13): the cache had drifted to a mixed-sport "Bookmaker - Live" page that passes the MONEY LINE/SPREAD/Props
+// check but lists only 5 NFL games. A candidate now counts as the board only if most of this week's teams render in its
+// schedule grid; the NFL seed is tried before the cache, and only a page that passes is saved.
+async function boardTeamCoverage(page, schedule) {
+  if (!schedule?.length) return 1;
+  const names = [...new Set(schedule.flatMap(g => [g.visitorName, g.homeName]))];
+  const seen = new Set();
+  await boardScrollPass(page, schedule, async () => {
+    const t = await page.evaluate(() => document.body?.innerText || '');
+    for (const n of names) if (t.includes(n)) seen.add(n);
+    return seen.size === names.length;
+  });
+  return seen.size / names.length;
+}
+
+async function openNflBoard(page, schedule = null) {
   const quick = () => page.waitForFunction(() => { const t = document.body?.innerText || '';
     return /MONEY LINE/.test(t) && /SPREAD/.test(t) && /\+\s?\d+\s+Props/i.test(t); }, null, { timeout: 20000 }).then(() => true).catch(() => false);
   let cached = null; try { cached = JSON.parse(fs.readFileSync(BOARD_URL_CACHE, 'utf8')).url; } catch {}
-  for (const [why, url] of [['--board-url', BOARD_URL_ARG], ['last working URL', BOARD_URL_ARG ? null : (cached || NFL_BOARD_URL_SEED)]]) {
+  const cands = BOARD_URL_ARG ? [['--board-url', BOARD_URL_ARG]]
+    : [['NFL board seed', NFL_BOARD_URL_SEED], ['last working URL', cached && cached !== NFL_BOARD_URL_SEED ? cached : null]];
+  for (const [why, url] of cands) {
     if (!url) continue;
     await page.goto(url, { waitUntil: 'domcontentloaded' });
-    if (await quick()) { console.log(`   board via ${why}`); saveBoardUrl(page.url()); return true; }
+    if (await quick()) {
+      const cov = await boardTeamCoverage(page, schedule);
+      if (cov >= 0.7 || BOARD_URL_ARG) { console.log(`   board via ${why} (${Math.round(cov * 100)}% of this week's teams listed)`); saveBoardUrl(page.url()); return true; }
+      console.log(`   ${why} lists only ${Math.round(cov * 100)}% of this week's teams (${page.url()}); not the NFL board`);
+      continue;
+    }
     console.log(`   ${why} did not show the NFL board (${page.url()})`);
     if (BOARD_URL_ARG) return waitForBoard(page);
   }
@@ -236,14 +258,58 @@ async function markPropsLinks(page, schedule) {
   }, pairs);
 }
 
+// 2026-12-05 (W13): the board only yielded 5 of 13 games (all 10 AM PT). Rows further down may not be rendered until
+// scrolled into view, so scroll the whole board while collecting "+N Props" links, log schedule games that are on the
+// board without a props link (not posted yet) vs not on the board at all, and scroll again to find a link on return.
+async function boardScrollPass(page, schedule, onStep) {
+  await page.evaluate(() => { window.scrollTo(0, 0); const sc = document.querySelector('.grid-container-schedule'); if (sc) sc.scrollTop = 0; });
+  await page.waitForTimeout(300);
+  for (let i = 0; i < 40; i++) {
+    if (await onStep()) return true;
+    // The board lives in an inner virtualized grid (.grid-container-schedule); the window itself does not scroll.
+    const done = await page.evaluate(() => {
+      const sc = document.querySelector('.grid-container-schedule');
+      if (sc && sc.scrollHeight > sc.clientHeight + 5) { sc.scrollTop += Math.round(sc.clientHeight * 0.8); return sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 5; }
+      window.scrollBy(0, Math.round(window.innerHeight * 0.8)); return window.innerHeight + window.scrollY >= document.body.scrollHeight - 5;
+    });
+    await page.waitForTimeout(450);
+    if (done) return onStep();
+  }
+  return false;
+}
+async function collectBoardProps(page, schedule) {
+  const seen = new Map();
+  const onBoard = new Set();
+  const pairs = schedule.map(g => [g.visitorName, g.homeName]);
+  await boardScrollPass(page, schedule, async () => {
+    for (const m of await markPropsLinks(page, schedule)) if (!seen.has(m.away)) seen.set(m.away, m);
+    const txt = await page.evaluate(() => document.body?.innerText || '');
+    for (const [a, h] of pairs) if (txt.includes(a) && txt.includes(h)) onBoard.add(a);
+    return false;
+  });
+  for (const g of schedule) {
+    if (seen.has(g.visitorName)) continue;
+    console.log(`   · ${g.visitorName} @ ${g.homeName}: ${onBoard.has(g.visitorName) ? 'on the board, no "+N Props" link yet' : 'not on the board'}`);
+  }
+  await page.evaluate(() => { window.scrollTo(0, 0); const sc = document.querySelector('.grid-container-schedule'); if (sc) sc.scrollTop = 0; });
+  return [...seen.values()];
+}
+async function findPropsMark(page, schedule, away) {
+  let hit = null;
+  await boardScrollPass(page, schedule, async () => {
+    hit = (await markPropsLinks(page, schedule)).find(x => x.away === away) || null;
+    return !!hit;
+  });
+  return hit;
+}
+
 async function discoverGameUrls(page, schedule) {
   const boardUrl = page.url();
-  const first = await markPropsLinks(page, schedule);
-  console.log(`   ${first.length} NFL games with a props link on the board`);
+  const first = await collectBoardProps(page, schedule);
+  console.log(`   ${first.length} NFL games with a props link on the board (of ${schedule.length} scheduled)`);
   const urls = [];
   for (let i = 0; i < first.length; i++) {
-    const marks = await markPropsLinks(page, schedule);
-    const m = marks.find(x => x.away === first[i].away);
+    const m = await findPropsMark(page, schedule, first[i].away);
     if (!m) { console.log(`   ⚠️ ${first[i].away} @ ${first[i].home}: props link not found after returning to the board; skipped`); continue; }
     const loc = page.locator(`[data-claude-props="${m.i}"]`);
     await loc.scrollIntoViewIfNeeded().catch(() => {});
@@ -351,7 +417,7 @@ async function run() {
     try {
       console.log('Opening an isolated Bookmaker capture tab...');
       console.log('⏳ Opening the NFL board...');
-      if (!(await openNflBoard(page))) {
+      if (!(await openNflBoard(page, scheduleFor(weekNum)))) {
         const info = await saveDiag(page, 'board-timeout');
         if (info.loginForm) console.log('   Looks logged out: sign in in the BKR Chrome window (port 9222) and rerun.');
         throw new Error('NFL board did not render.');
