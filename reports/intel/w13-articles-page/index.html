@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>W13 Ingested Articles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clinical newsroom ledger. IDEA: a Swiss railway departure board of articles.
+   PICTURE: the source bar ledger + the searchable board itself. COLOUR: white/black, signal red for pick signals.
+   TYPE: Archivo wide 800 titles, Archivo text. LAYOUT: strict left edge, big numerals, thick top rule. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mute:light-dark(#666,#9a9a9a);--rule:light-dark(#111,#eee);--line:light-dark(#ddd,#2a2a2a);--red:#e4002b;--chip:light-dark(#f1f1f1,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+a{color:inherit}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<style>
+.top{border-top:8px solid var(--rule)}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(30px,5vw,50px);line-height:1.05;margin:14px 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 22px;max-width:70ch}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:8px 0 26px}
+.nums b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(34px,5vw,48px);line-height:1}
+.nums b.r{color:var(--red)}.nums span{color:var(--mute);font-size:14px}
+.ledger{display:grid;gap:6px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 7em;gap:12px;align-items:center;font-size:15px;cursor:pointer;background:none;border:0;color:inherit;text-align:left;padding:4px 0;font-family:inherit;min-height:32px}
+.row:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.row.on .nm{font-weight:800}
+.bar{height:14px;background:var(--line);position:relative}.bar i{position:absolute;inset:0 auto 0 0;background:var(--ink)}.bar i.s{background:var(--red)}
+.ct{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+<section class="band top">
+<h1>Week 13: <span id="h-n">…</span> articles ingested, <span id="h-k">…</span> carried pick signals</h1>
+<p class="sub" id="meta">Loading the Master Intel pull…</p>
+<div class="nums" id="nums"></div>
+<div class="ledger" id="ledger" aria-label="Articles by source; click to filter"></div>
+</section>
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.tools input[type=search]{font:16px Archivo,sans-serif;padding:10px 12px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);flex:1 1 260px;min-height:44px}
+.tools label{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}
+.tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}
+.tools button{font:600 15px Archivo,sans-serif;min-height:44px;padding:0 14px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.tools button:focus-visible,.tools input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#count{color:var(--mute);font-size:14px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--rule);padding:8px 10px 8px 0;cursor:pointer;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
+td.when{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;width:9.5em}
+td.src{white-space:nowrap;width:10em}
+td.k{text-align:right;width:4em;font-variant-numeric:tabular-nums}
+.t{font-weight:600}.m{color:var(--mute);font-size:14px;margin-top:2px}
+.pk{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:0 7px;font-size:13px}
+.sg{font-size:13px;margin-top:4px;color:var(--red)}
+.more{margin-top:16px}
+</style>
+<section class="band">
+<div class="tools">
+<input type="search" id="q" placeholder="Search titles, summaries, teams…" aria-label="Search articles">
+<label><input type="checkbox" id="only"> Pick signals only</label>
+<button id="clr" type="button">Show all sources</button>
+<span id="count" aria-live="polite"></span>
+</div>
+<div class="scroll"><table class="stack" id="tbl"><thead><tr><th data-k="p">Published (PT)</th><th data-k="s">Source</th><th data-k="t">Article</th><th data-k="k">Signals</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="more"><button id="morebtn" type="button" hidden style="font:600 15px Archivo,sans-serif;min-height:44px;padding:0 14px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer">Show more</button></div>
+<p class="sub" style="margin-top:22px;font-size:14px">Source: Supabase research_intel_notes via <code>scripts/master-intel/pull.mjs --week 13</code> (window from Sun 11/29 8 PM PT). Duplicate URLs removed. “Signals” = pick signals extracted from that article (research_pick_signals). X bookmark notes are included as their own sources.</p>
+</section>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=[],src=null,sortK='p',dir=-1,limit=150;
+const $=id=>document.getElementById(id);
+function ledger(){
+  const by={};for(const r of D){by[r.s]??={n:0,k:0};by[r.s].n++;if(r.k)by[r.s].k++}
+  const L=Object.entries(by).sort((a,b)=>b[1].n-a[1].n),mx=L[0]?.[1].n||1;
+  $('ledger').innerHTML=L.map(([s,v])=>`<button type="button" class="row${s===src?' on':''}" data-s="${esc(s)}"><span class="nm">${esc(s)}</span><span class="bar"><i style="width:${v.n/mx*100}%"></i><i class="s" style="width:${v.k/mx*100}%"></i></span><span class="ct">${v.n}${v.k?` · <b style="color:var(--red)">${v.k}</b>`:''}</span></button>`).join('');
+}
+function view(){
+  const q=$('q').value.trim().toLowerCase(),only=$('only').checked;
+  let R=D.filter(r=>(!src||r.s===src)&&(!only||r.k)&&(!q||(r.t+' '+r.m+' '+r.s+' '+r.g.join(' ')).toLowerCase().includes(q)));
+  R.sort((a,b)=>(a[sortK]>b[sortK]?1:a[sortK]<b[sortK]?-1:0)*dir);
+  $('count').textContent=`${R.length} of ${D.length}${src?' · '+src:''}`;
+  $('tb').innerHTML=R.slice(0,limit).map(r=>`<tr><td class="when">${esc(r.p)}</td><td class="src">${esc(r.s)}</td><td><div class="t">${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t||r.u)}</a>`:esc(r.t)}</div>${r.m?`<div class="m">${esc(r.m)}</div>`:''}${r.g.length?`<div class="sg">${r.g.map(esc).join('<br>')}</div>`:''}</td><td class="k">${r.k?`<span class="pk">${r.k}</span>`:''}</td></tr>`).join('')||'<tr><td colspan="4">No articles match.</td></tr>';
+  $('morebtn').hidden=R.length<=limit;$('morebtn').textContent=`Show more (${R.length-limit} left)`;
+}
+$('ledger').addEventListener('click',e=>{const b=e.target.closest('.row');if(!b)return;src=src===b.dataset.s?null:b.dataset.s;limit=150;ledger();view()});
+$('q').addEventListener('input',()=>{limit=150;view()});$('only').addEventListener('change',()=>{limit=150;view()});
+$('clr').addEventListener('click',()=>{src=null;$('q').value='';$('only').checked=false;limit=150;ledger();view()});
+$('morebtn').addEventListener('click',()=>{limit+=300;view()});
+document.querySelector('thead').addEventListener('click',e=>{const k=e.target.dataset.k;if(!k)return;dir=sortK===k?-dir:(k==='p'||k==='k'?-1:1);sortK=k;view()});
+fetch('articles.json').then(r=>r.json()).then(j=>{
+  D=j.rows;const k=D.filter(r=>r.k).length;
+  $('h-n').textContent=D.length;$('h-k').textContent=k;
+  $('meta').textContent=`Pulled ${new Date(j.pulled_at).toLocaleString('en-US',{timeZone:'America/Los_Angeles',dateStyle:'medium',timeStyle:'short'})} PT · ${j.notes} notes before de-duplication · click a source to filter.`;
+  const ns=new Set(D.map(r=>r.s)).size;
+  $('nums').innerHTML=`<div><b>${D.length}</b><span>unique articles</span></div><div><b class="r">${j.signals}</b><span>pick signals from ${k} articles</span></div><div><b>${ns}</b><span>sources</span></div>`;
+  ledger();view();
+}).catch(()=>{$('meta').textContent='Could not load articles.json.'});
+}
+</script>
+</body></html>
