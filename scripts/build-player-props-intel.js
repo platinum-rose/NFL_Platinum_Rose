@@ -226,6 +226,37 @@ function loadWeekGameMap(week, season) {
   return { teamGameMap, games };
 }
 
+// VSiN/Adam Burke headline format (W13 2026): "Bucky Irving (TB) Over 20.5 Rush Attempts (+102); Longest Rush Over
+// 17.5 Yards (-122)". PROP_LINE_RE needs "<Name> Over|Under ... (price)", so the "(TEAM)" tag and a ;-joined second
+// prop with no player name were silently missed. Rewrite such lines, before clean() collapses newlines, to
+// "• Bucky Irving Over 20.5 Rush Attempts (+102); • Bucky Irving Over 17.5 Longest Rush Yards (-122)". A segment that
+// names its own player ("Cam Ward (TEN) Over 0.5 Interceptions (+112)") keeps that player. The "• " stops the name
+// group from swallowing the previous sentence's last word.
+const HEADLINE_NAME = String.raw`[A-Z][a-zA-Z.'-]*(?:\s+[A-Z][a-zA-Z.'-]*){0,3}`;
+const HEADLINE_TAGGED_RE = new RegExp(String.raw`^(${HEADLINE_NAME})\s*\((?:[A-Z]{2,3})\)\s+(.*)$`);
+const HEADLINE_STAT_LEAD_RE = /^(Longest|Rush|Rushing|Receiving|Passing|Pass|Total|Alt|Alternate|Anytime|First|Last|Tackles|Sacks|Receptions|Completions|Interceptions)\b/;
+const HEADLINE_OWN_NAME_RE = new RegExp(String.raw`^${HEADLINE_NAME}\s+(?:Over|Under|\d+\+)`);
+export function normalizeHeadlineProps(raw = '') {
+  return String(raw || '').split(/\r?\n/).map((line) => {
+    if (!/\(\s*[+-]\d{3,5}\s*\)/.test(line) || !/\((?:[A-Z]{2,3})\)/.test(line)) return line;
+    let current = null;
+    let changed = false;
+    const out = line.split(/\s*;\s*/).map((seg) => {
+      const tagged = seg.match(HEADLINE_TAGGED_RE);
+      let rest;
+      if (tagged) { current = tagged[1].trim(); rest = tagged[2]; }
+      else if (!current || (HEADLINE_OWN_NAME_RE.test(seg) && !HEADLINE_STAT_LEAD_RE.test(seg))) return seg;
+      else rest = seg;
+      changed = true;
+      const k = rest.match(/^(.*?)\b(Over|Under)\s*([\d.]+)\s*(.*?)\s*(\(\s*[+-]\d{3,5}\s*\))\s*$/i);
+      if (!k) return `• ${current} ${rest}`;
+      const stat = `${k[1].trim()} ${k[4].trim()}`.trim();
+      return `• ${current} ${k[2]} ${k[3]} ${stat} ${k[5]}`;
+    });
+    return changed ? out.join('; ') : line;
+  }).join('\n');
+}
+
 /**
  * Extract real player-prop recommendations directly out of article bodies.
  *
@@ -256,6 +287,8 @@ export function extractCuratedPlayerProps(articles = [], ctx = {}) {
   const PROP_LINE_RE = /([A-Z][a-zA-Z.'-]*(?:\s+[A-Z][a-zA-Z.'-]*){0,3})\s+((?:Over|Under|\d+\+|First Touchdown Scorer|Anytime Touchdown Scorer|Last Touchdown Scorer|To Score \d)[^(]{0,90}?)\(\s*([+-]\d{3,5})\s*\)/g;
 
   const CATEGORY_RULES = [
+    // Longest-play first: "Longest Rush Yards" would otherwise hit the rushing-yards rule.
+    { re: /longest\s*(reception|rush|completion)/i, category: 'longest_play', label: 'Longest Play', statType: 'other' },
     { re: /first touchdown/i, category: 'first_td', label: 'First Touchdown Scorer', statType: 'touchdown' },
     { re: /anytime touchdown/i, category: 'anytime_td', label: 'Anytime Touchdown Scorer', statType: 'touchdown' },
     { re: /last touchdown/i, category: 'last_td', label: 'Last Touchdown Scorer', statType: 'touchdown' },
@@ -264,6 +297,7 @@ export function extractCuratedPlayerProps(articles = [], ctx = {}) {
     { re: /pass(ing)?\s*yard/i, category: 'passing_yards', label: 'Passing Yards', statType: 'passing' },
     { re: /interception/i, category: 'interceptions', label: 'Interceptions', statType: 'passing' },
     { re: /completion/i, category: 'completions', label: 'Completions', statType: 'passing' },
+    { re: /rush(ing)?\s*(\+|and|&)\s*rec/i, category: 'rush_rec_yards', label: 'Rush + Rec Yards', statType: 'rushing' },
     { re: /rush(ing)?\s*(td|touchdown)/i, category: 'rushing_tds', label: 'Rushing TDs', statType: 'rushing' },
     { re: /rush(ing)?\s*yard/i, category: 'rushing_yards', label: 'Rushing Yards', statType: 'rushing' },
     { re: /rush(ing)?\s*attempt/i, category: 'rush_attempts', label: 'Rush Attempts', statType: 'rushing' },
@@ -271,7 +305,6 @@ export function extractCuratedPlayerProps(articles = [], ctx = {}) {
     { re: /rece(iving|ption)\s*(td|touchdown)/i, category: 'receiving_tds', label: 'Receiving TDs', statType: 'receiving' },
     { re: /rece?iving\s*yard/i, category: 'receiving_yards', label: 'Receiving Yards', statType: 'receiving' },
     { re: /reception/i, category: 'receptions', label: 'Receptions', statType: 'receiving' },
-    { re: /longest\s*(reception|rush|completion)/i, category: 'longest_play', label: 'Longest Play', statType: 'other' },
     { re: /(sack|tackle|interception thrown)/i, category: 'defense', label: 'Defensive Prop', statType: 'defense' },
   ];
 
@@ -308,7 +341,7 @@ export function extractCuratedPlayerProps(articles = [], ctx = {}) {
   for (const article of articles) {
     const author = clean(article.author || 'Analyst Staff');
     const source = clean(article.source || 'Intel Report');
-    const body = clean(article.body || '');
+    const body = clean(normalizeHeadlineProps(article.body || ''));
     if (!body) continue;
 
     let match;
@@ -322,7 +355,8 @@ export function extractCuratedPlayerProps(articles = [], ctx = {}) {
       if (!player) continue; // skip anything that isn't a real, currently-rostered offensive player
 
       const { team } = player;
-      const gameInfo = teamGameMap.get(team);
+      // Roster map uses ESPN codes (WSH, JAC, LA); the week schedule uses WAS/JAX/LAR.
+      const gameInfo = teamGameMap.get(team) || teamGameMap.get({ WSH: 'WAS', JAC: 'JAX', LA: 'LAR', WAS: 'WSH', JAX: 'JAC', LAR: 'LA' }[team]);
       if (!gameInfo) continue; // team isn't playing this week (bye, or stale roster data) -- skip rather than mislabel
 
       const { category, category_label, stat_type } = classify(descriptionRaw);

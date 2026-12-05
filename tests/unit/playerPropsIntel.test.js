@@ -239,4 +239,41 @@ describe('player props intelligence and parlay builder', () => {
     expect(html).toContain('Active Parlay Slip');
     expect(html).toContain('toggleProp');
   });
+  it('parses VSiN headline props with a (TEAM) tag and ;-joined second props (Burke W13 format)', () => {
+    const rosterMap = new Map([
+      ['Bucky Irving', { team: 'TB', position: 'RB' }],
+      ['Jayden Daniels', { team: 'WSH', position: 'QB' }], // roster map uses ESPN's WSH
+      ['Cam Ward', { team: 'TEN', position: 'QB' }],
+      ['Dylan Sampson', { team: 'CLE', position: 'RB' }],
+    ]);
+    const teamGameMap = new Map([
+      ['TB', { game: 'LAC @ TB', game_slate: 'Sunday Early Window' }],
+      ['WAS', { game: 'WAS @ TEN', game_slate: 'Sunday Early Window' }],
+      ['TEN', { game: 'WAS @ TEN', game_slate: 'Sunday Early Window' }],
+      ['CLE', { game: 'CIN @ CLE', game_slate: 'Sunday Early Window' }],
+    ]);
+    const body = [
+      'Here are my favorite Week 13 NFL Player Prop Bets:',
+      'Bucky Irving (TB) Over 20.5 Rush Attempts (+102); Longest Rush Over 17.5 Yards (-122)',
+      'Irving has only gone Over this attempts total three times.',
+      'Jayden Daniels (WAS) Over 0.5 Interceptions (+171); Cam Ward (TEN) Over 0.5 Interceptions (+112)',
+      'The weather forecast in Nashville looks brutal.',
+      'Dylan Sampson (CLE) Over 38.5 Rushing + Receiving Yards (-111)',
+      'Sampson had a season-high eight carries.',
+    ].join('\n');
+    const props = extractCuratedPlayerProps(
+      [{ id: 15438, author: 'Adam Burke', source: 'VSiN', title: 'NFL Player Prop Bets for Week 13', body }],
+      { rosterMap, teamGameMap, week: 13 },
+    );
+    const key = (p) => `${p.player}|${p.category}|${p.side}|${p.line}|${p.price}`;
+    const got = props.map(key).sort();
+    expect(got).toEqual([
+      'Bucky Irving|longest_play|over|17.5|-122',
+      'Bucky Irving|rush_attempts|over|20.5|+102',
+      'Cam Ward|interceptions|over|0.5|+112',
+      'Dylan Sampson|rush_rec_yards|over|38.5|-111',
+      'Jayden Daniels|interceptions|over|0.5|+171',
+    ]);
+    expect(props.find((p) => p.player === 'Bucky Irving' && p.category === 'rush_attempts').rationale).toMatch(/Irving has only gone Over/);
+  });
 });
