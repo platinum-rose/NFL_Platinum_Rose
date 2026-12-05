@@ -1169,6 +1169,24 @@ async function main() {
   });
   const parlayCards = buildCuratedParlayCards(props);
 
+  // Hand-extracted props (article formats the parser can't read yet), reviewed and saved as
+  // data/research-intel/review/player-props-manual-<season>-w<week>.json. Merged after the parlay cards
+  // (many have no price), so re-runs keep them. game/game_slate come from this week's schedule.
+  const manualPath = path.join(OUT_DIR_DATA, `player-props-manual-${currentSeason}-w${currentWeek}.json`);
+  if (fs.existsSync(manualPath)) {
+    const extra = JSON.parse(fs.readFileSync(manualPath, 'utf8')).props || [];
+    const have = new Set(props.map((p) => p.id));
+    let added = 0;
+    for (const p of extra) {
+      if (have.has(p.id)) continue;
+      const g = weekGames.teamGameMap.get(p.team);
+      if (!g) continue;
+      props.push({ ...p, game: g.game, game_slate: g.game_slate });
+      added += 1;
+    }
+    console.log(`✍️  Manual props merged: ${added} of ${extra.length} (${path.relative(ROOT, manualPath)})`);
+  }
+
   const summary = {
     articles_scanned: loaded.rows.length,
     total_props: props.length,

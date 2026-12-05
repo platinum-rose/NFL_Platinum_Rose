@@ -1,0 +1,1123 @@
+{
+ "schema": "player_props_manual_v1",
+ "season": 2026,
+ "week": 13,
+ "created_at": "2026-12-05T21:36:48+00:00",
+ "created_by": "Claude Team 2 (hand-read of article bodies in Supabase research_intel_notes)",
+ "skipped": {
+  "15244 Action Network First TD model (Nick Giffen)": "model is an interactive table, not in article text",
+  "TNF-only lines (Stafford, Rams ML, KC@LAR)": "game final"
+ },
+ "props": [
+  {
+   "id": "prop__manual15366__joe_milton_iii__passing_tds",
+   "player": "Joe Milton III",
+   "team": "PHI",
+   "category": "passing_tds",
+   "category_label": "Passing TDs",
+   "stat_type": "passing",
+   "line": "1.5",
+   "side": "over",
+   "price": "+155",
+   "book": "DraftKings (per source article)",
+   "analyst": "Zachary Cohen (VSiN)",
+   "source_article_id": 15366,
+   "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-13-best-bets-predictions-and-player-props-from-zachary-cohen/",
+   "rationale": "Cohen bet",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "passing_tds",
+     "PHI_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15366__kyle_pitts_sr___receptions",
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "3.5",
+   "side": "over",
+   "price": "-120",
+   "book": "DraftKings (per source article)",
+   "analyst": "Zachary Cohen (VSiN)",
+   "source_article_id": 15366,
+   "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-13-best-bets-predictions-and-player-props-from-zachary-cohen/",
+   "rationale": "Cohen bet vs DET",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "ATL_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15366__kyle_pitts_sr___anytime_td",
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+228",
+   "book": "DraftKings (per source article)",
+   "analyst": "Zachary Cohen (VSiN)",
+   "source_article_id": 15366,
+   "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-13-best-bets-predictions-and-player-props-from-zachary-cohen/",
+   "rationale": "Cohen bet, 0.5 units",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "ATL_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15318__ja_marr_chase__first_td",
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+500",
+   "book": "DraftKings (per source article)",
+   "analyst": "Adam Burke (VSiN)",
+   "source_article_id": 15318,
+   "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+   "rationale": "Burke FTD pick",
+   "flag": "Burrow Q (ankle); CLE wind gusts to 36",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "CIN_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15318__mike_gesicki__first_td",
+   "player": "Mike Gesicki",
+   "team": "CIN",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+1300",
+   "book": "DraftKings (per source article)",
+   "analyst": "Adam Burke (VSiN)",
+   "source_article_id": 15318,
+   "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+   "rationale": "Burke FTD pick",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "CIN_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15318__colbie_young__first_td",
+   "player": "Colbie Young",
+   "team": "CIN",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+3000",
+   "book": "DraftKings (per source article)",
+   "analyst": "Adam Burke (VSiN)",
+   "source_article_id": 15318,
+   "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+   "rationale": "Burke FTD pick",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "CIN_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15318__matthew_golden__first_td",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+600",
+   "book": "DraftKings (per source article)",
+   "analyst": "Adam Burke (VSiN)",
+   "source_article_id": 15318,
+   "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+   "rationale": "Burke FTD pick",
+   "flag": "Golden Q (ankle)",
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "GB_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15318__kaleb_johnson__first_td",
+   "player": "Kaleb Johnson",
+   "team": "GB",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+1900",
+   "book": "DraftKings (per source article)",
+   "analyst": "Adam Burke (VSiN)",
+   "source_article_id": 15318,
+   "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+   "rationale": "Burke FTD pick",
+   "flag": "Jacobs Q (finger)",
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "GB_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15318__saquon_barkley__first_td",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+500",
+   "book": "DraftKings (per source article)",
+   "analyst": "Adam Burke (VSiN)",
+   "source_article_id": 15318,
+   "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+   "rationale": "Burke FTD pick",
+   "flag": "off report, not 100% (RotoWire)",
+   "week": 13,
+   "tier": 3,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "PHI_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15318__devonta_smith__first_td",
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+700",
+   "book": "DraftKings (per source article)",
+   "analyst": "Adam Burke (VSiN)",
+   "source_article_id": 15318,
+   "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+   "rationale": "Burke FTD pick",
+   "flag": "Smith Q (glute/elbow)",
+   "week": 13,
+   "tier": 3,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "PHI_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15523__devin_singletary__rush_attempts",
+   "player": "Devin Singletary",
+   "team": "NYG",
+   "category": "rush_attempts",
+   "category_label": "Rush Attempts",
+   "stat_type": "rushing",
+   "line": "14.5",
+   "side": "under",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Tucker Bagley (Sharp Football)",
+   "source_article_id": 15523,
+   "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+   "rationale": "Skattebo OUT angle; price not in text",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "rush_attempts",
+     "NYG_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15523__devin_singletary__rushing_yards",
+   "player": "Devin Singletary",
+   "team": "NYG",
+   "category": "rushing_yards",
+   "category_label": "Rushing Yards",
+   "stat_type": "rushing",
+   "line": "47.5",
+   "side": "under",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Tucker Bagley (Sharp Football)",
+   "source_article_id": 15523,
+   "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+   "rationale": "Skattebo OUT angle; price not in text",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "rushing_yards",
+     "NYG_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15523__chris_rodriguez_jr___rushing_yards",
+   "player": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "category": "rushing_yards",
+   "category_label": "Rushing Yards",
+   "stat_type": "rushing",
+   "line": "47.5",
+   "side": "over",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Tucker Bagley (Sharp Football)",
+   "source_article_id": 15523,
+   "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+   "rationale": "Tuten OUT angle; price not in text",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "rushing_yards",
+     "JAX_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15523__zach_ertz__receiving_yards",
+   "player": "Zach Ertz",
+   "team": "PHI",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "14.5",
+   "side": "under",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Tucker Bagley (Sharp Football)",
+   "source_article_id": 15523,
+   "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+   "rationale": "Goedert OUT angle; price not in text",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "PHI_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15444__jacory_croskey_merritt__anytime_td",
+   "player": "Jacory Croskey-Merritt",
+   "team": "WAS",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Judah Fortgang (PFF)",
+   "source_article_id": 15444,
+   "source_url": "https://www.pff.com/news/nfl-week-13-anytime-touchdown-bets/",
+   "rationale": "4-for-4 inside the 5; TEN 18 rush TDs allowed; price not in text",
+   "flag": "WAS@TEN storms",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "WAS_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15444__javonte_williams__anytime_td",
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Judah Fortgang (PFF)",
+   "source_article_id": 15444,
+   "source_url": "https://www.pff.com/news/nfl-week-13-anytime-touchdown-bets/",
+   "rationale": "27 of 29 carries inside the 5; price not in text",
+   "flag": "MNF",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "DAL_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15444__jaxon_smith_njigba__anytime_td",
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "Judah Fortgang (PFF)",
+   "source_article_id": 15444,
+   "source_url": "https://www.pff.com/news/nfl-week-13-anytime-touchdown-bets/",
+   "rationale": "11 receiving TDs; price not in text",
+   "flag": "MNF",
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "SEA_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__j_j_mccarthy__passing_yards",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "category": "passing_yards",
+   "category_label": "Passing Yards",
+   "stat_type": "passing",
+   "line": "224.5",
+   "side": "under",
+   "price": "-113",
+   "book": "DraftKings (per source article)",
+   "analyst": "Ben Solak (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Solak play",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "passing_yards",
+     "NYG_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__bijan_robinson__receiving_yards",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "31.5",
+   "side": "over",
+   "price": "-114",
+   "book": "DraftKings (per source article)",
+   "analyst": "Ben Solak (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Solak play",
+   "flag": "Penix Q (back) - backup QB raises RB targets",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "ATL_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__chris_olave__receptions",
+   "player": "Chris Olave",
+   "team": "NO",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "5.5",
+   "side": "over",
+   "price": "-107",
+   "book": "DraftKings (per source article)",
+   "analyst": "Ben Solak (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Solak play",
+   "flag": "Rattler starts (Shough OUT)",
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "NO_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__chris_bell__receiving_yards",
+   "player": "Chris Bell",
+   "team": "MIA",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "18.5",
+   "side": "over",
+   "price": "-115",
+   "book": "DraftKings (per source article)",
+   "analyst": "Ben Solak (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Solak play; also likes Bell O2.5 rec +132",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "MIA_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__xavier_hutchinson__receptions",
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "2.5",
+   "side": "over",
+   "price": "+111",
+   "book": "DraftKings (per source article)",
+   "analyst": "Ben Solak (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Solak play",
+   "flag": "SNF",
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "HOU_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__woody_marks__receptions",
+   "player": "Woody Marks",
+   "team": "HOU",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "1.5",
+   "side": "over",
+   "price": "-183",
+   "book": "DraftKings (per source article)",
+   "analyst": "Seth Walder (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Walder prop",
+   "flag": "SNF",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "HOU_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__denver_broncos_d_st__defense",
+   "player": "Denver Broncos D/ST",
+   "team": "DEN",
+   "category": "defense",
+   "category_label": "Team / Defensive Prop",
+   "stat_type": "defense",
+   "line": null,
+   "side": "yes",
+   "price": "+425",
+   "book": "DraftKings (per source article)",
+   "analyst": "Seth Walder (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Walder: D/ST anytime TD",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "defense",
+     "DEN_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__detroit_lions_d_st__defense",
+   "player": "Detroit Lions D/ST",
+   "team": "DET",
+   "category": "defense",
+   "category_label": "Team / Defensive Prop",
+   "stat_type": "defense",
+   "line": null,
+   "side": "yes",
+   "price": "+550",
+   "book": "DraftKings (per source article)",
+   "analyst": "Seth Walder (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Walder: D/ST anytime TD",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "defense",
+     "DET_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15394__chicago_bears_offense__defense",
+   "player": "Chicago Bears offense",
+   "team": "CHI",
+   "category": "defense",
+   "category_label": "Team / Defensive Prop",
+   "stat_type": "defense",
+   "line": null,
+   "side": "no",
+   "price": "-429",
+   "book": "DraftKings (per source article)",
+   "analyst": "Seth Walder (ESPN)",
+   "source_article_id": 15394,
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "Walder: CHI to NOT allow a first-drive sack",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "defense",
+     "CHI_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15511__chig_okonkwo__anytime_td",
+   "player": "Chig Okonkwo",
+   "team": "WAS",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "n/a",
+   "book": "n/a",
+   "analyst": "ESPN predictions",
+   "source_article_id": 15511,
+   "source_url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+   "rationale": "Prediction, not a priced bet: volume vs TEN (18 pass TDs allowed)",
+   "flag": null,
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "WAS_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__david_montgomery__rushing_yards",
+   "player": "David Montgomery",
+   "team": "HOU",
+   "category": "rushing_yards",
+   "category_label": "Rushing Yards",
+   "stat_type": "rushing",
+   "line": "44.5",
+   "side": "under",
+   "price": "-114",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson prop",
+   "flag": "SNF",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "rushing_yards",
+     "HOU_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__michael_penix_jr___pass_attempts",
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "category": "pass_attempts",
+   "category_label": "Pass Attempts",
+   "stat_type": "passing",
+   "line": "31.5",
+   "side": "over",
+   "price": "-110",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson prop",
+   "flag": "PENIX Q (back, DNP Fri) - void risk",
+   "week": 13,
+   "tier": 1,
+   "tier_label": "Tier 1: Featured Pick",
+   "weight": 1.0,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "pass_attempts",
+     "ATL_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__bijan_robinson__receiving_yards",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "29.5",
+   "side": "over",
+   "price": "-117",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson prop",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "ATL_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__darren_waller__receptions",
+   "player": "Darren Waller",
+   "team": "CAR",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "2.5",
+   "side": "under",
+   "price": "-150",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson prop",
+   "flag": null,
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "CAR_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__treylon_burks__receiving_yards",
+   "player": "Treylon Burks",
+   "team": "WAS",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "22.5",
+   "side": "over",
+   "price": "-114",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson prop",
+   "flag": "WAS@TEN storms",
+   "week": 13,
+   "tier": 2,
+   "tier_label": "Tier 2: Secondary Pick",
+   "weight": 0.7,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "WAS_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__travis_hunter__receptions",
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "1.5",
+   "side": "over",
+   "price": "-110",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson prop",
+   "flag": "JAX WR/TE depth thin (Washington, Strange OUT)",
+   "week": 13,
+   "tier": 3,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "JAX_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__saquon_barkley__receiving_yards",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "6.5",
+   "side": "under",
+   "price": "-123",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson prop",
+   "flag": null,
+   "week": 13,
+   "tier": 3,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "PHI_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__jayden_daniels__first_td",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "category": "first_td",
+   "category_label": "First Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+1800",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson TD bet",
+   "flag": null,
+   "week": 13,
+   "tier": 3,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "WAS_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__drake_london__anytime_td",
+   "player": "Drake London",
+   "team": "ATL",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+115",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson TD bet",
+   "flag": null,
+   "week": 13,
+   "tier": 3,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "ATL_offense"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual15505__woody_marks__anytime_td",
+   "player": "Woody Marks",
+   "team": "HOU",
+   "category": "anytime_td",
+   "category_label": "Anytime Touchdown Scorer",
+   "stat_type": "touchdown",
+   "line": null,
+   "side": "yes",
+   "price": "+350",
+   "book": "DraftKings (per source article)",
+   "analyst": "Andrew Erickson (BettingPros)",
+   "source_article_id": 15505,
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+   "rationale": "Erickson TD bet (+376 best available per BettingPros)",
+   "flag": "SNF",
+   "week": 13,
+   "tier": 3,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "HOU_offense"
+    ],
+    "positive_correlations": []
+   }
+  }
+ ]
+}

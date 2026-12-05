@@ -1,702 +1,47 @@
 {
   "schema": "player_props_intel_v1",
-  "generated_at": "2026-11-21T18:00:10.050Z",
-  "week": 11,
+  "generated_at": "2026-12-05T21:36:55.826Z",
+  "week": 13,
   "season": 2026,
   "summary": {
-    "articles_scanned": 497,
-    "total_props": 33,
-    "tier_1_props": 5,
-    "touchdown_props": 0,
-    "curated_parlays": 10,
-    "games_covered": 10
+    "articles_scanned": 610,
+    "total_props": 45,
+    "tier_1_props": 19,
+    "touchdown_props": 16,
+    "curated_parlays": 2,
+    "games_covered": 12
   },
   "parlayCards": [
     {
-      "id": "parlay__MIA_at_BUF__mia/buf_stack",
-      "title": "MIA/BUF Prop Stack SGP (MIA @ BUF)",
-      "game": "MIA @ BUF",
-      "game_slate": "Sunday Early Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 3,
-      "legs": [
-        {
-          "id": "prop__13456__ray_davis__rushing_yards",
-          "player": "Ray Davis",
-          "team": "BUF",
-          "game": "MIA @ BUF",
-          "game_slate": "Sunday Early Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "19.5",
-          "side": "over",
-          "price": "-114",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Josh Shepardson (Sharp Football)",
-          "source_article_id": 13456,
-          "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-11-2026/",
-          "rationale": "Carnell Tate Over 65.5 Receiving Yards (-114) Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 11 Best Prop Bet: Mark Andrews Over 33.5 Receiving Yards (-108) It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9.",
-          "week": 11,
-          "tier": 1,
-          "tier_label": "Tier 1: Featured Pick",
-          "weight": 1,
-          "parlay_utility": {
-            "role": "Ground Game Piece",
-            "synergy_tags": [
-              "rushing_yards",
-              "BUF_offense"
-            ],
-            "positive_correlations": []
-          },
-          "selection": "Over 19.5 Rushing Yards"
-        },
-        {
-          "id": "prop__13531__kyle_mccord__passing_yards",
-          "player": "Kyle McCord",
-          "team": "MIA",
-          "game": "MIA @ BUF",
-          "game_slate": "Sunday Early Window",
-          "category": "passing_yards",
-          "category_label": "Passing Yards",
-          "stat_type": "passing",
-          "line": "190+",
-          "side": "over",
-          "price": "+106",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Caleb Douglas 50+ Receiving Yards ( -106 ) If you weren't aware, James Cook has been one of the NFL's best running backs this season. The Bills' tailback ranks second in rushing yards, trailing only Jahmyr Gibbs, while averaging a strong 5.2 yards per carry.",
-          "week": 11,
-          "tier": 2,
-          "tier_label": "Tier 2: Secondary Pick",
-          "weight": 0.7,
-          "parlay_utility": {
-            "role": "Passing Volume Anchor",
-            "synergy_tags": [
-              "passing_yards",
-              "MIA_offense"
-            ],
-            "positive_correlations": [
-              "Caleb Douglas Receiving Yards"
-            ]
-          },
-          "selection": "Over 190+ Passing Yards"
-        },
-        {
-          "id": "prop__13531__caleb_douglas__receiving_yards",
-          "player": "Caleb Douglas",
-          "team": "MIA",
-          "game": "MIA @ BUF",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "50+",
-          "side": "over",
-          "price": "-106",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "If you weren't aware, James Cook has been one of the NFL's best running backs this season. The Bills' tailback ranks second in rushing yards, trailing only Jahmyr Gibbs, while averaging a strong 5.2 yards per carry.",
-          "week": 11,
-          "tier": 2,
-          "tier_label": "Tier 2: Secondary Pick",
-          "weight": 0.7,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "MIA_offense"
-            ],
-            "positive_correlations": [
-              "Kyle McCord Passing Yards"
-            ]
-          },
-          "selection": "Over 50+ Receiving Yards"
-        }
-      ],
-      "estimated_odds": "+652",
-      "payout_multiplier": "7.51x",
-      "payout_on_10": "$75.15",
-      "payout_on_25": "$187.88",
-      "correlation_rating": "Cross-Team Game Stack",
-      "synergy_rationale": "Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Dan Servodidio (BettingPros) for MIA @ BUF."
-    },
-    {
-      "id": "parlay__TEN_at_DAL__ten/dal_stack",
-      "title": "TEN/DAL Prop Stack SGP (TEN @ DAL)",
-      "game": "TEN @ DAL",
-      "game_slate": "Sunday Early Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 3,
-      "legs": [
-        {
-          "id": "prop__13456__carnell_tate__receiving_yards",
-          "player": "Carnell Tate",
-          "team": "TEN",
-          "game": "TEN @ DAL",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "65.5",
-          "side": "over",
-          "price": "-114",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Josh Shepardson (Sharp Football)",
-          "source_article_id": 13456,
-          "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-11-2026/",
-          "rationale": "Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 11 Best Prop Bet: Mark Andrews Over 33.5 Receiving Yards (-108) It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9.",
-          "week": 11,
-          "tier": 1,
-          "tier_label": "Tier 1: Featured Pick",
-          "weight": 1,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "TEN_offense"
-            ],
-            "positive_correlations": [
-              "Tony Pollard Receiving Yards"
-            ]
-          },
-          "selection": "Over 65.5 Receiving Yards"
-        },
-        {
-          "id": "prop__13531__tony_pollard__receiving_yards",
-          "player": "Tony Pollard",
-          "team": "TEN",
-          "game": "TEN @ DAL",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "85.5",
-          "side": "over",
-          "price": "-113",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: CeeDee Lamb 7+ Receptions ( -203 ) Leg 3: Ryan Flournoy Over 41.5 Receiving Yards ( -110 ) The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "TEN_offense"
-            ],
-            "positive_correlations": [
-              "Carnell Tate Receiving Yards"
-            ]
-          },
-          "selection": "Over 85.5 Receiving Yards"
-        },
-        {
-          "id": "prop__13531__ceedee_lamb__receptions",
-          "player": "CeeDee Lamb",
-          "team": "DAL",
-          "game": "TEN @ DAL",
-          "game_slate": "Sunday Early Window",
-          "category": "receptions",
-          "category_label": "Receptions",
-          "stat_type": "receiving",
-          "line": "7+",
-          "side": "over",
-          "price": "-203",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Ryan Flournoy Over 41.5 Receiving Yards ( -110 ) The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receptions",
-              "DAL_offense"
-            ],
-            "positive_correlations": [
-              "Ryan Flournoy Receiving Yards"
-            ]
-          },
-          "selection": "Over 7+ Receptions"
-        }
-      ],
-      "estimated_odds": "+428",
-      "payout_multiplier": "5.28x",
-      "payout_on_10": "$52.81",
-      "payout_on_25": "$132.03",
-      "correlation_rating": "Cross-Team Game Stack",
-      "synergy_rationale": "Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Dan Servodidio (BettingPros) for TEN @ DAL."
-    },
-    {
-      "id": "parlay__BAL_at_CAR__bal/car_stack",
-      "title": "BAL/CAR Prop Stack SGP (BAL @ CAR)",
-      "game": "BAL @ CAR",
-      "game_slate": "Sunday Early Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 3,
-      "legs": [
-        {
-          "id": "prop__13456__mark_andrews__receiving_yards",
-          "player": "Mark Andrews",
-          "team": "BAL",
-          "game": "BAL @ CAR",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "33.5",
-          "side": "over",
-          "price": "-108",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Josh Shepardson (Sharp Football)",
-          "source_article_id": 13456,
-          "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-11-2026/",
-          "rationale": "It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9.",
-          "week": 11,
-          "tier": 2,
-          "tier_label": "Tier 2: Secondary Pick",
-          "weight": 0.7,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "BAL_offense"
-            ],
-            "positive_correlations": [
-              "Jacoby Brissett Pass Attempts",
-              "Ja'Kobi Lane Receiving Yards"
-            ]
-          },
-          "selection": "Over 33.5 Receiving Yards"
-        },
-        {
-          "id": "prop__13531__jacoby_brissett__pass_attempts",
-          "player": "Jacoby Brissett",
-          "team": "BAL",
-          "game": "BAL @ CAR",
-          "game_slate": "Sunday Early Window",
-          "category": "pass_attempts",
-          "category_label": "Pass Attempts",
-          "stat_type": "passing",
-          "line": "34.5",
-          "side": "over",
-          "price": "-118",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: Ja'Kobi Lane Over 35.5 Receiving Yards ( -114 ) Leg 3: Chuba Hubbard Under 72.5 Rushing Yards ( -114 ) In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Passing Volume Anchor",
-            "synergy_tags": [
-              "pass_attempts",
-              "BAL_offense"
-            ],
-            "positive_correlations": [
-              "Ja'Kobi Lane Receiving Yards",
-              "Mark Andrews Receiving Yards"
-            ]
-          },
-          "selection": "Over 34.5 Pass Attempts"
-        },
-        {
-          "id": "prop__13531__chuba_hubbard__rushing_yards",
-          "player": "Chuba Hubbard",
-          "team": "CAR",
-          "game": "BAL @ CAR",
-          "game_slate": "Sunday Early Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "72.5",
-          "side": "under",
-          "price": "-114",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Ground Game Piece",
-            "synergy_tags": [
-              "rushing_yards",
-              "CAR_offense"
-            ],
-            "positive_correlations": []
-          },
-          "selection": "Under 72.5 Rushing Yards"
-        }
-      ],
-      "estimated_odds": "+568",
-      "payout_multiplier": "6.68x",
-      "payout_on_10": "$66.79",
-      "payout_on_25": "$166.97",
-      "correlation_rating": "Cross-Team Game Stack",
-      "synergy_rationale": "Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Dan Servodidio (BettingPros) for BAL @ CAR."
-    },
-    {
-      "id": "parlay__NYJ_at_LAC__nyj/lac_stack",
-      "title": "NYJ/LAC Prop Stack SGP (NYJ @ LAC)",
-      "game": "NYJ @ LAC",
-      "game_slate": "Sunday Late Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 3,
-      "legs": [
-        {
-          "id": "prop__13531__omarion_hampton__rushing_yards",
-          "player": "Omarion Hampton",
-          "team": "LAC",
-          "game": "NYJ @ LAC",
-          "game_slate": "Sunday Late Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "60+",
-          "side": "over",
-          "price": "-150",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: Justin Herbert Under 202.5 Passing Yards ( -113 ) Leg 3: Garrett Wilson 70+ Receiving Yards ( +109 ) Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Ground Game Piece",
-            "synergy_tags": [
-              "rushing_yards",
-              "LAC_offense"
-            ],
-            "positive_correlations": []
-          },
-          "selection": "Over 60+ Rushing Yards"
-        },
-        {
-          "id": "prop__13531__justin_herbert__passing_yards",
-          "player": "Justin Herbert",
-          "team": "LAC",
-          "game": "NYJ @ LAC",
-          "game_slate": "Sunday Late Window",
-          "category": "passing_yards",
-          "category_label": "Passing Yards",
-          "stat_type": "passing",
-          "line": "202.5",
-          "side": "under",
-          "price": "-113",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Garrett Wilson 70+ Receiving Yards ( +109 ) Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Passing Volume Anchor",
-            "synergy_tags": [
-              "passing_yards",
-              "LAC_offense"
-            ],
-            "positive_correlations": []
-          },
-          "selection": "Under 202.5 Passing Yards"
-        },
-        {
-          "id": "prop__13531__garrett_wilson__receiving_yards",
-          "player": "Garrett Wilson",
-          "team": "NYJ",
-          "game": "NYJ @ LAC",
-          "game_slate": "Sunday Late Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "70+",
-          "side": "over",
-          "price": "+109",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "NYJ_offense"
-            ],
-            "positive_correlations": []
-          },
-          "selection": "Over 70+ Receiving Yards"
-        }
-      ],
-      "estimated_odds": "+557",
-      "payout_multiplier": "6.57x",
-      "payout_on_10": "$65.66",
-      "payout_on_25": "$164.15",
-      "correlation_rating": "Cross-Team Game Stack",
-      "synergy_rationale": "Combines 3 real props extracted this week from Dan Servodidio (BettingPros) for NYJ @ LAC."
-    },
-    {
-      "id": "parlay__PIT_at_PHI__pit/phi_stack",
-      "title": "PIT/PHI Prop Stack SGP (PIT @ PHI)",
-      "game": "PIT @ PHI",
+      "id": "parlay__LAC_at_TB__tb_stack",
+      "title": "TB Prop Stack SGP (LAC @ TB)",
+      "game": "LAC @ TB",
       "game_slate": "Sunday Early Window",
       "type": "same_game_parlay",
       "book": "DraftKings / FanDuel",
       "leg_count": 2,
       "legs": [
         {
-          "id": "prop__13531__jaylen_warren__rushing_yards",
-          "player": "Jaylen Warren",
-          "team": "PIT",
-          "game": "PIT @ PHI",
-          "game_slate": "Sunday Early Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "66.5",
-          "side": "over",
-          "price": "-115",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: Saquon Barkley 10+ Receiving Yards ( -121 ) Leg 3: Joe Milton 30+ Rushing Yards ( -145 ) Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss.",
-          "week": 11,
-          "tier": 1,
-          "tier_label": "Tier 1: Featured Pick",
-          "weight": 1,
-          "parlay_utility": {
-            "role": "Ground Game Piece",
-            "synergy_tags": [
-              "rushing_yards",
-              "PIT_offense"
-            ],
-            "positive_correlations": []
-          },
-          "selection": "Over 66.5 Rushing Yards"
-        },
-        {
-          "id": "prop__13531__saquon_barkley__receiving_yards",
-          "player": "Saquon Barkley",
-          "team": "PHI",
-          "game": "PIT @ PHI",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "10+",
-          "side": "over",
-          "price": "-121",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Joe Milton 30+ Rushing Yards ( -145 ) Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss.",
-          "week": 11,
-          "tier": 1,
-          "tier_label": "Tier 1: Featured Pick",
-          "weight": 1,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "PHI_offense"
-            ],
-            "positive_correlations": [
-              "Joe Milton Rushing Yards"
-            ]
-          },
-          "selection": "Over 10+ Receiving Yards"
-        }
-      ],
-      "estimated_odds": "+241",
-      "payout_multiplier": "3.42x",
-      "payout_on_10": "$34.15",
-      "payout_on_25": "$85.38",
-      "correlation_rating": "Cross-Team Game Stack",
-      "synergy_rationale": "Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for PIT @ PHI."
-    },
-    {
-      "id": "parlay__NO_at_CHI__chi_stack",
-      "title": "CHI Prop Stack SGP (NO @ CHI)",
-      "game": "NO @ CHI",
-      "game_slate": "Sunday Early Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 2,
-      "legs": [
-        {
-          "id": "prop__13531__d_andre_swift__rushing_yards",
-          "player": "D'Andre Swift",
-          "team": "CHI",
-          "game": "NO @ CHI",
-          "game_slate": "Sunday Early Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "60+",
-          "side": "over",
-          "price": "-154",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: D'Andre Swift 15+ Receiving Yards ( -127 ) Leg 3: Colston Loveland 50+ Receiving Yards ( -111 ) New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Ground Game Piece",
-            "synergy_tags": [
-              "rushing_yards",
-              "CHI_offense"
-            ],
-            "positive_correlations": [
-              "D'Andre Swift Receiving Yards",
-              "Colston Loveland Receiving Yards"
-            ]
-          },
-          "selection": "Over 60+ Rushing Yards"
-        },
-        {
-          "id": "prop__13531__d_andre_swift__receiving_yards",
-          "player": "D'Andre Swift",
-          "team": "CHI",
-          "game": "NO @ CHI",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "15+",
-          "side": "over",
-          "price": "-127",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Colston Loveland 50+ Receiving Yards ( -111 ) New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "CHI_offense"
-            ],
-            "positive_correlations": [
-              "D'Andre Swift Rushing Yards",
-              "Colston Loveland Receiving Yards"
-            ]
-          },
-          "selection": "Over 15+ Receiving Yards"
-        }
-      ],
-      "estimated_odds": "+195",
-      "payout_multiplier": "2.95x",
-      "payout_on_10": "$29.48",
-      "payout_on_25": "$73.70",
-      "correlation_rating": "Same-Team Stack",
-      "synergy_rationale": "Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for NO @ CHI."
-    },
-    {
-      "id": "parlay__TB_at_DET__tb_stack",
-      "title": "TB Prop Stack SGP (TB @ DET)",
-      "game": "TB @ DET",
-      "game_slate": "Sunday Early Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 2,
-      "legs": [
-        {
-          "id": "prop__13531__cade_otton__receiving_yards",
-          "player": "Cade Otton",
-          "team": "TB",
-          "game": "TB @ DET",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "30+",
-          "side": "over",
-          "price": "-106",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: Bucky Irving Over 16.5 Rushing Attempts ( -116 ) Leg 3: Jahmyr Gibbs Under 85.5 Rushing Yards ( -111 ) The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "TB_offense"
-            ],
-            "positive_correlations": [
-              "Bucky Irving Rush Attempts"
-            ]
-          },
-          "selection": "Over 30+ Receiving Yards"
-        },
-        {
-          "id": "prop__13531__bucky_irving__rush_attempts",
+          "id": "prop__15438__bucky_irving__rush_attempts",
           "player": "Bucky Irving",
           "team": "TB",
-          "game": "TB @ DET",
+          "game": "LAC @ TB",
           "game_slate": "Sunday Early Window",
           "category": "rush_attempts",
           "category_label": "Rush Attempts",
           "stat_type": "rushing",
-          "line": "16.5",
+          "line": "20.5",
           "side": "over",
-          "price": "-116",
+          "price": "+102",
           "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Jahmyr Gibbs Under 85.5 Rushing Yards ( -111 ) The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
+          "analyst": "Adam Burke (VSiN)",
+          "source_article_id": 15438,
+          "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+          "rationale": "; • Bucky Irving Over 17.5 Longest Rush Yards (-122) Confidence in Baker Mayfield is very low in Tampa, but confidence should be rising in Irving with each passing week. He’s been a monster this season with over 1,000 rushing yards for a team that has only won three games.",
+          "week": 13,
+          "tier": 1,
+          "tier_label": "Tier 1: Featured Pick",
+          "weight": 1,
           "parlay_utility": {
             "role": "Ground Game Piece",
             "synergy_tags": [
@@ -704,316 +49,181 @@
               "TB_offense"
             ],
             "positive_correlations": [
-              "Cade Otton Receiving Yards"
+              "Bucky Irving Longest Play"
             ]
           },
-          "selection": "Over 16.5 Rush Attempts"
-        }
-      ],
-      "estimated_odds": "+262",
-      "payout_multiplier": "3.62x",
-      "payout_on_10": "$36.19",
-      "payout_on_25": "$90.48",
-      "correlation_rating": "Same-Team Stack",
-      "synergy_rationale": "Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for TB @ DET."
-    },
-    {
-      "id": "parlay__ARI_at_KC__ari/kc_stack",
-      "title": "ARI/KC Prop Stack SGP (ARI @ KC)",
-      "game": "ARI @ KC",
-      "game_slate": "Sunday Early Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 2,
-      "legs": [
+          "selection": "Over 20.5 Rush Attempts"
+        },
         {
-          "id": "prop__13311__trey_mcbride__receptions",
-          "player": "Trey McBride",
-          "team": "ARI",
-          "game": "ARI @ KC",
+          "id": "prop__15438__bucky_irving__longest_play",
+          "player": "Bucky Irving",
+          "team": "TB",
+          "game": "LAC @ TB",
           "game_slate": "Sunday Early Window",
-          "category": "receptions",
-          "category_label": "Receptions",
-          "stat_type": "receiving",
-          "line": "5.5",
+          "category": "longest_play",
+          "category_label": "Longest Play",
+          "stat_type": "other",
+          "line": "17.5",
           "side": "over",
-          "price": "-139",
+          "price": "-122",
           "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Zachary Cohen (VSiN)",
-          "source_article_id": 13311,
-          "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-11-best-bets-predictions-and-player-props-from-zachary-cohen/",
-          "rationale": "vs. Chiefs Kyle McCord Over 29.5 Passing Attempts (-118) vs.",
-          "week": 11,
+          "analyst": "Adam Burke (VSiN)",
+          "source_article_id": 15438,
+          "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+          "rationale": "Confidence in Baker Mayfield is very low in Tampa, but confidence should be rising in Irving with each passing week. He’s been a monster this season with over 1,000 rushing yards for a team that has only won three games.",
+          "week": 13,
           "tier": 1,
           "tier_label": "Tier 1: Featured Pick",
           "weight": 1,
           "parlay_utility": {
-            "role": "Pass-Catching Piece",
+            "role": "Complementary Piece",
             "synergy_tags": [
-              "receptions",
-              "ARI_offense"
+              "longest_play",
+              "TB_offense"
             ],
             "positive_correlations": [
-              "Trey McBride Receiving Yards"
+              "Bucky Irving Rush Attempts"
             ]
           },
-          "selection": "Over 5.5 Receptions"
-        },
-        {
-          "id": "prop__13531__emmett_johnson__rushing_yards",
-          "player": "Emmett Johnson",
-          "team": "KC",
-          "game": "ARI @ KC",
-          "game_slate": "Sunday Early Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "80+",
-          "side": "over",
-          "price": "-162",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: Emmett Johnson 25+ Receiving Yards ( -148 ) Leg 3: Trey McBride 50+ Receiving Yards ( -116 ) With Kenneth Walker out last week, Emmett Johnson took full advantage of his lead-back role for Kansas City. The rookie exploded for 101 rushing yards on 22 carries and added 70 receiving yards on six catches.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Ground Game Piece",
-            "synergy_tags": [
-              "rushing_yards",
-              "KC_offense"
-            ],
-            "positive_correlations": [
-              "Emmett Johnson Receiving Yards"
-            ]
-          },
-          "selection": "Over 80+ Rushing Yards"
+          "selection": "Over 17.5 Longest Play"
         }
       ],
-      "estimated_odds": "+178",
-      "payout_multiplier": "2.78x",
-      "payout_on_10": "$27.81",
-      "payout_on_25": "$69.53",
-      "correlation_rating": "Cross-Team Game Stack",
-      "synergy_rationale": "Combines 2 real props extracted this week from Zachary Cohen (VSiN), Dan Servodidio (BettingPros) for ARI @ KC."
+      "estimated_odds": "+268",
+      "payout_multiplier": "3.68x",
+      "payout_on_10": "$36.76",
+      "payout_on_25": "$91.90",
+      "correlation_rating": "Same-Team Stack",
+      "synergy_rationale": "Combines 2 real props extracted this week from Adam Burke (VSiN) for LAC @ TB."
     },
     {
-      "id": "parlay__LV_at_DEN__lv/den_stack",
-      "title": "LV/DEN Prop Stack SGP (LV @ DEN)",
-      "game": "LV @ DEN",
-      "game_slate": "Sunday Late Window",
+      "id": "parlay__WAS_at_TEN__was/ten_stack",
+      "title": "WAS/TEN Prop Stack SGP (WAS @ TEN)",
+      "game": "WAS @ TEN",
+      "game_slate": "Sunday Early Window",
       "type": "same_game_parlay",
       "book": "DraftKings / FanDuel",
       "leg_count": 2,
       "legs": [
         {
-          "id": "prop__13531__jonah_coleman__rushing_yards",
-          "player": "Jonah Coleman",
-          "team": "DEN",
-          "game": "LV @ DEN",
-          "game_slate": "Sunday Late Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "60+",
+          "id": "prop__15438__jayden_daniels__interceptions",
+          "player": "Jayden Daniels",
+          "team": "WSH",
+          "game": "WAS @ TEN",
+          "game_slate": "Sunday Early Window",
+          "category": "interceptions",
+          "category_label": "Interceptions",
+          "stat_type": "passing",
+          "line": "0.5",
           "side": "over",
-          "price": "-199",
+          "price": "+171",
           "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: Ashton Jeanty 30+ Receiving Yards ( -108 ) Leg 3: Courtland Sutton Over 35.5 Receiving Yards ( -111 ) Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
+          "analyst": "Adam Burke (VSiN)",
+          "source_article_id": 15438,
+          "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+          "rationale": "; • Cam Ward Over 0.5 Interceptions (+112) The weather forecast in Nashville looks brutal for this game. There’s a 100% chance of rain with winds in the 20 mph range and gusts up over 30 mph.",
+          "week": 13,
+          "tier": 2,
+          "tier_label": "Tier 2: Secondary Pick",
+          "weight": 0.7,
           "parlay_utility": {
-            "role": "Ground Game Piece",
+            "role": "Passing Volume Anchor",
             "synergy_tags": [
-              "rushing_yards",
-              "DEN_offense"
-            ],
-            "positive_correlations": [
-              "Courtland Sutton Receiving Yards"
-            ]
-          },
-          "selection": "Over 60+ Rushing Yards"
-        },
-        {
-          "id": "prop__13531__ashton_jeanty__receiving_yards",
-          "player": "Ashton Jeanty",
-          "team": "LV",
-          "game": "LV @ DEN",
-          "game_slate": "Sunday Late Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "30+",
-          "side": "over",
-          "price": "-108",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Courtland Sutton Over 35.5 Receiving Yards ( -111 ) Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "LV_offense"
+              "interceptions",
+              "WSH_offense"
             ],
             "positive_correlations": []
           },
-          "selection": "Over 30+ Receiving Yards"
-        }
-      ],
-      "estimated_odds": "+189",
-      "payout_multiplier": "2.89x",
-      "payout_on_10": "$28.94",
-      "payout_on_25": "$72.35",
-      "correlation_rating": "Cross-Team Game Stack",
-      "synergy_rationale": "Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for LV @ DEN."
-    },
-    {
-      "id": "parlay__JAX_at_NYG__nyg_stack",
-      "title": "NYG Prop Stack SGP (JAX @ NYG)",
-      "game": "JAX @ NYG",
-      "game_slate": "Sunday Late Window",
-      "type": "same_game_parlay",
-      "book": "DraftKings / FanDuel",
-      "leg_count": 2,
-      "legs": [
-        {
-          "id": "prop__13531__cam_skattebo__rushing_yards",
-          "player": "Cam Skattebo",
-          "team": "NYG",
-          "game": "JAX @ NYG",
-          "game_slate": "Sunday Late Window",
-          "category": "rushing_yards",
-          "category_label": "Rushing Yards",
-          "stat_type": "rushing",
-          "line": "54.5",
-          "side": "under",
-          "price": "-111",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 2: Isaiah Likely Under 49.5 Receiving Yards ( -110 ) Leg 3: Malik Nabers 60+ Receiving Yards ( -152 ) Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
-          "parlay_utility": {
-            "role": "Ground Game Piece",
-            "synergy_tags": [
-              "rushing_yards",
-              "NYG_offense"
-            ],
-            "positive_correlations": [
-              "Isaiah Likely Receiving Yards"
-            ]
-          },
-          "selection": "Under 54.5 Rushing Yards"
+          "selection": "Over 0.5 Interceptions"
         },
         {
-          "id": "prop__13531__isaiah_likely__receiving_yards",
-          "player": "Isaiah Likely",
-          "team": "NYG",
-          "game": "JAX @ NYG",
-          "game_slate": "Sunday Late Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "49.5",
-          "side": "under",
-          "price": "-110",
+          "id": "prop__15438__cam_ward__interceptions",
+          "player": "Cam Ward",
+          "team": "TEN",
+          "game": "WAS @ TEN",
+          "game_slate": "Sunday Early Window",
+          "category": "interceptions",
+          "category_label": "Interceptions",
+          "stat_type": "passing",
+          "line": "0.5",
+          "side": "over",
+          "price": "+112",
           "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Dan Servodidio (BettingPros)",
-          "source_article_id": 13531,
-          "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-          "rationale": "Leg 3: Malik Nabers 60+ Receiving Yards ( -152 ) Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role.",
-          "week": 11,
-          "tier": 3,
-          "tier_label": "Tier 3: Depth Pick",
-          "weight": 0.4,
+          "analyst": "Adam Burke (VSiN)",
+          "source_article_id": 15438,
+          "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+          "rationale": "The weather forecast in Nashville looks brutal for this game. There’s a 100% chance of rain with winds in the 20 mph range and gusts up over 30 mph.",
+          "week": 13,
+          "tier": 2,
+          "tier_label": "Tier 2: Secondary Pick",
+          "weight": 0.7,
           "parlay_utility": {
-            "role": "Pass-Catching Piece",
+            "role": "Passing Volume Anchor",
             "synergy_tags": [
-              "receiving_yards",
-              "NYG_offense"
+              "interceptions",
+              "TEN_offense"
             ],
-            "positive_correlations": [
-              "Cam Skattebo Rushing Yards"
-            ]
+            "positive_correlations": []
           },
-          "selection": "Under 49.5 Receiving Yards"
+          "selection": "Over 0.5 Interceptions"
         }
       ],
-      "estimated_odds": "+263",
-      "payout_multiplier": "3.63x",
-      "payout_on_10": "$36.29",
-      "payout_on_25": "$90.72",
-      "correlation_rating": "Same-Team Stack",
-      "synergy_rationale": "Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for JAX @ NYG."
+      "estimated_odds": "+475",
+      "payout_multiplier": "5.75x",
+      "payout_on_10": "$57.45",
+      "payout_on_25": "$143.63",
+      "correlation_rating": "Cross-Team Game Stack",
+      "synergy_rationale": "Combines 2 real props extracted this week from Adam Burke (VSiN) for WAS @ TEN."
     }
   ],
   "props": [
     {
-      "id": "prop__13531__jaylen_warren__rushing_yards",
-      "player": "Jaylen Warren",
-      "team": "PIT",
-      "game": "PIT @ PHI",
+      "id": "prop__15485__jordan_love__passing_yards",
+      "player": "Jordan Love",
+      "team": "GB",
+      "game": "GB @ NO",
       "game_slate": "Sunday Early Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "66.5",
+      "category": "passing_yards",
+      "category_label": "Passing Yards",
+      "stat_type": "passing",
+      "line": "258.5",
       "side": "over",
       "price": "-115",
       "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: Saquon Barkley 10+ Receiving Yards ( -121 ) Leg 3: Joe Milton 30+ Rushing Yards ( -145 ) Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss.",
-      "week": 11,
+      "analyst": "Josh Shepardson (Sharp Football)",
+      "source_article_id": 15485,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-13-2026/",
+      "rationale": "Greg Dulcich Over 22.5 Receiving Yards (-114) Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 13 Best Prop Bet: Jahmyr Gibbs Over 20.5 Yards Longest Rush (-108) Gibbs is absolutely balling this year. According to the Fantasy Points Data Suite, among 41 running backs with at least 75 carries this season, Gibbs ranks first in rush attempts per game (22.1), rushing yards per game (118.5), and ex",
+      "week": 13,
       "tier": 1,
       "tier_label": "Tier 1: Featured Pick",
       "weight": 1,
       "parlay_utility": {
-        "role": "Ground Game Piece",
+        "role": "Passing Volume Anchor",
         "synergy_tags": [
-          "rushing_yards",
-          "PIT_offense"
+          "passing_yards",
+          "GB_offense"
         ],
         "positive_correlations": []
       }
     },
     {
-      "id": "prop__13531__saquon_barkley__receiving_yards",
-      "player": "Saquon Barkley",
-      "team": "PHI",
-      "game": "PIT @ PHI",
-      "game_slate": "Sunday Early Window",
+      "id": "prop__15485__greg_dulcich__receiving_yards",
+      "player": "Greg Dulcich",
+      "team": "MIA",
+      "game": "MIA @ DEN",
+      "game_slate": "Sunday Late Window",
       "category": "receiving_yards",
       "category_label": "Receiving Yards",
       "stat_type": "receiving",
-      "line": "10+",
+      "line": "22.5",
       "side": "over",
-      "price": "-121",
+      "price": "-114",
       "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Joe Milton 30+ Rushing Yards ( -145 ) Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss.",
-      "week": 11,
+      "analyst": "Josh Shepardson (Sharp Football)",
+      "source_article_id": 15485,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-13-2026/",
+      "rationale": "Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 13 Best Prop Bet: Jahmyr Gibbs Over 20.5 Yards Longest Rush (-108) Gibbs is absolutely balling this year. According to the Fantasy Points Data Suite, among 41 running backs with at least 75 carries this season, Gibbs ranks first in rush attempts per game (22.1), rushing yards per game (118.5), and explosive run rate (18.9%).",
+      "week": 13,
       "tier": 1,
       "tier_label": "Tier 1: Featured Pick",
       "weight": 1,
@@ -1021,329 +231,98 @@
         "role": "Pass-Catching Piece",
         "synergy_tags": [
           "receiving_yards",
-          "PHI_offense"
-        ],
-        "positive_correlations": [
-          "Joe Milton Rushing Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__joe_milton__rushing_yards",
-      "player": "Joe Milton",
-      "team": "PHI",
-      "game": "PIT @ PHI",
-      "game_slate": "Sunday Early Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "30+",
-      "side": "over",
-      "price": "-145",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss.",
-      "week": 11,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "PHI_offense"
-        ],
-        "positive_correlations": [
-          "Saquon Barkley Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__kyle_mccord__passing_yards",
-      "player": "Kyle McCord",
-      "team": "MIA",
-      "game": "MIA @ BUF",
-      "game_slate": "Sunday Early Window",
-      "category": "passing_yards",
-      "category_label": "Passing Yards",
-      "stat_type": "passing",
-      "line": "190+",
-      "side": "over",
-      "price": "+106",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Caleb Douglas 50+ Receiving Yards ( -106 ) If you weren't aware, James Cook has been one of the NFL's best running backs this season. The Bills' tailback ranks second in rushing yards, trailing only Jahmyr Gibbs, while averaging a strong 5.2 yards per carry.",
-      "week": 11,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "parlay_utility": {
-        "role": "Passing Volume Anchor",
-        "synergy_tags": [
-          "passing_yards",
           "MIA_offense"
         ],
-        "positive_correlations": [
-          "Caleb Douglas Receiving Yards"
-        ]
+        "positive_correlations": []
       }
     },
     {
-      "id": "prop__13531__caleb_douglas__receiving_yards",
-      "player": "Caleb Douglas",
-      "team": "MIA",
-      "game": "MIA @ BUF",
+      "id": "prop__15485__jahmyr_gibbs__longest_play",
+      "player": "Jahmyr Gibbs",
+      "team": "DET",
+      "game": "DET @ ATL",
       "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "50+",
+      "category": "longest_play",
+      "category_label": "Longest Play",
+      "stat_type": "other",
+      "line": "20.5",
       "side": "over",
-      "price": "-106",
+      "price": "-108",
       "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "If you weren't aware, James Cook has been one of the NFL's best running backs this season. The Bills' tailback ranks second in rushing yards, trailing only Jahmyr Gibbs, while averaging a strong 5.2 yards per carry.",
-      "week": 11,
+      "analyst": "Josh Shepardson (Sharp Football)",
+      "source_article_id": 15485,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-13-2026/",
+      "rationale": "Gibbs is absolutely balling this year. According to the Fantasy Points Data Suite, among 41 running backs with at least 75 carries this season, Gibbs ranks first in rush attempts per game (22.1), rushing yards per game (118.5), and explosive run rate (18.9%).",
+      "week": 13,
       "tier": 2,
       "tier_label": "Tier 2: Secondary Pick",
       "weight": 0.7,
       "parlay_utility": {
-        "role": "Pass-Catching Piece",
+        "role": "Complementary Piece",
         "synergy_tags": [
-          "receiving_yards",
-          "MIA_offense"
+          "longest_play",
+          "DET_offense"
         ],
-        "positive_correlations": [
-          "Kyle McCord Passing Yards"
-        ]
+        "positive_correlations": []
       }
     },
     {
-      "id": "prop__13531__d_andre_swift__rushing_yards",
-      "player": "D'Andre Swift",
-      "team": "CHI",
-      "game": "NO @ CHI",
-      "game_slate": "Sunday Early Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "60+",
-      "side": "over",
-      "price": "-154",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: D'Andre Swift 15+ Receiving Yards ( -127 ) Leg 3: Colston Loveland 50+ Receiving Yards ( -111 ) New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "CHI_offense"
-        ],
-        "positive_correlations": [
-          "D'Andre Swift Receiving Yards",
-          "Colston Loveland Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__d_andre_swift__receiving_yards",
-      "player": "D'Andre Swift",
-      "team": "CHI",
-      "game": "NO @ CHI",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "15+",
-      "side": "over",
-      "price": "-127",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Colston Loveland 50+ Receiving Yards ( -111 ) New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "CHI_offense"
-        ],
-        "positive_correlations": [
-          "D'Andre Swift Rushing Yards",
-          "Colston Loveland Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__colston_loveland__receiving_yards",
-      "player": "Colston Loveland",
-      "team": "CHI",
-      "game": "NO @ CHI",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "50+",
-      "side": "over",
-      "price": "-111",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "CHI_offense"
-        ],
-        "positive_correlations": [
-          "D'Andre Swift Rushing Yards",
-          "D'Andre Swift Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__tony_pollard__receiving_yards",
-      "player": "Tony Pollard",
-      "team": "TEN",
-      "game": "TEN @ DAL",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "85.5",
-      "side": "over",
-      "price": "-113",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: CeeDee Lamb 7+ Receptions ( -203 ) Leg 3: Ryan Flournoy Over 41.5 Receiving Yards ( -110 ) The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "TEN_offense"
-        ],
-        "positive_correlations": [
-          "Carnell Tate Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__ceedee_lamb__receptions",
-      "player": "CeeDee Lamb",
-      "team": "DAL",
-      "game": "TEN @ DAL",
-      "game_slate": "Sunday Early Window",
-      "category": "receptions",
-      "category_label": "Receptions",
-      "stat_type": "receiving",
-      "line": "7+",
-      "side": "over",
-      "price": "-203",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Ryan Flournoy Over 41.5 Receiving Yards ( -110 ) The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receptions",
-          "DAL_offense"
-        ],
-        "positive_correlations": [
-          "Ryan Flournoy Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__ryan_flournoy__receiving_yards",
-      "player": "Ryan Flournoy",
-      "team": "DAL",
-      "game": "TEN @ DAL",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "41.5",
-      "side": "over",
-      "price": "-110",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "DAL_offense"
-        ],
-        "positive_correlations": [
-          "CeeDee Lamb Receptions"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__cade_otton__receiving_yards",
-      "player": "Cade Otton",
+      "id": "prop__15438__bucky_irving__rush_attempts",
+      "player": "Bucky Irving",
       "team": "TB",
-      "game": "TB @ DET",
+      "game": "LAC @ TB",
       "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "30+",
+      "category": "rush_attempts",
+      "category_label": "Rush Attempts",
+      "stat_type": "rushing",
+      "line": "20.5",
       "side": "over",
-      "price": "-106",
+      "price": "+102",
       "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: Bucky Irving Over 16.5 Rushing Attempts ( -116 ) Leg 3: Jahmyr Gibbs Under 85.5 Rushing Yards ( -111 ) The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15438,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+      "rationale": "; • Bucky Irving Over 17.5 Longest Rush Yards (-122) Confidence in Baker Mayfield is very low in Tampa, but confidence should be rising in Irving with each passing week. He’s been a monster this season with over 1,000 rushing yards for a team that has only won three games.",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
       "parlay_utility": {
-        "role": "Pass-Catching Piece",
+        "role": "Ground Game Piece",
         "synergy_tags": [
-          "receiving_yards",
+          "rush_attempts",
+          "TB_offense"
+        ],
+        "positive_correlations": [
+          "Bucky Irving Longest Play"
+        ]
+      }
+    },
+    {
+      "id": "prop__15438__bucky_irving__longest_play",
+      "player": "Bucky Irving",
+      "team": "TB",
+      "game": "LAC @ TB",
+      "game_slate": "Sunday Early Window",
+      "category": "longest_play",
+      "category_label": "Longest Play",
+      "stat_type": "other",
+      "line": "17.5",
+      "side": "over",
+      "price": "-122",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15438,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+      "rationale": "Confidence in Baker Mayfield is very low in Tampa, but confidence should be rising in Irving with each passing week. He’s been a monster this season with over 1,000 rushing yards for a team that has only won three games.",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "Complementary Piece",
+        "synergy_tags": [
+          "longest_play",
           "TB_offense"
         ],
         "positive_correlations": [
@@ -1352,663 +331,1278 @@
       }
     },
     {
-      "id": "prop__13531__bucky_irving__rush_attempts",
-      "player": "Bucky Irving",
-      "team": "TB",
-      "game": "TB @ DET",
+      "id": "prop__15438__jayden_daniels__interceptions",
+      "player": "Jayden Daniels",
+      "team": "WSH",
+      "game": "WAS @ TEN",
       "game_slate": "Sunday Early Window",
-      "category": "rush_attempts",
-      "category_label": "Rush Attempts",
-      "stat_type": "rushing",
-      "line": "16.5",
-      "side": "over",
-      "price": "-116",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Jahmyr Gibbs Under 85.5 Rushing Yards ( -111 ) The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rush_attempts",
-          "TB_offense"
-        ],
-        "positive_correlations": [
-          "Cade Otton Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__jahmyr_gibbs__rushing_yards",
-      "player": "Jahmyr Gibbs",
-      "team": "DET",
-      "game": "TB @ DET",
-      "game_slate": "Sunday Early Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "85.5",
-      "side": "under",
-      "price": "-111",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "DET_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13531__emmett_johnson__rushing_yards",
-      "player": "Emmett Johnson",
-      "team": "KC",
-      "game": "ARI @ KC",
-      "game_slate": "Sunday Early Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "80+",
-      "side": "over",
-      "price": "-162",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: Emmett Johnson 25+ Receiving Yards ( -148 ) Leg 3: Trey McBride 50+ Receiving Yards ( -116 ) With Kenneth Walker out last week, Emmett Johnson took full advantage of his lead-back role for Kansas City. The rookie exploded for 101 rushing yards on 22 carries and added 70 receiving yards on six catches.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "KC_offense"
-        ],
-        "positive_correlations": [
-          "Emmett Johnson Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__emmett_johnson__receiving_yards",
-      "player": "Emmett Johnson",
-      "team": "KC",
-      "game": "ARI @ KC",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "25+",
-      "side": "over",
-      "price": "-148",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Trey McBride 50+ Receiving Yards ( -116 ) With Kenneth Walker out last week, Emmett Johnson took full advantage of his lead-back role for Kansas City. The rookie exploded for 101 rushing yards on 22 carries and added 70 receiving yards on six catches.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "KC_offense"
-        ],
-        "positive_correlations": [
-          "Emmett Johnson Rushing Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__trey_mcbride__receiving_yards",
-      "player": "Trey McBride",
-      "team": "ARI",
-      "game": "ARI @ KC",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "50+",
-      "side": "over",
-      "price": "-116",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "With Kenneth Walker out last week, Emmett Johnson took full advantage of his lead-back role for Kansas City. The rookie exploded for 101 rushing yards on 22 carries and added 70 receiving yards on six catches.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "ARI_offense"
-        ],
-        "positive_correlations": [
-          "Trey McBride Receptions"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__jacoby_brissett__pass_attempts",
-      "player": "Jacoby Brissett",
-      "team": "BAL",
-      "game": "BAL @ CAR",
-      "game_slate": "Sunday Early Window",
-      "category": "pass_attempts",
-      "category_label": "Pass Attempts",
+      "category": "interceptions",
+      "category_label": "Interceptions",
       "stat_type": "passing",
-      "line": "34.5",
+      "line": "0.5",
       "side": "over",
-      "price": "-118",
+      "price": "+171",
       "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: Ja'Kobi Lane Over 35.5 Receiving Yards ( -114 ) Leg 3: Chuba Hubbard Under 72.5 Rushing Yards ( -114 ) In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Passing Volume Anchor",
-        "synergy_tags": [
-          "pass_attempts",
-          "BAL_offense"
-        ],
-        "positive_correlations": [
-          "Ja'Kobi Lane Receiving Yards",
-          "Mark Andrews Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__ja_kobi_lane__receiving_yards",
-      "player": "Ja'Kobi Lane",
-      "team": "BAL",
-      "game": "BAL @ CAR",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "35.5",
-      "side": "over",
-      "price": "-114",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Chuba Hubbard Under 72.5 Rushing Yards ( -114 ) In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "BAL_offense"
-        ],
-        "positive_correlations": [
-          "Jacoby Brissett Pass Attempts",
-          "Mark Andrews Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__chuba_hubbard__rushing_yards",
-      "player": "Chuba Hubbard",
-      "team": "CAR",
-      "game": "BAL @ CAR",
-      "game_slate": "Sunday Early Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "72.5",
-      "side": "under",
-      "price": "-114",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "CAR_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13531__omarion_hampton__rushing_yards",
-      "player": "Omarion Hampton",
-      "team": "LAC",
-      "game": "NYJ @ LAC",
-      "game_slate": "Sunday Late Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "60+",
-      "side": "over",
-      "price": "-150",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: Justin Herbert Under 202.5 Passing Yards ( -113 ) Leg 3: Garrett Wilson 70+ Receiving Yards ( +109 ) Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13531__justin_herbert__passing_yards",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "game": "NYJ @ LAC",
-      "game_slate": "Sunday Late Window",
-      "category": "passing_yards",
-      "category_label": "Passing Yards",
-      "stat_type": "passing",
-      "line": "202.5",
-      "side": "under",
-      "price": "-113",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Garrett Wilson 70+ Receiving Yards ( +109 ) Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Passing Volume Anchor",
-        "synergy_tags": [
-          "passing_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13531__garrett_wilson__receiving_yards",
-      "player": "Garrett Wilson",
-      "team": "NYJ",
-      "game": "NYJ @ LAC",
-      "game_slate": "Sunday Late Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "70+",
-      "side": "over",
-      "price": "+109",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "NYJ_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13531__jonah_coleman__rushing_yards",
-      "player": "Jonah Coleman",
-      "team": "DEN",
-      "game": "LV @ DEN",
-      "game_slate": "Sunday Late Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "60+",
-      "side": "over",
-      "price": "-199",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: Ashton Jeanty 30+ Receiving Yards ( -108 ) Leg 3: Courtland Sutton Over 35.5 Receiving Yards ( -111 ) Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "DEN_offense"
-        ],
-        "positive_correlations": [
-          "Courtland Sutton Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__ashton_jeanty__receiving_yards",
-      "player": "Ashton Jeanty",
-      "team": "LV",
-      "game": "LV @ DEN",
-      "game_slate": "Sunday Late Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "30+",
-      "side": "over",
-      "price": "-108",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Courtland Sutton Over 35.5 Receiving Yards ( -111 ) Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "LV_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13531__courtland_sutton__receiving_yards",
-      "player": "Courtland Sutton",
-      "team": "DEN",
-      "game": "LV @ DEN",
-      "game_slate": "Sunday Late Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "35.5",
-      "side": "over",
-      "price": "-111",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "DEN_offense"
-        ],
-        "positive_correlations": [
-          "Jonah Coleman Rushing Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__cam_skattebo__rushing_yards",
-      "player": "Cam Skattebo",
-      "team": "NYG",
-      "game": "JAX @ NYG",
-      "game_slate": "Sunday Late Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "54.5",
-      "side": "under",
-      "price": "-111",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 2: Isaiah Likely Under 49.5 Receiving Yards ( -110 ) Leg 3: Malik Nabers 60+ Receiving Yards ( -152 ) Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "NYG_offense"
-        ],
-        "positive_correlations": [
-          "Isaiah Likely Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__isaiah_likely__receiving_yards",
-      "player": "Isaiah Likely",
-      "team": "NYG",
-      "game": "JAX @ NYG",
-      "game_slate": "Sunday Late Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "49.5",
-      "side": "under",
-      "price": "-110",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Leg 3: Malik Nabers 60+ Receiving Yards ( -152 ) Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "NYG_offense"
-        ],
-        "positive_correlations": [
-          "Cam Skattebo Rushing Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13531__malik_nabers__receiving_yards",
-      "player": "Malik Nabers",
-      "team": "NYG",
-      "game": "JAX @ NYG",
-      "game_slate": "Sunday Late Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "60+",
-      "side": "over",
-      "price": "-152",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Dan Servodidio (BettingPros)",
-      "source_article_id": 13531,
-      "source_url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "rationale": "Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role.",
-      "week": 11,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "NYG_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13456__ray_davis__rushing_yards",
-      "player": "Ray Davis",
-      "team": "BUF",
-      "game": "MIA @ BUF",
-      "game_slate": "Sunday Early Window",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "19.5",
-      "side": "over",
-      "price": "-114",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Josh Shepardson (Sharp Football)",
-      "source_article_id": 13456,
-      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-11-2026/",
-      "rationale": "Carnell Tate Over 65.5 Receiving Yards (-114) Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 11 Best Prop Bet: Mark Andrews Over 33.5 Receiving Yards (-108) It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9.",
-      "week": 11,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "Ground Game Piece",
-        "synergy_tags": [
-          "rushing_yards",
-          "BUF_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__13456__carnell_tate__receiving_yards",
-      "player": "Carnell Tate",
-      "team": "TEN",
-      "game": "TEN @ DAL",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "65.5",
-      "side": "over",
-      "price": "-114",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Josh Shepardson (Sharp Football)",
-      "source_article_id": 13456,
-      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-11-2026/",
-      "rationale": "Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 11 Best Prop Bet: Mark Andrews Over 33.5 Receiving Yards (-108) It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9.",
-      "week": 11,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "Pass-Catching Piece",
-        "synergy_tags": [
-          "receiving_yards",
-          "TEN_offense"
-        ],
-        "positive_correlations": [
-          "Tony Pollard Receiving Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__13456__mark_andrews__receiving_yards",
-      "player": "Mark Andrews",
-      "team": "BAL",
-      "game": "BAL @ CAR",
-      "game_slate": "Sunday Early Window",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "33.5",
-      "side": "over",
-      "price": "-108",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Josh Shepardson (Sharp Football)",
-      "source_article_id": 13456,
-      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-11-2026/",
-      "rationale": "It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9.",
-      "week": 11,
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15438,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+      "rationale": "; • Cam Ward Over 0.5 Interceptions (+112) The weather forecast in Nashville looks brutal for this game. There’s a 100% chance of rain with winds in the 20 mph range and gusts up over 30 mph.",
+      "week": 13,
       "tier": 2,
       "tier_label": "Tier 2: Secondary Pick",
       "weight": 0.7,
       "parlay_utility": {
-        "role": "Pass-Catching Piece",
+        "role": "Passing Volume Anchor",
         "synergy_tags": [
-          "receiving_yards",
-          "BAL_offense"
+          "interceptions",
+          "WSH_offense"
         ],
-        "positive_correlations": [
-          "Jacoby Brissett Pass Attempts",
-          "Ja'Kobi Lane Receiving Yards"
-        ]
+        "positive_correlations": []
       }
     },
     {
-      "id": "prop__13311__trey_mcbride__receptions",
-      "player": "Trey McBride",
-      "team": "ARI",
-      "game": "ARI @ KC",
+      "id": "prop__15438__cam_ward__interceptions",
+      "player": "Cam Ward",
+      "team": "TEN",
+      "game": "WAS @ TEN",
       "game_slate": "Sunday Early Window",
+      "category": "interceptions",
+      "category_label": "Interceptions",
+      "stat_type": "passing",
+      "line": "0.5",
+      "side": "over",
+      "price": "+112",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15438,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+      "rationale": "The weather forecast in Nashville looks brutal for this game. There’s a 100% chance of rain with winds in the 20 mph range and gusts up over 30 mph.",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "parlay_utility": {
+        "role": "Passing Volume Anchor",
+        "synergy_tags": [
+          "interceptions",
+          "TEN_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__15438__dylan_sampson__rush_rec_yards",
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "game": "CIN @ CLE",
+      "game_slate": "Sunday Early Window",
+      "category": "rush_rec_yards",
+      "category_label": "Rush + Rec Yards",
+      "stat_type": "rushing",
+      "line": "38.5",
+      "side": "over",
+      "price": "-111",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15438,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-13-from-adam-burke/",
+      "rationale": "Maybe it’s something, maybe it’s nothing, but Sampson had a season-high eight carries in Shedeur Sanders’ lone start against the Saints. Now, there was a full overtime period there, so that’s part of the equation, but he also played a season-high 64.4% of the snaps.",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "parlay_utility": {
+        "role": "Ground Game Piece",
+        "synergy_tags": [
+          "rush_rec_yards",
+          "CLE_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__manual15366__joe_milton_iii__passing_tds",
+      "player": "Joe Milton III",
+      "team": "PHI",
+      "category": "passing_tds",
+      "category_label": "Passing TDs",
+      "stat_type": "passing",
+      "line": "1.5",
+      "side": "over",
+      "price": "+155",
+      "book": "DraftKings (per source article)",
+      "analyst": "Zachary Cohen (VSiN)",
+      "source_article_id": 15366,
+      "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-13-best-bets-predictions-and-player-props-from-zachary-cohen/",
+      "rationale": "Cohen bet",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "passing_tds",
+          "PHI_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "PHI @ ARI",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15366__kyle_pitts_sr___receptions",
+      "player": "Kyle Pitts Sr.",
+      "team": "ATL",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "3.5",
+      "side": "over",
+      "price": "-120",
+      "book": "DraftKings (per source article)",
+      "analyst": "Zachary Cohen (VSiN)",
+      "source_article_id": 15366,
+      "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-13-best-bets-predictions-and-player-props-from-zachary-cohen/",
+      "rationale": "Cohen bet vs DET",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "ATL_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ ATL",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15366__kyle_pitts_sr___anytime_td",
+      "player": "Kyle Pitts Sr.",
+      "team": "ATL",
+      "category": "anytime_td",
+      "category_label": "Anytime Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+228",
+      "book": "DraftKings (per source article)",
+      "analyst": "Zachary Cohen (VSiN)",
+      "source_article_id": 15366,
+      "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-13-best-bets-predictions-and-player-props-from-zachary-cohen/",
+      "rationale": "Cohen bet, 0.5 units",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "ATL_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ ATL",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15318__ja_marr_chase__first_td",
+      "player": "Ja'Marr Chase",
+      "team": "CIN",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+500",
+      "book": "DraftKings (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15318,
+      "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+      "rationale": "Burke FTD pick",
+      "flag": "Burrow Q (ankle); CLE wind gusts to 36",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "CIN_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CIN @ CLE",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15318__mike_gesicki__first_td",
+      "player": "Mike Gesicki",
+      "team": "CIN",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+1300",
+      "book": "DraftKings (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15318,
+      "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+      "rationale": "Burke FTD pick",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "CIN_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CIN @ CLE",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15318__colbie_young__first_td",
+      "player": "Colbie Young",
+      "team": "CIN",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+3000",
+      "book": "DraftKings (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15318,
+      "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+      "rationale": "Burke FTD pick",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "CIN_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CIN @ CLE",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15318__matthew_golden__first_td",
+      "player": "Matthew Golden",
+      "team": "GB",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+600",
+      "book": "DraftKings (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15318,
+      "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+      "rationale": "Burke FTD pick",
+      "flag": "Golden Q (ankle)",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "GB_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "GB @ NO",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15318__kaleb_johnson__first_td",
+      "player": "Kaleb Johnson",
+      "team": "GB",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+1900",
+      "book": "DraftKings (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15318,
+      "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+      "rationale": "Burke FTD pick",
+      "flag": "Jacobs Q (finger)",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "GB_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "GB @ NO",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15318__saquon_barkley__first_td",
+      "player": "Saquon Barkley",
+      "team": "PHI",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+500",
+      "book": "DraftKings (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15318,
+      "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+      "rationale": "Burke FTD pick",
+      "flag": "off report, not 100% (RotoWire)",
+      "week": 13,
+      "tier": 3,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "PHI_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "PHI @ ARI",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15318__devonta_smith__first_td",
+      "player": "DeVonta Smith",
+      "team": "PHI",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+700",
+      "book": "DraftKings (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 15318,
+      "source_url": "https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-13/",
+      "rationale": "Burke FTD pick",
+      "flag": "Smith Q (glute/elbow)",
+      "week": 13,
+      "tier": 3,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "PHI_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "PHI @ ARI",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15523__devin_singletary__rush_attempts",
+      "player": "Devin Singletary",
+      "team": "NYG",
+      "category": "rush_attempts",
+      "category_label": "Rush Attempts",
+      "stat_type": "rushing",
+      "line": "14.5",
+      "side": "under",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "Tucker Bagley (Sharp Football)",
+      "source_article_id": 15523,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+      "rationale": "Skattebo OUT angle; price not in text",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "rush_attempts",
+          "NYG_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "SF @ NYG",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15523__devin_singletary__rushing_yards",
+      "player": "Devin Singletary",
+      "team": "NYG",
+      "category": "rushing_yards",
+      "category_label": "Rushing Yards",
+      "stat_type": "rushing",
+      "line": "47.5",
+      "side": "under",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "Tucker Bagley (Sharp Football)",
+      "source_article_id": 15523,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+      "rationale": "Skattebo OUT angle; price not in text",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "rushing_yards",
+          "NYG_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "SF @ NYG",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15523__chris_rodriguez_jr___rushing_yards",
+      "player": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "category": "rushing_yards",
+      "category_label": "Rushing Yards",
+      "stat_type": "rushing",
+      "line": "47.5",
+      "side": "over",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "Tucker Bagley (Sharp Football)",
+      "source_article_id": 15523,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+      "rationale": "Tuten OUT angle; price not in text",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "rushing_yards",
+          "JAX_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "JAX @ CHI",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15523__zach_ertz__receiving_yards",
+      "player": "Zach Ertz",
+      "team": "PHI",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "14.5",
+      "side": "under",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "Tucker Bagley (Sharp Football)",
+      "source_article_id": 15523,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-betting-impact-week-13-2026/",
+      "rationale": "Goedert OUT angle; price not in text",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "PHI_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "PHI @ ARI",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15444__jacory_croskey_merritt__anytime_td",
+      "player": "Jacory Croskey-Merritt",
+      "team": "WAS",
+      "category": "anytime_td",
+      "category_label": "Anytime Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "Judah Fortgang (PFF)",
+      "source_article_id": 15444,
+      "source_url": "https://www.pff.com/news/nfl-week-13-anytime-touchdown-bets/",
+      "rationale": "4-for-4 inside the 5; TEN 18 rush TDs allowed; price not in text",
+      "flag": "WAS@TEN storms",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "WAS_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "WAS @ TEN",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15444__javonte_williams__anytime_td",
+      "player": "Javonte Williams",
+      "team": "DAL",
+      "category": "anytime_td",
+      "category_label": "Anytime Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "Judah Fortgang (PFF)",
+      "source_article_id": 15444,
+      "source_url": "https://www.pff.com/news/nfl-week-13-anytime-touchdown-bets/",
+      "rationale": "27 of 29 carries inside the 5; price not in text",
+      "flag": "MNF",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "DAL_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DAL @ SEA",
+      "game_slate": "Monday Night Football"
+    },
+    {
+      "id": "prop__manual15444__jaxon_smith_njigba__anytime_td",
+      "player": "Jaxon Smith-Njigba",
+      "team": "SEA",
+      "category": "anytime_td",
+      "category_label": "Anytime Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "Judah Fortgang (PFF)",
+      "source_article_id": 15444,
+      "source_url": "https://www.pff.com/news/nfl-week-13-anytime-touchdown-bets/",
+      "rationale": "11 receiving TDs; price not in text",
+      "flag": "MNF",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "SEA_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DAL @ SEA",
+      "game_slate": "Monday Night Football"
+    },
+    {
+      "id": "prop__manual15394__j_j_mccarthy__passing_yards",
+      "player": "J.J. McCarthy",
+      "team": "NYG",
+      "category": "passing_yards",
+      "category_label": "Passing Yards",
+      "stat_type": "passing",
+      "line": "224.5",
+      "side": "under",
+      "price": "-113",
+      "book": "DraftKings (per source article)",
+      "analyst": "Ben Solak (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Solak play",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "passing_yards",
+          "NYG_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "SF @ NYG",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15394__bijan_robinson__receiving_yards",
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "31.5",
+      "side": "over",
+      "price": "-114",
+      "book": "DraftKings (per source article)",
+      "analyst": "Ben Solak (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Solak play",
+      "flag": "Penix Q (back) - backup QB raises RB targets",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "ATL_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ ATL",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15394__chris_olave__receptions",
+      "player": "Chris Olave",
+      "team": "NO",
       "category": "receptions",
       "category_label": "Receptions",
       "stat_type": "receiving",
       "line": "5.5",
       "side": "over",
-      "price": "-139",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Zachary Cohen (VSiN)",
-      "source_article_id": 13311,
-      "source_url": "https://vsin.com/nfl/expert-nfl-picks-week-11-best-bets-predictions-and-player-props-from-zachary-cohen/",
-      "rationale": "vs. Chiefs Kyle McCord Over 29.5 Passing Attempts (-118) vs.",
-      "week": 11,
+      "price": "-107",
+      "book": "DraftKings (per source article)",
+      "analyst": "Ben Solak (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Solak play",
+      "flag": "Rattler starts (Shough OUT)",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "NO_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "GB @ NO",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15394__chris_bell__receiving_yards",
+      "player": "Chris Bell",
+      "team": "MIA",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "18.5",
+      "side": "over",
+      "price": "-115",
+      "book": "DraftKings (per source article)",
+      "analyst": "Ben Solak (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Solak play; also likes Bell O2.5 rec +132",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "MIA_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "MIA @ DEN",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15394__xavier_hutchinson__receptions",
+      "player": "Xavier Hutchinson",
+      "team": "HOU",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "2.5",
+      "side": "over",
+      "price": "+111",
+      "book": "DraftKings (per source article)",
+      "analyst": "Ben Solak (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Solak play",
+      "flag": "SNF",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "HOU_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "HOU @ PIT",
+      "game_slate": "Sunday Night Football"
+    },
+    {
+      "id": "prop__manual15394__woody_marks__receptions",
+      "player": "Woody Marks",
+      "team": "HOU",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "1.5",
+      "side": "over",
+      "price": "-183",
+      "book": "DraftKings (per source article)",
+      "analyst": "Seth Walder (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Walder prop",
+      "flag": "SNF",
+      "week": 13,
       "tier": 1,
       "tier_label": "Tier 1: Featured Pick",
       "weight": 1,
+      "source_lane": "claude_hand_extract",
       "parlay_utility": {
-        "role": "Pass-Catching Piece",
+        "role": "Hand-extracted",
         "synergy_tags": [
           "receptions",
-          "ARI_offense"
+          "HOU_offense"
         ],
-        "positive_correlations": [
-          "Trey McBride Receiving Yards"
-        ]
-      }
+        "positive_correlations": []
+      },
+      "game": "HOU @ PIT",
+      "game_slate": "Sunday Night Football"
+    },
+    {
+      "id": "prop__manual15394__denver_broncos_d_st__defense",
+      "player": "Denver Broncos D/ST",
+      "team": "DEN",
+      "category": "defense",
+      "category_label": "Team / Defensive Prop",
+      "stat_type": "defense",
+      "line": null,
+      "side": "yes",
+      "price": "+425",
+      "book": "DraftKings (per source article)",
+      "analyst": "Seth Walder (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Walder: D/ST anytime TD",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "defense",
+          "DEN_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "MIA @ DEN",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15394__detroit_lions_d_st__defense",
+      "player": "Detroit Lions D/ST",
+      "team": "DET",
+      "category": "defense",
+      "category_label": "Team / Defensive Prop",
+      "stat_type": "defense",
+      "line": null,
+      "side": "yes",
+      "price": "+550",
+      "book": "DraftKings (per source article)",
+      "analyst": "Seth Walder (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Walder: D/ST anytime TD",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "defense",
+          "DET_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ ATL",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15394__chicago_bears_offense__defense",
+      "player": "Chicago Bears offense",
+      "team": "CHI",
+      "category": "defense",
+      "category_label": "Team / Defensive Prop",
+      "stat_type": "defense",
+      "line": null,
+      "side": "no",
+      "price": "-429",
+      "book": "DraftKings (per source article)",
+      "analyst": "Seth Walder (ESPN)",
+      "source_article_id": 15394,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "Walder: CHI to NOT allow a first-drive sack",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "defense",
+          "CHI_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "JAX @ CHI",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15511__chig_okonkwo__anytime_td",
+      "player": "Chig Okonkwo",
+      "team": "WAS",
+      "category": "anytime_td",
+      "category_label": "Anytime Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "n/a",
+      "book": "n/a",
+      "analyst": "ESPN predictions",
+      "source_article_id": 15511,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+      "rationale": "Prediction, not a priced bet: volume vs TEN (18 pass TDs allowed)",
+      "flag": null,
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "WAS_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "WAS @ TEN",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15505__david_montgomery__rushing_yards",
+      "player": "David Montgomery",
+      "team": "HOU",
+      "category": "rushing_yards",
+      "category_label": "Rushing Yards",
+      "stat_type": "rushing",
+      "line": "44.5",
+      "side": "under",
+      "price": "-114",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson prop",
+      "flag": "SNF",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "rushing_yards",
+          "HOU_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "HOU @ PIT",
+      "game_slate": "Sunday Night Football"
+    },
+    {
+      "id": "prop__manual15505__michael_penix_jr___pass_attempts",
+      "player": "Michael Penix Jr.",
+      "team": "ATL",
+      "category": "pass_attempts",
+      "category_label": "Pass Attempts",
+      "stat_type": "passing",
+      "line": "31.5",
+      "side": "over",
+      "price": "-110",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson prop",
+      "flag": "PENIX Q (back, DNP Fri) - void risk",
+      "week": 13,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "pass_attempts",
+          "ATL_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ ATL",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15505__bijan_robinson__receiving_yards",
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "29.5",
+      "side": "over",
+      "price": "-117",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson prop",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "ATL_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ ATL",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15505__darren_waller__receptions",
+      "player": "Darren Waller",
+      "team": "CAR",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "2.5",
+      "side": "under",
+      "price": "-150",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson prop",
+      "flag": null,
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "CAR_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CAR @ MIN",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15505__treylon_burks__receiving_yards",
+      "player": "Treylon Burks",
+      "team": "WAS",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "22.5",
+      "side": "over",
+      "price": "-114",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson prop",
+      "flag": "WAS@TEN storms",
+      "week": 13,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "WAS_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "WAS @ TEN",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15505__travis_hunter__receptions",
+      "player": "Travis Hunter",
+      "team": "JAX",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "1.5",
+      "side": "over",
+      "price": "-110",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson prop",
+      "flag": "JAX WR/TE depth thin (Washington, Strange OUT)",
+      "week": 13,
+      "tier": 3,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "JAX_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "JAX @ CHI",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15505__saquon_barkley__receiving_yards",
+      "player": "Saquon Barkley",
+      "team": "PHI",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "6.5",
+      "side": "under",
+      "price": "-123",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson prop",
+      "flag": null,
+      "week": 13,
+      "tier": 3,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "PHI_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "PHI @ ARI",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual15505__jayden_daniels__first_td",
+      "player": "Jayden Daniels",
+      "team": "WAS",
+      "category": "first_td",
+      "category_label": "First Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+1800",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson TD bet",
+      "flag": null,
+      "week": 13,
+      "tier": 3,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "first_td",
+          "WAS_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "WAS @ TEN",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15505__drake_london__anytime_td",
+      "player": "Drake London",
+      "team": "ATL",
+      "category": "anytime_td",
+      "category_label": "Anytime Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+115",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson TD bet",
+      "flag": null,
+      "week": 13,
+      "tier": 3,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "ATL_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ ATL",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual15505__woody_marks__anytime_td",
+      "player": "Woody Marks",
+      "team": "HOU",
+      "category": "anytime_td",
+      "category_label": "Anytime Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": null,
+      "side": "yes",
+      "price": "+350",
+      "book": "DraftKings (per source article)",
+      "analyst": "Andrew Erickson (BettingPros)",
+      "source_article_id": 15505,
+      "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-13-2026/",
+      "rationale": "Erickson TD bet (+376 best available per BettingPros)",
+      "flag": "SNF",
+      "week": 13,
+      "tier": 3,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "HOU_offense"
+        ],
+        "positive_correlations": []
+      },
+      "game": "HOU @ PIT",
+      "game_slate": "Sunday Night Football"
     }
   ]
 }
