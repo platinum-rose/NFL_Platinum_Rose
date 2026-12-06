@@ -5,6 +5,20 @@ Updated: Sat 2026-12-05 ~4:55 PM PT (Claude Team 2 / H2C2: W13 Sunday+MNF card B
 - Branch `claude/w5-prop-cards-2026-10-11`; origin 4366abed (Andy pushed Sat 3 PM). Local commit on top = W13 card (see git log -1). Push from Windows.
 - Device git: temp index only (`GIT_INDEX_FILE`, `git read-tree HEAD`, commit-tree + update-ref); never plain `git status`/`git diff`; move `.git/HEAD.lock` aside.
 
+## Standing decisions (12/3)
+- Rules (R11-1, R12-1..3) grade OFFICIAL placed tickets only; proposals are a wide menu, conflicts flagged after placement. Podcasts = Antigravity $0 sweep only.
+- **Max 2 OPEN slots per parlay (Andy rule, never changes).** BKR prices each open slot at -110 (verified: slip +4673 matched).
+- **Single-book stacks:** every parlay/stack proposal uses one book (top of docs/NFL_WEEKLY_CARD_PROCESS.md).
+- Aaron Donald IS active on LAR (ESPN roster 12/2, 65-76% snaps W9-12, played TNF). Earlier "Donald retired" notes were wrong.
+
+## W13 TNF KC 17-10 LAR — CLOSED (ESPN 401873096, graded by hand script ~/grade_tnf_w13.py logic)
+- Official: 7 tickets. 6 SETTLED LOSS (-$92.21 stake; Andy share -$87.21: BKR 742736977 LAR+2.5/U44.5 $39.80, BKR 742750667 live O41.5/KC+3 $20, BEO 1021225024 AJ split $10, 1021241126 $7.41, 1021239826 $5, 1021228995 $10). **BKR 742743614 weekend 10-leg ALIVE** (KC +3 WON; CIN/GB/TB ML + JAX@CHI U44.5 Sun 10 AM, MIA +18 1:05, BUF ML 1:25, SEA ML MNF; 2 OPEN slots; $20 -> $1,515.40).
+- Off-bankroll: DKP 5 tickets (-$59.90; AJ split 73630365 incl.), FDP TD-bonus combo (-$10; bonus terms not captured). Alejandro owes $9.98 (W13) + $14.98 (W12).
+- What killed tickets: Stafford 0 INT, Mahomes sacked 0 (KC allowed 0 sacks with 2 OL out), Kelce 3-14 no TD, Kyren 4 car/no TD, Parkinson 4 rec, Higbee 33 yds. Our script read right (Stafford 14/22, 126 yds; Corum 19-107; Walker 20 car, TD).
+- Paper W13 (paper-wagers-2026.json, 19 imaginary): settled 11 = -$50.33 (s1 U20.5 cmp W, s2 U31.5 att W, s9 KC +1 W; s3/s4/s6/s7 + BEO v1-v4 L). Weekend paper parlays A/B/C/2/3/X/Y/Z still alive (TNF legs won).
+- Rules flags (for Tue post-mortem): R11-1 KC@LAR official $112.21 vs $60 cap; R12-1 7+ leg tickets 3 (BKR $20, DKP 7-pick $19.99, BEO 8-leg); R12-3 Stafford/Downs/Walker 5 tickets, Mumpfield/Kyren 4, Kelce/Young 3; S1 leg counts. **rules.py R12-2 false positives:** checker compares to lowest line on Andy's own tickets, not the book main line (fix).
+- Model: KC side PLAY (s9) won; BKR moved KC -1.5 -> KC +1 on Thu. Card: reports/bets/2026-w13-tnf-card.md (all deltas, inactives, LB narrative). AI record: data/official-picks/ai-proposals/2026-w13.json (22 proposals).
+
 ## W13 Sunday + MNF card (Sat 12/5) — reports/bets/2026-w13-sunday-mnf-card.md
 - Proposals w13-sun-* (9) in data/official-picks/ai-proposals/2026-w13.json: BKR A (JAX+3/ARI+4/CAR+7/PIT ML) $10->~$152; B (SF ML/DET ML/MIA+17/CAR+7/PIT ML) ~$133; C (DET@ATL U53.5/PHI@ARI O38/MIA@DEN O36/HOU ML) ~$130; singles MIA+17, JAX+3, CAR+7 ($20); SC-five BKR parlay $15; BEO P1 props (Chase U72.5 rec, Singletary U43.5, C.Rodriguez U47.5, Bijan O31.5 rec, Stevenson U13.5 car) ~$215; BEO ATD (Daniels/Odunze/Kraft) ~$336.
 - QBs: Purdy rejoined SF Sat, reported starter; Burrow Q (ankle); Penix Q (back, DNP Fri). SC five holds incl PIT +2.5 (wind helps dog; BKR HOU -2).
