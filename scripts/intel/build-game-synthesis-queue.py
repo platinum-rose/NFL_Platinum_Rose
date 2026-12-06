@@ -242,7 +242,11 @@ for g in slate.get('games', []):
     # props boards (paths only; agent reads them)
     pa, ph = (nick.get(A) or A).lower(), (nick.get(H) or H).lower()
     def board(prefix):
-        f = latest(f'data/generated/props/{prefix}-{D}-{pa}-at-{ph}.json') or latest(f'data/generated/props/{prefix}-*-{pa}-at-{ph}.json')
+        # 2026-12-05 (Claude H2C2): BEO cron names files by UTC date, so an evening PT capture lands as D+1; take the newest of D / D+1.
+        import datetime as _dt
+        _d1 = (_dt.date.fromisoformat(D) + _dt.timedelta(days=1)).isoformat() if re.match(r'^\d{4}-\d{2}-\d{2}$', D or '') else None
+        _c = [x for x in (latest(f'data/generated/props/{prefix}-{D}-{pa}-at-{ph}.json'), latest(f'data/generated/props/{prefix}-{_d1}-{pa}-at-{ph}.json') if _d1 else None) if x]
+        f = max(_c, key=os.path.getmtime) if _c else latest(f'data/generated/props/{prefix}-*-{pa}-at-{ph}.json')
         if not f: return {'path': None, 'row_count': 0}
         d = load(f) or {}
         return {'path': f, 'capturedAt': d.get('capturedAt'), 'row_count': len(d.get('rows') or []), 'summary': d.get('summary')}

@@ -1,5 +1,5 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Sat 2026-12-05 ~4:55 PM PT (Claude Team 2 / H2C2: W13 Sunday+MNF card BUILT). Next = Andy places; Sun AM recapture BKR ATD/FTD + inactives; Tue post-mortem.
+Updated: Sat 2026-12-05 ~8:35 PM PT (Claude Team 2 / H2C2: W13 Sun+MNF card REFRESHED with 8 PM BKR/BEO + Grok W13). Next = Andy places; Sun AM recapture BKR ATD/FTD + inactives; Tue post-mortem.
 
 ## Repo
 - Branch `claude/w5-prop-cards-2026-10-11`; origin 4366abed (Andy pushed Sat 3 PM). Local commit on top = W13 card (see git log -1). Push from Windows.
@@ -20,11 +20,11 @@ Updated: Sat 2026-12-05 ~4:55 PM PT (Claude Team 2 / H2C2: W13 Sunday+MNF card B
 - Model: KC side PLAY (s9) won; BKR moved KC -1.5 -> KC +1 on Thu. Card: reports/bets/2026-w13-tnf-card.md (all deltas, inactives, LB narrative). AI record: data/official-picks/ai-proposals/2026-w13.json (22 proposals).
 
 ## W13 Sunday + MNF card (Sat 12/5) — reports/bets/2026-w13-sunday-mnf-card.md
-- Proposals w13-sun-* (9) in data/official-picks/ai-proposals/2026-w13.json: BKR A (JAX+3/ARI+4/CAR+7/PIT ML) $10->~$152; B (SF ML/DET ML/MIA+17/CAR+7/PIT ML) ~$133; C (DET@ATL U53.5/PHI@ARI O38/MIA@DEN O36/HOU ML) ~$130; singles MIA+17, JAX+3, CAR+7 ($20); SC-five BKR parlay $15; BEO P1 props (Chase U72.5 rec, Singletary U43.5, C.Rodriguez U47.5, Bijan O31.5 rec, Stevenson U13.5 car) ~$215; BEO ATD (Daniels/Odunze/Kraft) ~$336.
+- Proposals w13-sun-* (13) in data/official-picks/ai-proposals/2026-w13.json (8:30 PM repriced; bak scratch/2026-w13-proposals.bak-20261205-2030.json): BKR A ~$152 / B ~$131 (SF ML -363) / C ~$130; singles MIA+17, JAX+3, CAR+7; SC $15 ~$389; BEO P1 ~$216 (Chase U71.5 -110); BEO ATD ~$336; NEW from Grok: BEO G1 coach props (Perine O38.5/Roush O20.5/QJ O18.5/Coleman O11.5/Raridon O2.5) ~$339; BEO G2 Bijan+Cook ATD ~$24 (+CMC Sun AM if posted); BKR SNF SGP Holka (Marks/Dell/Metcalf/Stroud) <=~$142; BKR MNF JSN ATD -209 single.
 - QBs: Purdy rejoined SF Sat, reported starter; Burrow Q (ankle); Penix Q (back, DNP Fri). SC five holds incl PIT +2.5 (wind helps dog; BKR HOU -2).
 - Live BKR #742743614 conflicts: model JAX@CHI Over vs U44.5 leg (weather backs Under); CIN ML = Burrow/rain risk (CLE +7 = partial hedge); SEA ML vs model DAL +7 (Mon middle option). Open slots: hold; if filled, PIT +2 / ARI +4.
 - BKR "unknown" 652 rows = game specials (odds null). BKR Sunday ATD/FTD NOT POSTED yet (only DAL@SEA). Fair model excludes weather (over leans in JAX@CHI/CIN@CLE/WAS@TEN/HOU@PIT overstated).
-- Sat gate 7:35 PM: RED 1 (was 9); only S2 (thin prop boards). 8:05 PM: Andy re-ran BKR scrape (13/13; SF@NYG 173 rows, DAL@SEA 273; Sunday td=0 still = BKR ATD/FTD not posted) and BEO cron (running ~7:34 PM; check betonline-live-2026-12-05-* mtimes). Grok W13 CSV (24 rows) LOADED to Supabase by Andy (--replace: 350 inserted, 36 present; W13 rows note_id null). NEXT SESSION: rebuild S1/S2 queues, re-run Sat gate, fold Grok picks + rescraped boards into the card. Earlier fixes: S1 primer-splits fallback, E6 Antigravity, M-qb/M-news, Q3 FTN rebuild, A3 Kaelon Black, E9/E10 via Grok.
+- Sat gate 8:30 PM: RED 1 = S2 only (BEO per-game boards SF@NYG 84 / DAL@SEA 98 rows, no ATD; full props only in BEO Props Builder). Fixed build-game-synthesis-queue.py board(): BEO cron files are UTC-dated (12-06 for 8:16 PM PT) -> take newest of --date/--date+1. BKR 8:05 PM moves vs 2:56 card: SF@NYG NYG +6.5->+7.5, 46->47, SF ML -336->-363 (SF edge gone); GB@NO NO +5.5->+6, 43.5->44; rest unchanged. BKR Sunday ATD/FTD still unposted. Grok W13 23 picks roster-gated (all pass; Tank Dell = known map gap) and folded in (card table; Montgomery O/U split = Coin Flip).
 
 ## NEXT
 1. Andy places from the card. Sun ~9 AM PT: BKR ATD/FTD recapture, inactives, Purdy/Burrow/Penix final; Hedge Watch before each window.
