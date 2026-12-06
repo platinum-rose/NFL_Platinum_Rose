@@ -195,7 +195,13 @@ for g in slate.get('games', []):
     _ab = lambda t: {'WSH': 'WAS', 'JAC': 'JAX', 'LA': 'LAR'}.get(t, t)   # pull splits use WSH; schedule uses WAS
     gid_hit = [s for s in pull.get('splits', []) if _ab(s.get('home_team')) == H and _ab(s.get('away_team')) == A]
     p['splits'] = [dict(r, weight='context_only: not a reason (S13)') for r in gid_hit]
-    if not gid_hit: missing.append('bets-vs-money splits')
+    # 2026-12-05 (Claude Team 2): Supabase game_splits is often empty; fall back to the Action Network primer's
+    # public bets/money % (same AN source, refreshed by scripts/intel/primer_feed.py). Still context-only (S13).
+    if not gid_hit:
+        _pub = ((PRIMER.get('games') or {}).get(M) or {}).get('public')
+        if _pub:
+            p['splits'] = [dict(source='an_primer_public', away_team=A, home_team=H, public=_pub, fields='m=money%, b=bets%', weight='context_only: not a reason (S13)')]
+    if not p['splits']: missing.append('bets-vs-money splits')
 
     # Source policy (Andy 2026-11-17, rules S6 = audit #18 and S13 = audit #25). Rows stay in the packet as context,
     # tagged so the synthesizer cannot count them: expert spreads/MLs/teasers and best bets were -48.5u on 441 with an

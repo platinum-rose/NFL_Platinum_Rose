@@ -24,7 +24,7 @@ Updated: Sat 2026-12-05 ~4:55 PM PT (Claude Team 2 / H2C2: W13 Sunday+MNF card B
 - QBs: Purdy rejoined SF Sat, reported starter; Burrow Q (ankle); Penix Q (back, DNP Fri). SC five holds incl PIT +2.5 (wind helps dog; BKR HOU -2).
 - Live BKR #742743614 conflicts: model JAX@CHI Over vs U44.5 leg (weather backs Under); CIN ML = Burrow/rain risk (CLE +7 = partial hedge); SEA ML vs model DAL +7 (Mon middle option). Open slots: hold; if filled, PIT +2 / ARI +4.
 - BKR "unknown" 652 rows = game specials (odds null). BKR Sunday ATD/FTD NOT POSTED yet (only DAL@SEA). Fair model excludes weather (over leans in JAX@CHI/CIN@CLE/WAS@TEN/HOU@PIT overstated).
-- Sat gate RED 9 (reference): S1/S2 splits missing all 13 (context-only; AN primer refreshed), Q3 FTN 269h, E2 0, E6 transcripts=0, E9 3, E10 27/37. Roster map misses Tank Dell (HOU) and suffix names; Kaelon Black spelled "Keelan" in Pass 3.
+- Sat gate 5:10 PM: RED 4 (was 9). FIXED: S1 (queue falls back to AN primer public splits), E6 (Antigravity picks satisfy it, per 12/3), M-qb/M-news (gate-manual), Q3 (FTN ctx rebuilt from data/intake-drop/ftn-2026-12-02 via renamed copies in ...-statsiq), A3 ("Keelan"->Kaelon Black in Pass 3 file; roster vet PASS), E10 +2 via AN feed in corpus + 5 excused. OPEN: E2 Grok paste (Andy), E9 CodyBrown 8-image coach thread, E10 Ed Feng/Joe Holka/Marc Gartenberg (X; Chrome not signed in to X), S2 SF@NYG BKR 82/BEO 80 + DAL@SEA BEO 92 rows (<100; rescrape needs Windows CDP).
 
 ## NEXT
 1. Andy places from the card. Sun ~9 AM PT: BKR ATD/FTD recapture, inactives, Purdy/Burrow/Penix final; Hedge Watch before each window.

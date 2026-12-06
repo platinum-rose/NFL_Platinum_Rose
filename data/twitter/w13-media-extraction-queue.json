@@ -100,10 +100,10 @@
    "tweet_url": "https://x.com/thepropdealer/status/2128982056235393189",
    "target_game": "multiple",
    "stated_reason": "",
-   "status": "pending",
-   "method": "link card only",
+   "status": "skipped",
+   "method": "Claude in Chrome 12/5",
    "processed_at": "2026-12-05",
-   "result": "10-prop parlay behind a load link; legs not in tweet text."
+   "result": "Promotional ad for prop-dealer.com (\"New Users Get $55 FREE\"); the 10 legs load only after signup on the vendor site. No picks in the post."
   },
   {
    "kind": "image_or_chart",
@@ -111,10 +111,20 @@
    "tweet_url": "https://x.com/ParlayAnalyzer/status/2128895638247199153",
    "target_game": "8 games",
    "stated_reason": "",
-   "status": "pending",
-   "method": "image not OCR (Gemini 402)",
+   "status": "processed",
+   "method": "Claude in Chrome (logged-out X) visual check 12/5 5:10 PM",
    "processed_at": "2026-12-05",
-   "result": "8-leg ATD parlay slip image."
+   "result": "8-leg ATD parlay (+5047) is a video of legs being handwritten; legible frame shows 2/8: Jahmyr Gibbs ATD (DET@ATL), \"J. Cr...\" ATD (WAS@TEN = Jacory Croskey-Merritt). Remaining 6 not visible without playback.",
+   "extracted": [
+    {
+     "game": "DET@ATL",
+     "pick": "Jahmyr Gibbs anytime TD"
+    },
+    {
+     "game": "WAS@TEN",
+     "pick": "Jacory Croskey-Merritt anytime TD (inferred from \"J. Cr\")"
+    }
+   ]
   },
   {
    "kind": "thread_text",

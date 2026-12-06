@@ -190,7 +190,7 @@ add('E5', 'Expert & media intel', 'Article feed health', 'ADVISORY', 'PASS' if n
 # ---------- podcast / article / twitter intel + preferred-expert final cards ----------
 pg = pull.get('podcast_gemini_summary') or {}
 pod_n = pull.get('podcast_transcripts_processed') or 0
-pod_ok = pod_n > 0 and ((pg.get('picks') or 0) > 0 or yt_ok)
+pod_ok = (pod_n > 0 and ((pg.get('picks') or 0) > 0 or yt_ok)) or yt_ok  # 2026-12-03 Andy: podcasts are Antigravity-only; its reviewed picks file satisfies E6
 add('E6', 'Expert & media intel', 'Podcast intel (audio transcripts + promoted picks)', 'REQUIRED', 'PASS' if pod_ok else 'FAIL',
     f'transcripts processed={pod_n}; promoted episodes={pg.get("promoted_episodes")}, picks={pg.get("picks")}; YouTube picks file={"yes" if yt_ok else "no"}',
     '' if pod_ok else 'Run the podcast transcript pipeline / promotion; YouTube picks (E1) count toward this.')
@@ -251,7 +251,7 @@ for f in grok: corpus.append(('grok', open(f, encoding='utf-8', errors='ignore')
 # 2026-11-21 (Andy OK'd): also read the reviewed podcast picks and the reviewed local X bookmark digest. Both are
 # approved evidence lanes (runbook §3 / E8) whose named-expert calls were otherwise invisible to E10.
 for f in glob.glob(f'data/twitter/twitter-video-picks-{S}-w{WW}.json') + [bp, en, f'data/intel/extracted/{S}-w{WW}-primer-intel.json', f'data/intel/extracted/{S}-w{WW}-chrome-article-picks.json',
-          f'data/intel/articles/{S}-w{WW}/reviewed-podcast-picks.json', f'data/intel/articles/{S}-w{WW}/bookmark-text-intelligence-digest.md']:
+          f'data/intel/articles/{S}-w{WW}/reviewed-podcast-picks.json', f'data/intel/articles/{S}-w{WW}/bookmark-text-intelligence-digest.md'] + glob.glob(f'data/research-intel/action-network-picks/an-expert-picks-{S}-week{W}*.json'):  # 2026-12-05: AN expert-picks feed (Andy 12/5: ingest weekly)
     if os.path.exists(f): corpus.append((os.path.basename(f), open(f, encoding='utf-8', errors='ignore').read()))
 found, missing = {}, []
 for e in exps:
