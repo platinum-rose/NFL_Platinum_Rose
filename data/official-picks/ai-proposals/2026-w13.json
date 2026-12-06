@@ -1,928 +1,1295 @@
 {
- "season": 2026,
- "week": 13,
- "proposals": [
-  {
-   "id": "w13-tnf-s1",
-   "title": "TNF single: Stafford U 20.5 completions",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+109",
-   "stake": 10,
-   "status": "proposed",
-   "note": "S20 PLAY: no-vig 46.0%, shrunk 52%, +6 pts. Post-Nacua/Adams IR sample 18 and 16 cmp.",
-   "legs": [
+  "season": 2026,
+  "week": 13,
+  "proposals": [
     {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Matthew Stafford",
-     "key": "completions",
-     "line": 20.5,
-     "dir": "under",
-     "price": "+109"
+      "id": "w13-tnf-s1",
+      "title": "TNF single: Stafford U 20.5 completions",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+109",
+      "stake": 10,
+      "status": "proposed",
+      "note": "S20 PLAY: no-vig 46.0%, shrunk 52%, +6 pts. Post-Nacua/Adams IR sample 18 and 16 cmp.",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Matthew Stafford",
+          "key": "completions",
+          "line": 20.5,
+          "dir": "under",
+          "price": "+109"
+        }
+      ],
+      "created_at": "2026-12-03T00:46:40+00:00"
+    },
+    {
+      "id": "w13-tnf-s2",
+      "title": "TNF single: Stafford U 31.5 pass attempts (BEO Prop Shop 30% boost if single eligible)",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BOL",
+      "price": "+100",
+      "stake": 10,
+      "status": "proposed",
+      "note": "S20 PLAY: no-vig 46.9%, shrunk 55%, +8 pts. Boosted +130 if Prop Shop single qualifies; else BOL main +100.",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Matthew Stafford",
+          "key": "pass_att",
+          "line": 31.5,
+          "dir": "under",
+          "price": "+100"
+        }
+      ],
+      "created_at": "2026-12-03T00:46:40+00:00"
+    },
+    {
+      "id": "w13-tnf-s3",
+      "title": "TNF single: Parkinson U 2.5 receptions",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+136",
+      "stake": 10,
+      "status": "proposed",
+      "note": "S20 PLAY: no-vig 40.7%, shrunk 51%, +10. Article/Twitter review 12/2.",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Colby Parkinson",
+          "key": "rec",
+          "line": 2.5,
+          "dir": "under",
+          "price": "+136"
+        }
+      ],
+      "created_at": "2026-12-03T01:09:44+00:00"
+    },
+    {
+      "id": "w13-tnf-s4",
+      "title": "TNF single: Higbee U 29.5 rec yds (Prop Guru pick, verified)",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "-108",
+      "stake": 10,
+      "status": "proposed",
+      "note": "S20 PLAY: no-vig 50%, shrunk 61%, +11. Expert source @thepropguru_.",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Tyler Higbee",
+          "key": "rec_yds",
+          "line": 29.5,
+          "dir": "under",
+          "price": "-108"
+        }
+      ],
+      "created_at": "2026-12-03T01:09:44+00:00"
+    },
+    {
+      "id": "w13-open-a",
+      "title": "Weekend open-slot parlay A: KC -1.5 + TB ML + 2 OPEN (~+826 if open slots priced at -110)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+826",
+      "stake": 20,
+      "status": "superseded",
+      "note": "2 open slots held for season hedges; payout assumes -110 per open slot",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": -1.5,
+          "price": "-110"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "ml",
+          "team": "TB",
+          "price": "-302"
+        }
+      ],
+      "created_at": "2026-12-03T23:00:46+00:00",
+      "updated_at": "2026-12-03T23:17:37+00:00"
+    },
+    {
+      "id": "w13-open-b",
+      "title": "Weekend open-slot parlay B: KC -1.5 + JAX +3 + TB ML + 1 OPEN (~+807)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+807",
+      "stake": 20,
+      "status": "superseded",
+      "note": "1 open slot; payout assumes -110 for it",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": -1.5,
+          "price": "-110"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "spread",
+          "team": "JAX",
+          "line": 3,
+          "price": "-115"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "ml",
+          "team": "TB",
+          "price": "-302"
+        }
+      ],
+      "created_at": "2026-12-03T23:00:46+00:00",
+      "updated_at": "2026-12-03T23:17:37+00:00"
+    },
+    {
+      "id": "w13-open-c",
+      "title": "Weekend open-slot parlay C: Under 42.5 TNF + TB ML + 2 OPEN (~+830)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+830",
+      "stake": 20,
+      "status": "superseded",
+      "note": "alt opener = total",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "total",
+          "line": 42.5,
+          "dir": "under",
+          "price": "-109"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "ml",
+          "team": "TB",
+          "price": "-302"
+        }
+      ],
+      "created_at": "2026-12-03T23:00:46+00:00",
+      "updated_at": "2026-12-03T23:17:37+00:00"
+    },
+    {
+      "id": "w13-tnf-s5",
+      "title": "TNF single: Stafford O0.5 INT (PLAY at +100 or better)",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR/BOL",
+      "price": "+100",
+      "stake": 10,
+      "status": "proposed",
+      "note": "price threshold; Andy quotes",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Matthew Stafford",
+          "key": "int_thrown",
+          "line": 0.5,
+          "dir": "over",
+          "price": "+100"
+        }
+      ],
+      "created_at": "2026-12-03T23:00:46+00:00"
+    },
+    {
+      "id": "w13-tnf-s6",
+      "title": "TNF single: Byron Young O0.5 sacks (PLAY at +130 or longer)",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR/BOL",
+      "price": "+130",
+      "stake": 10,
+      "status": "proposed",
+      "note": "price threshold; Andy quotes",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Byron Young",
+          "key": "sacks",
+          "line": 0.5,
+          "dir": "over",
+          "price": "+130"
+        }
+      ],
+      "created_at": "2026-12-03T23:00:46+00:00"
+    },
+    {
+      "id": "w13-tnf-s7",
+      "title": "TNF single: Mahomes sacked O1.5 / LAR team sacks O1.5 (PLAY at -105 or better)",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR/BOL",
+      "price": "-105",
+      "stake": 10,
+      "status": "proposed",
+      "note": "LAR team sacks; player field = defense",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "LAR defense",
+          "key": "sacks",
+          "line": 1.5,
+          "dir": "over",
+          "price": "-105"
+        }
+      ],
+      "created_at": "2026-12-03T23:00:46+00:00"
+    },
+    {
+      "id": "w13-tnf-s8",
+      "title": "TNF LEAN: Myles Garrett O0.5 sacks (+200 or longer)",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR/BOL",
+      "price": "+200",
+      "stake": 10,
+      "status": "proposed",
+      "note": "LEAN only",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Myles Garrett",
+          "key": "sacks",
+          "line": 0.5,
+          "dir": "over",
+          "price": "+200"
+        }
+      ],
+      "created_at": "2026-12-03T23:00:46+00:00"
+    },
+    {
+      "id": "w13-open-1",
+      "title": "Weekend 7-team open parlay: KC -1.5 + 6 OPEN now; fill 4 Sunday legs Sat after injuries, keep 2 OPEN (~+9142 at -110 per slot)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+9142",
+      "stake": 20,
+      "status": "withdrawn",
+      "note": "planned fills: JAX +3, MIA +16.5, TB -6.5, CAR +7 (or JAX@CHI Under if wind holds); 2 slots held for season hedges",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": -1.5,
+          "price": "-110"
+        }
+      ],
+      "created_at": "2026-12-03T23:17:37+00:00",
+      "updated_at": "2026-12-03T23:21:11+00:00"
+    },
+    {
+      "id": "w13-open-2",
+      "title": "Weekend parlay filled now: KC -1.5, JAX +3, MIA +16.5, TB -6.5, CAR +7 + 2 OPEN (~+8962)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+8962",
+      "stake": 20,
+      "status": "superseded",
+      "note": "model top-4 sides + TNF side",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": -1.5,
+          "price": "-110"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "spread",
+          "team": "JAX",
+          "line": 3,
+          "price": "-115"
+        },
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 16.5,
+          "price": "-106"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "spread",
+          "team": "TB",
+          "line": -6.5,
+          "price": "-109"
+        },
+        {
+          "game": "CAR @ MIN",
+          "kind": "spread",
+          "team": "CAR",
+          "line": 7,
+          "price": "-115"
+        }
+      ],
+      "created_at": "2026-12-03T23:17:37+00:00",
+      "updated_at": "2026-12-03T23:24:01+00:00"
+    },
+    {
+      "id": "w13-open-3",
+      "title": "Weekend parlay, template shape: KC -1.5, JAX@CHI U45, MIA +16.5, TB -6.5, PIT +2.5 (SNF last) + 2 OPEN (~+9519)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+9519",
+      "stake": 20,
+      "status": "superseded",
+      "note": "wind Under (S22) needs Fri/Sat recheck; PIT is a lean (0.9), hedgeable last leg",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": -1.5,
+          "price": "-110"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "total",
+          "line": 45,
+          "dir": "under",
+          "price": "-106"
+        },
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 16.5,
+          "price": "-106"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "spread",
+          "team": "TB",
+          "line": -6.5,
+          "price": "-109"
+        },
+        {
+          "game": "HOU @ PIT",
+          "kind": "spread",
+          "team": "PIT",
+          "line": 2.5,
+          "price": "-110"
+        }
+      ],
+      "created_at": "2026-12-03T23:17:37+00:00",
+      "updated_at": "2026-12-03T23:24:01+00:00"
+    },
+    {
+      "id": "w13-open-x",
+      "title": "Weekend 9-team: KC -1.5 (Thu) | JAX@CHI U45, TB ML, GB ML, CIN ML (Sun 10) | BUF ML (1:25) | PIT ML +118 SNF cap | 2 OPEN (~+8164)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+8164",
+      "stake": 20,
+      "status": "superseded",
+      "note": "sweats: KC, wind Under, PIT cap (hedge with HOU); MLs carry the payout",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": -1.5,
+          "price": "-110"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "total",
+          "line": 45,
+          "dir": "under",
+          "price": "-106"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "ml",
+          "team": "TB",
+          "price": "-302"
+        },
+        {
+          "game": "GB @ NO",
+          "kind": "ml",
+          "team": "GB",
+          "price": "-273"
+        },
+        {
+          "game": "CIN @ CLE",
+          "kind": "ml",
+          "team": "CIN",
+          "price": "-367"
+        },
+        {
+          "game": "BUF @ NE",
+          "kind": "ml",
+          "team": "BUF",
+          "price": "-473"
+        },
+        {
+          "game": "HOU @ PIT",
+          "kind": "ml",
+          "team": "PIT",
+          "price": "+118"
+        }
+      ],
+      "created_at": "2026-12-03T23:24:01+00:00",
+      "updated_at": "2026-12-03T23:41:05+00:00"
+    },
+    {
+      "id": "w13-open-y",
+      "title": "Weekend 9-team: KC -1.5 (Thu) | JAX@CHI U45, TB ML, GB ML (Sun 10) | MIA +16.5 (1:05) | BUF ML (1:25) | SEA ML MNF | 2 OPEN (~+7510)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+7510",
+      "stake": 20,
+      "status": "superseded",
+      "note": "sweats: KC, wind Under, MIA +16.5; MNF ML last",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": -1.5,
+          "price": "-110"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "total",
+          "line": 45,
+          "dir": "under",
+          "price": "-106"
+        },
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 16.5,
+          "price": "-106"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "ml",
+          "team": "TB",
+          "price": "-302"
+        },
+        {
+          "game": "GB @ NO",
+          "kind": "ml",
+          "team": "GB",
+          "price": "-273"
+        },
+        {
+          "game": "BUF @ NE",
+          "kind": "ml",
+          "team": "BUF",
+          "price": "-473"
+        },
+        {
+          "game": "DAL @ SEA",
+          "kind": "ml",
+          "team": "SEA",
+          "price": "-318"
+        }
+      ],
+      "created_at": "2026-12-03T23:24:01+00:00",
+      "updated_at": "2026-12-03T23:41:05+00:00"
+    },
+    {
+      "id": "w13-open-z",
+      "title": "Weekend 10-team (Andy's slip + MIA): KC +2.5 -130, CIN ML, GB ML, TB ML, JAX@CHI U44.5, MIA +16.5, BUF ML, SEA ML (MNF last) + 2 OPEN (~+9170)",
+      "family": "game_line_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "+9170",
+      "stake": 20,
+      "status": "proposed",
+      "note": "BKR confirmed -110 per open slot (slip +4673 matched). PIT ML dropped: no edge (sim 45.1% vs ~45% no-vig)",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": 2.5,
+          "price": "-130"
+        },
+        {
+          "game": "CIN @ CLE",
+          "kind": "ml",
+          "team": "CIN",
+          "price": "-353"
+        },
+        {
+          "game": "GB @ NO",
+          "kind": "ml",
+          "team": "GB",
+          "price": "-267"
+        },
+        {
+          "game": "LAC @ TB",
+          "kind": "ml",
+          "team": "TB",
+          "price": "-267"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "total",
+          "line": 44.5,
+          "dir": "under",
+          "price": "-111"
+        },
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 16.5,
+          "price": "-106"
+        },
+        {
+          "game": "BUF @ NE",
+          "kind": "ml",
+          "team": "BUF",
+          "price": "-473"
+        },
+        {
+          "game": "DAL @ SEA",
+          "kind": "ml",
+          "team": "SEA",
+          "price": "-307"
+        }
+      ],
+      "created_at": "2026-12-03T23:41:05+00:00"
+    },
+    {
+      "id": "w13-tnf-s9",
+      "title": "TNF single: KC +1 (or KC ML -108); model fair KC -2.6",
+      "family": "single",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BKR",
+      "price": "-114",
+      "stake": 20,
+      "status": "proposed",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": 1,
+          "price": "-114"
+        }
+      ],
+      "created_at": "2026-12-03T23:49:18+00:00"
+    },
+    {
+      "id": "w13-tnf-beo-v1",
+      "title": "BEO 4-leg decorrelated: Parkinson U2.5 rec + Stafford INT + Young sack + KC +1 (fair ~+1190)",
+      "family": "prop_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BOL",
+      "price": "BEO SGP quote",
+      "stake": 10,
+      "status": "proposed",
+      "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Colby Parkinson",
+          "key": "rec",
+          "line": 2.5,
+          "dir": "under",
+          "price": "+108"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Matthew Stafford",
+          "key": "int_thrown",
+          "line": 0.5,
+          "dir": "over",
+          "price": "-124"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Byron Young",
+          "key": "sacks",
+          "line": 0.5,
+          "dir": "over",
+          "price": "+152"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": 1,
+          "price": "-110"
+        }
+      ],
+      "created_at": "2026-12-04T00:24:07+00:00"
+    },
+    {
+      "id": "w13-tnf-beo-v2",
+      "title": "BEO 4-leg decorrelated: Higbee U29.5 rec yds + Stafford INT + Young sack + Walker O14.5 carries (fair ~+1220)",
+      "family": "prop_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BOL",
+      "price": "BEO SGP quote",
+      "stake": 10,
+      "status": "proposed",
+      "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Tyler Higbee",
+          "key": "rec_yds",
+          "line": 29.5,
+          "dir": "under",
+          "price": "-114"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Matthew Stafford",
+          "key": "int_thrown",
+          "line": 0.5,
+          "dir": "over",
+          "price": "-124"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Byron Young",
+          "key": "sacks",
+          "line": 0.5,
+          "dir": "over",
+          "price": "+152"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Kenneth Walker III",
+          "key": "carries",
+          "line": 14.5,
+          "dir": "over",
+          "price": "-125"
+        }
+      ],
+      "created_at": "2026-12-04T00:24:07+00:00"
+    },
+    {
+      "id": "w13-tnf-beo-v3",
+      "title": "BEO 4-leg decorrelated: Stafford U31.5 att + Young sack + KC +1 + Walker O14.5 rec yds (fair ~+1150)",
+      "family": "prop_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BOL",
+      "price": "BEO SGP quote",
+      "stake": 10,
+      "status": "proposed",
+      "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Matthew Stafford",
+          "key": "pass_att",
+          "line": 31.5,
+          "dir": "under",
+          "price": "-113"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Byron Young",
+          "key": "sacks",
+          "line": 0.5,
+          "dir": "over",
+          "price": "+152"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": 1,
+          "price": "-110"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Kenneth Walker III",
+          "key": "rec_yds",
+          "line": 14.5,
+          "dir": "over",
+          "price": "-115"
+        }
+      ],
+      "created_at": "2026-12-04T00:24:07+00:00"
+    },
+    {
+      "id": "w13-tnf-beo-v4",
+      "title": "BEO 4-leg decorrelated: Stafford U21.5 cmp + Young sack + Walker O14.5 carries + KC +1 (fair ~+1065)",
+      "family": "prop_parlay",
+      "funding": "cash",
+      "source_doc": "reports/bets/2026-w13-tnf-card.md",
+      "book": "BOL",
+      "price": "BEO SGP quote",
+      "stake": 10,
+      "status": "proposed",
+      "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
+      "legs": [
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Matthew Stafford",
+          "key": "completions",
+          "line": 21.5,
+          "dir": "under",
+          "price": "-121"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Byron Young",
+          "key": "sacks",
+          "line": 0.5,
+          "dir": "over",
+          "price": "+152"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "prop",
+          "player": "Kenneth Walker III",
+          "key": "carries",
+          "line": 14.5,
+          "dir": "over",
+          "price": "-125"
+        },
+        {
+          "game": "KC @ LAR",
+          "kind": "spread",
+          "team": "KC",
+          "line": 1,
+          "price": "-110"
+        }
+      ],
+      "created_at": "2026-12-04T00:24:07+00:00"
+    },
+    {
+      "id": "w13-sc-1",
+      "title": "SuperContest: MIA +16.5",
+      "family": "supercontest",
+      "funding": "contest",
+      "source_doc": "reports/bets/2026-w13-sc-five.md",
+      "book": "SC",
+      "price": null,
+      "stake": 0,
+      "status": "proposed",
+      "note": "Friday-report update; model SC cover prob in source doc",
+      "legs": [
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 16.5
+        }
+      ],
+      "created_at": "2026-12-05T20:23:59+00:00"
+    },
+    {
+      "id": "w13-sc-2",
+      "title": "SuperContest: JAX +3.5",
+      "family": "supercontest",
+      "funding": "contest",
+      "source_doc": "reports/bets/2026-w13-sc-five.md",
+      "book": "SC",
+      "price": null,
+      "stake": 0,
+      "status": "proposed",
+      "note": "Friday-report update; model SC cover prob in source doc",
+      "legs": [
+        {
+          "game": "JAX @ CHI",
+          "kind": "spread",
+          "team": "JAX",
+          "line": 3.5
+        }
+      ],
+      "created_at": "2026-12-05T20:23:59+00:00"
+    },
+    {
+      "id": "w13-sc-3",
+      "title": "SuperContest: CAR +6.5",
+      "family": "supercontest",
+      "funding": "contest",
+      "source_doc": "reports/bets/2026-w13-sc-five.md",
+      "book": "SC",
+      "price": null,
+      "stake": 0,
+      "status": "proposed",
+      "note": "Friday-report update; model SC cover prob in source doc",
+      "legs": [
+        {
+          "game": "CAR @ MIN",
+          "kind": "spread",
+          "team": "CAR",
+          "line": 6.5
+        }
+      ],
+      "created_at": "2026-12-05T20:23:59+00:00"
+    },
+    {
+      "id": "w13-sc-4",
+      "title": "SuperContest: ARI +4.5",
+      "family": "supercontest",
+      "funding": "contest",
+      "source_doc": "reports/bets/2026-w13-sc-five.md",
+      "book": "SC",
+      "price": null,
+      "stake": 0,
+      "status": "proposed",
+      "note": "Friday-report update; model SC cover prob in source doc",
+      "legs": [
+        {
+          "game": "PHI @ ARI",
+          "kind": "spread",
+          "team": "ARI",
+          "line": 4.5
+        }
+      ],
+      "created_at": "2026-12-05T20:23:59+00:00"
+    },
+    {
+      "id": "w13-sc-5",
+      "title": "SuperContest: PIT +2.5",
+      "family": "supercontest",
+      "funding": "contest",
+      "source_doc": "reports/bets/2026-w13-sc-five.md",
+      "book": "SC",
+      "price": null,
+      "stake": 0,
+      "status": "proposed",
+      "note": "Friday-report update; model SC cover prob in source doc",
+      "legs": [
+        {
+          "game": "HOU @ PIT",
+          "kind": "spread",
+          "team": "PIT",
+          "line": 2.5
+        }
+      ],
+      "created_at": "2026-12-05T20:23:59+00:00"
+    },
+    {
+      "id": "w13-sun-bkr-a",
+      "title": "BKR A \u2014 model dogs, PIT ML cap",
+      "family": "parlay",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BKR",
+      "price": 15.16,
+      "stake": 10,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "JAX @ CHI",
+          "kind": "spread",
+          "team": "JAX",
+          "line": 3,
+          "price": -111,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "PHI @ ARI",
+          "kind": "spread",
+          "team": "ARI",
+          "line": 4,
+          "price": -104,
+          "window": "Sun 1:05"
+        },
+        {
+          "game": "CAR @ MIN",
+          "kind": "spread",
+          "team": "CAR",
+          "line": 7,
+          "price": -110,
+          "window": "Sun 1:25"
+        },
+        {
+          "game": "HOU @ PIT",
+          "kind": "ml",
+          "team": "PIT",
+          "line": null,
+          "price": 113,
+          "window": "SNF 5:20"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-bkr-b",
+      "title": "BKR B \u2014 afternoon template (fav MLs + model side), PIT ML cap",
+      "family": "parlay",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BKR",
+      "price": 13.31,
+      "stake": 10,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "SF @ NYG",
+          "kind": "ml",
+          "team": "SF",
+          "line": null,
+          "price": -336,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "DET @ ATL",
+          "kind": "ml",
+          "team": "DET",
+          "line": null,
+          "price": -296,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 17,
+          "price": -113,
+          "window": "Sun 1:05"
+        },
+        {
+          "game": "CAR @ MIN",
+          "kind": "spread",
+          "team": "CAR",
+          "line": 7,
+          "price": -110,
+          "window": "Sun 1:25"
+        },
+        {
+          "game": "HOU @ PIT",
+          "kind": "ml",
+          "team": "PIT",
+          "line": null,
+          "price": 113,
+          "window": "SNF 5:20"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-bkr-c",
+      "title": "BKR C \u2014 totals, HOU ML cap (pairs with A/B PIT cap)",
+      "family": "parlay",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BKR",
+      "price": 13.02,
+      "stake": 10,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "DET @ ATL",
+          "kind": "total",
+          "team": "Under",
+          "line": 53.5,
+          "price": -103,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "PHI @ ARI",
+          "kind": "total",
+          "team": "Over",
+          "line": 38,
+          "price": -108,
+          "window": "Sun 1:05"
+        },
+        {
+          "game": "MIA @ DEN",
+          "kind": "total",
+          "team": "Over",
+          "line": 36,
+          "price": -108,
+          "window": "Sun 1:05"
+        },
+        {
+          "game": "HOU @ PIT",
+          "kind": "ml",
+          "team": "HOU",
+          "line": null,
+          "price": -128,
+          "window": "SNF 5:20"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-bkr-s1",
+      "title": "BKR single MIA +17",
+      "family": "single",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BKR",
+      "price": 1.88,
+      "stake": 20,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 17,
+          "price": -113,
+          "window": "Sun 1:05"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-bkr-s2",
+      "title": "BKR single JAX +3",
+      "family": "single",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BKR",
+      "price": 1.9,
+      "stake": 20,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "JAX @ CHI",
+          "kind": "spread",
+          "team": "JAX",
+          "line": 3,
+          "price": -111,
+          "window": "Sun 10:00"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-bkr-s3",
+      "title": "BKR single CAR +7",
+      "family": "single",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BKR",
+      "price": 1.91,
+      "stake": 20,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "CAR @ MIN",
+          "kind": "spread",
+          "team": "CAR",
+          "line": 7,
+          "price": -110,
+          "window": "Sun 1:25"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-bkr-sc",
+      "title": "BKR SC-five 5-team parlay (BKR numbers)",
+      "family": "sc_parlay",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BKR",
+      "price": 25.84,
+      "stake": 15,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "MIA @ DEN",
+          "kind": "spread",
+          "team": "MIA",
+          "line": 17,
+          "price": -113,
+          "window": "Sun 1:05"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "spread",
+          "team": "JAX",
+          "line": 3,
+          "price": -111,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "CAR @ MIN",
+          "kind": "spread",
+          "team": "CAR",
+          "line": 7,
+          "price": -110,
+          "window": "Sun 1:25"
+        },
+        {
+          "game": "PHI @ ARI",
+          "kind": "spread",
+          "team": "ARI",
+          "line": 4,
+          "price": -104,
+          "window": "Sun 1:05"
+        },
+        {
+          "game": "HOU @ PIT",
+          "kind": "spread",
+          "team": "PIT",
+          "line": 2,
+          "price": -108,
+          "window": "SNF 5:20"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-beo-p1",
+      "title": "BEO P1 \u2014 consensus prop stack, 1 leg/game",
+      "family": "prop_stack",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BEO",
+      "price": 21.5,
+      "stake": 10,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "CIN @ CLE",
+          "kind": "prop",
+          "team": "Ja'Marr Chase Under rec yds",
+          "line": 72.5,
+          "price": -114,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "SF @ NYG",
+          "kind": "prop",
+          "team": "Devin Singletary Under rush yds",
+          "line": 43.5,
+          "price": -114,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "prop",
+          "team": "Chris Rodriguez Jr. Under rush yds",
+          "line": 47.5,
+          "price": -115,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "DET @ ATL",
+          "kind": "prop",
+          "team": "Bijan Robinson Over rec yds",
+          "line": 31.5,
+          "price": -123,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "BUF @ NE",
+          "kind": "prop",
+          "team": "Rhamondre Stevenson Under carries",
+          "line": 13.5,
+          "price": -125,
+          "window": "Sun 1:25"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
+    },
+    {
+      "id": "w13-sun-beo-td",
+      "title": "BEO TD lottery \u2014 3 ATD, n>=2 sources each",
+      "family": "atd_stack",
+      "funding": "proposal",
+      "source_doc": "reports/bets/2026-w13-sunday-mnf-card.md",
+      "book": "BEO",
+      "price": 33.6,
+      "stake": 10,
+      "status": "proposed",
+      "note": "Sat 12/5 card; BKR 2:56 PM / BEO 2:28 PM prices",
+      "legs": [
+        {
+          "game": "WAS @ TEN",
+          "kind": "prop",
+          "team": "Jayden Daniels ATD",
+          "line": null,
+          "price": 250,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "JAX @ CHI",
+          "kind": "prop",
+          "team": "Rome Odunze ATD",
+          "line": null,
+          "price": 220,
+          "window": "Sun 10:00"
+        },
+        {
+          "game": "GB @ NO",
+          "kind": "prop",
+          "team": "Tucker Kraft ATD",
+          "line": null,
+          "price": 200,
+          "window": "Sun 10:00"
+        }
+      ],
+      "created_at": "2026-12-06T00:45:49+00:00"
     }
-   ],
-   "created_at": "2026-12-03T00:46:40+00:00"
-  },
-  {
-   "id": "w13-tnf-s2",
-   "title": "TNF single: Stafford U 31.5 pass attempts (BEO Prop Shop 30% boost if single eligible)",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BOL",
-   "price": "+100",
-   "stake": 10,
-   "status": "proposed",
-   "note": "S20 PLAY: no-vig 46.9%, shrunk 55%, +8 pts. Boosted +130 if Prop Shop single qualifies; else BOL main +100.",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Matthew Stafford",
-     "key": "pass_att",
-     "line": 31.5,
-     "dir": "under",
-     "price": "+100"
-    }
-   ],
-   "created_at": "2026-12-03T00:46:40+00:00"
-  },
-  {
-   "id": "w13-tnf-s3",
-   "title": "TNF single: Parkinson U 2.5 receptions",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+136",
-   "stake": 10,
-   "status": "proposed",
-   "note": "S20 PLAY: no-vig 40.7%, shrunk 51%, +10. Article/Twitter review 12/2.",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Colby Parkinson",
-     "key": "rec",
-     "line": 2.5,
-     "dir": "under",
-     "price": "+136"
-    }
-   ],
-   "created_at": "2026-12-03T01:09:44+00:00"
-  },
-  {
-   "id": "w13-tnf-s4",
-   "title": "TNF single: Higbee U 29.5 rec yds (Prop Guru pick, verified)",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "-108",
-   "stake": 10,
-   "status": "proposed",
-   "note": "S20 PLAY: no-vig 50%, shrunk 61%, +11. Expert source @thepropguru_.",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Tyler Higbee",
-     "key": "rec_yds",
-     "line": 29.5,
-     "dir": "under",
-     "price": "-108"
-    }
-   ],
-   "created_at": "2026-12-03T01:09:44+00:00"
-  },
-  {
-   "id": "w13-open-a",
-   "title": "Weekend open-slot parlay A: KC -1.5 + TB ML + 2 OPEN (~+826 if open slots priced at -110)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+826",
-   "stake": 20,
-   "status": "superseded",
-   "note": "2 open slots held for season hedges; payout assumes -110 per open slot",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": -1.5,
-     "price": "-110"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "ml",
-     "team": "TB",
-     "price": "-302"
-    }
-   ],
-   "created_at": "2026-12-03T23:00:46+00:00",
-   "updated_at": "2026-12-03T23:17:37+00:00"
-  },
-  {
-   "id": "w13-open-b",
-   "title": "Weekend open-slot parlay B: KC -1.5 + JAX +3 + TB ML + 1 OPEN (~+807)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+807",
-   "stake": 20,
-   "status": "superseded",
-   "note": "1 open slot; payout assumes -110 for it",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": -1.5,
-     "price": "-110"
-    },
-    {
-     "game": "JAX @ CHI",
-     "kind": "spread",
-     "team": "JAX",
-     "line": 3,
-     "price": "-115"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "ml",
-     "team": "TB",
-     "price": "-302"
-    }
-   ],
-   "created_at": "2026-12-03T23:00:46+00:00",
-   "updated_at": "2026-12-03T23:17:37+00:00"
-  },
-  {
-   "id": "w13-open-c",
-   "title": "Weekend open-slot parlay C: Under 42.5 TNF + TB ML + 2 OPEN (~+830)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+830",
-   "stake": 20,
-   "status": "superseded",
-   "note": "alt opener = total",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "total",
-     "line": 42.5,
-     "dir": "under",
-     "price": "-109"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "ml",
-     "team": "TB",
-     "price": "-302"
-    }
-   ],
-   "created_at": "2026-12-03T23:00:46+00:00",
-   "updated_at": "2026-12-03T23:17:37+00:00"
-  },
-  {
-   "id": "w13-tnf-s5",
-   "title": "TNF single: Stafford O0.5 INT (PLAY at +100 or better)",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR/BOL",
-   "price": "+100",
-   "stake": 10,
-   "status": "proposed",
-   "note": "price threshold; Andy quotes",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Matthew Stafford",
-     "key": "int_thrown",
-     "line": 0.5,
-     "dir": "over",
-     "price": "+100"
-    }
-   ],
-   "created_at": "2026-12-03T23:00:46+00:00"
-  },
-  {
-   "id": "w13-tnf-s6",
-   "title": "TNF single: Byron Young O0.5 sacks (PLAY at +130 or longer)",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR/BOL",
-   "price": "+130",
-   "stake": 10,
-   "status": "proposed",
-   "note": "price threshold; Andy quotes",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Byron Young",
-     "key": "sacks",
-     "line": 0.5,
-     "dir": "over",
-     "price": "+130"
-    }
-   ],
-   "created_at": "2026-12-03T23:00:46+00:00"
-  },
-  {
-   "id": "w13-tnf-s7",
-   "title": "TNF single: Mahomes sacked O1.5 / LAR team sacks O1.5 (PLAY at -105 or better)",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR/BOL",
-   "price": "-105",
-   "stake": 10,
-   "status": "proposed",
-   "note": "LAR team sacks; player field = defense",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "LAR defense",
-     "key": "sacks",
-     "line": 1.5,
-     "dir": "over",
-     "price": "-105"
-    }
-   ],
-   "created_at": "2026-12-03T23:00:46+00:00"
-  },
-  {
-   "id": "w13-tnf-s8",
-   "title": "TNF LEAN: Myles Garrett O0.5 sacks (+200 or longer)",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR/BOL",
-   "price": "+200",
-   "stake": 10,
-   "status": "proposed",
-   "note": "LEAN only",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Myles Garrett",
-     "key": "sacks",
-     "line": 0.5,
-     "dir": "over",
-     "price": "+200"
-    }
-   ],
-   "created_at": "2026-12-03T23:00:46+00:00"
-  },
-  {
-   "id": "w13-open-1",
-   "title": "Weekend 7-team open parlay: KC -1.5 + 6 OPEN now; fill 4 Sunday legs Sat after injuries, keep 2 OPEN (~+9142 at -110 per slot)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+9142",
-   "stake": 20,
-   "status": "withdrawn",
-   "note": "planned fills: JAX +3, MIA +16.5, TB -6.5, CAR +7 (or JAX@CHI Under if wind holds); 2 slots held for season hedges",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": -1.5,
-     "price": "-110"
-    }
-   ],
-   "created_at": "2026-12-03T23:17:37+00:00",
-   "updated_at": "2026-12-03T23:21:11+00:00"
-  },
-  {
-   "id": "w13-open-2",
-   "title": "Weekend parlay filled now: KC -1.5, JAX +3, MIA +16.5, TB -6.5, CAR +7 + 2 OPEN (~+8962)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+8962",
-   "stake": 20,
-   "status": "superseded",
-   "note": "model top-4 sides + TNF side",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": -1.5,
-     "price": "-110"
-    },
-    {
-     "game": "JAX @ CHI",
-     "kind": "spread",
-     "team": "JAX",
-     "line": 3,
-     "price": "-115"
-    },
-    {
-     "game": "MIA @ DEN",
-     "kind": "spread",
-     "team": "MIA",
-     "line": 16.5,
-     "price": "-106"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "spread",
-     "team": "TB",
-     "line": -6.5,
-     "price": "-109"
-    },
-    {
-     "game": "CAR @ MIN",
-     "kind": "spread",
-     "team": "CAR",
-     "line": 7,
-     "price": "-115"
-    }
-   ],
-   "created_at": "2026-12-03T23:17:37+00:00",
-   "updated_at": "2026-12-03T23:24:01+00:00"
-  },
-  {
-   "id": "w13-open-3",
-   "title": "Weekend parlay, template shape: KC -1.5, JAX@CHI U45, MIA +16.5, TB -6.5, PIT +2.5 (SNF last) + 2 OPEN (~+9519)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+9519",
-   "stake": 20,
-   "status": "superseded",
-   "note": "wind Under (S22) needs Fri/Sat recheck; PIT is a lean (0.9), hedgeable last leg",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": -1.5,
-     "price": "-110"
-    },
-    {
-     "game": "JAX @ CHI",
-     "kind": "total",
-     "line": 45,
-     "dir": "under",
-     "price": "-106"
-    },
-    {
-     "game": "MIA @ DEN",
-     "kind": "spread",
-     "team": "MIA",
-     "line": 16.5,
-     "price": "-106"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "spread",
-     "team": "TB",
-     "line": -6.5,
-     "price": "-109"
-    },
-    {
-     "game": "HOU @ PIT",
-     "kind": "spread",
-     "team": "PIT",
-     "line": 2.5,
-     "price": "-110"
-    }
-   ],
-   "created_at": "2026-12-03T23:17:37+00:00",
-   "updated_at": "2026-12-03T23:24:01+00:00"
-  },
-  {
-   "id": "w13-open-x",
-   "title": "Weekend 9-team: KC -1.5 (Thu) | JAX@CHI U45, TB ML, GB ML, CIN ML (Sun 10) | BUF ML (1:25) | PIT ML +118 SNF cap | 2 OPEN (~+8164)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+8164",
-   "stake": 20,
-   "status": "superseded",
-   "note": "sweats: KC, wind Under, PIT cap (hedge with HOU); MLs carry the payout",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": -1.5,
-     "price": "-110"
-    },
-    {
-     "game": "JAX @ CHI",
-     "kind": "total",
-     "line": 45,
-     "dir": "under",
-     "price": "-106"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "ml",
-     "team": "TB",
-     "price": "-302"
-    },
-    {
-     "game": "GB @ NO",
-     "kind": "ml",
-     "team": "GB",
-     "price": "-273"
-    },
-    {
-     "game": "CIN @ CLE",
-     "kind": "ml",
-     "team": "CIN",
-     "price": "-367"
-    },
-    {
-     "game": "BUF @ NE",
-     "kind": "ml",
-     "team": "BUF",
-     "price": "-473"
-    },
-    {
-     "game": "HOU @ PIT",
-     "kind": "ml",
-     "team": "PIT",
-     "price": "+118"
-    }
-   ],
-   "created_at": "2026-12-03T23:24:01+00:00",
-   "updated_at": "2026-12-03T23:41:05+00:00"
-  },
-  {
-   "id": "w13-open-y",
-   "title": "Weekend 9-team: KC -1.5 (Thu) | JAX@CHI U45, TB ML, GB ML (Sun 10) | MIA +16.5 (1:05) | BUF ML (1:25) | SEA ML MNF | 2 OPEN (~+7510)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+7510",
-   "stake": 20,
-   "status": "superseded",
-   "note": "sweats: KC, wind Under, MIA +16.5; MNF ML last",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": -1.5,
-     "price": "-110"
-    },
-    {
-     "game": "JAX @ CHI",
-     "kind": "total",
-     "line": 45,
-     "dir": "under",
-     "price": "-106"
-    },
-    {
-     "game": "MIA @ DEN",
-     "kind": "spread",
-     "team": "MIA",
-     "line": 16.5,
-     "price": "-106"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "ml",
-     "team": "TB",
-     "price": "-302"
-    },
-    {
-     "game": "GB @ NO",
-     "kind": "ml",
-     "team": "GB",
-     "price": "-273"
-    },
-    {
-     "game": "BUF @ NE",
-     "kind": "ml",
-     "team": "BUF",
-     "price": "-473"
-    },
-    {
-     "game": "DAL @ SEA",
-     "kind": "ml",
-     "team": "SEA",
-     "price": "-318"
-    }
-   ],
-   "created_at": "2026-12-03T23:24:01+00:00",
-   "updated_at": "2026-12-03T23:41:05+00:00"
-  },
-  {
-   "id": "w13-open-z",
-   "title": "Weekend 10-team (Andy's slip + MIA): KC +2.5 -130, CIN ML, GB ML, TB ML, JAX@CHI U44.5, MIA +16.5, BUF ML, SEA ML (MNF last) + 2 OPEN (~+9170)",
-   "family": "game_line_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "+9170",
-   "stake": 20,
-   "status": "proposed",
-   "note": "BKR confirmed -110 per open slot (slip +4673 matched). PIT ML dropped: no edge (sim 45.1% vs ~45% no-vig)",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": 2.5,
-     "price": "-130"
-    },
-    {
-     "game": "CIN @ CLE",
-     "kind": "ml",
-     "team": "CIN",
-     "price": "-353"
-    },
-    {
-     "game": "GB @ NO",
-     "kind": "ml",
-     "team": "GB",
-     "price": "-267"
-    },
-    {
-     "game": "LAC @ TB",
-     "kind": "ml",
-     "team": "TB",
-     "price": "-267"
-    },
-    {
-     "game": "JAX @ CHI",
-     "kind": "total",
-     "line": 44.5,
-     "dir": "under",
-     "price": "-111"
-    },
-    {
-     "game": "MIA @ DEN",
-     "kind": "spread",
-     "team": "MIA",
-     "line": 16.5,
-     "price": "-106"
-    },
-    {
-     "game": "BUF @ NE",
-     "kind": "ml",
-     "team": "BUF",
-     "price": "-473"
-    },
-    {
-     "game": "DAL @ SEA",
-     "kind": "ml",
-     "team": "SEA",
-     "price": "-307"
-    }
-   ],
-   "created_at": "2026-12-03T23:41:05+00:00"
-  },
-  {
-   "id": "w13-tnf-s9",
-   "title": "TNF single: KC +1 (or KC ML -108); model fair KC -2.6",
-   "family": "single",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BKR",
-   "price": "-114",
-   "stake": 20,
-   "status": "proposed",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": 1,
-     "price": "-114"
-    }
-   ],
-   "created_at": "2026-12-03T23:49:18+00:00"
-  },
-  {
-   "id": "w13-tnf-beo-v1",
-   "title": "BEO 4-leg decorrelated: Parkinson U2.5 rec + Stafford INT + Young sack + KC +1 (fair ~+1190)",
-   "family": "prop_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BOL",
-   "price": "BEO SGP quote",
-   "stake": 10,
-   "status": "proposed",
-   "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Colby Parkinson",
-     "key": "rec",
-     "line": 2.5,
-     "dir": "under",
-     "price": "+108"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Matthew Stafford",
-     "key": "int_thrown",
-     "line": 0.5,
-     "dir": "over",
-     "price": "-124"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Byron Young",
-     "key": "sacks",
-     "line": 0.5,
-     "dir": "over",
-     "price": "+152"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": 1,
-     "price": "-110"
-    }
-   ],
-   "created_at": "2026-12-04T00:24:07+00:00"
-  },
-  {
-   "id": "w13-tnf-beo-v2",
-   "title": "BEO 4-leg decorrelated: Higbee U29.5 rec yds + Stafford INT + Young sack + Walker O14.5 carries (fair ~+1220)",
-   "family": "prop_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BOL",
-   "price": "BEO SGP quote",
-   "stake": 10,
-   "status": "proposed",
-   "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Tyler Higbee",
-     "key": "rec_yds",
-     "line": 29.5,
-     "dir": "under",
-     "price": "-114"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Matthew Stafford",
-     "key": "int_thrown",
-     "line": 0.5,
-     "dir": "over",
-     "price": "-124"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Byron Young",
-     "key": "sacks",
-     "line": 0.5,
-     "dir": "over",
-     "price": "+152"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Kenneth Walker III",
-     "key": "carries",
-     "line": 14.5,
-     "dir": "over",
-     "price": "-125"
-    }
-   ],
-   "created_at": "2026-12-04T00:24:07+00:00"
-  },
-  {
-   "id": "w13-tnf-beo-v3",
-   "title": "BEO 4-leg decorrelated: Stafford U31.5 att + Young sack + KC +1 + Walker O14.5 rec yds (fair ~+1150)",
-   "family": "prop_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BOL",
-   "price": "BEO SGP quote",
-   "stake": 10,
-   "status": "proposed",
-   "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Matthew Stafford",
-     "key": "pass_att",
-     "line": 31.5,
-     "dir": "under",
-     "price": "-113"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Byron Young",
-     "key": "sacks",
-     "line": 0.5,
-     "dir": "over",
-     "price": "+152"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": 1,
-     "price": "-110"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Kenneth Walker III",
-     "key": "rec_yds",
-     "line": 14.5,
-     "dir": "over",
-     "price": "-115"
-    }
-   ],
-   "created_at": "2026-12-04T00:24:07+00:00"
-  },
-  {
-   "id": "w13-tnf-beo-v4",
-   "title": "BEO 4-leg decorrelated: Stafford U21.5 cmp + Young sack + Walker O14.5 carries + KC +1 (fair ~+1065)",
-   "family": "prop_parlay",
-   "funding": "cash",
-   "source_doc": "reports/bets/2026-w13-tnf-card.md",
-   "book": "BOL",
-   "price": "BEO SGP quote",
-   "stake": 10,
-   "status": "proposed",
-   "note": "one low-LAR-pass anchor per ticket; play only if BEO price >= fair",
-   "legs": [
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Matthew Stafford",
-     "key": "completions",
-     "line": 21.5,
-     "dir": "under",
-     "price": "-121"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Byron Young",
-     "key": "sacks",
-     "line": 0.5,
-     "dir": "over",
-     "price": "+152"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "prop",
-     "player": "Kenneth Walker III",
-     "key": "carries",
-     "line": 14.5,
-     "dir": "over",
-     "price": "-125"
-    },
-    {
-     "game": "KC @ LAR",
-     "kind": "spread",
-     "team": "KC",
-     "line": 1,
-     "price": "-110"
-    }
-   ],
-   "created_at": "2026-12-04T00:24:07+00:00"
-  },
-  {
-   "id": "w13-sc-1",
-   "title": "SuperContest: MIA +16.5",
-   "family": "supercontest",
-   "funding": "contest",
-   "source_doc": "reports/bets/2026-w13-sc-five.md",
-   "book": "SC",
-   "price": null,
-   "stake": 0,
-   "status": "proposed",
-   "note": "Friday-report update; model SC cover prob in source doc",
-   "legs": [
-    {
-     "game": "MIA @ DEN",
-     "kind": "spread",
-     "team": "MIA",
-     "line": 16.5
-    }
-   ],
-   "created_at": "2026-12-05T20:23:59+00:00"
-  },
-  {
-   "id": "w13-sc-2",
-   "title": "SuperContest: JAX +3.5",
-   "family": "supercontest",
-   "funding": "contest",
-   "source_doc": "reports/bets/2026-w13-sc-five.md",
-   "book": "SC",
-   "price": null,
-   "stake": 0,
-   "status": "proposed",
-   "note": "Friday-report update; model SC cover prob in source doc",
-   "legs": [
-    {
-     "game": "JAX @ CHI",
-     "kind": "spread",
-     "team": "JAX",
-     "line": 3.5
-    }
-   ],
-   "created_at": "2026-12-05T20:23:59+00:00"
-  },
-  {
-   "id": "w13-sc-3",
-   "title": "SuperContest: CAR +6.5",
-   "family": "supercontest",
-   "funding": "contest",
-   "source_doc": "reports/bets/2026-w13-sc-five.md",
-   "book": "SC",
-   "price": null,
-   "stake": 0,
-   "status": "proposed",
-   "note": "Friday-report update; model SC cover prob in source doc",
-   "legs": [
-    {
-     "game": "CAR @ MIN",
-     "kind": "spread",
-     "team": "CAR",
-     "line": 6.5
-    }
-   ],
-   "created_at": "2026-12-05T20:23:59+00:00"
-  },
-  {
-   "id": "w13-sc-4",
-   "title": "SuperContest: ARI +4.5",
-   "family": "supercontest",
-   "funding": "contest",
-   "source_doc": "reports/bets/2026-w13-sc-five.md",
-   "book": "SC",
-   "price": null,
-   "stake": 0,
-   "status": "proposed",
-   "note": "Friday-report update; model SC cover prob in source doc",
-   "legs": [
-    {
-     "game": "PHI @ ARI",
-     "kind": "spread",
-     "team": "ARI",
-     "line": 4.5
-    }
-   ],
-   "created_at": "2026-12-05T20:23:59+00:00"
-  },
-  {
-   "id": "w13-sc-5",
-   "title": "SuperContest: PIT +2.5",
-   "family": "supercontest",
-   "funding": "contest",
-   "source_doc": "reports/bets/2026-w13-sc-five.md",
-   "book": "SC",
-   "price": null,
-   "stake": 0,
-   "status": "proposed",
-   "note": "Friday-report update; model SC cover prob in source doc",
-   "legs": [
-    {
-     "game": "HOU @ PIT",
-     "kind": "spread",
-     "team": "PIT",
-     "line": 2.5
-    }
-   ],
-   "created_at": "2026-12-05T20:23:59+00:00"
-  }
- ]
+  ]
 }
