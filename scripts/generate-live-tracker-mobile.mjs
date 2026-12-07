@@ -253,6 +253,9 @@ function halfView(ev, half) {
 async function gradeLeg(leg, events) {
   const preset = String(leg.status || '').toUpperCase();
   if (['WON', 'LOST', 'PUSH', 'VOID'].includes(preset)) return { status: preset, now: leg.grading_note ? 'graded' : '', locked: true };
+  if (leg.market === 'open_slot' || preset === 'OPEN') {
+    return { status: 'OPEN', now: 'Reserved for a future game', locked: false };
+  }
   const half = legHalf(leg);
   if (half) {
     const fullEv = findEvent(events, leg);
@@ -354,7 +357,7 @@ const legTeams = (leg) => {
 
 function summarizeTicket(t, graded) {
   const legs = graded;
-  const counts = { WON: 0, LOST: 0, PUSH: 0, LIVE: 0, PENDING: 0, CHECK: 0, VOID: 0 };
+  const counts = { WON: 0, LOST: 0, PUSH: 0, LIVE: 0, PENDING: 0, CHECK: 0, VOID: 0, OPEN: 0 };
   legs.forEach((g) => { counts[g.status] = (counts[g.status] || 0) + 1; });
   if (t.round_robin?.combinations?.length) {
     const byTeam = new Map();
@@ -380,7 +383,7 @@ function summarizeTicket(t, graded) {
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const usd = (n) => `$${Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 const BOOK_SHORT_NAME = { Bookmaker: 'BKR', BetOnline: 'BEO', 'DraftKings Predictions': 'DKP', DraftKings: 'DK', FanDuel: 'FD', Bovada: 'BOV' };
-const STATUS_ORDER = { LIVE: 0, CHECK: 1, PENDING: 2, LOST: 3, WON: 4, PUSH: 5, VOID: 6 };
+const STATUS_ORDER = { LIVE: 0, CHECK: 1, PENDING: 2, LOST: 3, WON: 4, PUSH: 5, VOID: 6, OPEN: 7 };
 const TEAM_NAME = {};
 for (const [nick, ab] of Object.entries(NICK)) if (!TEAM_NAME[ab] && nick !== 'niners' && nick !== 'washington') TEAM_NAME[ab] = nick === '49ers' ? '49ers' : nick[0].toUpperCase() + nick.slice(1);
 const TEAM_COLOR = {
@@ -424,6 +427,8 @@ function legRow(leg, g, ev) {
     const fill = cls === 'hit' ? 'green' : cls === 'burnt' ? 'red' : over ? 'blue' : 'amber';
     progress = `<div class="prog-row"><span>Stat Progress${over ? '' : ' (under)'}</span><b>${g.value} / ${leg.team_market && over ? target : line}${tail}</b></div>
       <div class="pbar"><i class="${fill}" style="width:${pct.toFixed(0)}%"></i></div>`;
+  } else if (g.status === 'OPEN') {
+    progress = `<div class="prog-row"><span>Open spot</span><b class="${cls}">${esc(g.now)}</b></div>`;
   } else if (g.status !== 'PENDING' || !ev) {
     progress = `<div class="prog-row"><span>${g.status === 'CHECK' ? 'Needs a hand grade' : 'Score'}</span><b class="${cls}">${esc(g.now || '')}</b></div>`;
   }
@@ -441,9 +446,11 @@ function ticketCard(t, graded, sum, evById) {
   const c = sum.counts;
   const left = c.LIVE + c.PENDING + c.CHECK;
   const done = c.WON + c.PUSH + (c.VOID || 0);
+  const fixedLegs = t.legs.length - c.OPEN;
+  const openSpots = c.OPEN ? ` · ${c.OPEN} open spot${c.OPEN === 1 ? '' : 's'}` : '';
   const line = sum.state === 'burnt' ? `Burnt · ${c.LOST} missed · ${done} hit` : sum.state === 'cashed' ? `Cashed · ${done} hit` : sum.kind === 'rr'
     ? `${sum.alive} of ${sum.total} combos alive${sum.cashed ? ` · ${sum.cashed} cashed (${usd(sum.returnedUsd)} back)` : ''}`
-    : `${done} of ${t.legs.length} hit · ${left} to go${c.LIVE ? ` · ${c.LIVE} live` : ''}`;
+    : `${done} of ${fixedLegs} hit · ${left} to go${c.LIVE ? ` · ${c.LIVE} live` : ''}${openSpots}`;
   const toWin = sum.kind === 'rr' ? sum.maxProfitUsd : t.potential_profit_usd;
   let title = String(t.game_title || t.game || t.ticket_type || t.id).replace(/^Platinum Rose AI paper:\s*/, '');
   if (title.length > 90 && title.includes(':')) title = title.slice(0, title.indexOf(':'));
@@ -466,7 +473,7 @@ function ticketCard(t, graded, sum, evById) {
     <div class="money-row">
       <div><small>Stake:</small><b>${usd(t.stake_usd)}</b></div>
       <div><small>Odds:</small><b class="odds">${esc(t.odds_american || (sum.kind === 'rr' ? 'RR' : '—'))}</b></div>
-      <div><small>To Win:</small><b class="towin">${usd(toWin)}</b></div>
+      <div><small>To Win:</small><b class="towin">${t.payout_status === 'pending_confirmation' ? 'Pending confirmation' : usd(toWin)}</b></div>
     </div>
     <div class="progress-bar-wrap"><div class="progress-fill" style="width:${pct.toFixed(0)}%"></div></div>
     <div class="card-line">${esc(line)}</div>

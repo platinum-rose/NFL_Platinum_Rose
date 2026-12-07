@@ -1,0 +1,169 @@
+{
+  "game": "SF@NYG",
+  "pass": "sides",
+  "generated_at": "2026-12-06T04:54:09Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "SF -7.5",
+      "line": -7.5,
+      "price": -104,
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:02:45.075Z",
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -8.0,
+      "edge_pts": 0.5,
+      "playable_to": "LEAN to -7.5 -115; at -8 or worse the edge is gone (no direction change, but do not chase); PLAY would need fair -9.5 (model -11.5) and nothing supports that",
+      "model_prob_raw": 0.528,
+      "model_prob": 0.51,
+      "supercontest_candidate": true,
+      "straight_up_winner": "SF",
+      "pool_confidence": 13,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Fair-lines model (Fri 12/05 run) SF -8.3 incl. a -1.0 SF adjustment for Purdy uncertainty [Source: reports/intel/w13-model/fair-lines-w13-fri1205.json]",
+        "SRS gap 10.6 pts (SF 9.88 #1 vs NYG -0.76 #19); net PPG gap 8.8 [Source: packet power_ratings]",
+        "NYG skill-position attrition: RB Skattebo OUT, RB Tracy DOUBTFUL, WR Nabers Q after DNP-DNP-DNP, LB Abdul Carter Q after DNP x3, slot CB Newsome IR [Source: 49ers.com reg-13 injury report (both teams), stored copy 2026-12-05 06:17Z; packet secondary_matchups]",
+        "My view SF -8.5 = model -8.3 plus ~0.2-0.5 for NYG injuries net of SF WR losses (Deebo OUT, Evans Q)"
+      ],
+      "counter_case": "7.5 is through the key number 7 (exact-7 margin ~8% in sim); NYG is 6-2-1 in one-score games and 4-2 at home; Purdy missed W12 (ankle) and then missed the team flight for personal reasons, so his prep is disrupted; SF also missing Deebo, maybe Evans and G Puni (DNP all week). If Purdy sits, Mac Jones (also Q, ankle, LP all week) starts and NYG +7.5 becomes the side."
+    },
+    {
+      "market": "total",
+      "selection": "Under 47",
+      "line": 47,
+      "price": -108,
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:02:45.075Z",
+      "tier": "LEAN",
+      "basis": "news",
+      "fair_line": 46.5,
+      "edge_pts": 0.5,
+      "playable_to": "LEAN to 46; becomes a PLAY candidate only if Purdy is inactive (named QB downgrade) at 46.5 or higher",
+      "model_prob_raw": 0.531,
+      "model_prob": 0.516,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "NYG offense thinned: top two RBs out/doubtful (Singletary projected for a big workload), Nabers no practice all week [Source: packet news_notes Rotowire 2026-12-04T22:22Z; 49ers.com reg-13 report]",
+        "Purdy's disrupted week (ankle, then personal absence from the team flight) trims SF's ceiling [Source: packet availability/news_notes 2026-12-05T00:09Z, 20:21Z]",
+        "Model total is not a reason (fair 47.1 vs 47, ~0 edge) [Source: reports/intel/w13-model/fair-lines-w13-fri1205.json]; wind 13.8 km/h (gusts 33) below the 15 km/h Under trigger [Source: packet weather]"
+      ],
+      "counter_case": "SF has the NFL's best red-zone TD rate on record (81.8%) and is #1 in EPA/play; BKR team totals 27.5 + 19.5 = 47; a short field from NYG turnovers or a Giants backdoor late can push it Over. Expert total flags (Erickson Over 46.5) lean the other way (flag only)."
+    },
+    {
+      "market": "moneyline",
+      "selection": "SF ML",
+      "line": null,
+      "price": -363,
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:02:45.075Z",
+      "tier": "PASS",
+      "basis": "market",
+      "fair_line": "SF -330 (77.0%)",
+      "edge_pts": null,
+      "playable_to": "PASS at any price shorter than -300",
+      "model_prob_raw": 0.781,
+      "model_prob": 0.77,
+      "supercontest_candidate": false,
+      "straight_up_winner": "SF",
+      "pool_confidence": 13,
+      "parlay_leg_ok": true,
+      "standalone_preferred": false,
+      "reasons": [
+        "No-vig SF 76.0% vs shrunk sim 77.0%: ~1 point, no edge at -363 [Source: sim run 2; BKR board]",
+        "Straight-up pick SF for BUK BUK and confidence pools; confidence held below top tier because of the Purdy travel issue"
+      ],
+      "counter_case": "NYG +304 needs a Purdy no-show or turnover game; NYG has been close in most games (one-score 6-2-1)."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -1.0,
+    "total_adj": -1.0,
+    "reasons": [
+      "margin_adj -1.0 (home-positive) vs BKR -7.5: view SF -8.5 = fair-lines model -8.3 (already includes -1.0 SF Purdy haircut) + NYG RB/WR/edge-rusher attrition, net of SF WR losses",
+      "Same view vs SuperContest -6.5 = margin_adj -2.0 (inside soft cap)",
+      "total_adj -1.0: NYG RB1/RB2 + Nabers absences and Purdy's disrupted week"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line 7.5 --total 47",
+      "away_cover": 0.5,
+      "under_excl_push": 0.5,
+      "home_win_excl_tie": 0.2397,
+      "mean_margin": -8.97
+    },
+    {
+      "args": "--home-line 7.5 --total 47 --margin-adj -1.0 --total-adj -1.0",
+      "away_cover": 0.5281,
+      "under_excl_push": 0.5313,
+      "home_win_excl_tie": 0.2191,
+      "mean_margin": -9.91,
+      "mean_total": 46.0
+    },
+    {
+      "args": "--home-line 6.5 --total 47",
+      "away_cover": 0.5,
+      "home_win_excl_tie": 0.2836
+    },
+    {
+      "args": "--home-line 6.5 --total 47 --margin-adj -2.0 --total-adj -1.0",
+      "away_cover": 0.5549,
+      "under_excl_push": 0.5313,
+      "home_win_excl_tie": 0.2398
+    }
+  ],
+  "supercontest": {
+    "line": "SF -6.5",
+    "candidate": true,
+    "fair_line": -7.5,
+    "edge_pts": 1.0,
+    "model_prob_raw": 0.555,
+    "model_prob": 0.527
+  },
+  "sources": [
+    "data/generated/props/bookmaker-live-2026-12-05-49ers-at-giants.json capturedAt 2026-12-06T04:02:45.075Z",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt 2026-12-06T04:00:54.710Z",
+    "data/generated/props/betonline-live-2026-12-06-49ers-at-giants.json 2026-12-06T04:10:18Z",
+    "data/odds/actionnetwork-openers-2026-w13.json (AN open SF -6 / 46.5)",
+    "data/supercontest/week-13-lines.json 2026-12-03T22:34Z",
+    "reports/intel/w13-model/fair-lines-w13-fri1205.json",
+    "data/generated/team-dossiers/2026-w13/SF.md",
+    "data/generated/team-dossiers/2026-w13/NYG.md",
+    "packet power_ratings / prediction_markets / weather / availability / news_notes",
+    "https://www.49ers.com/team/injury-report/week/reg-13 (stored copy 2026-12-05 06:17Z; both teams)",
+    "scripts/intel/margin-simulator.mjs"
+  ],
+  "ambiguities": [
+    "Purdy status after the 'personal' travel absence: flying to join team per Rotowire 2026-12-05T20:21Z, official status questionable; BKR posts Purdy props (book expects him to play)",
+    "Mac Jones also questionable (ankle, LP all week); third QB on SF depth chart per Rotowire depth page reference is Kurtis Rourke (unverified)",
+    "Nabers and Abdul Carter questionable after no practice all week: likely limited or inactive",
+    "49ers.com injury page is a stored copy from Sat 06:17Z, before Purdy's Friday-evening personal designation was reflected",
+    "Article selections in the packet are mostly prior-week (W12 IND@NYG, SEA@SF) pieces; dropped",
+    "FTN team tables stale (through W10)"
+  ],
+  "delta_checklist": [
+    "Inactives 08:30 PT Sun 12/06 (90 min before 10:00 PT): Purdy inactive -> flip spread to NYG +7.5 LEAN (fair ~SF -5.5), Under moves to PLAY candidate if still 46.5+, drop SF from SC and lower pool confidence to ~8",
+    "Nabers active and full go -> trim SF lean; Nabers + Carter both out -> SF lean firms",
+    "BKR moves to SF -7 -> better entry for the SF lean (key number); -8 or worse -> stand off",
+    "Total drops to 45.5 or lower -> Under LEAN loses value; pass on adding",
+    "Evans and Puni statuses (SF) at inactives"
+  ],
+  "gate_notes": [
+    "missing_inputs: none listed in packet",
+    "roster_vet PASS (roster 2026-12-05T20:43Z, age 7.8h; 6 UNVERIFIED totals league-wide); qb_operator_notes empty for this game",
+    "Kickoff Sun 12/06 10:00 PT not passed (as of 2026-12-06T04:54Z = Sat 20:54 PT); forward pick written",
+    "Final injury designations: one web search done; 49ers.com reg-13 page lists both teams' Friday report (SF: Deebo OUT; Evans, Buckner, Puni, Mac Jones Q. NYG: Skattebo, T. Thomas OUT; Tracy DOUBTFUL; Banks, K. Black, A. Carter, Mauigoa, Nabers Q)",
+    "player-availability/latest.json lists NYG S Tavierre Thomas as OUT but its summary says 'no designation' (known misclassification); official report says OUT",
+    "BKR paste (04:00:54Z) and per-game board (04:02:45Z) agree: SF -7.5 -104 / o47 -108 / ML -363",
+    "Splits (SF 68% bets / 74% money; Over 78%) and all expert spread/ML picks (Fezzik, Stuckey, Lock & Cash, Sharp or Square on NYG; Gil Alexander on SF; PFT NYG SU) are context_only and not used",
+    "Action Network primer trends/systems are context_only and not used"
+  ]
+}

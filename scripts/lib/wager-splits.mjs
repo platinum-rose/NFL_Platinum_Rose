@@ -19,7 +19,9 @@ export function wagerSplit(wager) {
   const payoutShareCents = Math.floor(payoutCents / count);
   const payoutRemainderUsd = (payoutCents - payoutShareCents * count) / 100;
   const label = count === 2 ? '50/50 SPLIT' : `${count}-WAY ${wager.split_designation || 'SPLIT'}`;
-  const note = count === 3
+  const note = wager.payout_status === 'pending_confirmation'
+    ? `Andy / ${wager.split_partner || 'Alejandro'}: $${contribution.toFixed(2)} each. Payout pending confirmation.`
+    : count === 3
     ? `Andy, Amanda, Alejandro: $${contribution.toFixed(2)} each; potential return $${(payout * fraction).toFixed(2)} each. $${Number(wager.split_details?.unspent_contributions_usd || 0).toFixed(2)} unspent shared pool.`
     : `Andy / ${wager.split_partner || 'Alejandro'}: equal shares; potential return $${(payoutShareCents / 100).toFixed(2)} each.${payoutRemainderUsd ? ` $${payoutRemainderUsd.toFixed(2)} payout remainder to allocate.` : ''}`;
   return { enabled: !!wager.is_split, count, fraction, contribution, label, note, payoutRemainderUsd };

@@ -1,0 +1,163 @@
+{
+  "game": "HOU@PIT",
+  "pass": "sides",
+  "generated_at": "2026-12-06T04:55:06Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:04:56.776Z",
+      "edge_prob": null,
+      "supercontest_candidate": true,
+      "straight_up_winner": "PIT",
+      "pool_confidence": 3,
+      "market": "spread",
+      "selection": "PIT +2",
+      "line": 2,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": "PIT +1",
+      "edge_pts": 1.0,
+      "playable_to": "LEAN at PIT +1.5 or better; PLAY only at PIT +3 or on confirmed HOU WR/OL loss",
+      "model_prob_raw": 0.554,
+      "model_prob": 0.527,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Market charges ~4 pts for Rodgers->Rudolph; view 2-2.5 pts (Rodgers EPA/DB -0.091 was below average)",
+        "HOU DE Danielle Hunter OUT; HOU WR Boutte/Remigio OUT, Harrison Jr./Dell Q",
+        "Wind 24 mph/gusts 47 + rain favors PIT run game (EPA/att +0.048 vs HOU -0.183)",
+        "Contest line PIT +2.5 sim 56.5% raw"
+      ],
+      "counter_case": "Rudolph debut 27-5 inflated by 2 defensive TDs; PIT secondary depleted (Echols out, Elliott/Mukuamu IR, Kent PUP) vs Stroud playing at an MVP-candidate level."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:04:56.776Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "PIT",
+      "pool_confidence": 3,
+      "market": "total",
+      "selection": "Under 36.5",
+      "line": 36.5,
+      "price": -106,
+      "tier": "PLAY",
+      "basis": "news",
+      "fair_line": "35.5",
+      "edge_pts": 1.0,
+      "playable_to": "PLAY to Under 36 -115; LEAN at 35.5 or lower or if kickoff wind forecast <15 km/h",
+      "model_prob_raw": 0.56,
+      "model_prob": 0.528,
+      "parlay_leg_ok": true,
+      "standalone_preferred": false,
+      "reasons": [
+        "Wind 38.3 km/h sustained, gusts 75 km/h, rain 90% (Open-Meteo) -- clears the 15+ km/h Under gate",
+        "Named QB downgrade: Rodgers released, Mason Rudolph starting",
+        "HOU WR attrition (Boutte, Remigio out; Harrison Jr., Dell Q)"
+      ],
+      "counter_case": "Total already dropped 5 pts (41.5 open); wind/rain turnovers create short fields and defensive TDs; forecast may soften."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:04:56.776Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "PIT",
+      "pool_confidence": 3,
+      "market": "moneyline",
+      "selection": "PIT ML",
+      "line": null,
+      "price": 113,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": "PIT +100 (pick)",
+      "edge_pts": null,
+      "playable_to": "LEAN at +125 or better",
+      "model_prob_raw": 0.5,
+      "model_prob": 0.478,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Shrunk 47.8% vs 46.9% break-even at +113; edge <1 pt"
+      ],
+      "counter_case": "If QB downgrade is only ~1 pt, PIT +113 holds value; HOU is the better team on Stroud."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 2.0,
+    "total_adj": -2.0,
+    "reasons": [
+      "margin +2.0 (soft cap): QB downgrade priced ~4 vs view 2-2.5, Hunter out, weather favors PIT run game, HOU WR attrition",
+      "total -2.0: wind 24 mph/gusts 47 + rain, backup-grade PIT QB, thin HOU WR room"
+    ]
+  },
+  "sim_runs": [
+    {
+      "home_line": 2,
+      "total": 36.5,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "home_cover_ex_push": 0.5,
+      "under": 0.5
+    },
+    {
+      "home_line": 2,
+      "total": 36.5,
+      "margin_adj": 2.0,
+      "total_adj": -2.0,
+      "home_cover_ex_push": 0.5535,
+      "under": 0.56
+    },
+    {
+      "home_line": 2.5,
+      "total": 36.5,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "home_cover_ex_push": 0.5,
+      "under": 0.5
+    },
+    {
+      "home_line": 2.5,
+      "total": 36.5,
+      "margin_adj": 2.5,
+      "total_adj": -2.0,
+      "home_cover_ex_push": 0.5652,
+      "under": 0.56
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json (HOU@PIT packet, built 2026-12-06T04:29:56Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+    "data/generated/props/bookmaker-live-2026-12-05-texans-at-steelers.json (2026-12-06T04:04:56Z)",
+    "data/odds/actionnetwork-openers-2026-w13.json (AN open 11/29)",
+    "data/generated/team-dossiers/2026-w13/HOU.md",
+    "data/generated/team-dossiers/2026-w13/PIT.md",
+    "packet.weather (Open-Meteo)",
+    "packet.availability (Rotowire 12/04-12/05)",
+    "packet.news_notes (ESPN/PFT Rodgers release, Rudolph starting)",
+    "scripts/intel/margin-simulator.mjs"
+  ],
+  "ambiguities": [
+    "projected_starters.PIT lists Aaron Rodgers; AN primer/news show Mason Rudolph starting (used Rudolph)",
+    "Final designations from Rotowire feed only; official-report web check blocked",
+    "FTN through W10 (Rodgers era for PIT)",
+    "Weather is a forecast ~20h before kickoff"
+  ],
+  "delta_checklist": [
+    "Kickoff wind <15 km/h or rain <50% -> Under to LEAN",
+    "BKR total <=35.5 -> Under LEAN",
+    "PIT +3 -> recheck spread PLAY; PIT +1/HOU -1 -> still LEAN",
+    "Inactives ~15:50 PT: Harrison Jr./Dell out -> PIT/Under up; Anderson out -> PIT up; Pittman/Freiermuth out -> small PIT down",
+    "Any PIT QB change -> rerun"
+  ],
+  "gate_notes": [
+    "missing_inputs: none; expert_picks_pull empty",
+    "roster_vet PASS (7.8h), 6 UNVERIFIED rows, none affect sides",
+    "STALE: projected_starters.PIT = Aaron Rodgers; Rudolph confirmed by AN primer + ESPN/PFT news",
+    "qb_operator_notes empty",
+    "Final-injury web check: search returned links only (Firecrawl denied), WebFetch hit usage limit; relied on packet Rotowire 12/04-12/05",
+    "Kickoff not passed; forward-looking"
+  ]
+}

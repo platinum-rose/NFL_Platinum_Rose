@@ -1,0 +1,181 @@
+{
+ "game": "JAX@CHI",
+ "pass": "sides",
+ "generated_at": "2026-12-06T04:56:00Z",
+ "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+ "recommendations": [
+  {
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:02:01.449Z",
+   "edge_prob": null,
+   "supercontest_candidate": true,
+   "straight_up_winner": "CHI",
+   "pool_confidence": 5,
+   "market": "spread",
+   "selection": "JAX +3",
+   "line": 3,
+   "price": -111,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "CHI -2.5",
+   "edge_pts": 0.5,
+   "playable_to": "LEAN at +3 to -120; PASS at +2.5; never PLAY (needs 2.0)",
+   "model_prob_raw": 0.529,
+   "model_prob": 0.518,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Ratings: JAX SRS 8.18/#1 model vs CHI 6.30/#6; JAX EPA off #3 def #2 vs CHI #10/#11",
+    "CHI Pythag +1.85 over-performance, 5-1 one-score, TO margin -4",
+    "Low weather total raises the value of +3",
+    "View CHI -2.0 after -2 JAX injury adjustment, +1.5 home, +0.5 rest"
+   ],
+   "counter_case": "JAX missing RB1, WR, TE1, LT, LG against a 0.089 sack-rate CHI front in rain, with a CHI rest edge; 15.8% of outcomes land on exactly 3 (push)."
+  },
+  {
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:02:01.449Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "CHI",
+   "pool_confidence": 5,
+   "market": "total",
+   "selection": "Under 43.5",
+   "line": 43.5,
+   "price": -114,
+   "tier": "PLAY",
+   "basis": "news",
+   "fair_line": 42.75,
+   "edge_pts": 0.75,
+   "playable_to": "PLAY to 43 at -115 or better; LEAN at 42.5 or lower, or if game-time sustained wind is under 15 km/h",
+   "model_prob_raw": 0.545,
+   "model_prob": 0.529,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "reasons": [
+    "Wind gate met: 25.9 km/h sustained, 54.7 km/h gusts, rain 93% / 9 mm (Open-Meteo, Soldier Field)",
+    "JAX without Tuten, P. Washington, Strange, LT W. Little, LG Milum; CHI without TE Loveland"
+   ],
+   "counter_case": "Market already dropped 6 points (49.5 to 43.5); both offenses explosive; recent CHI/JAX games 5-1 Over; wet-game short fields and return TDs."
+  },
+  {
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:02:01.449Z",
+   "edge_prob": null,
+   "supercontest_candidate": false,
+   "straight_up_winner": "CHI",
+   "pool_confidence": 5,
+   "market": "moneyline",
+   "selection": "PASS (SU pick CHI; value side JAX +152)",
+   "line": null,
+   "price": 152,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": "JAX +141 approx (41.2%)",
+   "edge_pts": null,
+   "playable_to": "n/a",
+   "model_prob_raw": 0.436,
+   "model_prob": 0.412,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk JAX win 41.2% vs 38.8% no-vig; small edge",
+    "Straight-up pool pick CHI at 56.4% sim"
+   ],
+   "counter_case": "CHI is home with rest, and JAX's injury list is long; a 2.4-pt edge is inside model error."
+  }
+ ],
+ "supercontest": {
+  "selection": "JAX +3.5",
+  "contest_line": "CHI -3.5",
+  "edge_pts": 1.0,
+  "model_prob_raw": 0.54,
+  "model_prob": 0.52,
+  "candidate": true
+ },
+ "adjustments": {
+  "margin_adj": -1.0,
+  "total_adj": -1.5,
+  "reasons": [
+   "Ratings JAX ~+2 neutral; CHI home +1.5, rest +0.5; JAX injuries -2 => view CHI -2.0 vs -3",
+   "Weather ~-4 and JAX skill/OL losses ~-1.5 vs 47.5 team-average baseline => 42.0 vs 43.5"
+  ],
+  "contest_margin_adj": -1.5
+ },
+ "sim_runs": [
+  {
+   "home_line": -3,
+   "total": 43.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "away_cover_excl_push": 0.5,
+   "push": 0.083,
+   "under": 0.5
+  },
+  {
+   "home_line": -3,
+   "total": 43.5,
+   "margin_adj": -1.0,
+   "total_adj": -1.5,
+   "away_cover_excl_push": 0.5286,
+   "push": 0.0827,
+   "under": 0.5454,
+   "home_win_excl_tie": 0.5637,
+   "mean_margin": 2.48,
+   "mean_total": 42.02
+  },
+  {
+   "home_line": -3.5,
+   "total": 43.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "away_cover_excl_push": 0.5,
+   "under": 0.5
+  },
+  {
+   "home_line": -3.5,
+   "total": 43.5,
+   "margin_adj": -1.5,
+   "total_adj": -1.5,
+   "away_cover_excl_push": 0.5398,
+   "under": 0.5454
+  }
+ ],
+ "sources": [
+  "scratch/w13-game-synthesis-queue-sides.json packet JAX@CHI (built 2026-12-06T04:29:56Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+  "data/generated/props/bookmaker-live-2026-12-05-jaguars-at-bears.json (2026-12-06T04:02:01Z)",
+  "data/odds/actionnetwork-openers-2026-w13.json (AN open Sun 11/29)",
+  "data/supercontest/week-13-lines.json (2026-12-03T22:34Z)",
+  "data/generated/team-profiles/team-power-ratings-2026.json",
+  "data/generated/team-dossiers/2026-w13/JAX.md",
+  "data/generated/team-dossiers/2026-w13/CHI.md",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-12-06T00:56Z)",
+  "data/research-intel/review/2026-w13-weather-venue.json (2026-12-05T21:57Z)",
+  "scripts/intel/margin-simulator.mjs (calibration 2018-2025)",
+  "web: nbcchicago.com / chicago.suntimes.com / jaguars.com / tsn.ca injury headlines (2026-12-06)"
+ ],
+ "ambiguities": [
+  "Travis Hunter (CB) OUT record dated 2025-04-03 contradicts FTN GP 11; ignored",
+  "Beanie Bishop Jr. SUSPENSION record unverified (needs_human_review)",
+  "Quinn Ewers/Dickerson/Gardeck/Striggow UNKNOWN status",
+  "Weather is a forecast; gust/rain timing may shift",
+  "projected_starters lacks second-source depth reconciliation"
+ ],
+ "delta_checklist": [
+  "8:30 AM PT inactives: Wright, Gordon, Mekari, Merriweather, Ransaw",
+  "Spread to CHI -2.5 => PASS side; JAX +3.5 => lean improves",
+  "Total at 42.5 or lower => LEAN; game-morning sustained wind under 15 km/h => LEAN",
+  "Any Williams finger/grip report => strengthens Under and JAX"
+ ],
+ "gate_notes": [
+  "missing_inputs empty",
+  "roster_vet PASS, 7.8h, 6 UNVERIFIED (none used in picks)",
+  "kickoff not passed",
+  "no qb_operator_notes; QBs from packet",
+  "availability feed misclassifications noted (Hunter, Bishop)",
+  "Friday-designation web search returned headlines only; packet ESPN/Rotowire Friday items used",
+  "secondary_matchups stale coach names ignored",
+  "source policy S6/S13 applied: expert spread/ML/AN trends/splits context_only; expert totals flag_only"
+ ]
+}

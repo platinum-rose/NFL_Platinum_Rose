@@ -1,0 +1,183 @@
+{
+  "game": "GB@NO",
+  "pass": "sides",
+  "generated_at": "2026-12-06T04:54:00Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:01:39.631Z",
+      "edge_prob": null,
+      "supercontest_candidate": "n",
+      "straight_up_winner": "GB",
+      "pool_confidence": 10,
+      "market": "spread",
+      "selection": "NO +6",
+      "line": 6,
+      "price": -109,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": "GB -5.75",
+      "edge_pts": 0.25,
+      "playable_to": "LEAN at any number; PLAY needs GB -8 or higher",
+      "model_prob_raw": 0.514,
+      "model_prob": 0.508,
+      "parlay_leg_ok": "n (LEAN; never a cash parlay leg)",
+      "standalone_preferred": "n",
+      "reasons": [
+        "Model GB -5.5 (SRS gap 5.0 + ~1 pt NO HFA = GB -4 with Shough; -1.5 for Rattler) vs BKR -6",
+        "GB offense 10 and 13 pts in last two games; 0-3 SU indoors in 2026",
+        "NO defense 1.88 pts/drive allowed last 5 (was 2.54)",
+        "+6 sits next to the 7 key number"
+      ],
+      "counter_case": "Rattler downgrade (1-13 career as starter); GB #8 defensive EPA, Parsons no designation, 11 vs 7 days rest; NO 1-5 SU at home and -9 turnover margin."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:01:39.631Z",
+      "edge_prob": null,
+      "supercontest_candidate": "n",
+      "straight_up_winner": "GB",
+      "pool_confidence": 10,
+      "market": "total",
+      "selection": "Under 44",
+      "line": 44,
+      "price": -105,
+      "tier": "PLAY",
+      "basis": "news",
+      "fair_line": "43.0",
+      "edge_pts": 1.0,
+      "playable_to": "PLAY to 43.5; LEAN at 43 or lower",
+      "model_prob_raw": 0.562,
+      "model_prob": 0.528,
+      "parlay_leg_ok": "y (sides/totals PLAY; card stage decides)",
+      "standalone_preferred": "n",
+      "reasons": [
+        "Named QB downgrade: Shough OUT, Rattler starts (Under PLAY gate)",
+        "NO scored 9/13/17 in last three; GB scored 10/13 in last two",
+        "GB game totals under 44 in 7 of 11; NO last four 45/37/34/28",
+        "Jacobs questionable (finger), so GB's weak run game may be thinner"
+      ],
+      "counter_case": "Dome; NO secondary depleted (Riley/Emerson Q, Wright IR) against Love 9.4 aDOT; GB rush defense 30th in EPA; market already dropped 1.5 from 45.5 open."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:01:39.631Z",
+      "edge_prob": null,
+      "supercontest_candidate": "n",
+      "straight_up_winner": "GB",
+      "pool_confidence": 10,
+      "market": "moneyline",
+      "selection": "GB SU (ML PASS)",
+      "line": null,
+      "price": -285,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": "GB ~69% win",
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob_raw": 0.6945,
+      "model_prob": 0.706,
+      "parlay_leg_ok": "n",
+      "standalone_preferred": "n",
+      "reasons": [
+        "GB SU winner; model 69.5% vs 71.7% no-vig, no ML value either side"
+      ],
+      "counter_case": "NO +242 needs 29.4% (shrunk); model shrunk 29.4% equals the no-vig price, so no edge."
+    },
+    {
+      "book": "SuperContest",
+      "captured_at": "2026-12-03T22:34:02.194Z",
+      "edge_prob": null,
+      "supercontest_candidate": "n",
+      "straight_up_winner": "GB",
+      "pool_confidence": 10,
+      "market": "spread",
+      "selection": "SuperContest NO +6.5",
+      "line": 6.5,
+      "price": null,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": "GB -5.75",
+      "edge_pts": 0.75,
+      "playable_to": "LEAN only",
+      "model_prob_raw": 0.527,
+      "model_prob": 0.514,
+      "parlay_leg_ok": "n",
+      "standalone_preferred": "n",
+      "reasons": [
+        "Contest line 0.5 better than BKR +6"
+      ],
+      "counter_case": "Same as BKR side."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 0.5,
+    "total_adj": -2.0,
+    "reasons": [
+      "margin +0.5 home: model GB -5.5 vs market -6 (SRS/net PPG + Rattler -1.5 judgment)",
+      "total -2.0: named NO QB downgrade, low recent scoring both teams, partly priced by 1.5-pt drop"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line 6 --total 44",
+      "home_cover_excl_push": 0.5,
+      "under_excl_push": 0.5,
+      "side_push": 0.0247,
+      "total_push": 0.0304
+    },
+    {
+      "args": "--home-line 6 --total 44 --margin-adj 0.5 --total-adj -2",
+      "home_cover_excl_push": 0.514,
+      "under_excl_push": 0.5623,
+      "home_win_excl_tie": 0.3055
+    },
+    {
+      "args": "--home-line 6.5 --total 44",
+      "home_cover_excl_push": 0.5
+    },
+    {
+      "args": "--home-line 6.5 --total 44 --margin-adj 1.0 --total-adj -2",
+      "home_cover_excl_push": 0.5273
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json (packet GB@NO)",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+    "data/generated/props/bookmaker-live-2026-12-05-packers-at-saints.json (2026-12-06T04:01:39Z)",
+    "data/odds/actionnetwork-openers-2026-w13.json",
+    "data/supercontest/week-13-lines.json",
+    "data/generated/team-dossiers/2026-w13/GB.md",
+    "data/generated/team-dossiers/2026-w13/NO.md",
+    "data/generated/team-profiles/team-power-ratings-2026.json",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-12-06T00:56Z)",
+    "data/secondary-matchups/secondary-matchup-vulnerability-2026-w13.json",
+    "data/player-availability/latest.json",
+    "data/podcasts/youtube-extracted-picks-2026-w13.json",
+    "data/intel/extracted/2026-w13-primer-intel.json",
+    "scripts/intel/margin-simulator.mjs"
+  ],
+  "ambiguities": [
+    "Rattler has no 2026 efficiency sample; -1.5 QB adjustment is judgment",
+    "FTN tables through W10; secondary-matchup file keyed to W12",
+    "Official Friday injury report pages not opened (fetch quota); designations from packet RotoWire/ESPN items",
+    "Jacobs game-time decision"
+  ],
+  "delta_checklist": [
+    "Inactives ~8:30 AM PT: Jacobs OUT firms NO lean and Under",
+    "Riley and Emerson both OUT: Under to LEAN",
+    "Total 43 or lower: Under to LEAN; 45 or higher: Under strengthens",
+    "GB -7 or higher: NO lean stronger; GB -5 or lower: coin flip, still LEAN NO",
+    "Rattler unavailable (Wilson starts): side to LEAN GB, Under holds"
+  ],
+  "gate_notes": [
+    "missing_inputs: none",
+    "roster_vet PASS, 7.8 h old",
+    "kickoff not passed",
+    "Friday injury web search: Wed/Thu pages only; WebFetch blocked by usage limit; used packet designations",
+    "availability feed misclassification caveat; statuses cross-checked with news_notes",
+    "secondary_matchups coach names stale, ignored",
+    "splits/AN/expert spread+ML context only; expert total flag only"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+ "schema": "master_pitch_v1",
+ "season": 2026,
+ "week": 13,
+ "as_of": "2026-12-05T22:30:00-08:00",
+ "method": "Saturday build from the 26 per-game synthesis passes (Claude Team 2). Platinum Rose = synthesis PLAY with a non-model gate (weather or named QB downgrade) and a Pitch; all spreads graded LEAN, so only the four totals are elevated.",
+ "picks": {
+  "JAX@CHI|Total": {
+   "pick": "Under 43.5 (-114)",
+   "pitch": [
+    {
+     "text": "The weather gate is met at Soldier Field: 25.9 km/h sustained wind with 54.7 km/h gusts and a 93% chance of rain (about 9 mm) in the kickoff hour, which is the condition the synthesis requires before a weather Under is graded PLAY.",
+     "ref": [
+      3,
+      1
+     ]
+    },
+    {
+     "text": "Jacksonville is missing RB Bhayshul Tuten, WR Parker Washington, TE Brenton Strange, LT Walker Little and LG Patrick Milum, and Chicago is without TE Colston Loveland, so both offenses lose red-zone and early-down pieces.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "The synthesis fair total is 42.75 against Bookmaker 43.5 (-114), and the adjusted sim puts the Under at 52.9% after shrinking; it stays a PLAY down to 43 at -115 and drops to a lean at 42.5.",
+     "ref": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "The market has already fallen six points from the 49.5 Action Network opener to 43.5, so much of the weather case is priced, and 78% of Action Network tickets on the total are on the Over.",
+     "ref": [
+      4,
+      1
+     ]
+    },
+    {
+     "text": "Both offenses are explosive and recent Chicago and Jacksonville games went 5-1 to the Over; wet-ball turnovers create short fields and return touchdowns, and the live BKR #742743614 already carries this Under at 44.5 (added exposure).",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "data/research-intel/proposed/games-w13/2026-w13-game-JAX_at_CHI-sides.json and reports/intel/games/2026-w13-game-JAX_at_CHI-sides.md \u2014 per-game synthesis (Sat 12/5 ~8:55 PM PT)",
+    "2": "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt and bookmaker-live-2026-12-05-week13.json \u2014 Bookmaker capture Sat 8:00-8:04 PM PT",
+    "3": "data/research-intel/review/2026-w13-weather-venue.json \u2014 Open-Meteo kickoff-hour forecast",
+    "4": "data/odds/actionnetwork-openers-2026-w13.json \u2014 Action Network opener (Sun 11/29)"
+   }
+  },
+  "CIN@CLE|Total": {
+   "pick": "Under 40.5 (-114)",
+   "pitch": [
+    {
+     "text": "Two gates are met at once: the Browns lost Deshaun Watson to injured reserve and Shedeur Sanders makes his first start, and the packet forecast shows 29.6 km/h wind, gusts to 61 km/h and 100% rain chance in Cleveland.",
+     "ref": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Joe Burrow is playing through an ankle injury that limits his mobility in bad conditions, and the synthesis fair total is 39.75 against Bookmaker 40.5 (-114), a 52.9% shrunk sim Under.",
+     "ref": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The play holds to 40.5 at -115; it falls to a lean at 40 or worse than -115, so the current number is the last good one.",
+     "ref": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "The total already fell from the 45.5 Action Network opener to 40.5 after the Watson news, and the fresher forecast pull shows the wind easing below 15 km/h at the kickoff hour, which would cut the weather case.",
+     "ref": [
+      4,
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Turnovers and short fields from a rookie quarterback in the rain can inflate scoring on their own, and Cincinnati still has Ja'Marr Chase against a Browns defense that has to load the box.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "data/research-intel/proposed/games-w13/2026-w13-game-CIN_at_CLE-sides.json and reports/intel/games/2026-w13-game-CIN_at_CLE-sides.md \u2014 per-game synthesis (Sat 12/5 ~8:55 PM PT)",
+    "2": "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt and bookmaker-live-2026-12-05-week13.json \u2014 Bookmaker capture Sat 8:00-8:04 PM PT",
+    "3": "data/research-intel/review/2026-w13-weather-venue.json \u2014 Open-Meteo kickoff-hour forecast",
+    "4": "data/odds/actionnetwork-openers-2026-w13.json \u2014 Action Network opener (Sun 11/29)"
+   }
+  },
+  "GB@NO|Total": {
+   "pick": "Under 44 (-105)",
+   "pitch": [
+    {
+     "text": "Named QB downgrade: Tyler Shough is out and Spencer Rattler starts for New Orleans, which is the synthesis gate for a non-weather Under PLAY.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Neither offense is scoring: the Saints put up 9, 13 and 17 in their last three and the Packers 10 and 13 in their last two; Green Bay game totals finished under 44 in 7 of 11 and New Orleans' last four landed at 45, 37, 34 and 28.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Josh Jacobs is questionable with a finger injury, the synthesis fair total is 43.0 against Bookmaker 44 (-105), and the play holds to 43.5.",
+     "ref": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "It is a dome game with no weather help, and the Saints secondary is depleted (Riley and Emerson questionable, Wright on IR) against Jordan Love's 9.4-yard average depth of target.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Green Bay's rush defense ranks 30th in EPA, the market already dropped 1.5 points from the 45.5 opener, and 65% of Action Network money is on the Over.",
+     "ref": [
+      1,
+      3
+     ]
+    }
+   ],
+   "sources": {
+    "1": "data/research-intel/proposed/games-w13/2026-w13-game-GB_at_NO-sides.json and reports/intel/games/2026-w13-game-GB_at_NO-sides.md \u2014 per-game synthesis (Sat 12/5 ~8:55 PM PT)",
+    "2": "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt and bookmaker-live-2026-12-05-week13.json \u2014 Bookmaker capture Sat 8:00-8:04 PM PT",
+    "3": "data/odds/actionnetwork-openers-2026-w13.json \u2014 Action Network opener (Sun 11/29)"
+   }
+  },
+  "HOU@PIT|Total": {
+   "pick": "Under 36.5 (-106)",
+   "pitch": [
+    {
+     "text": "Forecast at Acrisure Stadium: 38 km/h sustained wind, gusts to 75 km/h and 90% rain at 57F, which clears the 15 km/h weather gate by a wide margin.",
+     "ref": [
+      3,
+      1
+     ]
+    },
+    {
+     "text": "Pittsburgh starts Mason Rudolph after Aaron Rodgers was released, and Houston is without WRs Kayshon Boutte and Nikko Remigio with Marvin Harrison Jr. and Tank Dell questionable, so both passing games are thin.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Synthesis fair total 35.5 against Bookmaker 36.5 (-106); the adjusted sim puts the Under at 56.0% raw (52.8% shrunk), and it stays a PLAY to Under 36 at -115.",
+     "ref": [
+      1,
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "The total has already fallen five points from the 41.5 Action Network opener, so the weather and the Rudolph news may be over-priced, and forecasts made 20 hours out often soften.",
+     "ref": [
+      4,
+      1
+     ]
+    },
+    {
+     "text": "Wind and rain cause turnovers that give short fields, and Pittsburgh scored two defensive touchdowns last week; one non-offensive score goes a long way toward 37. Wind under 15 km/h at kickoff drops this to a lean.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "data/research-intel/proposed/games-w13/2026-w13-game-HOU_at_PIT-sides.json and reports/intel/games/2026-w13-game-HOU_at_PIT-sides.md \u2014 per-game synthesis (Sat 12/5 ~8:55 PM PT)",
+    "2": "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt and bookmaker-live-2026-12-05-week13.json \u2014 Bookmaker capture Sat 8:00-8:04 PM PT",
+    "3": "data/research-intel/review/2026-w13-weather-venue.json \u2014 Open-Meteo kickoff-hour forecast",
+    "4": "data/odds/actionnetwork-openers-2026-w13.json \u2014 Action Network opener (Sun 11/29)"
+   }
+  }
+ }
+}

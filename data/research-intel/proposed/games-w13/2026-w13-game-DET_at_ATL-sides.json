@@ -1,0 +1,175 @@
+{
+  "game": "DET@ATL",
+  "generated_at": "2026-12-06T04:53:09.513956+00:00",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "DET -6.5",
+      "line": -6.5,
+      "price": -108,
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:01:16.734Z",
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -6.75,
+      "edge_pts": 0.25,
+      "playable_to": "LEAN to -6.5; at -7 no side; ATL +7.5 or better becomes the lean",
+      "model_prob_raw": 0.5137,
+      "model_prob": 0.507,
+      "reasons": [
+        "SRS gap 8.8 neutral (~7.3 after ATL HFA), regressed toward market -> view DET by 7.0",
+        "ATL 0.96 pts/drive since W8, <=17 pts four straight",
+        "Penix Q (back, DNP Fri); Dalton not a clear downgrade, market already moved 2 pts"
+      ],
+      "counter_case": "DET defense EPA #27 with Rakestraw out, Branch Q, Maddox IR; Bijan run game and a 53.5 total make a backdoor cover at +6.5 live.",
+      "supercontest_candidate": true,
+      "straight_up_winner": "DET",
+      "pool_confidence": 11,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "edge_prob": null
+    },
+    {
+      "market": "total",
+      "selection": "Under 53.5",
+      "line": 53.5,
+      "price": -103,
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:01:16.734Z",
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": 52.5,
+      "edge_pts": 1.0,
+      "playable_to": "LEAN Under at 53.5+; no lean at 52.5 or lower; no PLAY trigger (dome, no clear QB downgrade)",
+      "model_prob_raw": 0.5605,
+      "model_prob": 0.525,
+      "reasons": [
+        "ATL scoring floor: 19.5 PPG, <=17 in four straight, league-worst 0.96 pts/drive since W8",
+        "Total moved 51.5 -> 53.5 from AN open",
+        "View DET ~30 + ATL ~21.5 = 51.5"
+      ],
+      "counter_case": "DET allowed 39 to CHI and has a thin secondary; dome; Fezzik Over 54.5 (flag only); 47+ totals 34-25 Over this season.",
+      "supercontest_candidate": false,
+      "straight_up_winner": "DET",
+      "pool_confidence": 11,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "edge_prob": null
+    },
+    {
+      "market": "moneyline",
+      "selection": "DET ML",
+      "line": null,
+      "price": -296,
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:01:16.734Z",
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": "PASS unless DET -250 or better",
+      "model_prob_raw": 0.7175,
+      "model_prob": 0.721,
+      "reasons": [
+        "Sim DET win 71.8% raw vs 72.4% no-vig: no edge"
+      ],
+      "counter_case": "Penix out and DET defensive injuries could keep ATL live as a +251 dog.",
+      "supercontest_candidate": false,
+      "straight_up_winner": "DET",
+      "pool_confidence": 11,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "edge_prob": null
+    }
+  ],
+  "supercontest": {
+    "selection": "DET -5.5",
+    "contest_line": -5.5,
+    "captured_at": "2026-12-03T22:34:02.194Z",
+    "candidate": true,
+    "model_prob_raw": 0.5408,
+    "model_prob": 0.52,
+    "fair_line": -6.25,
+    "edge_pts": 0.75
+  },
+  "adjustments": {
+    "margin_adj": -0.5,
+    "total_adj": -2.0,
+    "reasons": [
+      "margin: view DET by 7.0 (SRS ~7.3 after HFA, regressed; DET secondary injuries) vs market 6.5",
+      "total: view 51.5 from ATL scoring floor and DET 29.4 PPG vs ATL 26 allowed"
+    ]
+  },
+  "sim_runs": [
+    {
+      "home_line": 6.5,
+      "total": 53.5,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "away_cover": 0.5,
+      "under": 0.5,
+      "away_win": 0.706
+    },
+    {
+      "home_line": 6.5,
+      "total": 53.5,
+      "margin_adj": -0.5,
+      "total_adj": -2.0,
+      "away_cover": 0.5137,
+      "under": 0.5605,
+      "away_win": 0.7175
+    },
+    {
+      "home_line": 5.5,
+      "total": 53.5,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "away_cover": 0.5,
+      "away_win": 0.6848
+    },
+    {
+      "home_line": 5.5,
+      "total": 53.5,
+      "margin_adj": -1.5,
+      "total_adj": 0,
+      "away_cover": 0.5408,
+      "away_win": 0.7196
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json (DET@ATL packet)",
+    "data/generated/props/bookmaker-live-2026-12-05-lions-at-falcons.json",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+    "data/generated/props/betonline-live-2026-12-06-lions-at-falcons.json (04:10:27Z)",
+    "data/generated/props/draftkings-predictions-live-2026-12-05-lions-at-falcons.json (reference only)",
+    "data/generated/team-dossiers/2026-w13/DET.md",
+    "data/generated/team-dossiers/2026-w13/ATL.md",
+    "data/generated/master-intel/w13-gate-manual.json",
+    "scripts/intel/margin-simulator.mjs"
+  ],
+  "ambiguities": [
+    "Penix Saturday status unknown (Q back, DNP Fri)",
+    "AN primer total_open 46.5 vs packet an_opener 51.5; used 51.5",
+    "FTN tables stale through W10",
+    "Pacheco activation unconfirmed",
+    "availability feed lists two DET players vs Panthers (misclassification)"
+  ],
+  "delta_checklist": [
+    "ATL inactives ~08:30 PT: Penix out -> no change; Penix active -> reaffirm Under lean",
+    "BKR DET -7 -> no side; ATL +7.5 -> lean ATL",
+    "Total <=52.5 -> drop Under lean",
+    "Branch and D. Moore both out -> spread to coin flip",
+    "ML PASS unless DET -250 or better"
+  ],
+  "gate_notes": [
+    "missing_inputs: none",
+    "roster_vet PASS 7.8h",
+    "kickoff not passed",
+    "Penix Q: both scenarios presented",
+    "final-injury web search denied in session; used w13-gate-manual final-report check",
+    "coach names from dossiers",
+    "splits and AN trends context only"
+  ],
+  "pass": "sides"
+}

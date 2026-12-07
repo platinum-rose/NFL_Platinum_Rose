@@ -1,0 +1,165 @@
+{
+  "game": "LAC@TB",
+  "pass": "sides",
+  "generated_at": "2026-12-06T04:55:26Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:02:23.318Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 11,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "market": "spread",
+      "selection": "TB -6",
+      "line": -6,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -7.0,
+      "edge_pts": 1.0,
+      "playable_to": "LEAN through -7; PLAY only at -4 or shorter; no lean at -7.5+",
+      "model_prob_raw": 0.556,
+      "model_prob": 0.528,
+      "reasons": [
+        "SRS/net PPG/EPA gap ~11-12 pts incl HFA, regressed to model view TB -8.0",
+        "LAC OL: sack rate 11.5%, Taylor out, Burke Q, vs blitz-heavy Bowles D",
+        "LAC 22 giveaways (TO -7); TB def EPA #6",
+        "BKR team totals juiced toward TB (TB o23.5 -119, LAC u17.5 -118)"
+      ],
+      "counter_case": "Market has priced LAC above results; TB lost 3 straight, 1-5 home, 8.5 YPP allowed W12; TB secondary missing Winfield/Morrison/Hayes gives Herbert a backdoor; late TB FG win does not cover."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:02:23.318Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "market": "total",
+      "selection": "Over 41.5",
+      "line": 41.5,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "news",
+      "fair_line": 42.0,
+      "edge_pts": 0.5,
+      "playable_to": "LEAN to 42; flip to Under lean at 42.5+",
+      "model_prob_raw": 0.53,
+      "model_prob": 0.515,
+      "reasons": [
+        "Elite safeties out both sides: Winfield Jr. (TB, out), Derwin James Jr. (LAC, IR); TB also without CB Morrison (IR) and Hayes (out)",
+        "Herbert returns after the DJ Uiagalelei-start 10-35 W12 loss"
+      ],
+      "counter_case": "Two bottom-8 EPA offenses; TB run-first clock; LAC sacks/3-and-outs; wind 15.0 km/h at the Under gate; 1H Under juiced -121."
+    },
+    {
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:02:23.318Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 11,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "market": "moneyline",
+      "selection": "TB ML",
+      "line": null,
+      "price": -274,
+      "tier": "PASS",
+      "basis": "market",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": "none (needs ~-230 or better)",
+      "model_prob_raw": 0.745,
+      "model_prob": 0.725,
+      "reasons": [
+        "No-vig TB 71.0%; shrunk view 72.5%; break-even 73.3%"
+      ],
+      "counter_case": "If view is right TB ~74-75% raw; still no 4-pt edge at -274."
+    }
+  ],
+  "supercontest": {
+    "contest_line": "TB -7",
+    "lean": "TB -7",
+    "fair_line": -7.5,
+    "edge_pts": 0.5,
+    "model_prob_raw": 0.529,
+    "model_prob": 0.515,
+    "candidate": false
+  },
+  "adjustments": {
+    "margin_adj": 2.0,
+    "total_adj": 1.0,
+    "reasons": [
+      "margin +2.0 (soft cap): SRS/net PPG/EPA gap far exceeds market, heavily regressed because W12 LAC loss was without Herbert",
+      "total +1.0: elite safety absences both sides + Herbert return"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line -6 --total 41.5",
+      "home_cover_excl_push": 0.5,
+      "over": 0.5,
+      "push": 0.0247
+    },
+    {
+      "args": "--home-line -6 --total 41.5 --margin-adj 2.0 --total-adj 1.0",
+      "home_cover_excl_push": 0.556,
+      "over": 0.53,
+      "push": 0.0243
+    },
+    {
+      "args": "--home-line -7 --total 41.5",
+      "home_cover_excl_push": 0.5,
+      "over": 0.5,
+      "push": 0.0555
+    },
+    {
+      "args": "--home-line -7 --total 41.5 --margin-adj 1.0 --total-adj 1.0",
+      "home_cover_excl_push": 0.529,
+      "over": 0.53,
+      "push": 0.0551
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json packets[LAC@TB] (built 2026-12-06T04:29:56Z)",
+    "data/generated/props/bookmaker-live-2026-12-05-chargers-at-buccaneers.json (2026-12-06T04:02:23Z)",
+    "data/generated/props/betonline-live-2026-12-06-chargers-at-buccaneers.json (2026-12-06T04:10:14Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt",
+    "data/odds/actionnetwork-openers-2026-w13.json",
+    "data/generated/team-dossiers/2026-w13/LAC.md",
+    "data/generated/team-dossiers/2026-w13/TB.md",
+    "data/generated/team-profiles/team-power-ratings-2026.json",
+    "data/secondary-matchups/secondary-matchup-vulnerability-2026-w13.json",
+    "data/research-intel/review/2026-w13-weather-venue.json",
+    "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026 (Dec 4, 2026)"
+  ],
+  "ambiguities": [
+    "AN primer total_open 46.5 vs openers file 40.5; used 40.5",
+    "Availability feed still lists Herbert QUESTIONABLE; start based on 12/05 ESPN/NFLN/Pelissero reports",
+    "FTN team tables stale (through W10)",
+    "Power-ratings attribution note says prior-season despite 2026 records"
+  ],
+  "delta_checklist": [
+    "Herbert inactive -> view TB -10.5; spread PLAY if BKR <= -6.5; total flips Under lean",
+    "BKR TB -7.5+ -> drop TB lean; -4 or shorter -> PLAY",
+    "Total 42.5+ -> Under lean",
+    "Kickoff wind 20+ km/h -> Under lean",
+    "Njoku/Harris/Burke all out -> total lean neutral"
+  ],
+  "gate_notes": [
+    "missing_inputs none; expert_picks_pull empty",
+    "roster_vet PASS 7.8h",
+    "kickoff not passed",
+    "final injury report via one web search + chargers.com fetch",
+    "wind 15.0 km/h meets Under-gate threshold technically, but lean is Over; materiality none",
+    "margin_adj at 2.0 soft cap",
+    "prior-week W12 CAR@TB signals/articles dropped"
+  ]
+}

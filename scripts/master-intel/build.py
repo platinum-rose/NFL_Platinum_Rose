@@ -1323,6 +1323,11 @@ def main():
            f'### Built {pt12(datetime.datetime.now(PT))} · BKR prop snapshot as of {asof_txt}; game lines use Andy-supplied board (capture time not stated)' if bkr_user_board.get('games') else
            f'### Built {pt12(datetime.datetime.now(PT))} · Prices from Bookmaker as of {asof_txt} — always check the price on your bet slip'),
           '']
+    # Week summary lead (Andy 2026-12-05): narratives '## SUMMARY' block, shown first, open
+    _sm = re.search(r'^## SUMMARY\s*\n(.*?)(?=^## |\Z)', re.sub(r'<!--.*?-->', '', (ROOT / nar_p).read_text(encoding='utf-8'), flags=re.S), re.M | re.S) if (ROOT / nar_p).exists() else None
+    if _sm:
+        L += ['<details class="rollup-box section-top" id="week-summary" open>', f'<summary>📣 Week {W} in one read: where the syntheses landed, and why</summary>',
+              '<div class="rollup-content">', '', _sm.group(1).strip(), '', '</div>', '</details>', '']
     L += roll('section-top', 'inputs-box', '🧾 Data inputs &amp; freshness — what this report was built from') + [
           '| Input | Coverage | Navigation & Details |', '|---|---|---|',
           f"| Bookmaker (BKR) props | {len(G)} games, {len(bkr['rows'])} rows from {asof_txt} | [Jump to Market Board](#board-defs) · [Game Dossier](#game-dossier) |",

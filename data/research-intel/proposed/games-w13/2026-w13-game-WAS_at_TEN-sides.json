@@ -1,0 +1,161 @@
+{
+  "game": "WAS@TEN",
+  "generated_at": "2026-12-06T04:55:00Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "WAS -3.5",
+      "line": -3.5,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -4.75,
+      "edge_pts": 1.25,
+      "playable_to": "LEAN through -3.5 (thin at -4); PLAY only at WAS -2.5 or lower (edge >= 2.0)",
+      "model_prob_raw": 0.5334,
+      "model_prob": 0.5167,
+      "supercontest_candidate": false,
+      "straight_up_winner": "WAS",
+      "pool_confidence": 11,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Power/EPA gap ~WAS -6.5 to -7 neutral (SRS -1.6 vs -10.3; def EPA 0.026 vs 0.117 #31)",
+        "Shaded to -6.0 for WAS +12 TO-margin regression and wet first half; fair = -4.75",
+        "TEN OL: Moore, Zavala, Slater out; Carmona Q",
+        "SuperContest WAS -4.5: fair -4.75, edge 0.25 -> not a candidate either side"
+      ],
+      "counter_case": "Line moved 6 -> 3.5 against a public winning team; WAS turnover luck extreme; Daniels 160 pass yds at ARI; TEN no-huddle 2.51 pts/drive last 5; weather favours the dog.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:03:07.181Z",
+      "edge_prob": null
+    },
+    {
+      "market": "total",
+      "selection": "Over 42.5",
+      "line": 42.5,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "news",
+      "fair_line": 43.5,
+      "edge_pts": 1.0,
+      "playable_to": "LEAN at 42.5 or lower (BetOnline 41.5 -113 better); no lean at 44+",
+      "model_prob_raw": 0.5303,
+      "model_prob": 0.5152,
+      "supercontest_candidate": false,
+      "straight_up_winner": "WAS",
+      "pool_confidence": 11,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Open-Meteo refresh 04:49Z: rain mostly before kickoff, dry from 20Z; wind 15.5-19.6 km/h 1H then <15 km/h; milder than the Sat forecast the market priced",
+        "Total already down 3 (primer open 45.5) to 6.5 (AN look-ahead 49)",
+        "TEN defense allows TD on 44.4% of drives; TEN no-huddle pace"
+      ],
+      "counter_case": "Gusts 41-45 km/h all game hurt FGs/deep ball; soaked field; run-heavy script shortens game; WAS def 1.54 pts/drive since bye. S20 wind gate for an Under PLAY is technically met in 1H.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:03:07.181Z",
+      "edge_prob": null
+    },
+    {
+      "market": "moneyline",
+      "selection": "WAS ML",
+      "line": null,
+      "price": -194,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": -215,
+      "edge_pts": null,
+      "playable_to": "No play at -194; look at -175 or better",
+      "model_prob_raw": 0.682,
+      "model_prob": 0.6605,
+      "supercontest_candidate": false,
+      "straight_up_winner": "WAS",
+      "pool_confidence": 11,
+      "parlay_leg_ok": true,
+      "standalone_preferred": false,
+      "reasons": [
+        "Stated 66.0% equals the -194 break-even; no value",
+        "WAS straight-up winner for BUK BUK / confidence 11"
+      ],
+      "counter_case": "TEN path is a turnover-heavy, weather-sloppy game; TEN has not led at halftime all season.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:03:07.181Z",
+      "edge_prob": null
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -1.25,
+    "total_adj": 1.0,
+    "reasons": [
+      "margin: model view WAS -6.0 (power/EPA ~-6.5 to -7 shaded for TO regression + wet 1H); expressed at fair line -4.75 vs BKR -3.5",
+      "total: view 44.5, fair 43.5 vs 42.5 after improved weather refresh"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line 3.5 --total 42.5",
+      "away_cover": 0.5,
+      "over": 0.5,
+      "home_win": 0.3594
+    },
+    {
+      "args": "--home-line 3.5 --total 42.5 --margin-adj -1.25 --total-adj 1.0",
+      "away_cover": 0.5334,
+      "over": 0.5303,
+      "home_win": 0.3289,
+      "tie": 0.0219,
+      "home_win_excl_tie": 0.3179
+    },
+    {
+      "args": "--home-line 4.5 --total 42.5",
+      "away_cover": 0.5,
+      "home_win": 0.337
+    },
+    {
+      "args": "--home-line 4.5 --total 42.5 --margin-adj -0.25 --total-adj 1.0",
+      "away_cover": 0.5067,
+      "over": 0.5303
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json (packet WAS@TEN, built 2026-12-06T04:29:56Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+    "data/generated/props/bookmaker-live-2026-12-05-commanders-at-titans.json (2026-12-06T04:03:07Z)",
+    "data/generated/props/betonline-live-2026-12-06-commanders-at-titans.json (2026-12-06T04:10:34Z)",
+    "data/odds/actionnetwork-openers-2026-w13.json (AN open 2026-11-30T01:09Z)",
+    "data/supercontest/week-13-lines.json (2026-12-03T22:34Z)",
+    "data/generated/team-profiles/team-power-ratings-2026.json",
+    "data/generated/team-dossiers/2026-w13/WAS.md",
+    "data/generated/team-dossiers/2026-w13/TEN.md",
+    "data/research-intel/review/2026-w13-weather-venue.json (2026-12-05T21:57Z)",
+    "Open-Meteo live refresh via device curl 2026-12-06T04:49Z",
+    "https://www.commanders.com/news/game-status-commanders-titans-week-13",
+    "https://titanswire.usatoday.com/story/sports/nfl/titans/2026/12/04/tennessee-titans-dan-moore-out-carnell-tate-questionable-for-week-13/93091896007/",
+    "scripts/intel/margin-simulator.mjs (selftest PASS)"
+  ],
+  "ambiguities": [
+    "AN open WAS -6/49 is a pre-W12 look-ahead; primer total open 45.5",
+    "FTN stale (W9/W10)",
+    "Packet weather vs 04:49Z refresh differ materially; total lean depends on refresh holding",
+    "Dossier availability missing; replaced by official Friday reports"
+  ],
+  "delta_checklist": [
+    "~8 AM PT weather: sustained wind >25 km/h through 20Z or rain past 19Z -> flip total to Under LEAN",
+    "Spread: WAS -2.5 or lower -> re-evaluate PLAY; -4.5 or higher -> no side",
+    "Inactives 8:30 AM PT: Tate out -> small WAS/Under nudge; Carmona out -> strengthens WAS; any Daniels limitation -> TEN LEAN",
+    "Total 44+ -> drop Over lean"
+  ],
+  "gate_notes": [
+    "missing_inputs empty; roster_vet PASS 7.8h",
+    "No qb_operator_notes; QBs from AN primer + projected_starters (Daniels, Ward)",
+    "Final injury report via web search (Commanders.com/Titans Wire); Dyami Brown activated Sat",
+    "availability feed bugs: used only where corroborated",
+    "secondary_matchups coach names ignored (gate 7)",
+    "Weather refreshed live; differs from packet",
+    "S20 Under-PLAY wind gate technically met in 1H but total graded LEAN Over",
+    "Report ~1730 words incl. tables (slightly above 1600 target)"
+  ],
+  "pass": "sides"
+}

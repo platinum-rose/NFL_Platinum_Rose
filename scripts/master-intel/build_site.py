@@ -311,6 +311,7 @@ def main(src):
     src = Path(src)
     raw = src.read_text(encoding='utf-8')
     soup = BeautifulSoup(raw, 'html.parser')
+    _WS_HTML = str(soup.find(id='week-summary') or '')  # captured before sections are split out
     out = src.parent / 'site'
     (out / 'assets').mkdir(parents=True, exist_ok=True)
 
@@ -429,6 +430,8 @@ def main(src):
                         links.append('<a href="experts.html#research-experts">Expert picks by matchup</a>')
                     if links:
                         out_.append(soup_of('<p class="no-bm">' + ' · '.join(links) + '</p>').p)
+                    if _WS_HTML:  # W13 (Andy 2026-12-05): lead the Dashboard with the week's synthesis summary
+                        out_.append(soup_of(_WS_HTML).find(id='week-summary'))
             # Everything collapsed on arrival (Andy 2026-10-04); straight-bet filter rebuilt below.
             for el in out_:
                 for d in (el.find_all('details') if hasattr(el, 'find_all') else []):
@@ -448,6 +451,10 @@ def main(src):
             for d in slate:
                 if d.has_attr('open'):
                     del d['open']
+            if _WS_HTML and not any(getattr(x, 'get', lambda k: None)('id') == 'week-summary' for x in out_):  # lead summary (Andy 2026-12-05)
+                _i = next((k + 1 for k, x in enumerate(out_) if getattr(x, 'name', None) == 'h2'), 0)
+                while _i < len(out_) and getattr(out_[_i], 'name', None) == 'p': _i += 1
+                out_.insert(_i, soup_of(_WS_HTML).find(id='week-summary'))
             frag = out_ + slate
         pages[fn] = dict(title=short, part=part, frag=frag, box=box)
 
@@ -831,6 +838,9 @@ def main(src):
         full = ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n'
                 '<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">\n'
                 + head + '</head>\n<body>\n' + body + '\n</body>\n</html>\n')
+        # W13 guard (Claude Team 2): unwrap #sc-exp-* links whose expert section was not rendered (no expert picks for that game)
+        _ids = set(re.findall(r'id="([^"]+)"', full))
+        full = re.sub(r'<a href="#(sc-exp-[^"]+)">([^<]*)</a>', lambda m: m.group(0) if m.group(1) in _ids else m.group(2), full)
         (out / fn).write_text(full, encoding='utf-8')
         if fn == 'index.html':
             (out / '_artifact_index.html').write_text(head + body + '\n', encoding='utf-8')

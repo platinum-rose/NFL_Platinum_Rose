@@ -1,0 +1,157 @@
+{
+  "game": "CAR@MIN",
+  "generated_at": "2026-12-06T04:56:00Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:04:34.771Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "MIN",
+      "pool_confidence": 11,
+      "market": "spread",
+      "selection": "CAR +7",
+      "line": 7,
+      "price": -109,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": "MIN -6.25",
+      "edge_pts": 0.75,
+      "playable_to": "PLAY only at CAR +8.5 or better; LEAN holds to +6.5",
+      "model_prob_raw": 0.544,
+      "model_prob": 0.523,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "MIN offense #28 EPA/play, 19.5 PPG; >23 pts twice in 11 games",
+        "MIN LB Cashman and CB Rodgers OUT",
+        "Power ratings imply MIN -6.7 vs BKR -7",
+        "Sim with margin-adj -1.5: CAR cover 54.4% excl push"
+      ],
+      "counter_case": "MIN pressure (11.3% sack rate) vs CAR OL with both tackles questionable; Young pressured EPA/DB -0.427; MIN 4-0 SU as home fav; CAR on short week after MNF."
+    },
+    {
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:04:34.771Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "MIN",
+      "pool_confidence": 11,
+      "market": "total",
+      "selection": "Under 45",
+      "line": 45,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": 43.75,
+      "edge_pts": 1.25,
+      "playable_to": "LEAN to 44; neutral at 43.5 or lower; no PLAY trigger (dome, no named QB downgrade)",
+      "model_prob_raw": 0.578,
+      "model_prob": 0.539,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "MIN games 9-2 to the Under (Sharp Worksheet)",
+        "MIN 19.5 PPG for / 15.9 against, defense #3 EPA",
+        "Total up from AN open 43.5 (primer open 41.5) with no injury reason"
+      ],
+      "counter_case": "CAR games average 52.8 combined; MIN missing Cashman/Rodgers; CAR 32+ pts in 3 of last 5; dome."
+    },
+    {
+      "book": "Bookmaker",
+      "captured_at": "2026-12-06T04:04:34.771Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "MIN",
+      "pool_confidence": 11,
+      "market": "moneyline",
+      "selection": "PASS (MIN -294 / CAR +249)",
+      "line": null,
+      "price": null,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": "MIN about -215 (68.4% raw)",
+      "edge_pts": null,
+      "playable_to": "CAR only at +270 or higher",
+      "model_prob_raw": 0.684,
+      "model_prob": 0.703,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "MIN 70.3% shrunk vs 72.3% no-vig; CAR overlay about 1 pt, too thin"
+      ],
+      "counter_case": "CAR 5-0 when leading or tied at half; MIN offense #28."
+    }
+  ],
+  "supercontest": {
+    "line": "MIN -6.5",
+    "selection": "CAR +6.5",
+    "status": "LEAN",
+    "edge_pts": 0.5,
+    "model_prob_raw": 0.527,
+    "candidate": false
+  },
+  "adjustments": {
+    "margin_adj": -1.5,
+    "total_adj": -2.5,
+    "reasons": [
+      "margin: MIN offense #28, Cashman/Rodgers out, power rating MIN -6.7; partly offset by CAR short week, OL questionables",
+      "total: MIN 9-2 Under, slow defense-led profile, total steamed up 1.5-3.5 from open without news"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line -7 --total 45",
+      "home_cover_xp": 0.5,
+      "over_xp": 0.5,
+      "push": 0.0555,
+      "home_win_xt": 0.719
+    },
+    {
+      "args": "--home-line -7 --total 45 --margin-adj -1.5 --total-adj -2.5",
+      "home_cover_xp": 0.4564,
+      "away_cover_xp": 0.5436,
+      "under_xp": 0.5777,
+      "home_win_xt": 0.684
+    },
+    {
+      "args": "--home-line -6.5 --total 45 --margin-adj -1.0 --total-adj -2.5",
+      "away_cover_xp": 0.5273,
+      "home_win_xt": 0.6717
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json (CAR@MIN packet, built 2026-12-06T04:29:56Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+    "data/generated/props/bookmaker-live-2026-12-05-panthers-at-vikings.json (2026-12-06T04:04:34Z)",
+    "data/generated/props/betonline-live-2026-12-06-panthers-at-vikings.json (2026-12-06T04:10:48Z)",
+    "data/generated/props/draftkings-predictions-live-2026-12-05-panthers-at-vikings.json (reference only, 04:20:23Z)",
+    "data/generated/team-dossiers/2026-w13/CAR.md",
+    "data/generated/team-dossiers/2026-w13/MIN.md",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-12-06T00:56Z)",
+    "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season (Firecrawl summary, cached 2026-12-05T23:12Z)",
+    "scripts/intel/margin-simulator.mjs"
+  ],
+  "ambiguities": [
+    "MIN starting QB (Cousins assumed; Murray possible) not officially confirmed",
+    "Final injury report read via Firecrawl summary only (WebFetch blocked)",
+    "expert_picks_pull empty; Kalshi file is W10 (0 rows)",
+    "BettingPros 'MIN Under 42.5' item likely prior-week ATL@MIN; dropped"
+  ],
+  "delta_checklist": [
+    "11:55 AM PT inactives: QB (Cousins/Murray), Walker/Freeling (CAR OT), Darrisaw/Addison (MIN)",
+    "CAR +8.5 or better: re-sim for PLAY; +6.5 lean near flip",
+    "Total 43.5 or lower: neutral; 46+ Under lean strengthens",
+    "CAR ML only at +270 or higher"
+  ],
+  "gate_notes": [
+    "roster_vet PASS 7.8h (6 UNVERIFIED, not side-relevant)",
+    "missing_inputs[] empty",
+    "WebFetch usage-limit block; used Firecrawl summary of vikings.com final report",
+    "qb_operator_notes empty: MIN QB inferred",
+    "secondary_matchups manual_review, stale W12 keyed",
+    "pre-kickoff at run time"
+  ],
+  "pass": "sides"
+}

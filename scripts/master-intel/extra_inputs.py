@@ -182,8 +182,8 @@ def panel(ctx, gid, away, home):
     rows = []
     f, s = ctx['fair'].get(k), ctx['sim'].get(k)
     if f:
-        rows.append(f"<b>Model</b> (SRS/DVOA/net YPP, no QB, injury or weather adjustments): {e(_side(h, a, round(f['model_home_line'], 1)))}, "
-                    f"total {2 * f['fair_total'] - f['market_total']:.1f}. Fair line (half-shrunk to Thursday's market) {e(_side(h, a, round(f['fair_home_line'], 1)))}, fair total {f['fair_total']:.1f}.")
+        rows.append(f"<b>Model</b> (SRS/DVOA/net YPP, no QB, injury or weather adjustments): {e(_side(h, a, round(f.get('model_home_line', f.get('model_line')), 1)))}, "
+                    f"total {2 * f['fair_total'] - f['market_total']:.1f}. Fair line (half-shrunk to Thursday's market) {e(_side(h, a, round(f.get('fair_home_line', f.get('fair_line')), 1)))}, fair total {f['fair_total']:.1f}.")
     if s:
         rows.append(f"<b>Sim</b> (centered halfway between the market {e(_side(h, a, s['market_line']))} and the model = {e(_side(h, a, round(s['center_line'], 1)))}, then blended 50/50 with the market's own probability): "
                     f"{e(_side(h, a, s['market_line']))} covers {pct(s['home_cover_xp'] if s['market_line'] <= 0 else s['away_cover_xp'])}, "
@@ -217,7 +217,7 @@ def panel(ctx, gid, away, home):
         p = ctx['qb'].get(t)
         if p: qbs.append(f"{e(t)} {e(p['player_name'])} (starter confidence {p.get('starter_confidence', 0):.0%})")
         if t in ctx['caveat']: qbs.append(f"<b>CAVEAT {e(t)}:</b> {e(ctx['caveat'][t])}")
-    if qbs: rows.append('<b>QB file</b> (manual Week 11 corrections): ' + ' · '.join(qbs) + '.')
+    if qbs: rows.append(f'<b>QB file</b> (manual Week {ctx.get("ww")} corrections): ' + ' · '.join(qbs) + '.')
     if not rows: return []
     gl = gtmh_line(ctx.get('root', ''), ctx.get('season', 2026), ctx.get('ww', 11), gid) if ctx.get('root') else ''
     if gl: rows.append(gl)
@@ -452,7 +452,7 @@ def gtmh_section(root, season, ww):
     intro = ("Every game, forced to a call: one side and one total. <b>Lean · No Platinum Rose endorsement</b> — no stake and no path to the card or SuperContest. "
              "Projected score = the model sim's center (halfway between the Bookmaker line and the team-strength model; no QB, injury or weather adjustment). "
              "<b>Strong lean</b>: 3+ evidence families agree, none against. <b>Lean</b>: more for than against. <b>Coin flip</b>: no pick, with what would tip it. "
-             f"Lines: Bookmaker 5:43 PM, BetOnline 5:46 PM PT" + (f"; provisional (gate {e(str(gate.get('verdict')))} on {e(', '.join(gate.get('failing') or []))})" if gate.get('verdict') not in (None, 'PASS', 'GREEN') else '') + '.')
+             f"Lines: {e(d.get('lines_note') or 'Bookmaker 5:43 PM, BetOnline 5:46 PM PT')}" + (f"; provisional (gate {e(str(gate.get('verdict')))} on {e(', '.join(gate.get('failing') or []))})" if gate.get('verdict') not in (None, 'PASS', 'GREEN') else '') + '.')
     return ['', '<details class="rollup-box section-rec no-bm" id="rec-gtmh" open>',
             f'<summary>🎯 Gun to my head: every matchup, forced to a side and a total ({len(by)} games · leans, no Platinum Rose endorsement)</summary>',
             '<div class="rollup-content">', '', ' '.join(_GTMH3_CSS.split()),
@@ -505,7 +505,7 @@ def gtmh_props_section(root, season, ww):
         if not rows:
             rows.append('<div class="g3-pick"><span class="g3-note">No prop on tonight\'s boards drew two or more agreeing evidence families.</span></div>')
         cards.append(f'<div class="g3-card" id="gtmh-props-{_gslug(gid)}">{hd}{"".join(rows)}</div>')
-    intro = (f"<b>Platinum Rose prop picks this week: none.</b> No prop cleared the Platinum gate, because we have no calibrated player projection to prove an edge. "
+    intro = (d['intro_note'] + f" Up to 5 per matchup ({total} total, {tiers.get('Strong lean', 0)} Strong, {tiers.get('Lean', 0)} Lean). " + e(d.get('lines_note') or '')) if d.get('intro_note') else (f"<b>Platinum Rose prop picks this week: none.</b> No prop cleared the Platinum gate, because we have no calibrated player projection to prove an edge. "
              f"Below are the <b>Gun to my head prop leans</b>: up to 5 per matchup ({total} total, {tiers.get('Strong lean', 0)} Strong, {tiers.get('Lean', 0)} Lean) for building your own parlays. "
              "<b>Lean · No Platinum Rose endorsement</b>, no stake. Every eligible market was screened (passing, rushing, receiving, touchdowns, fantasy, defense, kicking, team and game totals) on the main line at each book. "
              "Evidence families: recent production vs the line, usage trend, opponent unit rank (FTN), projected game script, expert calls, injuries and QB changes, weather. "

@@ -1,19 +1,16 @@
-# Grok Thread Capture Packet — 2026-11-22 (Week 11)
-*Generated automatically by NFL_Dashboard Grok Thread Scanner at 2026-11-22T09:04:56.373Z*
+# Grok Thread Capture Packet — 2026-12-07 (Week 13)
+*Generated automatically by NFL_Dashboard Grok Thread Scanner at 2026-12-07T15:04:56.122Z*
 
-Found **7** active unprocessed Twitter/X bookmark threads for **Week 11** ready for Grok extraction.
+Found **4** active unprocessed Twitter/X bookmark threads for **Week 13** ready for Grok extraction.
 
-## Unprocessed Threads (7)
+## Unprocessed Threads (4)
 
 | Author | URL | Type | Context |
 | :--- | :--- | :--- | :--- |
-| @Sal Bets | [Tweet Link](https://x.com/salbets_/status/2122329102489145426) | Multi-Tweet Thread | [1/12] Monday Night Football is back today. |
-| @The Prop Guru | [Tweet Link](https://x.com/thepropguru_/status/2122166757825954179) | Multi-Tweet Thread | [1/7] 3 NFL Picks I love for Monday. |
-| @The Prop Guru | [Tweet Link](https://x.com/thepropguru_/status/2121770158415138835) | Multi-Tweet Thread | [1/7] 3 NFL Picks I love for Sunday. |
-| @smoove | [Tweet Link](https://x.com/smoovesports/status/2121703968971592119) | Multi-Tweet Thread | [1/6] These 4 TD Scorers WILL WIN Your Sunday NFL Parlays… |
-| @Ben Fawkes | [Tweet Link](https://x.com/BFawkes22/status/2122704029658820685) | Zero Signal Note | Best NFL teams against the spread this season: |
-| @nflrefstats | [Tweet Link](https://x.com/nflrefstats1/status/2121799920206364946) | Zero Signal Note | #MINvsGB officiating crew cheat sheet update  |
-| @The Prop Dealer | [Tweet Link](https://x.com/thepropdealer/status/2121418602679095346) | Zero Signal Note | 3 Players. |
+| @The Prop Guru | [Tweet Link](https://x.com/thepropguru_/status/2128111957890789474) | Multi-Tweet Thread | [1/8] 3 NFL Picks I love for Thursday |
+| @Fantasy Forecasts | [Tweet Link](https://x.com/Fantasy4Casts/status/2127842431617962295) | Zero Signal Note | ⚠️ NFL Weather ⚠️  |
+| @Warren Sharp | [Tweet Link](https://x.com/SharpFootball/status/2127828827254505888) | Zero Signal Note | impossible to predict this outcome before the season |
+| @The Prop Dealer | [Tweet Link](https://x.com/thepropdealer/status/2127289652537372876) | Zero Signal Note | 5 Players. |
 
 ---
 
@@ -22,13 +19,13 @@ Found **7** active unprocessed Twitter/X bookmark threads for **Week 11** ready 
 Copy the block below and paste it directly into Grok:
 
 ```markdown
-You are extracting NFL betting intel from X/Twitter posts for a betting-research database. Today is 2026-11-22; the current slate is NFL 2026 Week 11.
+You are extracting NFL betting intel from X/Twitter posts for a betting-research database. Today is 2026-12-07; the current slate is NFL 2026 Week 13.
 
 For EACH URL below, open the post AND the author's full self-reply thread (every tweet the same author posted under it), read every attached image/graphic, and — if the post links to a video (X video, YouTube) or an article — use the linked content too. Do not rely on the first tweet alone.
 
 Return exactly TWO things, in this order, both in the chat (you cannot attach files). Never skip part 1, even if it has only the header row.
 
-### 1) The CSV for `grok-twitter-picks-2026-11-22.csv`, as plain text inside ONE ```csv code block
+### 1) The CSV for `grok-twitter-picks-2026-12-07.csv`, as plain text inside ONE ```csv code block
 Header row exactly:
 `author,tweet_url,bet_type,team_or_market,market,selection,line,odds,rationale`
 
@@ -48,7 +45,7 @@ One row per individual bet. Rules:
 - Hit-rate / streak lists the author posts for bettors (e.g. "props that cashed 4 straight", "C. Watson 3+ Rec — 80%"): one row per line with `bet_type` = `trend`, `selection` = `OVER` (or `YES` for TD streaks), and the hit rate in `rationale`.
 - Parlays: one row per leg with `bet_type` = `parlay_leg` and the leg's real market in `market`; put the parlay's total odds in `rationale`.
 - ONLY picks the author is making or recommending. Do NOT include public-betting splits ("80% of money on…"), line-move reports, other people's picks the author is quoting, or recaps of games already played.
-- Skip anything about games already played before 2026-11-22 and anything that is not NFL (college, other sports).
+- Skip anything about games already played before 2026-12-07 and anything that is not NFL (college, other sports).
 - If a thread has no concrete bet, include no rows for it (list it in section 2 instead).
 - Inside that code block: plain CSV only, with no markdown, no extra fences and no blank lines; every row must have all 9 columns. Put nothing else in the block.
 
@@ -57,23 +54,20 @@ A table with one row per URL: `handle | tweet_url | picks captured | source used
 In `notes`, say why a thread produced zero picks (e.g. "public money splits only", "game already played", "picks behind paywall", "video had no audio") and flag anything you could NOT access.
 
 URLs:
-https://x.com/salbets_/status/2122329102489145426
-https://x.com/thepropguru_/status/2122166757825954179
-https://x.com/thepropguru_/status/2121770158415138835
-https://x.com/smoovesports/status/2121703968971592119
-https://x.com/BFawkes22/status/2122704029658820685
-https://x.com/nflrefstats1/status/2121799920206364946
-https://x.com/thepropdealer/status/2121418602679095346
+https://x.com/thepropguru_/status/2128111957890789474
+https://x.com/Fantasy4Casts/status/2127842431617962295
+https://x.com/SharpFootball/status/2127828827254505888
+https://x.com/thepropdealer/status/2127289652537372876
 ```
 
 ---
 
 ## Instructions Once Grok Generates CSV
 1. Save Grok's output CSV to:
-   `data/vault-seed/manual/grok-week11-threads/grok-twitter-picks-2026-11-22.csv`
+   `data/vault-seed/manual/grok-week13-threads/grok-twitter-picks-2026-12-07.csv`
 2. Ingest into Supabase:
    ```powershell
    node scripts/load-external-intel-picks.mjs --dry-run
    node scripts/load-external-intel-picks.mjs --replace
    ```
-*(The scanner will detect `grok-twitter-picks-2026-11-22.csv` on its next run and retire those URLs from future prompt packets).*
+*(The scanner will detect `grok-twitter-picks-2026-12-07.csv` on its next run and retire those URLs from future prompt packets).*

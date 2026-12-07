@@ -1,0 +1,161 @@
+{
+  "game": "BUF@NE",
+  "pass": "sides",
+  "generated_at": "2026-12-06T04:56:00Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "BUF -9.5",
+      "line": -9.5,
+      "price": -107,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -10.0,
+      "edge_pts": 0.5,
+      "edge_prob": null,
+      "playable_to": "LEAN to -10; neutral at -10.5; flip to NE at -11",
+      "model_prob_raw": 0.529,
+      "model_prob": 0.513,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "DeVito (2nd start) for Maye (fibula, OUT) priced since 11/29 opener; residual edge from rest (BUF 10 days vs NE West Coast return)",
+        "NE missing DT Barmore and CB Davis; T Campbell, G Vera-Tucker, C Wilson questionable (LP)",
+        "sim adj -1.0 home-positive: BUF cover 52.9% raw / 51.3% shrunk"
+      ],
+      "counter_case": "Allen's November slump (11 INT); NE won 29-26 at BUF in W4; Vrabel strong as 3+ dog; backdoor at 9.5; Benford questionable",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:04:13.075Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "BUF",
+      "pool_confidence": 15
+    },
+    {
+      "market": "total",
+      "selection": "Under 44",
+      "line": 44,
+      "price": -103,
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": 43.5,
+      "edge_pts": 0.5,
+      "edge_prob": null,
+      "playable_to": "LEAN to 43.5; neutral at 43; flip to Over at 42.5",
+      "model_prob_raw": 0.531,
+      "model_prob": 0.51,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "BUF D allowed 9/10/12/6 in 4 of last 5; 23.9% 3rd-down conversions allowed over last 6",
+        "DeVito-limited NE offense; three NE OL questionable",
+        "likely BUF second-half clock-killing script",
+        "Under PLAY trigger not met: wind 10 km/h; QB downgrade already priced at open"
+      ],
+      "counter_case": "BUF 29.6 PPG vs depleted NE secondary (Davis out, Doubs back); NE scored 35 last week; team totals 27.5+16.5; flag-only expert totals lean Over",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:04:13.075Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "BUF",
+      "pool_confidence": 15
+    },
+    {
+      "market": "moneyline",
+      "selection": "BUF ML",
+      "line": null,
+      "price": -438,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": -405,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": "PLAY only at -380 or better",
+      "model_prob_raw": 0.815,
+      "model_prob": 0.802,
+      "parlay_leg_ok": true,
+      "standalone_preferred": false,
+      "reasons": [
+        "shrunk win prob 80.2% < 81.4% break-even at -438",
+        "SU winner BUF for pools; usable only as a low-price SU anchor"
+      ],
+      "counter_case": "NE upset path: turnovers (Allen 11 INT) plus Vrabel AFC East record",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:04:13.075Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "BUF",
+      "pool_confidence": 15
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -1.0,
+    "total_adj": -1.0,
+    "reasons": [
+      "+0.5 BUF rest/travel (10 days vs West Coast return)",
+      "+0.5 BUF NE DT/CB out plus 3 OL questionable",
+      "0 for QB downgrade (priced at 11/29 open)",
+      "total -1.0: BUF recent defense, DeVito, clock-killing script"
+    ]
+  },
+  "sim_runs": [
+    {
+      "home_line": 9.5,
+      "total": 44,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "away_cover": 0.5,
+      "home_cover": 0.5,
+      "over": 0.5,
+      "under": 0.5,
+      "home_win_ex_tie": 0.204,
+      "mean_margin": -10.63,
+      "mean_total": 44.01
+    },
+    {
+      "home_line": 9.5,
+      "total": 44,
+      "margin_adj": -1.0,
+      "total_adj": -1.0,
+      "away_cover": 0.5288,
+      "home_cover": 0.4712,
+      "over": 0.4688,
+      "under": 0.5312,
+      "home_win_ex_tie": 0.1853,
+      "mean_margin": -11.59,
+      "mean_total": 43.02,
+      "note": "contest line = BKR line (-9.5); same run serves SuperContest"
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json (BUF@NE packet, built 2026-12-06T04:29:56Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+    "data/generated/props/bookmaker-live-2026-12-05-bills-at-patriots.json (2026-12-06T04:04:13Z)",
+    "data/generated/props/betonline-live-2026-12-06-bills-at-patriots.json (2026-12-06T04:10:44Z)",
+    "data/generated/props/draftkings-predictions-live-2026-12-05-bills-at-patriots.json (reference only, 04:20:23Z)",
+    "data/generated/team-dossiers/2026-w13/BUF.md, NE.md",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-12-06T00:56Z)",
+    "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills (Fri 12/04/2026)",
+    "scripts/intel/margin-simulator.mjs"
+  ],
+  "ambiguities": [
+    "AN primer total_open 49.5 / spread 8.5 vs AN opener file 44.5 / 10.5; used the opener file",
+    "secondary_matchups coverage notes name stale coaches (Mayo, McDermott); ignored",
+    "availability feed has misattributed text; used the official Friday report",
+    "Connor McGovern (BUF) withheld pending confirmation",
+    "dossier FTN tables stale (W10); used the weekly FTN file"
+  ],
+  "delta_checklist": [
+    "Inactives 11:55 AM PT: NE OL Campbell/Vera-Tucker/Wilson (2+ out firms BUF); BUF CB Benford out cuts BUF edge to ~0",
+    "BKR spread -8.5 improves the BUF lean; -10.5 neutral; -11 flips the lean to NE",
+    "Total 45+ firms the Under; 42.5 or lower flips the lean to Over",
+    "Sustained wind 15+ km/h: re-check Under PLAY",
+    "Any NE QB change: rerun"
+  ],
+  "gate_notes": [
+    "missing_inputs: none",
+    "roster_vet PASS (7.8 h)",
+    "kickoff not passed",
+    "final injury reports via Firecrawl scrape of patriots.com (WebFetch hit a usage limit)",
+    "no qb_operator_notes; DeVito start confirmed by the official report",
+    "Under PLAY trigger unmet: wind 10 km/h; QB downgrade priced at open"
+  ]
+}

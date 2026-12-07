@@ -1077,6 +1077,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
       cashStake,
       promoStake,
       payout,
+      payoutPending: bet.payout_status === 'pending_confirmation',
       initialPayout: payout,
       type: bet.category?.includes('Prop') ? 'prop' : 'game',
       status: bet.status,
@@ -1760,6 +1761,9 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
   function renderCard(bet, initialStatus = 'live') {
     const isPromo = bet.is_promo_credit || bet.funding_type === 'promo_credit';
     const stake = isPromo ? (bet.promo_credit_stake_usd ?? bet.stake_usd ?? 0) : (bet.cash_risk_usd ?? bet.stake_usd ?? 0);
+    const toWinText = bet.payout_status === 'pending_confirmation'
+      ? 'Pending confirmation'
+      : `$${(bet.potential_profit_usd ?? ((bet.potential_payout_usd || 0) - stake)).toFixed(2)}`;
     const isBurntInitial = initialStatus === 'burnt' || (bet.status === 'SETTLED' && (bet.result === 'loss' || bet.result === 'LOST'));
     const isCashedInitial = initialStatus === 'cashed' || (bet.status === 'SETTLED' && (bet.result === 'win' || bet.result === 'WON'));
 
@@ -1798,7 +1802,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
                 </div>
                 <div class="card-bullet-summary" id="bullet-summary-${bet.id}">
                   <span class="badge ${isPromo ? 'badge-promo' : 'badge-cash'}" style="font-size:0.6rem; padding:1px 4px;">${isPromo ? '$0' : '$' + stake.toFixed(0)}</span>
-                  <span id="bullet-payout-${bet.id}" style="color:var(--accent-green); font-size:0.72rem; font-weight:800;">$${(bet.potential_profit_usd ?? ((bet.potential_payout_usd || 0) - stake)).toFixed(2)}</span>
+                  <span id="bullet-payout-${bet.id}" style="color:var(--accent-green); font-size:0.72rem; font-weight:800;">${toWinText}</span>
                   <span id="bullet-hits-${bet.id}" style="color:#94A3B8; font-size:0.65rem;">${(() => { const realLegs = (bet.legs || []).filter(l => l.market !== 'open_slot' && l.status !== 'OPEN'); const hits = isCashedInitial ? realLegs.length : realLegs.filter(l => l.status === 'WON').length; return hits + '/' + realLegs.length; })()} Hits</span>
                   ${isCashedInitial ? `<span class="bullet-temp-badge bullet-temp-green" id="bullet-temp-${bet.id}">🟢 Won</span>` : `<span class="bullet-temp-badge bullet-temp-pre" id="bullet-temp-${bet.id}">⚪ Upcoming</span>`}
                 </div>
@@ -1822,7 +1826,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
               <div style="display:flex; justify-content:space-between; font-size:0.75rem; margin-top:2px;">
                 <span>Stake: <strong>$${stake.toFixed(2)}</strong></span>
                 <span>Odds: <strong style="color:var(--accent-cyan);">${bet.odds_american || bet.price || '-'}</strong></span>
-                <span>To Win: <strong class="payout-val" id="card-payout-${bet.id}" style="color:var(--accent-green);">$${(bet.potential_profit_usd ?? ((bet.potential_payout_usd || 0) - stake)).toFixed(2)}</strong></span>
+                <span>To Win: <strong class="payout-val" id="card-payout-${bet.id}" style="color:var(--accent-green);">${toWinText}</strong></span>
               </div>
               <div class="progress-bar-wrap">
                 <div class="${progClass}" id="prog-${bet.id}" style="${progStyle}"></div>
@@ -9308,7 +9312,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
             '<div class="alejandro-chip">' +
               '<div>' +
                 '<strong>' + config.name + '</strong>' +
-                '<div style="font-size:0.62rem; color:#C7D2FE;">Alejandro share · Stake: $' + cost.toFixed(2) + ' • Return: $' + (config.payout * share).toFixed(2) + '</div>' +
+                '<div style="font-size:0.62rem; color:#C7D2FE;">Alejandro share · Stake: $' + cost.toFixed(2) + ' • Return: ' + (config.payoutPending ? 'Pending confirmation' : '$' + (config.payout * share).toFixed(2)) + '</div>' +
               '</div>' +
               '<button class="btn-action" style="font-size:0.65rem; padding:1px 4px;" onclick="toggleAlejandroSplit(&apos;' + tId + '&apos;)">✕</button>' +
             '</div>'
@@ -9666,6 +9670,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
             ? (config.rrStakePerCombo || 0) * rrAliveCombosCount
             : ((config.cashStake || 0) + (config.promoStake || 0));
           const displayToWin = Math.max(0, cardPotential - stakeAtRisk);
+          const toWinText = config.payoutPending ? 'Pending confirmation' : '$' + displayToWin.toFixed(2);
 
           if (cardPayoutEl) {
             if (config.isRoundRobin && rrTotalCombosCount > 0) {
@@ -9674,11 +9679,11 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
                 : '';
               cardPayoutEl.innerHTML = '$' + displayToWin.toFixed(2) + comboNote;
             } else {
-              cardPayoutEl.textContent = '$' + displayToWin.toFixed(2);
+              cardPayoutEl.textContent = toWinText;
             }
           }
           if (bulletPayoutEl) {
-            bulletPayoutEl.textContent = '$' + displayToWin.toFixed(2);
+            bulletPayoutEl.textContent = toWinText;
           }
         }
 

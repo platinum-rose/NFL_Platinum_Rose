@@ -1,0 +1,153 @@
+{
+ "game": "MIA@DEN",
+ "pass": "sides",
+ "generated_at": "2026-12-06T04:58:00Z",
+ "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "MIA +17",
+   "line": 17,
+   "price": -113,
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:00:54Z (paste); prop-board game rows 2026-12-06T04:03:29Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "DEN -16.0",
+   "edge_pts": 1.0,
+   "edge_prob": null,
+   "playable_to": "PLAY at MIA +18.5 or better; LEAN at +17/+16.5; no read at +15 or lower",
+   "model_prob_raw": 0.562,
+   "model_prob": 0.536,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "DEN has 0 wins by 17+ in 8 wins this season; largest margin 14 [DEN.md game log]",
+    "DEN SRS +2.30 / net +0.4 PPG; Pythag .510 with 6-0 one-score luck [power_ratings]",
+    "Model view DEN -15 (margin_adj -2.0, soft cap) vs BKR -17; fair -16.0",
+    "McCord downgrade already priced: MIA -10/g over his 3 starts, ~ season net -9.5"
+   ],
+   "counter_case": "Rested bounce-back DEN at home (5-0 SU/ATS) vs 4th-start QB without top WR and RT; turnovers/short fields; MIA offense ~14 PPG could leave DEN needing only 24-27.",
+   "supercontest_candidate": false,
+   "straight_up_winner": "DEN",
+   "pool_confidence": 16
+  },
+  {
+   "market": "total",
+   "selection": "Under 36",
+   "line": 36,
+   "price": -108,
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:00:54Z (paste); prop-board game rows 2026-12-06T04:03:29Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": "35.0",
+   "edge_pts": 1.0,
+   "edge_prob": null,
+   "playable_to": "LEAN 35-37; PLAY only if kickoff wind 15+ km/h",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.516,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "MIA QB McCord (Willis IR) plus leading WR Washington torn ACL, 25 straight possessions without TD [news_notes]",
+    "Likely DEN clock-kill script with Coleman as lead back after Dobbins release",
+    "28F; wind 7.7 km/h, below 15 km/h gate, so LEAN not PLAY; QB downgrade is 3 weeks old and priced (37.5 -> 36)"
+   ],
+   "counter_case": "MIA turnovers/pick-six and punter out give DEN short fields; MIA garbage-time points vs prevent.",
+   "supercontest_candidate": false,
+   "straight_up_winner": "DEN",
+   "pool_confidence": 16
+  },
+  {
+   "market": "moneyline",
+   "selection": "DEN",
+   "line": null,
+   "price": -1704,
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:00:54Z (paste); prop-board game rows 2026-12-06T04:03:29Z",
+   "tier": "PASS",
+   "basis": "market",
+   "fair_line": "DEN ~88.7% stated",
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "n/a",
+   "model_prob_raw": 0.861,
+   "model_prob": 0.887,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "DEN -1704 needs 94.5%; model 86.1% raw; MIA +1021 shows thin sim value but tails uncalibrated for 17-pt games"
+   ],
+   "counter_case": "Market no-vig 91.4% DEN may be right; sim tails understate blowout certainty.",
+   "supercontest_candidate": false,
+   "straight_up_winner": "DEN",
+   "pool_confidence": 16
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -2.0,
+  "total_adj": -1.0,
+  "reasons": [
+   "Raw view DEN -13.5 (SRS gap 9.4 + 2.0 home/altitude + 0.5 rest + ~1.6 MIA injuries since sample) capped at 2.0 soft cap -> view DEN -15",
+   "Total view 35: MIA no-TD drought, clock-kill script, cold; wind immaterial"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line -17 --total 36",
+   "mia_cover": 0.5,
+   "under": 0.5,
+   "den_win": 0.8897,
+   "side_push": 0.0267,
+   "total_push": 0.0305
+  },
+  {
+   "args": "--home-line -17 --total 36 --margin-adj -2.0 --total-adj -1.0",
+   "mia_cover": 0.5617,
+   "under": 0.531,
+   "den_win": 0.8607
+  },
+  {
+   "args": "--home-line -17 --total 36 --margin-adj -2.5 --total-adj -1.0",
+   "mia_cover": 0.5768,
+   "den_win": 0.8528,
+   "note": "sensitivity only"
+  },
+  {
+   "args": "--home-line -16.5 --total 36 --margin-adj -1.5",
+   "mia_cover": 0.5451,
+   "den_win": 0.8617,
+   "note": "SuperContest line"
+  }
+ ],
+ "sources": [
+  "scratch/w13-game-synthesis-queue-sides.json packet MIA@DEN (built 2026-12-06T04:29:56Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+  "data/generated/props/bookmaker-live-2026-12-05-dolphins-at-broncos.json (2026-12-06T04:03:29Z)",
+  "data/generated/team-dossiers/2026-w13/MIA.md, DEN.md (built 2026-12-01)",
+  "scripts/intel/margin-simulator.mjs (selftest PASS)",
+  "WebSearch result titles: cbs12.com Willis IR/McCord start; wptv.com McCord vs Colts; denverbroncos.com injury report headline"
+ ],
+ "ambiguities": [
+  "AN primer total_open 41.5 vs AN opener 37.5",
+  "Final Friday injury report not fetched (WebFetch usage limit; Firecrawl denied); DEN all-full from headline only; MIA C Brewer Questionable dated 12/02",
+  "PFT predicted score parsed as 70-20 (scrape error)",
+  "Power-rating note says prior-season results but shows 2026 records; treated as current",
+  "article_selections mostly prior-week/other-game rows; dropped"
+ ],
+ "delta_checklist": [
+  "Inactives 11:35 PT: McCord not starting -> void MIA LEAN; Brewer + 2 of Gay/Brents/Anderson out -> edge ~0.75",
+  "BKR MIA +18.5 or better -> spread PLAY; below +15 -> no read",
+  "Kickoff wind 15+ km/h -> Under PLAY; total <=34.5 -> Under LEAN ~0; >=37.5 -> Under LEAN strengthens",
+  "Any DEN QB change flips the game"
+ ],
+ "gate_notes": [
+  "roster_vet PASS (7.8h; 6 UNVERIFIED, 1 INFO); no props this pass",
+  "missing_inputs: none",
+  "qb_operator_notes empty; QB from projected_starters/an_primer/news + web-search titles",
+  "Final injury report web check partial: 1 WebSearch ok; WebFetch failed (usage limit); Firecrawl search denied",
+  "Source policy S6/S13 applied: expert spread/ML, AN/VSiN, splits context-only",
+  "margin_adj held at 2.0 soft cap (raw -3.5)"
+ ]
+}

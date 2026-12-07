@@ -1,0 +1,154 @@
+{
+ "game": "PHI@ARI",
+ "generated_at": "2026-12-06T04:56:00Z",
+ "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "ARI +4",
+   "line": 4,
+   "price": -104,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "PHI -3.75",
+   "edge_pts": 0.25,
+   "edge_prob": null,
+   "playable_to": "LEAN at ARI +4 or better; PLAY only at ARI +7.5 or better; coin-flip at +3.5",
+   "model_prob_raw": 0.514,
+   "model_prob": 0.502,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Model view PHI by 3.5 (SRS/net PPG/EPA blend, ARI QB downgrade, PHI injuries) vs market -4",
+    "PHI's 4 wins all by <=4 pts [PHI dossier game log]",
+    "Low total (38) raises value of each point to the dog"
+   ],
+   "counter_case": "ARI has lost 12 straight at home, has 16 giveaways and is on its 5th QB; Milton's recent form may make PHI's season ratings stale; 24-10 PHI is plausible.",
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:03:51.188Z",
+   "supercontest_candidate": false,
+   "straight_up_winner": "PHI",
+   "pool_confidence": 9,
+   "supercontest_note": "ARI +4.5 contest line: sim 52.7% raw / 51.3% shrunk; edge 0.5 pts vs contest; not a candidate (filler-dog only)"
+  },
+  {
+   "market": "total",
+   "selection": "Under 38",
+   "line": 38,
+   "price": -108,
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": "37.5",
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "LEAN to 37.5; edge gone at 37",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.516,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "ARI QB downgrade: Kedon Slovis first career start (Beck out)",
+    "ARI 0.85 pts/drive over last 4 games [Sharp Football worksheet]",
+    "PHI offense #30 EPA/play; Goedert out, Smith questionable"
+   ],
+   "counter_case": "Indoor game, defenses #28/#30 EPA with depleted secondaries; ARI 22-8 Over at home over 4 seasons (context); a non-offensive TD breaks 38.",
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:03:51.188Z",
+   "supercontest_candidate": false,
+   "straight_up_winner": "PHI",
+   "pool_confidence": 9
+  },
+  {
+   "market": "moneyline",
+   "selection": "PHI ML (PASS)",
+   "line": null,
+   "price": -205,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": "PHI ~-160 (62%)",
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "PHI ML only at -160 or better",
+   "model_prob_raw": 0.62,
+   "model_prob": 0.636,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "SU winner PHI, but -205 (no-vig 65.1%) exceeds model 62-64%"
+   ],
+   "counter_case": "First-start QB at home in an elimination game vs a flat, banged-up PHI could win outright (~36-38%).",
+   "book": "BKR",
+   "captured_at": "2026-12-06T04:03:51.188Z",
+   "supercontest_candidate": false,
+   "straight_up_winner": "PHI",
+   "pool_confidence": 9
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 0.5,
+  "total_adj": -1.0,
+  "margin_adj_vs_contest": 1.0,
+  "reasons": [
+   "Blend of SRS (PHI -1.5) and net PPG (PHI -4) at ~-2.5; +1.75 PHI for Slovis vs ARI season QB baseline; -0.75 PHI for Goedert/Jones/Epps out and Smith limited => PHI -3.5",
+   "Total: ARI 0.85 pts/drive last 4 with first-start QB, PHI 1.73 pts/drive, dome no weather => view 37"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line 4 --total 38",
+   "home_cover_excl_push": 0.5,
+   "under": 0.4848,
+   "over": 0.4848,
+   "push": 0.0244
+  },
+  {
+   "args": "--home-line 4 --total 38 --margin-adj 0.5 --total-adj -1.0",
+   "home_cover_excl_push": 0.5137,
+   "under": 0.515,
+   "over": 0.4547,
+   "push": 0.0245
+  },
+  {
+   "args": "--home-line 4.5 --total 38",
+   "home_cover_excl_push": 0.5
+  },
+  {
+   "args": "--home-line 4.5 --total 38 --margin-adj 1.0 --total-adj -1.0",
+   "home_cover_excl_push": 0.5268
+  }
+ ],
+ "sources": [
+  "scratch/w13-game-synthesis-queue-sides.json (PHI@ARI packet)",
+  "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+  "data/generated/props/bookmaker-live-2026-12-05-eagles-at-cardinals.json (2026-12-06T04:03:51Z)",
+  "data/generated/props/betonline-live-2026-12-06-eagles-at-cardinals.json (2026-12-06T04:10:41Z)",
+  "data/generated/team-dossiers/2026-w13/PHI.md",
+  "data/generated/team-dossiers/2026-w13/ARI.md",
+  "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-injury-report-2026-week-13 (Fri 12/04)",
+  "https://www.phillyvoice.com/eagles-cardinals-week-13-injury-report-analysis-2026/ (12/04)",
+  "scripts/intel/margin-simulator.mjs"
+ ],
+ "ambiguities": [
+  "projected_starters.ARI lists Jacoby Brissett QB (stale); Slovis confirmed starter",
+  "AN primer total_open 43.5 vs AN opener 38.5",
+  "secondary_matchups coverage note names stale coach",
+  "Stuckey claims PHI LB Baun out; not on Friday report (unverified)",
+  "FTN stale through W10/W11; Kalshi no rows"
+ ],
+ "delta_checklist": [
+  "DeVonta Smith inactive -> strengthen ARI +4 and Under; active/full -> both near coin flip",
+  "BKR PHI -4.5+ strengthens ARI; ARI +3.5 -> minimal lean",
+  "Total <=37 kills Under edge; >=39 strengthens",
+  "2+ of Collins/Leota/Melton out -> view 0.5 toward PHI",
+  "Any ARI QB change or Milton injury -> rerun"
+ ],
+ "gate_notes": [
+  "missing_inputs none",
+  "roster_vet PASS 7.8h (6 UNVERIFIED, not used in sides)",
+  "Friday injury report checked once via team site (12/04)",
+  "expert_picks_pull empty; side/total expert inputs context_only/flag_only",
+  "Total PLAY gate (named QB downgrade) met but edge 0.5 -> held at LEAN",
+  "Run resumed after one API error"
+ ],
+ "pass": "sides"
+}

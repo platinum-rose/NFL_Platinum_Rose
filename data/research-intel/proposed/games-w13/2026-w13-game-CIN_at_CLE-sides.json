@@ -1,0 +1,166 @@
+{
+  "game": "CIN@CLE",
+  "pass": "sides",
+  "generated_at": "2026-12-06T04:56:00Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "CLE +7",
+      "line": 7,
+      "price": -107,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -6.75,
+      "edge_pts": 0.25,
+      "playable_to": "LEAN at CLE +7 or better; edge 0 at +6.5; PLAY needs +10.5",
+      "model_prob_raw": 0.5146,
+      "model_prob": 0.506,
+      "supercontest_candidate": false,
+      "straight_up_winner": "CIN",
+      "pool_confidence": 10,
+      "parlay_leg_ok": "n (LEAN, never a cash parlay leg)",
+      "standalone_preferred": false,
+      "reasons": [
+        "Wind/rain compress expected margin in a 40.5 total",
+        "Burrow Q (ankle) and Higgins Q (hamstring) add downside variance to CIN",
+        "+7 key number: 5.6% push mass protects the dog"
+      ],
+      "counter_case": "CIN far better on efficiency (EPA off #4 vs CLE #23); CLE 6-3 one-score/Pythag luck regresses; Shedeur behind 11.1% sack-rate line could gift short fields.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:00:54.710Z",
+      "edge_prob": null
+    },
+    {
+      "market": "total",
+      "selection": "Under 40.5",
+      "line": 40.5,
+      "price": -114,
+      "tier": "PLAY",
+      "basis": "news",
+      "fair_line": 39.75,
+      "edge_pts": 0.75,
+      "playable_to": "PLAY to 40.5 at -115; LEAN at 40 or lower or worse than -115",
+      "model_prob_raw": 0.5453,
+      "model_prob": 0.529,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": "y with caution (gate-based PLAY; shrunk prob below -114 break-even)",
+      "standalone_preferred": false,
+      "reasons": [
+        "Wind gate: packet Open-Meteo 29.6 km/h, gusts 61 km/h, rain 100%; fresh pull 21-30 km/h by 20-21Z",
+        "QB downgrade gate: Watson IR, Shedeur Sanders first start",
+        "Burrow ankle limits mobility in bad conditions"
+      ],
+      "counter_case": "Total already fell 45.5->40.5; fresh forecast shows <15 km/h at kickoff hour; turnovers/short fields can inflate scoring.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:00:54.710Z",
+      "edge_prob": null
+    },
+    {
+      "market": "moneyline",
+      "selection": "PASS (SU CIN)",
+      "line": null,
+      "price": null,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": "CLE ML live only if Burrow inactive",
+      "model_prob_raw": 0.2721,
+      "model_prob": 0.26,
+      "supercontest_candidate": false,
+      "straight_up_winner": "CIN",
+      "pool_confidence": 10,
+      "parlay_leg_ok": "n",
+      "standalone_preferred": false,
+      "reasons": [
+        "CLE +290 break-even 25.6% vs shrunk 26.0%: no edge",
+        "CIN -346 no-vig 75.2% vs model ~72.8%"
+      ],
+      "counter_case": "Burrow re-aggravation or late scratch makes CLE near coin-flip.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:00:54.710Z",
+      "edge_prob": null
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 0.5,
+    "total_adj": -1.5,
+    "reasons": [
+      "margin +0.5 CLE: weather compression + Burrow/Higgins uncertainty, partly offset by CLE Pythag regression",
+      "total -1.5: wind 18 mph/gusts 38 mph + rain; Shedeur first start behind 11.1% sack-rate line"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--selftest",
+      "result": "all self-tests passed"
+    },
+    {
+      "args": "--home-line 7 --total 40.5",
+      "home_cover": 0.4722,
+      "away_cover": 0.4722,
+      "push": 0.0555,
+      "over": 0.5,
+      "under": 0.5,
+      "home_win": 0.271
+    },
+    {
+      "args": "--home-line 7 --total 40.5 --margin-adj 0.5 --total-adj -1.5",
+      "home_cover": 0.486,
+      "away_cover": 0.4584,
+      "push": 0.0557,
+      "home_cover_excl_push": 0.5146,
+      "over": 0.4547,
+      "under": 0.5453,
+      "home_win": 0.2823,
+      "home_win_excl_tie": 0.2721
+    },
+    {
+      "args": "--home-line 6.5 --total 40.5 --margin-adj 0 (SuperContest line)",
+      "home_cover": 0.5,
+      "away_cover": 0.5,
+      "push": 0.0,
+      "home_win": 0.294
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json packets[matchup=CIN@CLE] built 2026-12-06T04:29:56Z",
+    "data/generated/props/bookmaker-live-2026-12-05-bengals-at-browns.json capturedAt 2026-12-06T04:00:54.710Z",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (same capture)",
+    "packet market.an_opener (AN open 2026-11-30T01:00:55Z) and supercontest_line (captured 2026-12-03T22:34:02Z)",
+    "data/generated/team-dossiers/2026-w13/CIN.md, CLE.md",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json generated 2026-12-06T00:56:12Z",
+    "packet power_ratings, prediction_markets, secondary_matchups, availability, news_notes, youtube_picks_approved, an_primer",
+    "Open-Meteo forecast pull 2026-12-06T04:49Z (41.506,-81.6995)",
+    "Firecrawl web search 2026-12-06 ~04:48Z: Bengals/Browns W13 injury designations",
+    "scripts/intel/margin-simulator.mjs (calibration 2018-2025)"
+  ],
+  "ambiguities": [
+    "Packet weather 29.6 km/h at 18Z vs fresh Open-Meteo 14.2 km/h at 18Z rising to 30 km/h at 21Z",
+    "Opening total 45.5 (AN opener file) vs 43.5 (AN primer total_open)",
+    "Power-rating attribution note says prior-season results while showing 2026 records",
+    "No Andy qb_operator_notes; no Shedeur 2026 FTN sample",
+    "Fannin: FantasyPros Q vs Rotowire/PFT cleared (newer) - used cleared"
+  ],
+  "delta_checklist": [
+    "Burrow inactive (~8:30 AM PT): CLE +7 -> PLAY; Under holds; revisit CLE ML",
+    "Higgins inactive: direction unchanged; Under slightly stronger",
+    "Wind forecast below 15 km/h for whole window: Under -> LEAN",
+    "Total <=40 or Under worse than -115: Under -> LEAN",
+    "Spread CLE +6.5: LEAN holds (edge 0); +7.5 or better: stronger LEAN; PLAY needs +10.5",
+    "Boston/Fannin surprise inactive: small extra Under/CIN support"
+  ],
+  "gate_notes": [
+    "missing_inputs: none",
+    "roster_vet PASS 7.8h; 6 UNVERIFIED not itemized per game; no props this pass",
+    "Kickoff not passed",
+    "qb_operator_notes empty; QB facts from availability/news (Burrow Q ankle, Clifford elevated; Shedeur CLE starter, Watson IR)",
+    "One Firecrawl injury search consistent with packet; official nfl.com page not fetched",
+    "secondary_matchups coach names ignored (rule 7)",
+    "Dossier labels FTN stale through W9 but selector file is W13 build 2026-12-06T00:56Z; used newer",
+    "Source policy applied: expert spreads/ML and splits context-only; expert totals flag-only; none counted"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "game": "DAL@SEA",
+  "generated_at": "2026-12-06T04:55:13Z",
+  "packet_built_at": "2026-12-06T04:29:56.287624+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "DAL +7",
+      "line": 7,
+      "price": -109,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": "SEA -6.0",
+      "edge_pts": 1.0,
+      "edge_prob": null,
+      "playable_to": "PLAY at DAL +8 or better; LEAN at +7/+6.5; no edge at +6",
+      "model_prob_raw": 0.558,
+      "model_prob": 0.53,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Model blend SEA by 5.0 (SRS ~7, net PPG ~3.8, EPA net ~5.7) vs market 7 [power_ratings; dossiers W12]",
+        "SEA OL: Lucas (DNP Fri), Bradford OUT; 9 sacks taken W12 [availability.SEA]",
+        "Key number 7 owned at BKR (push 5.6%) vs contest +6.5"
+      ],
+      "counter_case": "SEA elite home defense vs DAL #32 defense; SEA 5-0 ATS last 5 meetings; Darnold turnover regression could make it a 10+ win.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:05:16.170Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "SEA",
+      "pool_confidence": 10
+    },
+    {
+      "market": "total",
+      "selection": "Under 51.5",
+      "line": 51.5,
+      "price": -105,
+      "tier": "LEAN",
+      "basis": "news",
+      "fair_line": "50.75",
+      "edge_pts": 0.75,
+      "edge_prob": null,
+      "playable_to": "LEAN at 51+; PLAY only if Monday forecast confirms 15+ km/h sustained wind with rain (or 52.5+ with wind)",
+      "model_prob_raw": 0.545,
+      "model_prob": 0.519,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "SEA offense 1.68 pts/drive last 6 (22nd) vs SEA D 1.49 allowed (2nd) [article_notes Sharp Worksheet]",
+        "DAL missing TE Ferguson, WR Turpin, WR Mingo, G Bass; SEA missing RT Lucas, G Bradford [availability 12/04-05]",
+        "Forecast wind 16 km/h, gusts 36, rain 38% (gate technically met; held LEAN) [weather]"
+      ],
+      "counter_case": "DAL games 5-1 Over last six (60.6 avg combined); DAL D #32 vs JSN; additive model ~54; experts lean Over (flag_only).",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:05:16.170Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "SEA",
+      "pool_confidence": 10
+    },
+    {
+      "market": "moneyline",
+      "selection": "PASS (SEA straight-up; DAL +272 thin)",
+      "line": null,
+      "price": 272,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": "DAL ~+240",
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": "DAL ML only at +300 or better",
+      "model_prob_raw": 0.328,
+      "model_prob": 0.294,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Shrunk DAL win 29.4% vs 26.9% breakeven at +272: ~2.5 pt edge, below a meaningful threshold"
+      ],
+      "counter_case": "SEA scored <=17 in 5 of 11; a stalled SEA offense makes DAL outright live.",
+      "book": "BKR",
+      "captured_at": "2026-12-06T04:05:16.170Z",
+      "supercontest_candidate": false,
+      "straight_up_winner": "SEA",
+      "pool_confidence": 10
+    }
+  ],
+  "supercontest": {
+    "line": "DAL +6.5",
+    "candidate": false,
+    "model_prob_raw": 0.541,
+    "model_prob": 0.52,
+    "edge_pts": 0.5
+  },
+  "adjustments": {
+    "margin_adj": -2.0,
+    "total_adj": -1.5,
+    "reasons": [
+      "Model blend SEA by 5.0 vs market 7",
+      "Model total blend 50.0 plus SEA OL and DAL TE/WR absences"
+    ]
+  },
+  "sim_runs": [
+    {
+      "name": "baseline",
+      "home_line": -7,
+      "total": 51.5,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "away_cover": 0.472,
+      "push": 0.056,
+      "home_win": 0.729,
+      "under": 0.5
+    },
+    {
+      "name": "adjusted",
+      "home_line": -7,
+      "total": 51.5,
+      "margin_adj": -2.0,
+      "total_adj": -1.5,
+      "away_cover": 0.527,
+      "away_cover_excl_push": 0.558,
+      "push": 0.056,
+      "home_win": 0.683,
+      "under": 0.545
+    },
+    {
+      "name": "supercontest",
+      "home_line": -6.5,
+      "total": 51.5,
+      "margin_adj": -1.5,
+      "total_adj": -1.5,
+      "away_cover": 0.541,
+      "push": 0.0,
+      "home_win": 0.671,
+      "under": 0.545
+    }
+  ],
+  "sources": [
+    "scratch/w13-game-synthesis-queue-sides.json (DAL@SEA packet)",
+    "data/generated/props/bookmaker-gamelines-2026-12-05-week13.raw.txt (2026-12-06T04:00:54Z)",
+    "data/generated/props/bookmaker-live-2026-12-05-cowboys-at-seahawks.json (2026-12-06T04:05:16Z)",
+    "data/generated/props/betonline-live-2026-12-06-cowboys-at-seahawks.json (2026-12-06T04:10:54Z)",
+    "data/generated/team-dossiers/2026-w13/DAL.md",
+    "data/generated/team-dossiers/2026-w13/SEA.md",
+    "scripts/intel/margin-simulator.mjs",
+    "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026 (2026-12-02, stale)"
+  ],
+  "ambiguities": [
+    "Final official injury report not web-confirmed; Lucas OUT from DNP-Friday item (misclassification risk)",
+    "BKR team totals SEA 30.5 / DAL 21.5 imply 9-pt margin, inconsistent with -7/51.5; not relied on",
+    "Weather forecast 2 days out; packet materiality none",
+    "FTN stale 1 wk (through W11); secondary matchups keyed to W12",
+    "JSN status UNKNOWN in availability feed; treated active"
+  ],
+  "delta_checklist": [
+    "SEA -7.5 -> edge 1.5 LEAN; DAL +8 -> PLAY",
+    "Lucas active -> slight SEA nudge; Lucas+Nelson out -> Under stronger",
+    "Booker/Lawrence inactive -> small Under nudge",
+    "Mon forecast 15+ km/h sustained + rain -> Under PLAY candidate",
+    "Total 52.5+ -> Under edge grows; <=50 -> Under edge gone (keep LEAN direction)",
+    "Darnold injury/bench -> Under and DAL stronger",
+    "Inactives ~15:45 PT Mon 12/07"
+  ],
+  "gate_notes": [
+    "roster_vet PASS (7.8h); missing_inputs empty",
+    "Kickoff future: forward pick",
+    "qb_operator_notes empty; QBs from projected_starters + news (Darnold confirmed starter 11/30)",
+    "Web search for final injury report returned stale pages only (12/02, 2023); packet feed used",
+    "Under wind gate technically met (16 km/h) but held LEAN (forecast lead time, small edge)",
+    "Sim outputs written to scratch/dalsea13/ (3 files); deletion not permitted on bridge - coordinator may remove"
+  ],
+  "pass": "sides"
+}
