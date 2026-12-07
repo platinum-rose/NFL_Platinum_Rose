@@ -230,22 +230,6 @@ In Week 8 the BetOnline Super Bowl exact-matchup lines were already gone by **Th
 
 **Rule (this season and next):** strike on exactas as soon as BEO posts them (from Tuesday). Don't hold an exacta plan for Thursday morning. Free-money balances earmarked for exactas should be deployed the day the lines appear.
 
-## Week 13 Sunday — 2026-12-06: full slate + SNF HOU @ PIT (final PIT 13, HOU 10)
-
-### Headline
-Placed cash went 0-31 (-$448.07) while the Platinum Rose card went 3-1 on four Unders. The model's best reads (low totals) were barely on real tickets; the money sat in long multi-game prop parlays (51-93 legs, 35%).
-
-### Near-misses / margin notes
-Eleven tickets died on a single leg, four of them with $1,000+ to win (BUF ML, CIN ML, Caleb Williams INT, Olave 5.5 rec). Favorites' moneylines as parlay "safe" legs lost twice (BUF at NE, CIN at CLE).
-
-### Graveyard legs (correct reads that never got a standalone shot)
-JAX@CHI Under, CIN@CLE Under, HOU@PIT Under, PIT +2/+3, CLE +7, ARI +4. The BKR SGP #742914478 paired PIT +3 with Over 34 — the opposite of our own HOU@PIT Under 36.5, which cashed.
-
-### Actionable takeaway for next card
-1. Never put a total on a ticket that contradicts the week's Platinum Rose total in the same game.
-2. Platinum Rose plays get a straight bet before any parlay money goes out.
-3. R11-1 ($60/game) was breached on HOU@PIT ($73.01) and KC@LAR ($112.17) in its first enforced week; check exposure per game before placing, not after.
-
 ## Template for future entries
 
 ```

@@ -135,16 +135,16 @@ This is the AI side of the Tuesday post-mortem (AI-backed vs Andy-only vs unplac
 ## Unified Session Context Protocol (Claude, Codex, Antigravity, VS Code Copilot)
 
 ### Session Start Protocol (Targeted Read)
-1. **Root State Read**: Read `HANDOFF.md`. Treat it as the current-state index, not a transcript.
-2. **Git State Verification**: Run `git status -sb`, `git branch --show-current`, and `git log -5 --oneline`.
+1. **Root State Read**: Read `STATE.md` (max 40 lines). `HANDOFF.md` is an auto-generated dirty-file list; don't read it to orient. Follow CLAUDE.md "Lean Session Rules".
+2. **Git State Verification**: `git log -3 --oneline` only (no full `git status`: ~2,500 dirty paths).
 3. **Choose the handoff mode**:
    - **Standard handoff:** read only the dated handoff linked for the active lane.
    - **H2C2 cross-team handoff:** read its `H2C2_START_HERE.md` first, reconcile Git, select a lane, then read only the matching briefing section and source artifacts. The detailed packet, chain digest, historical handoffs, and snapshot manifest are on-demand recovery material unless the brief identifies a contradiction or the task needs them.
 4. **Surface Brief**: Print compact summary (branch/HEAD, dirty-state warning, active task, stop conditions) and confirm next steps when needed.
 
 ### Session Close Protocol (State Persistence)
-1. **Write the right handoff**: use a dated standard handoff for same-team continuation. For a zero-context transfer to another team/platform, use the `h2c2` skill to create a layered cross-team packet and a local manifest of nonportable inputs.
-2. **Update Root Handoff**: Keep `HANDOFF.md` short: one current pickup, guardrails, open decisions, and links. Do not append superseded handoff summaries; keep them in `handoffs/` or the H2C2 packet.
+1. **Write the right handoff**: for same-team continuation, rewrite `STATE.md` and give Andy a short paste-in prompt (no dated START-HERE files). For a zero-context transfer to another team/platform, use the `h2c2` skill to create a layered cross-team packet and a local manifest of nonportable inputs.
+2. **Root state**: `STATE.md` is the single current-state file (rewrite, don't append). Don't hand-edit `HANDOFF.md`.
 3. **Update Backlogs**: Reconcile open items in tracking backlog files.
 4. **Snapshot Audit**: Log immutable session state if the lane has a supported logger.
 <!-- END UNIFIED SESSION CONTEXT PROTOCOL -->

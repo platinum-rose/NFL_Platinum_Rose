@@ -1,16 +1,5 @@
 # HANDOFF_PROMPT.md - Archived Prompt Pointer
 
-This root prompt is no longer an active resume source.
+Not a resume source. Every session (any team or account): read `CLAUDE.md` "Lean Session Rules", then `STATE.md`, then `git log -3 --oneline`. Nothing else until the task needs it.
 
-Start with `HANDOFF.md`, then reconcile live Git state with:
-
-```powershell
-git status -sb
-git branch --show-current
-git log -5 --oneline
-```
-
-Historical one-off resume prompts belong in `handoffs/archive/`. The previous
-Week 1 intel-refresh prompt was archived at:
-
-`handoffs/archive/2026-09-13-HANDOFF_PROMPT-week1-intel-refresh.md`
+Historical prompts: `handoffs/archive/`. The old 77 KB `HANDOFF-1.md` is at `docs/archive/HANDOFF-1-2026.md`.
