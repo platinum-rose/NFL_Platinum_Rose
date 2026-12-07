@@ -71605,11 +71605,11 @@
     "open_spot_rule": "Keep both spots open for later weeks and potential futures hedges",
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "needs_confirmation": [],
     "card_section": "W13 Sunday open-slot futures-flexibility parlay",
-    "progress_notes": "Official accepted slip. Seven Sunday legs pending; the last scheduled fixed leg is HOU @ PIT on SNF. Both open slots remain available after Week 13 if the fixed legs clear.",
+    "progress_notes": "Official accepted slip. Seven Sunday legs pending; the last scheduled fixed leg is HOU @ PIT on SNF. Both open slots remain available after Week 13 if the fixed legs clear. SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Buffalo Bills Money Line",
     "legs": [
       {
         "leg_num": 1,
@@ -71622,13 +71622,15 @@
         "opponent": null,
         "price": -147,
         "selection": "Total Under 45 (JAX @ CHI)",
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_1",
         "market": "total",
         "target_stat": "total_points",
         "direction": "under",
-        "line": 45
+        "line": 45,
+        "actual_stat": 36,
+        "grading_note": "total 36. ESPN 401873100, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 2,
@@ -71641,13 +71643,15 @@
         "opponent": "NO",
         "price": -282,
         "selection": "Green Bay Packers Money Line",
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_2",
         "market": "moneyline",
         "target_stat": "win",
         "direction": "win",
-        "line": null
+        "line": null,
+        "actual_stat": "GB 33-20",
+        "grading_note": "GB 33-20. ESPN 401873099, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 3,
@@ -71660,13 +71664,15 @@
         "opponent": "CIN",
         "price": -107,
         "selection": "Cleveland Browns +7",
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_3",
         "market": "spread",
         "target_stat": "margin",
         "direction": "cover",
-        "line": 7
+        "line": 7,
+        "actual_stat": "CLE 27-10 · covering by 24",
+        "grading_note": "CLE 27-10 · covering by 24. ESPN 401873097, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 4,
@@ -71679,13 +71685,15 @@
         "opponent": null,
         "price": -147,
         "selection": "Total Under 38.5 (HOU @ PIT)",
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_4",
         "market": "total",
         "target_stat": "total_points",
         "direction": "under",
-        "line": 38.5
+        "line": 38.5,
+        "actual_stat": 23,
+        "grading_note": "total 23. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 5,
@@ -71698,13 +71706,15 @@
         "opponent": null,
         "price": -112,
         "selection": "Total Under 54 (DET @ ATL)",
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_5",
         "market": "total",
         "target_stat": "total_points",
         "direction": "under",
-        "line": 54
+        "line": 54,
+        "actual_stat": 32,
+        "grading_note": "total 32. ESPN 401873098, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 6,
@@ -71717,13 +71727,15 @@
         "opponent": "NYG",
         "price": -354,
         "selection": "San Francisco 49ers Money Line",
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_6",
         "market": "moneyline",
         "target_stat": "win",
         "direction": "win",
-        "line": null
+        "line": null,
+        "actual_stat": "SF 33-23",
+        "grading_note": "SF 33-23. ESPN 401873095, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 7,
@@ -71736,13 +71748,15 @@
         "opponent": "NE",
         "price": -403,
         "selection": "Buffalo Bills Money Line",
-        "status": "PENDING",
+        "status": "LOST",
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_7",
         "market": "moneyline",
         "target_stat": "win",
         "direction": "win",
-        "line": null
+        "line": null,
+        "actual_stat": "BUF 24-26",
+        "grading_note": "BUF 24-26. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 8,
@@ -71768,7 +71782,10 @@
         "source": "Bookmaker",
         "key": "leg_bet_20261205_bkr_742857115_9leg_open2_weekend_9"
       }
-    ]
+    ],
+    "profit_usd": -20.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z"
   },
   {
     "id": "bet_20261206_bkr_742857676_7leg_open2_sunday",
@@ -73770,8 +73787,8 @@
     "promotion": "BetOnline free bet (BUF futures promo)",
     "bankroll_exempt": true,
     "bankroll_exempt_reason": "Free promo bet from the BUF futures; no cash at risk (stake not returned).",
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "win",
     "recorded_at": "2026-12-06T18:16:07Z",
     "needs_confirmation": [],
     "id": "bet_20261203_beo_1021185807_ne_plus9p5",
@@ -73805,16 +73822,22 @@
         "line": 9.5,
         "selection": "New England Patriots +9.5",
         "price": -115,
-        "status": "PENDING",
+        "status": "WON",
         "source": "BetOnline",
         "game": "BUF @ NE",
         "game_id": "nfl_2026_2_w13_BUF_at_NE",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
-        "key": "leg_bet_20261203_beo_1021185807_ne_plus9p5_1"
+        "key": "leg_bet_20261203_beo_1021185807_ne_plus9p5_1",
+        "actual_stat": "NE 26-24 · covering by 11.5",
+        "grading_note": "NE 26-24 · covering by 11.5. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
-    "funding_note": "Free bet credited from Andy's BUF futures promo; per Andy's standing practice, BUF free-wager winnings go toward the BUF Super Bowl futures liability."
+    "funding_note": "Free bet credited from Andy's BUF futures promo; per Andy's standing practice, BUF free-wager winnings go toward the BUF Super Bowl futures liability.",
+    "profit_usd": 13.04,
+    "settled_payout_usd": 28.04,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED WIN 2026-12-07 08:03 PT (mobile tracker ESPN grading)"
   },
   {
     "id": "bet_20261206_dkp_5pick_rebuild_alejandro_boost10",
@@ -73857,8 +73880,8 @@
     "promotion": "DKP +10% boost",
     "boost_pct": 10,
     "boost_included_in_payout": true,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "is_split": true,
     "split_partner": "Alejandro",
     "split_designation": "Alejandro split",
@@ -73883,14 +73906,16 @@
         "direction": "over",
         "target_stat": "receptions",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "PHI @ ARI",
         "game_id": "nfl_2026_2_w13_PHI_at_ARI",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
         "leg_num": 1,
-        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_1"
+        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_1",
+        "actual_stat": 3,
+        "grading_note": "3 rec. ESPN 401873104, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Jonah Coleman",
@@ -73902,14 +73927,16 @@
         "direction": "over",
         "target_stat": "receiving_yards",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "MIA @ DEN",
         "game_id": "nfl_2026_2_w13_MIA_at_DEN",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
         "leg_num": 2,
-        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_2"
+        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_2",
+        "actual_stat": 3,
+        "grading_note": "3 rec yds. ESPN 401873103, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Eli Raridon",
@@ -73921,14 +73948,16 @@
         "direction": "over",
         "target_stat": "receptions",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "BUF @ NE",
         "game_id": "nfl_2026_2_w13_BUF_at_NE",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 3,
-        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_3"
+        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_3",
+        "actual_stat": 2,
+        "grading_note": "2 rec. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "David Montgomery",
@@ -73940,14 +73969,16 @@
         "direction": "over",
         "target_stat": "receiving_yards",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 4,
-        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_4"
+        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_4",
+        "actual_stat": 29,
+        "grading_note": "29 rec yds. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Bijan Robinson",
@@ -73959,18 +73990,24 @@
         "direction": "under",
         "target_stat": "rushing_yards",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "DET @ ATL",
         "game_id": "nfl_2026_2_w13_DET_at_ATL",
         "kickoff_utc": "2026-12-06T18:00:00.000Z",
         "game_start": "12/06/2026 @ 10:00 AM",
         "leg_num": 5,
-        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_5"
+        "key": "leg_bet_20261206_dkp_5pick_rebuild_alejandro_boost10_5",
+        "actual_stat": 18,
+        "grading_note": "18 rush yds. ESPN 401873098, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "external_url": "https://predictions.draftkings.com/en/my-trades/open/details/position/75826242",
-    "payout_status": "confirmed"
+    "payout_status": "confirmed",
+    "profit_usd": -9.97,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Trey McBride Over 6.5 Receptions; Jonah Coleman Over 16.5 Receiving Yards; Eli Raridon 3+ Receptions"
   },
   {
     "id": "bet_20261206_dkp_6pick_afternoon_solo",
@@ -74013,8 +74050,8 @@
     "promotion": null,
     "boost_pct": null,
     "boost_included_in_payout": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -74038,14 +74075,16 @@
         "direction": "over",
         "target_stat": "receptions",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 1,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_1"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_1",
+        "actual_stat": 5,
+        "grading_note": "5 rec. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Chuba Hubbard",
@@ -74057,14 +74096,16 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 2,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_2"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_2",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": null,
@@ -74076,14 +74117,16 @@
         "direction": "win",
         "target_stat": "win",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "BUF @ NE",
         "game_id": "nfl_2026_2_w13_BUF_at_NE",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 3,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_3"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_3",
+        "actual_stat": "BUF 24-26",
+        "grading_note": "BUF 24-26. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "James Cook III",
@@ -74095,14 +74138,16 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "BUF @ NE",
         "game_id": "nfl_2026_2_w13_BUF_at_NE",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 4,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_4"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_4",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Trey McBride",
@@ -74114,14 +74159,16 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "PHI @ ARI",
         "game_id": "nfl_2026_2_w13_PHI_at_ARI",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
         "leg_num": 5,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_5"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_5",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873104, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Tyler Allgeier",
@@ -74133,18 +74180,24 @@
         "direction": "over",
         "target_stat": "rushing_receiving_yards",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "PHI @ ARI",
         "game_id": "nfl_2026_2_w13_PHI_at_ARI",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
         "leg_num": 6,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_6"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_6",
+        "actual_stat": 148,
+        "grading_note": "148 rush+rec yds. ESPN 401873104, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "external_url": "https://predictions.draftkings.com/en/my-trades/open/details/position/75927006",
-    "payout_status": "confirmed"
+    "payout_status": "confirmed",
+    "profit_usd": -9.98,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Chuba Hubbard Anytime TD Scorer; BUF Bills To Win"
   },
   {
     "id": "bet_20261206_bkr_742896973_sgpplus_6leg_afternoon",
@@ -74187,8 +74240,8 @@
     "open_spots": 0,
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "needs_confirmation": [],
     "card_section": "W13 Sunday afternoon - official solo (rebuilt from afternoon orphans; PIT +3 is the SNF last leg)",
     "legs": [
@@ -74203,13 +74256,15 @@
         "line": -6.5,
         "selection": "Buffalo Bills -6.5 (SGP 1)",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "Bookmaker",
         "game": "BUF @ NE",
         "game_id": "nfl_2026_2_w13_BUF_at_NE",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
-        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_1"
+        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_1",
+        "actual_stat": "BUF 24-26 · short by 8.5",
+        "grading_note": "BUF 24-26 · short by 8.5. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 2,
@@ -74222,13 +74277,15 @@
         "line": 1.5,
         "selection": "Josh Allen Over 1.5 Passing TDs (SGP 1)",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "game": "BUF @ NE",
         "game_id": "nfl_2026_2_w13_BUF_at_NE",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
-        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_2"
+        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_2",
+        "actual_stat": 2,
+        "grading_note": "2 pass TD. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 3,
@@ -74241,13 +74298,15 @@
         "line": 44.5,
         "selection": "Total Under 44.5 (CAR @ MIN) (SGP 2)",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "Bookmaker",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
-        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_3"
+        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_3",
+        "actual_stat": 47,
+        "grading_note": "total 47. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 4,
@@ -74260,13 +74319,15 @@
         "line": 0.5,
         "selection": "Chuba Hubbard 1+ Touchdown (SGP 2)",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "Bookmaker",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
-        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_4"
+        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_4",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 5,
@@ -74279,13 +74340,15 @@
         "line": 3,
         "selection": "Pittsburgh Steelers +3",
         "price": -143,
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_5"
+        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_5",
+        "actual_stat": "PIT 13-10 · covering by 6",
+        "grading_note": "PIT 13-10 · covering by 6. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 6,
@@ -74298,13 +74361,15 @@
         "line": 0.5,
         "selection": "Jonah Coleman 1+ Touchdown",
         "price": -380,
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "game": "MIA @ DEN",
         "game_id": "nfl_2026_2_w13_MIA_at_DEN",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
-        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_6"
+        "key": "leg_bet_20261206_bkr_742896973_sgpplus_6leg_afternoon_6",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873103, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "proposal_ref": "data/official-picks/ai-proposals/2026-w13.json#w13-codex-unused-bkr-b",
@@ -74327,7 +74392,11 @@
         "price": "+305",
         "game": "CAR @ MIN"
       }
-    ]
+    ],
+    "profit_usd": -20.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Buffalo Bills -6.5 (SGP 1); Total Under 44.5 (CAR @ MIN) (SGP 2); Chuba Hubbard 1+ Touchdown (SGP 2)"
   },
   {
     "id": "bet_20261206_dkp_6pick_afternoon_solo_b",
@@ -74370,8 +74439,8 @@
     "promotion": null,
     "boost_pct": null,
     "boost_included_in_payout": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -74395,14 +74464,16 @@
         "direction": "cover",
         "target_stat": "margin",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 1,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_1"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_1",
+        "actual_stat": "CAR 17-30 · short by 5.5",
+        "grading_note": "CAR 17-30 · short by 5.5. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Kirk Cousins",
@@ -74414,14 +74485,16 @@
         "direction": "under",
         "target_stat": "passing_touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 2,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_2"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_2",
+        "actual_stat": 2,
+        "grading_note": "2 pass TD. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Kyle McCord",
@@ -74433,14 +74506,16 @@
         "direction": "over",
         "target_stat": "interceptions_thrown",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "MIA @ DEN",
         "game_id": "nfl_2026_2_w13_MIA_at_DEN",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
         "leg_num": 3,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_3"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_3",
+        "actual_stat": 0,
+        "grading_note": "0 INT. ESPN 401873103, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Jonah Coleman",
@@ -74452,14 +74527,16 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "MIA @ DEN",
         "game_id": "nfl_2026_2_w13_MIA_at_DEN",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
         "leg_num": 4,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_4"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_4",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873103, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Josh Allen",
@@ -74471,14 +74548,16 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "BUF @ NE",
         "game_id": "nfl_2026_2_w13_BUF_at_NE",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
         "leg_num": 5,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_5"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_5",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873105, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Nico Collins",
@@ -74490,18 +74569,24 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 6,
-        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_6"
+        "key": "leg_bet_20261206_dkp_6pick_afternoon_solo_b_6",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "external_url": "https://predictions.draftkings.com/en/my-trades/open/details/position/75968969",
-    "payout_status": "confirmed"
+    "payout_status": "confirmed",
+    "profit_usd": -9.98,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) CAR Panthers +7.5 (Alternate Spread); Kirk Cousins Under 1.5 Passing Touchdowns; Kyle McCord 1+ Interceptions Thrown; Josh Allen Anytime TD Scorer; Nico Collins Anytime TD Scorer"
   },
   {
     "season": 2026,
@@ -74522,8 +74607,8 @@
     "promotion": null,
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "recorded_at": "2026-12-06T22:03:01Z",
     "needs_confirmation": [
       "solo assumed",
@@ -74560,13 +74645,15 @@
         "line": 0.5,
         "selection": "Chuba Hubbard 1+ Touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "BetOnline",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
-        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_1"
+        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_1",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 2,
@@ -74579,13 +74666,15 @@
         "line": 0.5,
         "selection": "Saquon Barkley 1+ Touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "BetOnline",
         "game": "PHI @ ARI",
         "game_id": "nfl_2026_2_w13_PHI_at_ARI",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
-        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_2"
+        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_2",
+        "actual_stat": 2,
+        "grading_note": "2 TD. ESPN 401873104, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 3,
@@ -74598,13 +74687,15 @@
         "line": 0.5,
         "selection": "Tyler Allgeier 1+ Touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "BetOnline",
         "game": "PHI @ ARI",
         "game_id": "nfl_2026_2_w13_PHI_at_ARI",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
-        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_3"
+        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_3",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873104, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 4,
@@ -74617,13 +74708,15 @@
         "line": 0.5,
         "selection": "Jonah Coleman 1+ Touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "BetOnline",
         "game": "MIA @ DEN",
         "game_id": "nfl_2026_2_w13_MIA_at_DEN",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
-        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_4"
+        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_4",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873103, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 5,
@@ -74636,13 +74729,15 @@
         "line": 0.5,
         "selection": "Kyle McCord Over 0.5 Pass Interceptions",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "BetOnline",
         "game": "MIA @ DEN",
         "game_id": "nfl_2026_2_w13_MIA_at_DEN",
         "kickoff_utc": "2026-12-06T21:05:00.000Z",
         "game_start": "12/06/2026 @ 1:05 PM",
-        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_5"
+        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_5",
+        "actual_stat": 0,
+        "grading_note": "0 INT. ESPN 401873103, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 6,
@@ -74655,13 +74750,15 @@
         "line": 1.5,
         "selection": "Kirk Cousins Under 1.5 Passing TDs",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "BetOnline",
         "game": "CAR @ MIN",
         "game_id": "nfl_2026_2_w13_CAR_at_MIN",
         "kickoff_utc": "2026-12-06T21:25:00.000Z",
         "game_start": "12/06/2026 @ 1:25 PM",
-        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_6"
+        "key": "leg_bet_20261206_beo_1022105852_6leg_afternoon_tds_6",
+        "actual_stat": 2,
+        "grading_note": "2 pass TD. ESPN 401873106, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "alejandro_cash_risk_usd": 0,
@@ -74670,7 +74767,11 @@
     "split_type": null,
     "split_count": null,
     "split_details": null,
-    "units": 0.5
+    "units": 0.5,
+    "profit_usd": -5.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Chuba Hubbard 1+ Touchdowns; Kyle McCord Over 0.5 Pass Interceptions; Kirk Cousins Under 1.5 Passing TDs"
   },
   {
     "id": "bet_20261206_dkp_6pick_snf_hou_pit_boost20",
@@ -74713,8 +74814,8 @@
     "promotion": "DKP +20% boost",
     "boost_pct": 20,
     "boost_included_in_payout": true,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -74740,14 +74841,16 @@
         "direction": "over",
         "target_stat": "carries",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 1,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_1"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_1",
+        "actual_stat": 18,
+        "grading_note": "18 carries. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Will Anderson Jr.",
@@ -74759,14 +74862,16 @@
         "direction": "over",
         "target_stat": "sacks",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 2,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_2"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_2",
+        "actual_stat": 0,
+        "grading_note": "0 sacks. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Mason Rudolph",
@@ -74778,14 +74883,16 @@
         "direction": "over",
         "target_stat": "interceptions_thrown",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 3,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_3"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_3",
+        "actual_stat": 1,
+        "grading_note": "1 INT. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "David Montgomery",
@@ -74797,14 +74904,16 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 4,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_4"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_4",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Pat Freiermuth",
@@ -74816,14 +74925,16 @@
         "direction": "over",
         "target_stat": "receptions",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 5,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_5"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_5",
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Tank Dell",
@@ -74835,18 +74946,24 @@
         "direction": "over",
         "target_stat": "receiving_yards",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 6,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_6"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_boost20_6",
+        "actual_stat": 25,
+        "grading_note": "25 rec yds. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "external_url": null,
-    "payout_status": "confirmed"
+    "payout_status": "confirmed",
+    "profit_usd": -9.99,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Will Anderson Jr. 0.5+ Total Sacks; David Montgomery Anytime TD Scorer; Tank Dell Over 29.5 Receiving Yards"
   },
   {
     "id": "bet_20261206_bkr_742914478_sgp_pit3_over34",
@@ -74889,8 +75006,8 @@
     "open_spots": 0,
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "needs_confirmation": [],
     "card_section": "W13 SNF HOU@PIT - official solo SGP",
     "legs": [
@@ -74899,7 +75016,7 @@
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "status": "PENDING",
+        "status": "WON",
         "source": "Bookmaker",
         "price": null,
         "player": null,
@@ -74911,14 +75028,16 @@
         "direction": "cover",
         "line": 3,
         "selection": "Pittsburgh Steelers +3",
-        "key": "leg_bet_20261206_bkr_742914478_sgp_pit3_over34_1"
+        "key": "leg_bet_20261206_bkr_742914478_sgp_pit3_over34_1",
+        "actual_stat": "PIT 13-10 · covering by 6",
+        "grading_note": "PIT 13-10 · covering by 6. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "status": "PENDING",
+        "status": "LOST",
         "source": "Bookmaker",
         "price": null,
         "player": null,
@@ -74930,7 +75049,9 @@
         "direction": "over",
         "line": 34,
         "selection": "Total Over 34 (HOU @ PIT)",
-        "key": "leg_bet_20261206_bkr_742914478_sgp_pit3_over34_2"
+        "key": "leg_bet_20261206_bkr_742914478_sgp_pit3_over34_2",
+        "actual_stat": 23,
+        "grading_note": "total 23. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "proposal_ref": "data/official-picks/ai-proposals/2026-w13.json#w13-codex-unused-bkr-b",
@@ -74944,7 +75065,11 @@
         "price": "+200",
         "game": "HOU @ PIT"
       }
-    ]
+    ],
+    "profit_usd": -40.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Total Over 34 (HOU @ PIT)"
   },
   {
     "season": 2026,
@@ -74965,8 +75090,8 @@
     "promotion": null,
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "recorded_at": "2026-12-07T01:03:31Z",
     "needs_confirmation": [
       "solo assumed"
@@ -75002,13 +75127,15 @@
         "line": 0.5,
         "selection": "Jaylen Warren 1+ Touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "BetOnline",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_1"
+        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_1",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 2,
@@ -75021,13 +75148,15 @@
         "line": 2.5,
         "selection": "Tank Dell Over 2.5 Receptions",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "BetOnline",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_2"
+        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_2",
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 3,
@@ -75040,13 +75169,15 @@
         "line": 0.5,
         "selection": "Will Anderson Over 0.5 Sacks",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "BetOnline",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_3"
+        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_3",
+        "actual_stat": 0,
+        "grading_note": "0 sacks. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 4,
@@ -75059,13 +75190,15 @@
         "line": 7.5,
         "selection": "Payton Wilson 8+ Tackles + Assists",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "BetOnline",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_4"
+        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_4",
+        "actual_stat": 12,
+        "grading_note": "12 tkl+ast. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 5,
@@ -75078,13 +75211,15 @@
         "line": 40.5,
         "selection": "David Montgomery Over 40.5 Rushing Yards",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "BetOnline",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_5"
+        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_5",
+        "actual_stat": 10,
+        "grading_note": "10 rush yds. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 6,
@@ -75097,13 +75232,15 @@
         "line": 2.5,
         "selection": "Germie Bernard Over 2.5 Receptions",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "BetOnline",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_6"
+        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_6",
+        "actual_stat": 1,
+        "grading_note": "1 rec. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "leg_num": 7,
@@ -75116,13 +75253,15 @@
         "line": 0.5,
         "selection": "Mason Rudolph Over 0.5 Pass Interceptions",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "BetOnline",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
-        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_7"
+        "key": "leg_bet_20261206_beo_1022178805_7leg_snf_7",
+        "actual_stat": 1,
+        "grading_note": "1 INT. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "alejandro_cash_risk_usd": 0,
@@ -75131,7 +75270,11 @@
     "split_type": null,
     "split_count": null,
     "split_details": null,
-    "units": 0.8
+    "units": 0.8,
+    "profit_usd": -8.04,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) Jaylen Warren 1+ Touchdowns; Will Anderson Over 0.5 Sacks; David Montgomery Over 40.5 Rushing Yards; Germie Bernard Over 2.5 Receptions"
   },
   {
     "id": "bet_20261206_dkp_6pick_snf_hou_pit_b",
@@ -75174,8 +75317,8 @@
     "promotion": null,
     "boost_pct": null,
     "boost_included_in_payout": null,
-    "status": "PENDING",
-    "result": null,
+    "status": "SETTLED",
+    "result": "loss",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -75202,14 +75345,16 @@
         "direction": "over",
         "target_stat": "touchdowns",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 1,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_1"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_1",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Dalton Schultz",
@@ -75221,14 +75366,16 @@
         "direction": "over",
         "target_stat": "receptions",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 2,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_2"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_2",
+        "actual_stat": 1,
+        "grading_note": "1 rec. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Jaylen Warren",
@@ -75240,14 +75387,16 @@
         "direction": "over",
         "target_stat": "rushing_yards",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 3,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_3"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_3",
+        "actual_stat": 63,
+        "grading_note": "63 rush yds. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Chris Boswell",
@@ -75259,14 +75408,16 @@
         "direction": "over",
         "target_stat": "field_goals_made",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 4,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_4"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_4",
+        "actual_stat": 2,
+        "grading_note": "2 FG. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "Ka'imi Fairbairn",
@@ -75278,14 +75429,16 @@
         "direction": "over",
         "target_stat": "field_goals_made",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 5,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_5"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_5",
+        "actual_stat": 1,
+        "grading_note": "1 FG. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       },
       {
         "player": "David Montgomery",
@@ -75297,17 +75450,23 @@
         "direction": "over",
         "target_stat": "rushing_yards",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "source": "DraftKings Predictions",
         "game": "HOU @ PIT",
         "game_id": "nfl_2026_2_w13_HOU_at_PIT",
         "kickoff_utc": "2026-12-07T01:20:00.000Z",
         "game_start": "12/06/2026 @ 5:20 PM",
         "leg_num": 6,
-        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_6"
+        "key": "leg_bet_20261206_dkp_6pick_snf_hou_pit_b_6",
+        "actual_stat": 10,
+        "grading_note": "10 rush yds. ESPN 401873107, mobile-tracker grading 2026-12-07 08:03 PT"
       }
     ],
     "external_url": null,
-    "payout_status": "confirmed"
+    "payout_status": "confirmed",
+    "profit_usd": -14.98,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-07T16:03:47Z",
+    "progress_notes": "SETTLED LOSS 2026-12-07 08:03 PT (mobile tracker ESPN grading): lost leg(s) David Montgomery Anytime TD Scorer; Dalton Schultz Over 2.5 Receptions; Ka'imi Fairbairn 2+ Field Goals Made; David Montgomery 30+ Rushing Yards"
   }
 ]

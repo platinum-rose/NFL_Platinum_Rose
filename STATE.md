@@ -1,8 +1,8 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Mon 2026-12-07 ~7:35 AM PT (Claude Team 2 / H2C2). W13 reports built + all W13 Sunday tickets logged/reconciled; committed + pushed (see git log). NEXT = settle SNF + MNF, W13 close-out.
+Updated: Mon 2026-12-07 ~8:35 AM PT (Claude Team 2 / H2C2). All W13 tickets settled except the MNF SC RR; trackers republished; W13 close-out DRAFT written (pre-MNF). NEXT = after MNF: settle RR, full W13 post-mortem.
 
 ## Repo
-- Branch `claude/w5-prop-cards-2026-10-11` (pushed 18791047, Mon 7:40 AM). Device git (proven 12/7): G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=$HOME/<idx> (NOT /tmp, NOT a copy of .git/index: it lacks 124 tracked files); $G read-tree HEAD; add ONLY changed files (find -newermt @<HEAD ct>, prune .chrome-bkr/scratch, drop check-ignore hits); write-tree; commit-tree; verify 40-hex sha BEFORE echo-ing it into .git/refs/heads/<branch>; push. Full add -A times out.
+- Branch `claude/w5-prop-cards-2026-10-11` (see git log for the last pushed sha). Device git (proven 12/7): G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=$HOME/<idx> (NOT /tmp, NOT a copy of .git/index: it lacks 124 tracked files); $G read-tree HEAD; add ONLY changed files (find -newermt @<HEAD ct>, prune .chrome-bkr/scratch, drop check-ignore hits); write-tree; commit-tree; verify 40-hex sha BEFORE echo-ing it into .git/refs/heads/<branch>; push. Full add -A times out.
 - Device python3 = 3.10; repo build/check scripts need 3.12: use `$HOME/py312/bin/python` (uv venv: bs4, python-docx, requests, lxml). Node scripts run with system node.
 
 ## Standing decisions
@@ -14,16 +14,20 @@ Updated: Mon 2026-12-07 ~7:35 AM PT (Claude Team 2 / H2C2). W13 reports built + 
 - Lead summary = reports/intel/w13-week-summary.md. Platinum Rose = 4 Unders (JAX@CHI 43.5, CIN@CLE 40.5, GB@NO 44, HOU@PIT 36.5); all spreads LEAN. Prop stacks: reports/bets/2026-w13-prop-stacks.md.
 - Fixed 12/5: projection sign bug (unprefixed fair lines) in synth_to_report_inputs.py; build_site week-summary injection + #sc-exp link guard.
 
-## W13 tickets (ledger data/official-picks/user-placed-wagers-2026.json; paper = paper-wagers-2026.json, 24 W13 AI proposals)
-- Official SC five (locked-card-week-13.json): JAX +3.5, DET -5.5, SF -6.5, SEA -6.5, CAR +6.5. AI five: DET -5.5, JAX +3.5, SF -6.5, PIT +2.5, MIA +16.5.
-- All books reconciled vs Andy's slips Sun AM. Settled so far: 13 losses (6 BKR, 4 BEO, 3 DKP splits). NE +9.5 BEO free bet #1021185807 WON ($13.04) — not yet settled in ledger.
-- Still PENDING at session end (grade from final box scores): SNF HOU@PIT — BKR SGP #742914478 (PIT +3/O34, $40), DKP 6-pick +20% boost ($9.99->$485.20), DKP 6-pick B ($14.98->$609), BEO #1022178805 7-leg ($8.04->$458.28); afternoon DKP 75826242 (Alejandro split), 75927006, 75968969, BKR #742857115 9-leg, #742896973 SGP+, BEO #1022105852 (tracker showed these burnt Sun ~4:50 PM — settle); MNF DAL@SEA — SC RR #742856607 (DET+SF cashed $4.83; SEA/CAR pairs).
-- Alejandro splits W13: DKP 75697753, 75725999, 75748840, 75826242; BEO #1021965803, #1022048455. Rolling balance (no per-ticket settlement).
-- R11-1 flag: HOU@PIT single-game cash $73.01 (> $60) for the Tue review.
-- Trackers: mobile `node scripts/generate-live-tracker-mobile.mjs`; desktop `node scripts/generate-live-tracker.mjs` (public/live-tracker-sunday.html, reload after each new ticket); Alejandro `npm run tracker:alejandro:publish` (Windows). Copy data wagers -> public/user-placed-wagers-2026.json after edits.
+## W13 tickets (ledger data/official-picks/user-placed-wagers-2026.json; paper = paper-wagers-2026.json)
+- Settled Mon 8:03 AM via `python3 scripts/settle_from_mobile_state.py --apply` (one grader; dry run = `node scripts/reconcile-settlement.mjs --week 13 --dry-run`). Ledger backup scratch/user-placed-wagers-2026.json.bak-claude-20261207-settle.
+- W13 cash: 32 tickets $463.07; 31 settled ALL LOST -$448.07 (Andy -$408.12, Alejandro -$39.95). NE +9.5 free bet WON +$13.04. Promo DKP 4 TNF tickets $49.94 -> $0.
+- ONLY PENDING: SC RR #742856607 ($15; DET+SF cashed $4.83; SEA+DET / SEA+SF ride on SEA -6.5 MNF). round_robin.combinations already set. After MNF: rerun the dry run, then --apply --only 742856607.
+- Trackers regenerated + data wagers copied to public/ (Mon 8:05 AM). Alejandro tracker publish = Windows `npm run tracker:alejandro:publish` (not run from device).
+
+## W13 close-out — draft reports/bets/2026-w13-closeout-draft.md (pre-MNF)
+- Platinum Rose 3-1 (GB@NO U44 lost). GTMH sides 6-6, totals 5-7 (DAL@SEA pending). Official SC five 2-2 + SEA -6.5 pending; AI SC five 3-2 final.
+- Alejandro: W13 -$39.95 (8 splits, all lost) -> running balance Alejandro owes Andy $111.82 (from PR-2026-W10-AL +$3.06; ledger W9 $10 vs statement $15 gap noted). No statement issued.
+- R11-1: HOU@PIT single-game $73.01 AND KC@LAR (TNF) $112.17 both over $60; as written (full parlay stake per game) all 14 games were over. Andy decides: enforce as written or amend to single-game cash.
+- BETTING_LESSONS_LEARNED.md: W13 Sunday entry added (0-31 cash vs 3-1 Platinum Rose; no totals against our own PR total; PR plays get a straight bet first).
 
 ## NEXT
-1. Settle SNF tickets + the 6 burnt afternoon tickets + NE free bet win from final box scores; MNF DAL@SEA (RR) Tue AM; republish both trackers.
-2. W13 close-out: end-of-week betting analysis (BETTING_LESSONS_LEARNED), grade Platinum Rose/GTMH/AI SC five + paper proposals, Alejandro balance, R11-1 review.
-3. Backlog: Supabase game_splits + user_picks(EXPERT) empty for W13 (backfilled from packets); locked-card-week-11.json missing; tracker RR needs round_robin.combinations on new RR tickets; props-ingestion hardening; roster_vet plain-name gap.
-Older context: scratch/STATE.md.bak-claude-20261207-0730.
+1. Tue after MNF: settle RR #742856607; regenerate trackers; copy wagers to public/.
+2. Full W13 post-mortem: season-recap cfg_w13.py/recaps_w13.py (copy W12 pattern), WEEK=13 paper.py (writes w13paper.json; paper ledger still 32 PENDING), postmortem.py -> week13-post-mortem.html; update draft grades for DAL@SEA; rules.py propose for any R13 rules; Andy rules on R11-1 wording.
+3. Backlog: Supabase game_splits + user_picks(EXPERT) empty for W13; locked-card-week-11.json missing; props-ingestion hardening; roster_vet plain-name gap.
+Older context: scratch/STATE.md.bak-claude-20261207-0830.
