@@ -2,7 +2,7 @@
 Updated: Mon 2026-12-07 ~7:35 AM PT (Claude Team 2 / H2C2). W13 reports built + all W13 Sunday tickets logged/reconciled; committed + pushed (see git log). NEXT = settle SNF + MNF, W13 close-out.
 
 ## Repo
-- Branch `claude/w5-prop-cards-2026-10-11`. Device git: temp index (`cp .git/index /tmp/idx; GIT_INDEX_FILE=/tmp/idx git add -A`), `git write-tree` + `commit-tree`, write sha into `.git/refs/heads/<branch>`, push; never plain `git status`/`git diff` (stale .lock files; bridge can't delete).
+- Branch `claude/w5-prop-cards-2026-10-11` (pushed 18791047, Mon 7:40 AM). Device git (proven 12/7): G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=$HOME/<idx> (NOT /tmp, NOT a copy of .git/index: it lacks 124 tracked files); $G read-tree HEAD; add ONLY changed files (find -newermt @<HEAD ct>, prune .chrome-bkr/scratch, drop check-ignore hits); write-tree; commit-tree; verify 40-hex sha BEFORE echo-ing it into .git/refs/heads/<branch>; push. Full add -A times out.
 - Device python3 = 3.10; repo build/check scripts need 3.12: use `$HOME/py312/bin/python` (uv venv: bs4, python-docx, requests, lxml). Node scripts run with system node.
 
 ## Standing decisions
