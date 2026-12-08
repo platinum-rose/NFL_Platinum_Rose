@@ -1,32 +1,32 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Tue 2026-12-08 ~8:00 AM PT (Claude Team 2, lane 1 W13 post-mortem: DONE). NEXT = lane 2 (W14 ingest), new chat Wed 12/9.
+Updated: Tue 2026-12-08 ~12:10 PM PT (Claude Team 2, lane 2 W14 ingest: DONE except items waiting on Wed). NEXT = lane 3 (captures), new chat.
 
 ## Repo / env
-- Branch `claude/w5-prop-cards-2026-10-11`. Device git (proven 12/7): G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=$HOME/<idx> (not a copy of .git/index); $G read-tree HEAD; add ONLY named changed files; write-tree; commit-tree; verify 40-hex sha before writing .git/refs/heads/<branch>; push. Full add -A times out.
-- Python 3.12: /sessions disk ($HOME) was FULL 12/8 (uv venv failed: no space). Use /tmp instead: `UV_CACHE_DIR=/tmp/uvcache UV_PYTHON_INSTALL_DIR=/tmp/uvpy uv venv -q --python 3.12 /tmp/py312 && VIRTUAL_ENV=/tmp/py312 uv pip install -q beautifulsoup4 python-docx requests lxml`; run scripts with /tmp/py312/bin/python. Node = system node.
+- Branch `claude/w5-prop-cards-2026-10-11`. Device git: G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=/tmp/<idx>; $G read-tree HEAD; add ONLY named files; write-tree; commit-tree; verify 40-hex sha before writing .git/refs/heads/<branch>; push. Full add -A times out. ($HOME disk full: keep temp files in /tmp.)
+- Python 3.12 = /tmp/py312b (12/8; /tmp/py312 is owned by nobody, read-only). Recreate: `UV_CACHE_DIR=/tmp/uvcache2 UV_PYTHON_INSTALL_DIR=/tmp/uvpy2 uv venv -q --python 3.12 /tmp/py312b && VIRTUAL_ENV=/tmp/py312b uv pip install -q numpy beautifulsoup4 python-docx requests lxml`. If /tmp/py312b is also unwritable, use a new name. Node = system node.
 
 ## Standing decisions
 - Rules grade OFFICIAL placed tickets only; flags after placement. Max 2 OPEN slots per parlay. Single-book stacks; cross-game props at BEO. Podcasts = Antigravity $0 sweep only. One grader for settlement.
 - SC report = v4 layout (locked 10/31). Master Intel = locked W11 layout.
-- Active from W14 (rules/rules-2026.json): R13-1 Platinum Rose straight first (bet each PR play straight 1u before any parlay uses the game; no leg opposite a same-week PR play). R13-3 Andy-only legs ride paper (cash parlay legs must be AI-backed: AI record/PR/LEAN list). R11-1 AMENDED: max $60 cash per game per week on single-game tickets (singles, SGPs, same-game pick'em combos, live); multi-game parlays fall under S1/R12-1.
+- From W14 (rules/rules-2026.json): R13-1 Platinum Rose straight first; R13-3 Andy-only legs ride paper; R11-1 AMENDED max $60 cash per game per week on single-game tickets.
 
-## W13 — closed
-- Close-out FINAL: reports/bets/2026-w13-closeout-draft.md. Post-mortem page reports/bets/season-recap/week13-post-mortem.html (cfg_w13/recaps_w13 still AUTO DRAFT text); scorecard work/w13/scorecard_w13.md.
-- Cash: 45 settled, 0 won, $612.98 staked, $14.63 back (SC RR), net -$598.35. All tickets (ledger): 47 settled, -$588.31. Bankroll.mjs week -$383.62, season -$1,063.58.
-- Grades: Platinum Rose 3-1; official SC 3-2; AI SC 3-2; GTMH sides 6-7, totals 6-7. Paper 41 settled, 8 won, -$275.31.
-- Alejandro W13 -$44.95 (9 splits incl. MNF #1022350347) -> he owes Andy $116.82.
-- Ledger fix 12/8: BKR #742945715 had been auto-settled `win` +$57.31 at 12/7 23:30 PT although its slot is OPEN; reverted to PENDING (backup scratch/user-placed-wagers-2026.json.bak-claude-20261208-revert715). public/ copy already PENDING.
-- STILL OPEN: BKR #742945715 (Under 63 WON + 1 OPEN slot, $25; fill with a TNF/W14 leg). Paper paper_w13_open_a / _open_c.
+## W13 — closed (details: reports/bets/2026-w13-closeout-draft.md). STILL OPEN: BKR #742945715 ($25, 1 OPEN slot; fill with a TNF/W14 leg); paper_w13_open_a / _open_c. Alejandro owes Andy $116.82.
 
-## W14 prep started in lane 1
-- data/generated/team-dossiers/w14-slate.json DRAFTED from public/schedule.json (fetched 12/1, no odds) — operator_confirmed=false. 15 games, byes ARI, DAL; TNF MIN @ NE Thu 12/10 5:15 PM PT; MNF PIT @ JAX. Lane 2 refreshes kickoffs/odds and gets Andy's confirm.
-- Antigravity W14 pass 1 (Tuesday) prompt: agents/dev/ANTIGRAVITY_W14_PASS1_PODCAST_SWEEP.md (due Wed 12/9 12:00 PM PT) -> report reports/intel/antigravity-w14-pass1-podcast-article-sweep.md. Pass 2 Thu/Fri (lane 5).
+## W14 lane 2 (12/8) — done
+- w14-slate.json REFRESHED from ESPN scoreboard (kickoffs + DK current via ESPN, 11:47 AM PT). 15 games, byes ARI/DAL. operator_confirmed=false -> ANDY TO CONFIRM. Changes vs draft: KC@CIN now Sun 10:00 AM PT (draft said 1:25). open_* = DK first-posted (often summer lookahead), not this week's open. CHI@MIA MIA +16.5 (ML -2500/+1180): check MIA QB.
+- Rosters: ESPN fetch 12/8 19:46Z (2,571 players) + roster:vet --strict PASS (0 blocking; info: Singletary NYG vs ESPN KC; 5 unverified depth names).
+- Fair lines: reports/intel/w14-model/fair_lines_w14.py (TUESDAY v0) -> fair-lines-w14-tue1208.json. SRS/YPP thru W13; FTN EPA/play = 12/2 export (thru W12, STALE); HFA 1.5; market = DK via slate (dk-lines-2026-12-08-1147.json). ADJ = W13 QB/long-term set CARRIED (NE -4.5, NO -2.5, MIA -1.5, LAR -1.5, PIT -1, SEA -1, CLE -0.5, WAS -0.5, MIN +0.5, ATL +0.5); week-only injuries dropped. Biggest raw edges (pre-injury, not plays): DET +3.5 vs TEN, MIA +2.6 (suspect: QB), CAR +1.9, TB +1.6.
+- Futures M2 re-run (40k sims, W14-18): m2/PLAYOFF-ODDS.md, playoff-odds-2026-12-08.json, W14-HEDGE-FLAG.md (flag only). 12/3 outputs in m2/archive-2026-12-03/. GB 29.0% (BUF@GB: 42.0 W / 19.9 L), SEA 43.7, LAR 37.3, CLE 55.9. Candidate A = Kalshi GB playoffs NO ~69c (fair 71%) if the bonus is unused (expires ~12/14 6:30 PM PT). FPI column = stale 12/3 snapshot.
 
-## NEXT = lane 2 (Wed 12/9): W14 ingest
-ESPN rosters + `roster:vet --strict`, confirm w14-slate, Wednesday cadence, fair-line model (FTN EPA/play, HFA 1.5), futures W14 hedge flag (playoff odds engine M2), ingest Antigravity pass 1 output. Then lanes 3-7 per handoffs/2026-12-07-1400-team2-lean-sync-w14-START-HERE.md.
+## Waiting / not done in lane 2
+- Wednesday cadence: Windows tasks Wed 9:00 AM (sweep/articles/bookmarks) + 3:00 PM (practice reports, starters, Kalshi/Polymarket, Alpha packet). Not run Tuesday (no practice reports yet). Lane 3 checks they ran.
+- Antigravity W14 pass 1 (due Wed 12/9 12:00 PM PT) -> reports/intel/antigravity-w14-pass1-podcast-article-sweep.md: NOT IN as of 12/8. Ingest in lane 3.
+- FTN Stats IQ export thru W13 not captured (latest dir 2026-12-02). Needed before the Wed PM / Fri fair-line re-run (ADJ from practice reports).
+
+## NEXT = lane 3 (Wed/Thu, browser): BKR/BEO/OddsPapi refresh, SC W14 lines, pools card + picks; plus Antigravity pass 1 ingest, cadence check, FTN W13 export, fair-line Wed re-run.
 
 ## Backlog
-- settle_from_mobile_state.py: skip tickets with an OPEN leg (caused the #742945715 bad settle); mixed-funding profit writes 0.00 (FDP 01A2533F set by hand).
-- Crosscheck W13 warn 6: paper leg statuses left PENDING on settled tickets (open_y/z SEA ML, Charbonnet promo stacks); rush_rec_yds stat key missing in recap grader; lib grader lacks "other" market.
-- OddsPapi parser mislabels some rush/rec-yds rows; Supabase game_splits + user_picks(EXPERT) empty for W13; locked-card-week-11.json missing; props-ingestion hardening; roster_vet plain-name gap.
-Older context: scratch/STATE.md.bak-claude-20261208-lane1.
+- settle_from_mobile_state.py: skip tickets with an OPEN leg; mixed-funding profit writes 0.00.
+- W13 crosscheck warn 6: paper leg statuses PENDING on settled tickets; rush_rec_yds key missing in recap grader; lib grader lacks "other" market.
+- OddsPapi parser mislabels some rush/rec-yds rows; Supabase game_splits + user_picks(EXPERT) empty W13; locked-card-week-11.json missing; roster_vet plain-name gap.
+Older context: scratch/STATE.md.bak-claude-20261208-lane2.

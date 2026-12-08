@@ -5,27 +5,20 @@
   "hfa": 1.5,
   "shrink": 0.5,
   "ftn": "EPA/PLY from data/research-intel/source-evidence/2026-12-02-ftn-stats-iq",
-  "team_weeks_through": 12,
+  "team_weeks_through": 13,
   "adj": {
-   "SF": -3.0,
    "NE": -4.5,
    "NO": -2.5,
-   "LAR": -1.5,
    "MIA": -1.5,
-   "ARI": -1.5,
-   "LAC": -0.3,
+   "MIN": 0.5,
+   "LAR": -1.5,
    "PIT": -1.0,
    "SEA": -1.0,
    "CLE": -0.5,
    "WAS": -0.5,
-   "JAX": -0.5,
-   "PHI": -0.3,
-   "MIN": 0.5,
    "ATL": 0.5
   },
-  "adj_override": {
-   "LAC": "ESPN injuries 12/3: Herbert (concussion) FULL practice Thu -> use the W13 model's 'Herbert plays' scenario (-0.3)"
-  },
+  "adj_override": {},
   "watch": [
    "LAR: Stafford (shoulder) questionable after TNF 12/3 (McVay expects him to play) - no extra ADJ applied",
    "SF: Purdy limited Thu 12/3 - W13 50/50 blend (-3.0) kept",
@@ -34,280 +27,124 @@
    "ADJ (injury/QB) values are the 12/2-3 W13 set held constant for W14-18; re-run weekly as statuses change."
   ],
   "power": {
-   "KC": 9.49,
-   "JAX": 8.43,
-   "SF": 8.15,
-   "BUF": 7.96,
-   "CIN": 6.19,
-   "DET": 5.28,
-   "LAR": 5.21,
-   "SEA": 3.77,
-   "CHI": 3.32,
-   "HOU": 1.98,
-   "GB": 1.91,
-   "MIN": 1.88,
-   "CAR": 1.03,
-   "NYG": 0.35,
-   "DAL": -0.16,
-   "PIT": -0.17,
-   "DEN": -0.28,
-   "TB": -0.48,
-   "WAS": -1.94,
-   "NYJ": -2.13,
-   "BAL": -2.45,
-   "ATL": -2.7,
-   "CLE": -2.83,
-   "NE": -3.94,
-   "LV": -5.06,
-   "NO": -6.89,
-   "PHI": -7.07,
+   "SF": 10.86,
+   "KC": 9.46,
+   "JAX": 7.79,
+   "BUF": 7.46,
+   "DET": 5.21,
+   "CIN": 4.74,
+   "LAR": 4.63,
+   "SEA": 4.41,
+   "CHI": 4.16,
+   "GB": 2.38,
+   "MIN": 2.35,
+   "HOU": 1.5,
+   "CAR": 0.71,
+   "DEN": 0.57,
+   "PIT": 0.01,
+   "NYG": -0.15,
+   "TB": -0.44,
+   "DAL": -0.91,
+   "CLE": -1.82,
+   "NYJ": -1.9,
+   "WAS": -2.5,
+   "BAL": -2.58,
+   "ATL": -2.61,
+   "NE": -3.55,
+   "LV": -4.7,
+   "PHI": -7.02,
+   "NO": -7.1,
    "IND": -7.67,
-   "MIA": -8.32,
-   "TEN": -9.34,
-   "LAC": -9.74,
-   "ARI": -10.03
+   "ARI": -7.84,
+   "MIA": -8.68,
+   "TEN": -8.85,
+   "LAC": -8.86
   }
  },
  "games": [
-  {
-   "week": 13,
-   "away": "DET",
-   "home": "ATL",
-   "kickoff_utc": "2026-12-06T18:00Z",
-   "market_home_margin": -5.5,
-   "market_total": 54.5,
-   "model_home_margin": -6.48,
-   "fair_home_margin": -5.99,
-   "p_home": 0.3286,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: DET -5.5]"
-  },
-  {
-   "week": 13,
-   "away": "JAX",
-   "home": "CHI",
-   "kickoff_utc": "2026-12-06T18:00Z",
-   "market_home_margin": 3.0,
-   "market_total": 44.5,
-   "model_home_margin": -3.61,
-   "fair_home_margin": -0.3,
-   "p_home": 0.491,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CHI -3]"
-  },
-  {
-   "week": 13,
-   "away": "CIN",
-   "home": "CLE",
-   "kickoff_utc": "2026-12-06T18:00Z",
-   "market_home_margin": -7.0,
-   "market_total": 42.5,
-   "model_home_margin": -7.52,
-   "fair_home_margin": -7.26,
-   "p_home": 0.2953,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CIN -7]"
-  },
-  {
-   "week": 13,
-   "away": "WAS",
-   "home": "TEN",
-   "kickoff_utc": "2026-12-06T18:00Z",
-   "market_home_margin": -3.5,
-   "market_total": 43.5,
-   "model_home_margin": -5.9,
-   "fair_home_margin": -4.7,
-   "p_home": 0.3638,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: WSH -3.5]"
-  },
-  {
-   "week": 13,
-   "away": "GB",
-   "home": "NO",
-   "kickoff_utc": "2026-12-06T18:00Z",
-   "market_home_margin": -5.5,
-   "market_total": 43.5,
-   "model_home_margin": -7.3,
-   "fair_home_margin": -6.4,
-   "p_home": 0.3177,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: GB -5.5]"
-  },
-  {
-   "week": 13,
-   "away": "SF",
-   "home": "NYG",
-   "kickoff_utc": "2026-12-06T18:00Z",
-   "market_home_margin": -6.5,
-   "market_total": 46.5,
-   "model_home_margin": -6.31,
-   "fair_home_margin": -6.4,
-   "p_home": 0.3176,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: SF -6.5]"
-  },
-  {
-   "week": 13,
-   "away": "LAC",
-   "home": "TB",
-   "kickoff_utc": "2026-12-06T18:00Z",
-   "market_home_margin": 6.0,
-   "market_total": 41.5,
-   "model_home_margin": 10.76,
-   "fair_home_margin": 8.38,
-   "p_home": 0.7326,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: TB -6]"
-  },
-  {
-   "week": 13,
-   "away": "MIA",
-   "home": "DEN",
-   "kickoff_utc": "2026-12-06T21:05Z",
-   "market_home_margin": 16.5,
-   "market_total": 36.5,
-   "model_home_margin": 9.54,
-   "fair_home_margin": 13.02,
-   "p_home": 0.8326,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: DEN -16.5]"
-  },
-  {
-   "week": 13,
-   "away": "PHI",
-   "home": "ARI",
-   "kickoff_utc": "2026-12-06T21:05Z",
-   "market_home_margin": -4.5,
-   "market_total": 38.5,
-   "model_home_margin": -1.46,
-   "fair_home_margin": -2.98,
-   "p_home": 0.4126,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: PHI -4.5]"
-  },
-  {
-   "week": 13,
-   "away": "CAR",
-   "home": "MIN",
-   "kickoff_utc": "2026-12-06T21:25Z",
-   "market_home_margin": 7.0,
-   "market_total": 44.5,
-   "model_home_margin": 2.35,
-   "fair_home_margin": 4.68,
-   "p_home": 0.6354,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: MIN -7]"
-  },
-  {
-   "week": 13,
-   "away": "BUF",
-   "home": "NE",
-   "kickoff_utc": "2026-12-06T21:25Z",
-   "market_home_margin": -8.5,
-   "market_total": 44.5,
-   "model_home_margin": -10.4,
-   "fair_home_margin": -9.45,
-   "p_home": 0.2419,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: BUF -8.5]"
-  },
-  {
-   "week": 13,
-   "away": "HOU",
-   "home": "PIT",
-   "kickoff_utc": "2026-12-07T01:20Z",
-   "market_home_margin": -2.5,
-   "market_total": 37.5,
-   "model_home_margin": -0.65,
-   "fair_home_margin": -1.58,
-   "p_home": 0.4535,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: HOU -2.5]"
-  },
-  {
-   "week": 13,
-   "away": "DAL",
-   "home": "SEA",
-   "kickoff_utc": "2026-12-08T01:15Z",
-   "market_home_margin": 6.5,
-   "market_total": 51.5,
-   "model_home_margin": 5.42,
-   "fair_home_margin": 5.96,
-   "p_home": 0.6706,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: SEA -6.5]"
-  },
   {
    "week": 14,
    "away": "MIN",
    "home": "NE",
    "kickoff_utc": "2026-12-11T01:15Z",
-   "market_home_margin": -6.0,
+   "market_home_margin": -4.5,
    "market_total": 39.5,
-   "model_home_margin": -4.32,
-   "fair_home_margin": -5.16,
-   "p_home": 0.3512,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: MIN -6]"
+   "model_home_margin": -4.4,
+   "fair_home_margin": -4.45,
+   "p_home": 0.3708,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: MIN -4.5]"
   },
   {
    "week": 14,
    "away": "KC",
    "home": "CIN",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": -1.5,
-   "market_total": 48.5,
-   "model_home_margin": -1.8,
-   "fair_home_margin": -1.65,
-   "p_home": 0.4514,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: KC -1.5]"
+   "market_home_margin": -2.5,
+   "market_total": 47.5,
+   "model_home_margin": -3.22,
+   "fair_home_margin": -2.86,
+   "p_home": 0.4161,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: KC -2.5]"
   },
   {
    "week": 14,
    "away": "ATL",
    "home": "CLE",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": 1.5,
-   "market_total": 40.5,
-   "model_home_margin": 1.37,
-   "fair_home_margin": 1.44,
-   "p_home": 0.5424,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CLE -1.5]"
+   "market_home_margin": 4.5,
+   "market_total": 36.5,
+   "model_home_margin": 2.29,
+   "fair_home_margin": 3.39,
+   "p_home": 0.5993,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CLE -4.5]"
   },
   {
    "week": 14,
    "away": "TEN",
    "home": "DET",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": 12.5,
-   "market_total": 55.5,
-   "model_home_margin": 16.12,
-   "fair_home_margin": 14.31,
-   "p_home": 0.8554,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: DET -12.5]"
+   "market_home_margin": 8.5,
+   "market_total": 54.5,
+   "model_home_margin": 15.56,
+   "fair_home_margin": 12.03,
+   "p_home": 0.8136,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: DET -8.5]"
   },
   {
    "week": 14,
    "away": "CHI",
    "home": "MIA",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": -15.5,
-   "market_total": 44.5,
-   "model_home_margin": -10.15,
-   "fair_home_margin": -12.82,
-   "p_home": 0.1711,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CHI -15.5]"
+   "market_home_margin": -16.5,
+   "market_total": 43.5,
+   "model_home_margin": -11.34,
+   "fair_home_margin": -13.92,
+   "p_home": 0.1512,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CHI -16.5]"
   },
   {
    "week": 14,
    "away": "DEN",
    "home": "NYJ",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": -3.5,
+   "market_home_margin": -3.0,
    "market_total": 42.5,
-   "model_home_margin": -0.35,
-   "fair_home_margin": -1.92,
-   "p_home": 0.4434,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: DEN -3.5]"
+   "model_home_margin": -0.98,
+   "fair_home_margin": -1.99,
+   "p_home": 0.4414,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: DEN -3]"
   },
   {
    "week": 14,
    "away": "IND",
    "home": "PHI",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": 3.5,
-   "market_total": 42.5,
-   "model_home_margin": 2.1,
-   "fair_home_margin": 2.8,
-   "p_home": 0.5822,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: PHI -3.5]"
+   "market_home_margin": 3.0,
+   "market_total": 41.5,
+   "model_home_margin": 2.15,
+   "fair_home_margin": 2.58,
+   "p_home": 0.5757,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: PHI -3]"
   },
   {
    "week": 14,
@@ -315,35 +152,35 @@
    "home": "WAS",
    "kickoff_utc": "2026-12-13T18:00Z",
    "market_home_margin": -2.5,
-   "market_total": 46.5,
-   "model_home_margin": -2.42,
-   "fair_home_margin": -2.46,
-   "p_home": 0.4277,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: HOU -2.5]"
+   "market_total": 44.5,
+   "model_home_margin": -2.51,
+   "fair_home_margin": -2.5,
+   "p_home": 0.4264,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: HOU -2.5]"
   },
   {
    "week": 14,
    "away": "NO",
    "home": "CAR",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": 6.5,
-   "market_total": 44.5,
-   "model_home_margin": 9.41,
-   "fair_home_margin": 7.96,
-   "p_home": 0.7222,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CAR -6.5]"
+   "market_home_margin": 5.5,
+   "market_total": 45.5,
+   "model_home_margin": 9.31,
+   "fair_home_margin": 7.41,
+   "p_home": 0.7083,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: CAR -5.5]"
   },
   {
    "week": 14,
    "away": "TB",
    "home": "BAL",
    "kickoff_utc": "2026-12-13T18:00Z",
-   "market_home_margin": 1.5,
+   "market_home_margin": 2.5,
    "market_total": 43.5,
-   "model_home_margin": -0.46,
-   "fair_home_margin": 0.52,
-   "p_home": 0.5153,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: BAL -1.5]"
+   "model_home_margin": -0.64,
+   "fair_home_margin": 0.93,
+   "p_home": 0.5274,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: BAL -2.5]"
   },
   {
    "week": 14,
@@ -351,23 +188,23 @@
    "home": "LV",
    "kickoff_utc": "2026-12-13T21:05Z",
    "market_home_margin": 3.0,
-   "market_total": 42.5,
-   "model_home_margin": 6.18,
-   "fair_home_margin": 4.59,
-   "p_home": 0.6331,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: LV -3]"
+   "market_total": 43.5,
+   "model_home_margin": 5.65,
+   "fair_home_margin": 4.33,
+   "p_home": 0.6257,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: LV -3]"
   },
   {
    "week": 14,
    "away": "LAR",
    "home": "SF",
    "kickoff_utc": "2026-12-13T21:25Z",
-   "market_home_margin": 3.5,
-   "market_total": null,
-   "model_home_margin": 4.44,
-   "fair_home_margin": 3.97,
-   "p_home": 0.6156,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: SF -3.5]"
+   "market_home_margin": 5.5,
+   "market_total": 46.5,
+   "model_home_margin": 7.73,
+   "fair_home_margin": 6.62,
+   "p_home": 0.6879,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: SF -5.5]"
   },
   {
    "week": 14,
@@ -375,35 +212,35 @@
    "home": "SEA",
    "kickoff_utc": "2026-12-13T21:25Z",
    "market_home_margin": 7.0,
-   "market_total": 41.5,
-   "model_home_margin": 4.92,
-   "fair_home_margin": 5.96,
-   "p_home": 0.6706,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: SEA -7]"
+   "market_total": 40.5,
+   "model_home_margin": 6.06,
+   "fair_home_margin": 6.53,
+   "p_home": 0.6857,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: SEA -7]"
   },
   {
    "week": 14,
    "away": "BUF",
    "home": "GB",
    "kickoff_utc": "2026-12-14T01:20Z",
-   "market_home_margin": -3.0,
-   "market_total": 46.5,
-   "model_home_margin": -4.55,
-   "fair_home_margin": -3.77,
-   "p_home": 0.3899,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: BUF -3]"
+   "market_home_margin": -2.5,
+   "market_total": 49.5,
+   "model_home_margin": -3.57,
+   "fair_home_margin": -3.04,
+   "p_home": 0.411,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: BUF -2.5]"
   },
   {
    "week": 14,
    "away": "PIT",
    "home": "JAX",
    "kickoff_utc": "2026-12-15T01:15Z",
-   "market_home_margin": 7.0,
-   "market_total": 42.5,
-   "model_home_margin": 10.1,
-   "fair_home_margin": 8.55,
-   "p_home": 0.7367,
-   "source": "fair-line model (W13 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: JAX -7]"
+   "market_home_margin": 6.5,
+   "market_total": 39.5,
+   "model_home_margin": 9.29,
+   "fair_home_margin": 7.89,
+   "p_home": 0.7206,
+   "source": "fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [Draft Kings via ESPN scoreboard: JAX -6.5]"
   },
   {
    "week": 15,
@@ -412,10 +249,10 @@
    "kickoff_utc": "2026-12-18T01:15Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -16.4,
-   "fair_home_margin": -16.4,
-   "p_home": 0.1122,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -18.21,
+   "fair_home_margin": -18.21,
+   "p_home": 0.0886,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -424,10 +261,10 @@
    "kickoff_utc": "2026-12-19T22:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -9.34,
-   "fair_home_margin": -9.34,
-   "p_home": 0.2446,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -9.93,
+   "fair_home_margin": -9.93,
+   "p_home": 0.231,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -436,10 +273,10 @@
    "kickoff_utc": "2026-12-20T01:20Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 6.14,
-   "fair_home_margin": 6.14,
-   "p_home": 0.6753,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 4.79,
+   "fair_home_margin": 4.79,
+   "p_home": 0.6388,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -448,10 +285,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 11.74,
-   "fair_home_margin": 11.74,
-   "p_home": 0.8077,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 12.56,
+   "fair_home_margin": 12.56,
+   "p_home": 0.824,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -460,10 +297,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -0.16,
-   "fair_home_margin": -0.16,
-   "p_home": 0.4951,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 0.32,
+   "fair_home_margin": 0.32,
+   "p_home": 0.5093,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -472,10 +309,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 4.68,
-   "fair_home_margin": 4.68,
-   "p_home": 0.6355,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 3.17,
+   "fair_home_margin": 3.17,
+   "p_home": 0.5929,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -484,10 +321,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 3.78,
-   "fair_home_margin": 3.78,
-   "p_home": 0.6102,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 4.09,
+   "fair_home_margin": 4.09,
+   "p_home": 0.6189,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -496,10 +333,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 7.9,
-   "fair_home_margin": 7.9,
-   "p_home": 0.7209,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 8.16,
+   "fair_home_margin": 8.16,
+   "p_home": 0.7273,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -508,10 +345,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 2.27,
-   "fair_home_margin": 2.27,
-   "p_home": 0.5667,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 1.6,
+   "fair_home_margin": 1.6,
+   "p_home": 0.5473,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -520,10 +357,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -3.67,
-   "fair_home_margin": -3.67,
-   "p_home": 0.393,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -2.53,
+   "fair_home_margin": -2.53,
+   "p_home": 0.4258,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -532,10 +369,10 @@
    "kickoff_utc": "2026-12-20T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -4.95,
-   "fair_home_margin": -4.95,
-   "p_home": 0.357,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -4.79,
+   "fair_home_margin": -4.79,
+   "p_home": 0.3613,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -544,10 +381,10 @@
    "kickoff_utc": "2026-12-20T21:05Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -6.4,
-   "fair_home_margin": -6.4,
-   "p_home": 0.3176,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -4.44,
+   "fair_home_margin": -4.44,
+   "p_home": 0.3711,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -556,10 +393,10 @@
    "kickoff_utc": "2026-12-20T21:25Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -3.28,
-   "fair_home_margin": -3.28,
-   "p_home": 0.404,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -3.77,
+   "fair_home_margin": -3.77,
+   "p_home": 0.3899,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -568,10 +405,10 @@
    "kickoff_utc": "2026-12-20T21:25Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 6.87,
-   "fair_home_margin": 6.87,
-   "p_home": 0.6946,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 7.04,
+   "fair_home_margin": 7.04,
+   "p_home": 0.6991,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -580,10 +417,10 @@
    "kickoff_utc": "2026-12-21T01:20Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -1.9,
-   "fair_home_margin": -1.9,
-   "p_home": 0.444,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -1.35,
+   "fair_home_margin": -1.35,
+   "p_home": 0.4601,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 15,
@@ -592,10 +429,10 @@
    "kickoff_utc": "2026-12-22T01:15Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 14.93,
-   "fair_home_margin": 14.93,
-   "p_home": 0.8656,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 14.51,
+   "fair_home_margin": 14.51,
+   "p_home": 0.8587,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -604,10 +441,10 @@
    "kickoff_utc": "2026-12-25T01:15Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -7.55,
-   "fair_home_margin": -7.55,
-   "p_home": 0.2879,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -7.02,
+   "fair_home_margin": -7.02,
+   "p_home": 0.3015,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -616,10 +453,10 @@
    "kickoff_utc": "2026-12-25T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 2.91,
-   "fair_home_margin": 2.91,
-   "p_home": 0.5854,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 3.28,
+   "fair_home_margin": 3.28,
+   "p_home": 0.596,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -628,10 +465,10 @@
    "kickoff_utc": "2026-12-25T21:30Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -6.75,
-   "fair_home_margin": -6.75,
-   "p_home": 0.3087,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -5.38,
+   "fair_home_margin": -5.38,
+   "p_home": 0.3451,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -640,10 +477,10 @@
    "kickoff_utc": "2026-12-26T01:15Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 0.05,
-   "fair_home_margin": 0.05,
-   "p_home": 0.5016,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 1.29,
+   "fair_home_margin": 1.29,
+   "p_home": 0.5379,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -652,10 +489,10 @@
    "kickoff_utc": "2026-12-27T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -0.72,
-   "fair_home_margin": -0.72,
-   "p_home": 0.4787,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -0.67,
+   "fair_home_margin": -0.67,
+   "p_home": 0.4802,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -664,10 +501,10 @@
    "kickoff_utc": "2026-12-27T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -12.37,
-   "fair_home_margin": -12.37,
-   "p_home": 0.1798,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -10.91,
+   "fair_home_margin": -10.91,
+   "p_home": 0.2096,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -676,10 +513,10 @@
    "kickoff_utc": "2026-12-27T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 5.31,
-   "fair_home_margin": 5.31,
-   "p_home": 0.6531,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 6.36,
+   "fair_home_margin": 6.36,
+   "p_home": 0.6811,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -688,10 +525,10 @@
    "kickoff_utc": "2026-12-27T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 0.3,
-   "fair_home_margin": 0.3,
-   "p_home": 0.5089,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 0.8,
+   "fair_home_margin": 0.8,
+   "p_home": 0.5235,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -700,10 +537,10 @@
    "kickoff_utc": "2026-12-27T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 2.92,
-   "fair_home_margin": 2.92,
-   "p_home": 0.5856,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 1.67,
+   "fair_home_margin": 1.67,
+   "p_home": 0.5493,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -712,10 +549,10 @@
    "kickoff_utc": "2026-12-27T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 4.64,
-   "fair_home_margin": 4.64,
-   "p_home": 0.6346,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 2.24,
+   "fair_home_margin": 2.24,
+   "p_home": 0.5659,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -724,10 +561,10 @@
    "kickoff_utc": "2026-12-27T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 3.31,
-   "fair_home_margin": 3.31,
-   "p_home": 0.5969,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 3.15,
+   "fair_home_margin": 3.15,
+   "p_home": 0.5922,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -736,10 +573,10 @@
    "kickoff_utc": "2026-12-27T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 1.88,
-   "fair_home_margin": 1.88,
-   "p_home": 0.5555,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 0.74,
+   "fair_home_margin": 0.74,
+   "p_home": 0.5218,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -748,10 +585,10 @@
    "kickoff_utc": "2026-12-27T21:05Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 5.77,
-   "fair_home_margin": 5.77,
-   "p_home": 0.6656,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 5.65,
+   "fair_home_margin": 5.65,
+   "p_home": 0.6623,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -760,10 +597,10 @@
    "kickoff_utc": "2026-12-27T21:25Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 2.84,
-   "fair_home_margin": 2.84,
-   "p_home": 0.5832,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 0.1,
+   "fair_home_margin": 0.1,
+   "p_home": 0.5028,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -772,10 +609,10 @@
    "kickoff_utc": "2026-12-28T01:20Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -7.09,
-   "fair_home_margin": -7.09,
-   "p_home": 0.2998,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -7.21,
+   "fair_home_margin": -7.21,
+   "p_home": 0.2967,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 16,
@@ -784,10 +621,10 @@
    "kickoff_utc": "2026-12-29T01:15Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 6.43,
-   "fair_home_margin": 6.43,
-   "p_home": 0.6832,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 6.85,
+   "fair_home_margin": 6.85,
+   "p_home": 0.6941,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -796,10 +633,10 @@
    "kickoff_utc": "2027-01-01T01:15Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 10.14,
-   "fair_home_margin": 10.14,
-   "p_home": 0.7737,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 8.82,
+   "fair_home_margin": 8.82,
+   "p_home": 0.7431,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -808,10 +645,10 @@
    "kickoff_utc": "2027-01-03T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -2.16,
-   "fair_home_margin": -2.16,
-   "p_home": 0.4365,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -2.63,
+   "fair_home_margin": -2.63,
+   "p_home": 0.4229,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -820,10 +657,10 @@
    "kickoff_utc": "2027-01-03T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -17.74,
-   "fair_home_margin": -17.74,
-   "p_home": 0.0945,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -16.81,
+   "fair_home_margin": -16.81,
+   "p_home": 0.1065,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -832,10 +669,10 @@
    "kickoff_utc": "2027-01-03T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -4.2,
-   "fair_home_margin": -4.2,
-   "p_home": 0.3779,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -3.57,
+   "fair_home_margin": -3.57,
+   "p_home": 0.3958,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -844,10 +681,10 @@
    "kickoff_utc": "2027-01-03T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 11.87,
-   "fair_home_margin": 11.87,
-   "p_home": 0.8103,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 11.8,
+   "fair_home_margin": 11.8,
+   "p_home": 0.8089,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -856,10 +693,10 @@
    "kickoff_utc": "2027-01-03T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 5.68,
-   "fair_home_margin": 5.68,
-   "p_home": 0.6631,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 5.99,
+   "fair_home_margin": 5.99,
+   "p_home": 0.6715,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -868,10 +705,10 @@
    "kickoff_utc": "2027-01-03T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 6.34,
-   "fair_home_margin": 6.34,
-   "p_home": 0.6808,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 7.35,
+   "fair_home_margin": 7.35,
+   "p_home": 0.707,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -880,10 +717,10 @@
    "kickoff_utc": "2027-01-03T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 1.0,
-   "fair_home_margin": 1.0,
-   "p_home": 0.5294,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 0.73,
+   "fair_home_margin": 0.73,
+   "p_home": 0.5216,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -892,10 +729,10 @@
    "kickoff_utc": "2027-01-03T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -7.67,
-   "fair_home_margin": -7.67,
-   "p_home": 0.285,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -7.36,
+   "fair_home_margin": -7.36,
+   "p_home": 0.2928,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -904,10 +741,10 @@
    "kickoff_utc": "2027-01-03T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -14.79,
-   "fair_home_margin": -14.79,
-   "p_home": 0.1367,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -14.64,
+   "fair_home_margin": -14.64,
+   "p_home": 0.1391,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -916,10 +753,10 @@
    "kickoff_utc": "2027-01-03T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -2.51,
-   "fair_home_margin": -2.51,
-   "p_home": 0.4264,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -2.76,
+   "fair_home_margin": -2.76,
+   "p_home": 0.4191,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -928,10 +765,10 @@
    "kickoff_utc": "2027-01-03T18:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -1.24,
-   "fair_home_margin": -1.24,
-   "p_home": 0.4634,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -2.21,
+   "fair_home_margin": -2.21,
+   "p_home": 0.4351,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -940,10 +777,10 @@
    "kickoff_utc": "2027-01-03T21:05Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -3.47,
-   "fair_home_margin": -3.47,
-   "p_home": 0.3986,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -1.64,
+   "fair_home_margin": -1.64,
+   "p_home": 0.4516,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -952,10 +789,10 @@
    "kickoff_utc": "2027-01-03T21:25Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -0.46,
-   "fair_home_margin": -0.46,
-   "p_home": 0.4865,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 0.45,
+   "fair_home_margin": 0.45,
+   "p_home": 0.5134,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -964,10 +801,10 @@
    "kickoff_utc": "2027-01-04T01:20Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 16.72,
-   "fair_home_margin": 16.72,
-   "p_home": 0.8923,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 19.38,
+   "fair_home_margin": 19.38,
+   "p_home": 0.9244,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 17,
@@ -976,10 +813,10 @@
    "kickoff_utc": "2027-01-05T01:15Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 1.43,
-   "fair_home_margin": 1.43,
-   "p_home": 0.5422,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 2.38,
+   "fair_home_margin": 2.38,
+   "p_home": 0.5699,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -988,10 +825,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 11.59,
-   "fair_home_margin": 11.59,
-   "p_home": 0.8047,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 10.86,
+   "fair_home_margin": 10.86,
+   "p_home": 0.7894,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1000,10 +837,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 10.52,
-   "fair_home_margin": 10.52,
-   "p_home": 0.7822,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 8.05,
+   "fair_home_margin": 8.05,
+   "p_home": 0.7246,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1012,10 +849,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 10.96,
-   "fair_home_margin": 10.96,
-   "p_home": 0.7916,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 10.93,
+   "fair_home_margin": 10.93,
+   "p_home": 0.7909,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1024,10 +861,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -1.87,
-   "fair_home_margin": -1.87,
-   "p_home": 0.445,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -1.33,
+   "fair_home_margin": -1.33,
+   "p_home": 0.4609,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1036,10 +873,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -14.6,
-   "fair_home_margin": -14.6,
-   "p_home": 0.1397,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -13.96,
+   "fair_home_margin": -13.96,
+   "p_home": 0.1505,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1048,10 +885,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 16.05,
-   "fair_home_margin": 16.05,
-   "p_home": 0.8828,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 15.66,
+   "fair_home_margin": 15.66,
+   "p_home": 0.8769,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1060,10 +897,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 2.95,
-   "fair_home_margin": 2.95,
-   "p_home": 0.5864,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 1.71,
+   "fair_home_margin": 1.71,
+   "p_home": 0.5505,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1072,10 +909,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 0.05,
-   "fair_home_margin": 0.05,
-   "p_home": 0.5016,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -0.31,
+   "fair_home_margin": -0.31,
+   "p_home": 0.4909,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1084,10 +921,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 5.88,
-   "fair_home_margin": 5.88,
-   "p_home": 0.6685,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 6.63,
+   "fair_home_margin": 6.63,
+   "p_home": 0.6883,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1096,10 +933,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -4.9,
-   "fair_home_margin": -4.9,
-   "p_home": 0.3582,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -5.16,
+   "fair_home_margin": -5.16,
+   "p_home": 0.351,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1108,10 +945,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 8.92,
-   "fair_home_margin": 8.92,
-   "p_home": 0.7455,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 8.37,
+   "fair_home_margin": 8.37,
+   "p_home": 0.7324,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1120,10 +957,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -16.69,
-   "fair_home_margin": -16.69,
-   "p_home": 0.1082,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -17.2,
+   "fair_home_margin": -17.2,
+   "p_home": 0.1013,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1132,10 +969,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -0.28,
-   "fair_home_margin": -0.28,
-   "p_home": 0.4917,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -0.09,
+   "fair_home_margin": -0.09,
+   "p_home": 0.4973,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1144,10 +981,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 5.23,
-   "fair_home_margin": 5.23,
-   "p_home": 0.6508,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 4.82,
+   "fair_home_margin": 4.82,
+   "p_home": 0.6394,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1156,10 +993,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": -0.78,
-   "fair_home_margin": -0.78,
-   "p_home": 0.477,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": -1.09,
+   "fair_home_margin": -1.09,
+   "p_home": 0.4679,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   },
   {
    "week": 18,
@@ -1168,10 +1005,10 @@
    "kickoff_utc": "2027-01-10T05:00Z",
    "market_home_margin": null,
    "market_total": null,
-   "model_home_margin": 12.82,
-   "fair_home_margin": 12.82,
-   "p_home": 0.8289,
-   "source": "fair-line model only (W13 ratings + ADJ; no market line posted yet)"
+   "model_home_margin": 11.86,
+   "fair_home_margin": 11.86,
+   "p_home": 0.8101,
+   "source": "fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)"
   }
  ]
 }

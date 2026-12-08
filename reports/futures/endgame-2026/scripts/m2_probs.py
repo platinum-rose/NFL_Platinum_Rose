@@ -1,5 +1,5 @@
 """M2 step 3: win probability for every remaining 2026 REG game, with its source recorded.
-Model = the team's own W13 fair-line model (reports/intel/w13-model/fair_lines_w13.py: 0.40*SRS + 0.40*FTN EPA/play (OLS pts)
+Model = the team's own W13 fair-line model (reports/intel/w14-model/fair_lines_w14.py: 0.40*SRS + 0.40*FTN EPA/play (OLS pts)
 + 0.20*net YPP (OLS pts) + HFA 1.5 + QB/injury ADJ), executed here up to its market-loading line so the ratings are identical.
 Per game:  market (DraftKings via ESPN scoreboard, fetched in m2_fetch_espn.py) exists -> fair = market + 0.50*(model - market)
            (the team's standing 50% shrink, per fair-line-backtest-2026.md);  no market (W15-18) -> fair = model.
@@ -7,12 +7,12 @@ P(home win) = Phi(fair_home_margin / 13.5). ADJ overrides from ESPN injuries fee
 Run from repo root. Out: reports/futures/endgame-2026/m2/game-probs.json"""
 import os, json, math, sys
 R = os.getcwd(); H = os.path.join(R, 'reports/futures/endgame-2026')
-src = open(os.path.join(R, 'reports/intel/w13-model/fair_lines_w13.py'), encoding='utf-8').read()
-ns = {'__file__': os.path.join(R, 'reports/intel/w13-model/fair_lines_w13.py')}
-exec(compile(src[:src.index('MKT_P =')], 'fair_lines_w13.py(head)', 'exec'), ns)
+src = open(os.path.join(R, 'reports/intel/w14-model/fair_lines_w14.py'), encoding='utf-8').read()
+ns = {'__file__': os.path.join(R, 'reports/intel/w14-model/fair_lines_w14.py')}
+exec(compile(src[:src.index('MKT_P =')], 'fair_lines_w14.py(head)', 'exec'), ns)
 SIGMA, HFA, SHRINK = 13.5, ns['HFA'], ns['SHRINK']
 ADJ = {t: v[0] for t, v in ns['ADJ'].items()}
-ADJ_OVERRIDE = {'LAC': (-0.3, "ESPN injuries 12/3: Herbert (concussion) FULL practice Thu -> use the W13 model's 'Herbert plays' scenario (-0.3)")}
+ADJ_OVERRIDE = {}  # W14 Tue 12/8: W13 LAC override retired; ADJ = fair_lines_w14.py Tuesday v0 (carried W13 QB/long-term set)
 for t, (v, why) in ADJ_OVERRIDE.items(): ADJ[t] = v
 WATCH = ['LAR: Stafford (shoulder) questionable after TNF 12/3 (McVay expects him to play) - no extra ADJ applied',
          'SF: Purdy limited Thu 12/3 - W13 50/50 blend (-3.0) kept', 'NYG: Jameis Winston (hamstring) limited Thu - no ADJ',
@@ -23,7 +23,7 @@ Phi = lambda x: 0.5 * (1 + math.erf(x / math.sqrt(2)))
 fx = {'WSH': 'WAS', 'LA': 'LAR'}
 games = json.load(open(os.path.join(H, 'm2/games-2026.json')))['games']
 mkt = {}
-for wk in range(13, 19):
+for wk in range(14, 19):
     for e in json.load(open(os.path.join(H, f'm2/raw/scoreboard-w{wk:02d}.json')))['events']:
         c = e['competitions'][0]; o = (c.get('odds') or [None])[0]
         t = {x['homeAway']: fx.get(x['team']['abbreviation'], x['team']['abbreviation']) for x in c['competitors']}
@@ -36,9 +36,9 @@ for g in games:
     model = power[h] - power[a] + (0 if g['neutral'] else HFA)
     m = mkt.get((wk, a, h))
     if m:
-        fair = m[0] + SHRINK * (model - m[0]); srcs = f'fair-line model (W13 ratings) shrunk 50% to market [{m[2]}]'
+        fair = m[0] + SHRINK * (model - m[0]); srcs = f'fair-line model (W14 Tue 12/8 ratings) shrunk 50% to market [{m[2]}]'
     else:
-        fair = model; srcs = 'fair-line model only (W13 ratings + ADJ; no market line posted yet)'
+        fair = model; srcs = 'fair-line model only (W14 Tue 12/8 ratings + ADJ; no market line posted yet)'
     out.append(dict(week=wk, away=a, home=h, kickoff_utc=g['kickoff_utc'], market_home_margin=m[0] if m else None, market_total=m[1] if m else None,
                     model_home_margin=round(model, 2), fair_home_margin=round(fair, 2), p_home=round(Phi(fair / SIGMA), 4), source=srcs))
 meta = dict(generated_from='reports/futures/endgame-2026/scripts/m2_probs.py', sigma=SIGMA, hfa=HFA, shrink=SHRINK, ftn=ns['FTN_NOTE'],

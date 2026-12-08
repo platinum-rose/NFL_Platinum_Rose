@@ -12,6 +12,6 @@
 Scripts (reports/futures/endgame-2026/scripts/): m2_fetch_espn.py -> m2_check_schedule.py -> m2_probs.py -> m2_sim.py N SEED W -> m2_analyze.py; m2_fetch_kalshi.py;
 tiebreakers.py (engine, rules text cited from nfl.com/standings/tie-breaking-procedures) + test_tiebreakers.py. Run from repo root.
 
-Known limits: injury ADJ held at the 12/2-3 W13 set for W14-18; W15-18 are model-only (no market yet); net-TD tiebreaker not simulated;
+Re-run 2026-12-08 (W14 Tue v0, see W14-HEDGE-FLAG.md; 12/3 outputs in archive-2026-12-03/). Known limits: injury ADJ = W13 QB/long-term set carried for W14-18; W15-18 are model-only (no market yet); net-TD tiebreaker not simulated;
 FPI snapshot predates TNF; NYT/Upshot not available. Biggest model-vs-market disagreement: KC wins AFC West 76% (Kalshi 55, FPI 44 pre-TNF) —
 our ratings have KC +9.5 vs DEN -0.3 (DEN 8-3 on +4 point differential). CLE 37% vs FPI 14 / Kalshi 28; HOU 34% vs 44-48.

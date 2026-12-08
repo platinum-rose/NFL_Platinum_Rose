@@ -1,27 +1,23 @@
-# W14 hedge flag — Kalshi $25.01 bonus (expires ~12/14 6:30 PM PT) + BEO $17.39 free-bet cash
-Prepared 2026-12-03 ~11 PM PT from m2/PLAYOFF-ODDS.md (40k sims) and live Kalshi prices (m2/raw/kalshi-markets.json, KXNFLGAME pull 12/3).
-Flag only: nothing placed. Andy decides; re-check prices before placing.
+# W14 hedge flag (refresh) — GB bubble, Kalshi bonus (if still unused, expires ~12/14 6:30 PM PT), BEO $17.39 free-bet cash
+Refreshed 2026-12-08 ~12:00 PM PT by Claude Team 2 lane 2 from the M2 engine re-run after W13 (40k sims, m2/PLAYOFF-ODDS.md,
+m2/playoff-odds-2026-12-08.json) and Kalshi prices pulled 12/8 19:48Z. FLAG ONLY: nothing placed. 12/3 version: m2/archive-2026-12-03/.
+Inputs: fair_lines_w14.py TUESDAY v0 (ADJ = W13 QB/long-term set carried; first W14 practice reports Wed) shrunk 50% to DK (ESPN) for W14;
+W15-18 model-only. FTN EPA/play is the 12/2 export (thru W12). FPI comparison column is the stale 12/3 snapshot.
 
-## Why Green Bay
-- GB is the biggest futures exposure: 19 open tickets, $235.12 staked ($226.00 counts vs bankroll = 44% of the $513.27 outlay).
-- GB is BUBBLE: 25.5% playoffs (FPI 18.1, Kalshi 27.5). 0% if it wins 2 or fewer of its last 6; 38% at 4 wins; 88% at 5.
-- Must-wins: W13 @NO, W15 vs MIA, W16 @CHI, W18 vs DET. W14 vs BUF (SNF 12/13 5:20 PM PT) moves GB 38.0% (W) vs 17.5% (L).
+## GB (biggest futures exposure: 19 open tickets / $235.12 staked per the 12/3 flag)
+- GB 7-5, BUBBLE 29.0% playoffs (12/3: 25.5%). Kalshi make-playoffs YES 31/32c (mid 31.5) -> NO ask ~69c; our fair NO 71.0% -> ~+2c (thin).
+- W14 BUF@GB (SNF 12/13 5:20 PM PT): GB win 42.0% playoffs vs loss 19.9%. Our P(GB) 41.0% (fair GB +3.0; DK GB +2.5, BUF -144).
+- W15 MIA@GB is a must-win (32.5% W / 13.3% L).
+- Candidate A (unchanged, still preferred if the bonus is unused): Kalshi "Packers make playoffs — NO" ~69c. Pays in every GB-miss world.
+  Still CHECK in the app that the bonus can buy a market settling after the bonus expiry; if not, Candidate B.
+- Candidate B: Kalshi BUF over GB (game market not pulled today; re-check price). Our P(BUF) 59.0% -> fair ~59c; buy only at <=57c.
+  Stacks BUF exposure (BUF 100% playoffs, 69.2% #1 seed) rather than hedging it.
+- BEO $17.39 free-bet cash: BUF ML only if better than -144 (our 59% fair ~ -144, so no edge at DK's price); otherwise hold for M4.
 
-## Candidate A (preferred): Kalshi "Packers make playoffs — NO" with the $25.01 bonus
-- Price 12/3: YES 27/28 bid/ask -> NO ask ~73c. Our fair NO = 74.5% (FPI 81.9%). Small +EV by our model, larger by FPI.
-- $25.01 -> ~34 contracts -> ~$34 if GB misses. Pays in every GB-miss world, which is when the $226 of GB tickets dies.
-- Settles in January, so the bonus is spent before 12/14 but the position runs past it. CHECK in the Kalshi app that the bonus
-  can buy a market that settles after the bonus expiry; if not, use Candidate B.
-
-## Candidate B: Kalshi KXNFLGAME-26DEC13BUFGB-BUF (Bills beat Packers, W14 SNF)
-- Price 12/3: BUF 58/61c. Our P(BUF) 61.0% (fair line BUF -3.8; DK BUF -3) -> ~0 edge at 61c.
-- $25.01 -> ~41 contracts -> ~$41 if BUF wins (settles 12/13, before expiry). A BUF win drops GB to 17.5% and also helps the
-  BUF SB / #1-seed tickets (BUF #1 seed 82%), so this is GB-loss insurance that stacks BUF exposure rather than hedging it.
-
-## BEO $17.39 free-bet cash
-- Same idea as B at BEO if BUF ML is better than -156 (our 61% fair). Otherwise hold it: the bigger hedges come in M4
-  (playoff_hedge_planner.py), when GB/SEA/LAR either clinch or fall out.
-
-## Other W14 games that move Andy's bubble teams (playoff pts swing, + = result shown helps)
-- LAR@SF: SF win = GB +10, SEA +13 (Andy holds 5 SEA, 2 LAR tickets). Kalshi SF 66/67c; our P(SF) 61.6% -> SF is ~5c rich on Kalshi.
-- NYG@SEA: SEA win = SEA +23 (W 43.7 / L 20.7), GB +6. Kalshi SEA 73/75c; our P(SEA) 67.1% -> SEA ~7c rich; not a buy.
+## Other W14 games that move Andy's bubble teams (playoff % if result helps / hurts)
+- NYG@SEA: SEA 51.5 (W) / 26.7 (L); SEA 43.7% now, Kalshi 50/52c -> SEA YES rich by ~7c vs ours; not a buy.
+- LAR@SF: LAR 60.1 (W) / 26.6 (L); LAR 37.3%, Kalshi 36/37c ~ fair.
+- MIN@NE (TNF): NE +32 / CLE -15 swing game (Andy holds no CLE/NE futures per positions file).
+## Caveats
+- Model-vs-market gaps > 8 pts: KC div 69.2 vs Kalshi 54.5; CLE playoffs 55.9 vs FPI 14.2 (stale) / Kalshi 49.5; HOU 5.1 vs FPI 44.2 (stale) / Kalshi 11.5.
+- Re-run after Wed/Fri practice reports (ADJ), the 12/9 FTN export (thru W13), and a fresh FPI snapshot.

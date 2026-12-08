@@ -1,6 +1,6 @@
 """M2 steps 4-6 report: aggregate sim chunks -> odds table, leverage, public-odds gaps, buckets, bubble paths.
 Usage (repo root): python3 reports/futures/endgame-2026/scripts/m2_analyze.py [chunk seeds...]  (default 1 2 3 4)
-Out: m2/playoff-odds-2026-12-03.json, m2/PLAYOFF-ODDS.md"""
+Out: m2/playoff-odds-2026-12-08.json, m2/PLAYOFF-ODDS.md"""
 import os, sys, json, numpy as np, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tiebreakers import TEAMS, IDX, DIV_OF, CONF_OF
@@ -68,15 +68,15 @@ for t, r in rows.items():
         dlt = cond[k][0][i]
         if abs(dlt) >= 0.02: help_[g['week']].append((g['away'] + '@' + g['home'], g['home'] if dlt > 0 else g['away'], round(float(abs(dlt)) * 100, 1)))
     bub[t] = dict(own=own, po_by_remaining_wins=by_w, outside_help={w: sorted(v, key=lambda x: -x[2])[:3] for w, v in sorted(help_.items())})
-out = dict(n_sims=int(N), chunks=seeds_, generated='2026-12-03 (PT) after TNF KC 17-10 at LAR', rows=rows, leverage=lev_sorted, bubble=bub, probs_meta=P['meta'])
-json.dump(out, open(os.path.join(M2, 'playoff-odds-2026-12-03.json'), 'w'), indent=1, default=float)
+out = dict(n_sims=int(N), chunks=seeds_, generated='2026-12-08 (PT) after W13 MNF, before W14 TNF (Claude Team 2 lane 2)', rows=rows, leverage=lev_sorted, bubble=bub, probs_meta=P['meta'])
+json.dump(out, open(os.path.join(M2, 'playoff-odds-2026-12-08.json'), 'w'), indent=1, default=float)
 # ---- markdown
 pc = lambda x: f'{100 * x:.1f}'
-L = ['# Playoff odds — futures endgame M2 (2026-12-03, after TNF)', '',
-     f'{N:,} Monte Carlo seasons of the 92 remaining games (13 rest-of-W13 + 79 W14-18) through the official NFL tiebreaker engine (`scripts/tiebreakers.py`, 10/10 tests incl. 2025 seeds).',
-     'Game probabilities: `m2/game-probs.json` (fair-line model shrunk 50% to DraftKings lines for W13-14; model-only W15-18; sigma 13.5). Sources per game are recorded there.',
-     'Buckets: SAFE >= 90% playoffs · BUBBLE 20-90% · LONGSHOT 1-20% · DEAD < 1%. CLINCHED: none — the ESPN standings feed shows no clinch/elimination markers as of 12/3.',
-     'Gap flags: |ours - public| > 8 pts. FPI = ESPN FPI projections page (updated 12/3, before TNF). Kalshi = mid of yes bid/ask, fetched 12/3 ~10:45 PM PT. NYT/Upshot simulator: no public 2026 page found (interactive/paywalled) - not compared.', '']
+L = ['# Playoff odds — futures endgame M2 (2026-12-08, after W13, before W14 TNF)', '',
+     f'{N:,} Monte Carlo seasons of the 79 remaining games (W14-18) through the official NFL tiebreaker engine (`scripts/tiebreakers.py`, 10/10 tests incl. 2025 seeds).',
+     'Game probabilities: `m2/game-probs.json` (fair-line model shrunk 50% to DraftKings lines for W14; model-only W15-18; sigma 13.5). Sources per game are recorded there.',
+     'Buckets: SAFE >= 90% playoffs · BUBBLE 20-90% · LONGSHOT 1-20% · DEAD < 1%. CLINCHED: none — the ESPN standings feed shows no clinch/elimination markers as of the 12/8 fetch.',
+     'Gap flags: |ours - public| > 8 pts. FPI = ESPN FPI projections page (12/3 snapshot, STALE: predates W13 results). Kalshi = mid of yes bid/ask, fetched 12/8 ~11:55 AM PT. NYT/Upshot simulator: no public 2026 page found (interactive/paywalled) - not compared.', '']
 for conf in ('AFC', 'NFC'):
     L += [f'## {conf}', '', '| team | rec | bucket | playoffs | division | #1 seed | seeds 1/2/3/4/5/6/7 | FPI po / div | Kalshi po / div | gaps > 8 | Andy pos |', '|' + '---|' * 11]
     for r in sorted([r for r in rows.values() if r['conf'] == conf], key=lambda r: -r['p_playoffs']):
