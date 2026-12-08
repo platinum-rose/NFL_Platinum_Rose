@@ -1,9 +1,9 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Mon 2026-12-07 ~7:35 AM PT (Claude Team 2 / H2C2). W13 reports built + all W13 Sunday tickets logged/reconciled; committed + pushed (see git log). NEXT = settle SNF + MNF, W13 close-out.
+Updated: Mon 2026-12-07 ~9:05 PM PT (Claude Team 2 / H2C2). W13 fully settled incl. MNF (SEA 36-10 DAL); only BKR open-spot #742945715 stays open. Chat closed; NEXT = lane 1.
 
 ## Repo
-- Branch `claude/w5-prop-cards-2026-10-11` (pushed 18791047, Mon 7:40 AM). Device git (proven 12/7): G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=$HOME/<idx> (NOT /tmp, NOT a copy of .git/index: it lacks 124 tracked files); $G read-tree HEAD; add ONLY changed files (find -newermt @<HEAD ct>, prune .chrome-bkr/scratch, drop check-ignore hits); write-tree; commit-tree; verify 40-hex sha BEFORE echo-ing it into .git/refs/heads/<branch>; push. Full add -A times out.
-- Device python3 = 3.10; repo build/check scripts need 3.12: use `$HOME/py312/bin/python` (uv venv: bs4, python-docx, requests, lxml). Node scripts run with system node.
+- Branch `claude/w5-prop-cards-2026-10-11` (see git log for the last pushed sha). Device git (proven 12/7): G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=$HOME/<idx> (NOT /tmp, NOT a copy of .git/index: it lacks 124 tracked files); $G read-tree HEAD; add ONLY changed files (find -newermt @<HEAD ct>, prune .chrome-bkr/scratch, drop check-ignore hits); write-tree; commit-tree; verify 40-hex sha BEFORE echo-ing it into .git/refs/heads/<branch>; push. Full add -A times out.
+- Device python3 = 3.10; repo build/check scripts need 3.12: use `$HOME/py312/bin/python` (uv venv: bs4, python-docx, requests, lxml). $HOME is per session: if missing, `uv venv --python 3.12 $HOME/py312 && VIRTUAL_ENV=$HOME/py312 uv pip install beautifulsoup4 python-docx requests lxml`. Node scripts run with system node.
 
 ## Standing decisions
 - Rules R11-1/R12-x grade OFFICIAL placed tickets only; flags after placement. Max 2 OPEN slots per parlay. Single-book stacks; cross-game props at BEO. Podcasts = Antigravity $0 sweep only.
@@ -14,16 +14,21 @@ Updated: Mon 2026-12-07 ~7:35 AM PT (Claude Team 2 / H2C2). W13 reports built + 
 - Lead summary = reports/intel/w13-week-summary.md. Platinum Rose = 4 Unders (JAX@CHI 43.5, CIN@CLE 40.5, GB@NO 44, HOU@PIT 36.5); all spreads LEAN. Prop stacks: reports/bets/2026-w13-prop-stacks.md.
 - Fixed 12/5: projection sign bug (unprefixed fair lines) in synth_to_report_inputs.py; build_site week-summary injection + #sc-exp link guard.
 
-## W13 tickets (ledger data/official-picks/user-placed-wagers-2026.json; paper = paper-wagers-2026.json, 24 W13 AI proposals)
-- Official SC five (locked-card-week-13.json): JAX +3.5, DET -5.5, SF -6.5, SEA -6.5, CAR +6.5. AI five: DET -5.5, JAX +3.5, SF -6.5, PIT +2.5, MIA +16.5.
-- All books reconciled vs Andy's slips Sun AM. Settled so far: 13 losses (6 BKR, 4 BEO, 3 DKP splits). NE +9.5 BEO free bet #1021185807 WON ($13.04) — not yet settled in ledger.
-- Still PENDING at session end (grade from final box scores): SNF HOU@PIT — BKR SGP #742914478 (PIT +3/O34, $40), DKP 6-pick +20% boost ($9.99->$485.20), DKP 6-pick B ($14.98->$609), BEO #1022178805 7-leg ($8.04->$458.28); afternoon DKP 75826242 (Alejandro split), 75927006, 75968969, BKR #742857115 9-leg, #742896973 SGP+, BEO #1022105852 (tracker showed these burnt Sun ~4:50 PM — settle); MNF DAL@SEA — SC RR #742856607 (DET+SF cashed $4.83; SEA/CAR pairs).
-- Alejandro splits W13: DKP 75697753, 75725999, 75748840, 75826242; BEO #1021965803, #1022048455. Rolling balance (no per-ticket settlement).
-- R11-1 flag: HOU@PIT single-game cash $73.01 (> $60) for the Tue review.
-- Trackers: mobile `node scripts/generate-live-tracker-mobile.mjs`; desktop `node scripts/generate-live-tracker.mjs` (public/live-tracker-sunday.html, reload after each new ticket); Alejandro `npm run tracker:alejandro:publish` (Windows). Copy data wagers -> public/user-placed-wagers-2026.json after edits.
+## W13 settlement (done)
+- Ledger data/official-picks/user-placed-wagers-2026.json (backups scratch/*.bak-claude-20261207-*). Graded with `python3 scripts/settle_from_mobile_state.py --apply` after the reconcile dry run. W13 all tickets: 47 settled, net -$588.31.
+- MNF DAL@SEA (Andy built 11 live/pregame tickets 3-5:45 PM, $127.97 cash): all lost except BKR #742945715. SC RR #742856607 returned $14.63 on $15 (DET+SF, SEA+DET, SEA+SF).
+- STILL OPEN: BKR #742945715 = live DAL@SEA Under 63 (WON) + 1 OPEN slot ($25, shows OPEN on trackers; fill with a TNF/W14 leg; never auto-settles while the slot is open). #742945761 (DAL +4 live + open slot) LOST.
+- FDP 01A2533F: mixed funding ($3 cash + $2 Predicts Bonus); profit set to -3.00 by hand (settle script writes 0.00 on mixed tickets: backlog).
+- Paper: 41 W13 paper tickets settled; paper_w13_open_a / _open_c still open (open slots).
+- Trackers (mobile, desktop, Alejandro local) regenerated; public/ wagers copied. Andy: run `npm run tracker:alejandro:publish` on Windows.
+- Alejandro W13: -$44.95 (9 splits incl. MNF #1022350347) -> he owes Andy $116.82 (from PR-2026-W10-AL +$3.06; W9 ledger $10 vs statement $15 gap noted).
+- R11-1: DAL@SEA $127.97 cash (way over $60); HOU@PIT $73.01, KC@LAR $112.17. S1/R12-1 hits on the 6-/8-/9-leg BEO tickets.
 
-## NEXT
-1. Settle SNF tickets + the 6 burnt afternoon tickets + NE free bet win from final box scores; MNF DAL@SEA (RR) Tue AM; republish both trackers.
-2. W13 close-out: end-of-week betting analysis (BETTING_LESSONS_LEARNED), grade Platinum Rose/GTMH/AI SC five + paper proposals, Alejandro balance, R11-1 review.
-3. Backlog: Supabase game_splits + user_picks(EXPERT) empty for W13 (backfilled from packets); locked-card-week-11.json missing; tracker RR needs round_robin.combinations on new RR tickets; props-ingestion hardening; roster_vet plain-name gap.
-Older context: scratch/STATE.md.bak-claude-20261207-0730.
+## W13 close-out draft: reports/bets/2026-w13-closeout-draft.md (pre-MNF numbers; lane 1 finalizes)
+- Pre-run of postmortem.py done (page builds); cfg_w13/recaps_w13 AUTO DRAFT regenerate. Fixed ai-proposals/2026-w13.json (23 legs).
+- Platinum Rose 3-1. Official SC five 3-2 (SEA -6.5 covered). AI five 3-2. GTMH: DAL +7 lost, DAL@SEA U51.5 won (46) -> sides 6-7, totals 6-7.
+
+## NEXT = lane 1 (handoffs/2026-12-07-1400-team2-lean-sync-w14-START-HERE.md), new chat Tue 12/8
+1. `$HOME/py312/bin/python reports/bets/season-recap/scripts/postmortem.py --week 13 --fetch` (recreate $HOME/py312 if missing; restore the 13 W13 box-score files with `git show HEAD:` if --fetch rewrites them), scorecard, finalize the close-out draft with MNF; Andy picks up to 3 R13 rules + R11-1 wording. Antigravity sweep #1 prompt (Tue).
+2. Backlog: settle_from_mobile_state.py mixed-funding profit; OddsPapi parser mislabels some rush/rec-yds rows (DK/CZR/BOL Javonte 11.5, Charbonnet 16.5); Supabase game_splits + user_picks(EXPERT) empty for W13; locked-card-week-11.json missing; props-ingestion hardening; roster_vet plain-name gap.
+Older context: scratch/STATE.md.bak-claude-20261207-2100.
