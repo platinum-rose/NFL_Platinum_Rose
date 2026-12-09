@@ -25,16 +25,17 @@ CAP = 24
 TOTAL_ADJ_SHARE = 0.6
 ADJ = {  # W14 TUESDAY v0 (Claude Team 2 lane 2, 12/8): QB/long-term parts CARRIED from W13 Fri; week-only injury lines dropped.
     # First W14 practice reports Wed 12/9 -> re-verify every line below in the Wed PM / Fri runs.
-    'NE':  (-4.5, 'CARRIED W13: Maye OUT -> DeVito (QB part only); re-verify'),
+    'NE':  (-4.5, 'WED 12/9 verified: Maye OUT (Vrabel: quite a ways away); DeVito full practice (chest)'),
     'NO':  (-2.5, 'CARRIED W13: Shough IR (indefinite) -> Rattler'),
-    'MIA': (-1.5, 'CARRIED W13: McCord starts (QB part only)'),
+    'MIA': (-1.5, 'WED 12/9: McCord + Willis (IR, limited Wed) split 1st-team reps; starter TBD, McCord value kept'),
     'MIN': (+0.5, 'CARRIED W13: Cousins starts (QB part only)'),
     'LAR': (-1.5, 'CARRIED W13: Nacua out for season, Adams IR'),
-    'PIT': (-1.0, 'CARRIED W13: Rudolph QB1 (Rodgers status re-verify)'),
+    'PIT': (-1.0, 'WED 12/9 verified: Rudolph QB1 active; Aaron Rodgers on no 2026 ESPN roster'),
     'SEA': (-1.0, 'CARRIED W13: Darnold'),
     'CLE': (-0.5, 'CARRIED W13: Shedeur Sanders (Watson IR)'),
-    'WAS': (-0.5, 'CARRIED W13: McLaurin, Payne IR'),
-    'ATL': (+0.5, 'CARRIED W13: Penix credit (Penix was Q/DNP W13 Fri) -> re-verify'),
+    'WAS': (-0.5, 'CARRIED W13: McLaurin, Payne IR; WED 12/9 Daniels Q (ankle) limited, no QB penalty'),
+    'ATL': (-1.0, 'WED 12/9 CHANGED: Stefanski confirmed Dalton starts; Penix IR (back)'),
+    'DET': (-0.5, 'WED 12/9 NEW: Gibbs Q (ankle), no Wed walkthrough'),
 }
 SCEN = {}
 
@@ -67,6 +68,7 @@ _ftn_all = sorted(d for d in glob.glob('data/research-intel/source-evidence/*-ft
 # W13 (Andy 12/2): DVOA is locked to FTN's premium tier since 11/24 -> default term is FTN team EPA/play (off - def allowed),
 # current thru W12, weight refit by OLS like DVOA. FTN_METRIC=dvoa reruns the old 11-20 DVOA version for the side-by-side.
 FTN_METRIC = os.environ.get('FTN_METRIC', 'epa').lower(); FCOL = 'EPA/PLY' if FTN_METRIC == 'epa' else 'DVOA'
+_ftn_all = [d for d in _ftn_all if os.path.exists(f'{d}/stats-iq-team-offense-efficiency.csv')]  # WED 12/9: skip empty 12-08 dir
 ftn_dir = _ftn_all[-1] if FTN_METRIC == 'epa' else [d for d in _ftn_all if _has_dvoa(d)][-1]
 FTN_NOTE = f'{FCOL} from {ftn_dir}' + ('' if FTN_METRIC == 'epa' else ' (DVOA locked in later exports)')
 def ftn(tbl):
@@ -169,7 +171,7 @@ meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(
                         podcasts=(DIGP if DIG['picks'] else 'none staged for W14 (Antigravity pass 1 due Wed 12/9)'), qb_epa='data/nflverse/2026/play_by_play_2026.csv.gz (thru W12)',
                         availability='data/player-availability/latest.json (2026-12-02T23:00Z, Wed 3 PM) + ESPN depth/roster 2026-12-02T19:11Z'),
             sim='scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with BetOnline no-vig')
-json.dump(dict(meta=meta, games=rows), open(os.path.join(R, 'fair-lines-w14-tue1208.json' if FTN_METRIC == 'epa' else 'fair-lines-w14-dvoa.json'), 'w'), indent=1)
+json.dump(dict(meta=meta, games=rows), open(os.path.join(R, os.environ.get('OUT_NAME', 'fair-lines-w14-tue1208.json') if FTN_METRIC == 'epa' else 'fair-lines-w14-dvoa.json'), 'w'), indent=1)
 print(json.dumps(meta['calibration']), 'SRS weeks', meta['srs_weeks'], 'FTN', ftn_dir)
 for o in rows:
     s = o['sim_market']
