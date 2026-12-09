@@ -1,6 +1,6 @@
 # 2026 Week 14 — pick'em & confidence pools
 
-Generated 2026-12-09T02:11:00.256Z by `scripts/pickem-card.mjs`. Win % = de-vigged moneyline averaged across books (odds as of bol-pregate; closing line for games already started). Evidence leans: `data/pickem/leans-2026-w14.json`. Picks already made: `data/pickem/picks-2026-w14.json`. Proposals only — Andy submits.
+Generated 2026-12-09T02:24:18.958Z by `scripts/pickem-card.mjs`. Win % = de-vigged moneyline averaged across books (odds as of bol-pregate; closing line for games already started). Evidence leans: `data/pickem/leans-2026-w14.json`. Picks already made: `data/pickem/picks-2026-w14.json`. Proposals only — Andy submits.
 
 ## the duma 2 (SimplySportsware confidence pool)
 Confidence · 93 rows in October 29 overall standings entrants · prizes: weekly, rolling_4_week, season · strategy: **market**

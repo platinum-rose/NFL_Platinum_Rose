@@ -17,14 +17,14 @@ Updated: Tue 2026-12-08 ~6:25 PM PT (Claude Team 2, lane 3 W14 captures, Tue-nig
 ## W14 lane 3 (Tue 12/8 night) — done
 - OddsPapi: oddspapi-props-2026-12-08-1808-week14.json/.md, 8,202 rows (DK/BOV; BOL 2 rows midweek). 61/200 requests used in Dec.
 - BOL runbolprops: gate FAIL 146 rows (normal midweek); game lines kept in betonline-live-2026-12-09-week14.pregate.raw.txt. Balance captured.
-- BKR runbkrprops: FAILED, logged out (diag bkr-board-timeout-2026-12-09T02-08-57Z). Andy must sign in on the 9222 window, then rerun.
+- BKR runbkrprops: OK on rerun 6:20 PM after Andy signed in: bookmaker-live-2026-12-08-week14.json + bookmaker-gamelines-2026-12-08-week14.raw.txt (15 games). MIN@NE BKR MIN -5 -102 / o39, ML -225/+194.
 - SC W14: sheet posted but every contest_line = 0 (lines not set yet). Ingest output parked as data/supercontest/week-14-lines.PLACEHOLDER-no-lines-yet-20261208.json; latest.json restored to W13. Re-run `node agents/supercontest-lines-ingest.js` once lines show (Wed); verify nonzero lines.
-- Pools: data/pickem/odds/odds-2026-w14-bol-1208-1808.json (BOL ML, 15/15) -> reports/pickem/2026-w14-pickem.md + plan-2026-w14.json. PRELIM, market only (all favorites, 0 leans). Card prints 15..1 for the Duma; Duma real slots = card +1 (16..2; lib assignSlots ignores the (17-N)..16 rule -> backlog). Standings shown are W12; W13 not captured. No picks entered.
+- Pools: data/pickem/odds/odds-2026-w14-bkr-bol-1208-1830.json (BKR+BOL ML, 30 rows; card header still says bol-pregate, win% unchanged -> check pickem-card book averaging) -> reports/pickem/2026-w14-pickem.md + plan-2026-w14.json. PRELIM, market only (all favorites, 0 leans). Card prints 15..1 for the Duma; Duma real slots = card +1 (16..2; lib assignSlots ignores the (17-N)..16 rule -> backlog). Standings shown are W12; W13 not captured. No picks entered.
 
 ## Lane 3b (Wed 12/9) — open
 - Cadence: Wed 9 AM + 3 PM Toolbox runs -> logs/cadence-reports/2026-w14-wednesday*.md (last runs were W13, 12/2). Antigravity pass 1 (due Wed noon) -> reports/intel/antigravity-w14-pass1-podcast-article-sweep.md: NOT IN at 6 PM Tue.
-- FTN Stats IQ thru W13: NOT captured (needs Andy's signed-in Chrome via Claude in Chrome; API without sign-in returns a 5-row preview only). Method: page-context fetch of /api/v1/stats/categories/<cat>/tables/<sub>?season=2026&seasonType=REG (qualified=true for player tables) -> bundle -> scripts/ftn-api-to-export.py -> normalize -> validate (runbook docs/CODEX_FTN_STATS_IQ_CAPTURE_RUNBOOK.md); prior good = source-evidence/2026-12-02-ftn-stats-iq.
-- BKR rerun after sign-in -> bookmaker gamelines raw -> rebuild pickem odds with --bkr + --bol; SC W14 lines; fair_lines_w14.py re-run with Wed practice-report ADJ + BOL/BKR market.
+- FTN Stats IQ thru W13: Andy signed in 12/8; 39 tables / 4,988 rows pulled in-page (team GP 12 for most; SEA 11, ARI 13 -> validate vs schedule) but NOT saved: blob download silently failed, local POST + clipboard hit Chrome permission prompts. Empty dir source-evidence/2026-12-08-ftn-stats-iq/raw. Re-pull in lane 3b (needs Andy to allow the prompt). Method: page-context fetch of /api/v1/stats/categories/<cat>/tables/<sub>?season=2026&seasonType=REG (qualified=true for player tables) -> bundle -> scripts/ftn-api-to-export.py -> normalize -> validate (runbook docs/CODEX_FTN_STATS_IQ_CAPTURE_RUNBOOK.md); prior good = source-evidence/2026-12-02-ftn-stats-iq.
+- SC W14 lines; fair_lines_w14.py re-run with Wed practice-report ADJ + BOL/BKR market.
 - BKR #742945715 open slot: propose a leg only after BKR lines are in; fill only with Andy's OK.
 
 ## Backlog
