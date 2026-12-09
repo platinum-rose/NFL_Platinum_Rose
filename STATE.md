@@ -1,32 +1,35 @@
 # STATE — NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-Updated: Tue 2026-12-08 ~12:10 PM PT (Claude Team 2, lane 2 W14 ingest: DONE except items waiting on Wed). NEXT = lane 3 (captures), new chat.
+Updated: Tue 2026-12-08 ~6:25 PM PT (Claude Team 2, lane 3 W14 captures, Tue-night part). NEXT = lane 3b (Wed) then lane 4 (TNF MIN@NE), new chats.
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Device git: G='git -c core.fsmonitor=false -c core.untrackedCache=false'; GIT_INDEX_FILE=/tmp/<idx>; $G read-tree HEAD; add ONLY named files; write-tree; commit-tree; verify 40-hex sha before writing .git/refs/heads/<branch>; push. Full add -A times out. ($HOME disk full: keep temp files in /tmp.)
 - Python 3.12 = /tmp/py312b (12/8; /tmp/py312 is owned by nobody, read-only). Recreate: `UV_CACHE_DIR=/tmp/uvcache2 UV_PYTHON_INSTALL_DIR=/tmp/uvpy2 uv venv -q --python 3.12 /tmp/py312b && VIRTUAL_ENV=/tmp/py312b uv pip install -q numpy beautifulsoup4 python-docx requests lxml`. If /tmp/py312b is also unwritable, use a new name. Node = system node.
+- Capture Chromes run on Windows; drive them from Desktop Commander start_process (cmd /c "cd /d E:\dev\projects\NFL_Dashboard && runbkrprops.cmd > logs\x.log 2>&1"). 12/8: 9222 BKR UP, 9223 BOL UP, 9224 DKP down. Claude in Chrome extension NOT connected 12/8.
 
 ## Standing decisions
 - Rules grade OFFICIAL placed tickets only; flags after placement. Max 2 OPEN slots per parlay. Single-book stacks; cross-game props at BEO. Podcasts = Antigravity $0 sweep only. One grader for settlement.
 - SC report = v4 layout (locked 10/31). Master Intel = locked W11 layout.
 - From W14 (rules/rules-2026.json): R13-1 Platinum Rose straight first; R13-3 Andy-only legs ride paper; R11-1 AMENDED max $60 cash per game per week on single-game tickets.
-
 ## W13 — closed (details: reports/bets/2026-w13-closeout-draft.md). STILL OPEN: BKR #742945715 ($25, 1 OPEN slot; fill with a TNF/W14 leg); paper_w13_open_a / _open_c. Alejandro owes Andy $116.82.
 
-## W14 lane 2 (12/8) — done
-- w14-slate.json REFRESHED from ESPN scoreboard (kickoffs + DK current via ESPN, 11:47 AM PT). 15 games, byes ARI/DAL. CONFIRMED by Andy 12/8 6:01 PM PT (operator_confirmed=true). Changes vs draft: KC@CIN now Sun 10:00 AM PT (draft said 1:25). open_* = DK first-posted (often summer lookahead), not this week's open. CHI@MIA MIA +16.5 (ML -2500/+1180): check MIA QB.
-- Rosters: ESPN fetch 12/8 19:46Z (2,571 players) + roster:vet --strict PASS (0 blocking; info: Singletary NYG vs ESPN KC; 5 unverified depth names).
-- Fair lines: reports/intel/w14-model/fair_lines_w14.py (TUESDAY v0) -> fair-lines-w14-tue1208.json. SRS/YPP thru W13; FTN EPA/play = 12/2 export (thru W12, STALE); HFA 1.5; market = DK via slate (dk-lines-2026-12-08-1147.json). ADJ = W13 QB/long-term set CARRIED (NE -4.5, NO -2.5, MIA -1.5, LAR -1.5, PIT -1, SEA -1, CLE -0.5, WAS -0.5, MIN +0.5, ATL +0.5); week-only injuries dropped. Biggest raw edges (pre-injury, not plays): DET +3.5 vs TEN, MIA +2.6 (suspect: QB), CAR +1.9, TB +1.6.
-- Futures M2 re-run (40k sims, W14-18): m2/PLAYOFF-ODDS.md, playoff-odds-2026-12-08.json, W14-HEDGE-FLAG.md (flag only). 12/3 outputs in m2/archive-2026-12-03/. GB 29.0% (BUF@GB: 42.0 W / 19.9 L), SEA 43.7, LAR 37.3, CLE 55.9. Candidate A = Kalshi GB playoffs NO ~69c (fair 71%) if the bonus is unused (expires ~12/14 6:30 PM PT). FPI column = stale 12/3 snapshot.
+## W14 lane 2 (12/8) — done (details in git e5180fe3 STATE): slate confirmed; roster vet PASS; fair_lines_w14.py TUESDAY v0; futures M2 + W14-HEDGE-FLAG (Kalshi GB playoffs NO candidate, bonus exp ~12/14 6:30 PM PT).
 
-## Waiting / not done in lane 2
-- Wednesday cadence: Windows tasks Wed 9:00 AM (sweep/articles/bookmarks) + 3:00 PM (practice reports, starters, Kalshi/Polymarket, Alpha packet). Not run Tuesday (no practice reports yet). Lane 3 checks they ran.
-- Antigravity W14 pass 1 (due Wed 12/9 12:00 PM PT) -> reports/intel/antigravity-w14-pass1-podcast-article-sweep.md: NOT IN as of 12/8. Ingest in lane 3.
-- FTN Stats IQ export thru W13 not captured (latest dir 2026-12-02). Needed before the Wed PM / Fri fair-line re-run (ADJ from practice reports).
+## W14 lane 3 (Tue 12/8 night) — done
+- OddsPapi: oddspapi-props-2026-12-08-1808-week14.json/.md, 8,202 rows (DK/BOV; BOL 2 rows midweek). 61/200 requests used in Dec.
+- BOL runbolprops: gate FAIL 146 rows (normal midweek); game lines kept in betonline-live-2026-12-09-week14.pregate.raw.txt. Balance captured.
+- BKR runbkrprops: FAILED, logged out (diag bkr-board-timeout-2026-12-09T02-08-57Z). Andy must sign in on the 9222 window, then rerun.
+- SC W14: sheet posted but every contest_line = 0 (lines not set yet). Ingest output parked as data/supercontest/week-14-lines.PLACEHOLDER-no-lines-yet-20261208.json; latest.json restored to W13. Re-run `node agents/supercontest-lines-ingest.js` once lines show (Wed); verify nonzero lines.
+- Pools: data/pickem/odds/odds-2026-w14-bol-1208-1808.json (BOL ML, 15/15) -> reports/pickem/2026-w14-pickem.md + plan-2026-w14.json. PRELIM, market only (all favorites, 0 leans). Card prints 15..1 for the Duma; Duma real slots = card +1 (16..2; lib assignSlots ignores the (17-N)..16 rule -> backlog). Standings shown are W12; W13 not captured. No picks entered.
 
-## NEXT = lane 3 (Wed/Thu, browser): BKR/BEO/OddsPapi refresh, SC W14 lines, pools card + picks; plus Antigravity pass 1 ingest, cadence check, FTN W13 export, fair-line Wed re-run.
+## Lane 3b (Wed 12/9) — open
+- Cadence: Wed 9 AM + 3 PM Toolbox runs -> logs/cadence-reports/2026-w14-wednesday*.md (last runs were W13, 12/2). Antigravity pass 1 (due Wed noon) -> reports/intel/antigravity-w14-pass1-podcast-article-sweep.md: NOT IN at 6 PM Tue.
+- FTN Stats IQ thru W13: NOT captured (needs Andy's signed-in Chrome via Claude in Chrome; API without sign-in returns a 5-row preview only). Method: page-context fetch of /api/v1/stats/categories/<cat>/tables/<sub>?season=2026&seasonType=REG (qualified=true for player tables) -> bundle -> scripts/ftn-api-to-export.py -> normalize -> validate (runbook docs/CODEX_FTN_STATS_IQ_CAPTURE_RUNBOOK.md); prior good = source-evidence/2026-12-02-ftn-stats-iq.
+- BKR rerun after sign-in -> bookmaker gamelines raw -> rebuild pickem odds with --bkr + --bol; SC W14 lines; fair_lines_w14.py re-run with Wed practice-report ADJ + BOL/BKR market.
+- BKR #742945715 open slot: propose a leg only after BKR lines are in; fill only with Andy's OK.
 
 ## Backlog
 - settle_from_mobile_state.py: skip tickets with an OPEN leg; mixed-funding profit writes 0.00.
 - W13 crosscheck warn 6: paper leg statuses PENDING on settled tickets; rush_rec_yds key missing in recap grader; lib grader lacks "other" market.
 - OddsPapi parser mislabels some rush/rec-yds rows; Supabase game_splits + user_picks(EXPERT) empty W13; locked-card-week-11.json missing; roster_vet plain-name gap.
-Older context: scratch/STATE.md.bak-claude-20261208-lane2.
+- pickem lib: Duma slot scale should be (17-N)..16 (pools-2026.json scoring note); card uses 1..N.
+Older context: scratch/STATE.md.bak-claude-20261208-lane3.
