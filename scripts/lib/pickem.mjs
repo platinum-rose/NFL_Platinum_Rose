@@ -37,26 +37,50 @@ export function impliedProb(american) {
 }
 
 /**
- * Moneyline rows → games. For each game uses the latest snapshot captured at or
- * before kickoff (the closing line once a game has started), averaging the
- * de-vigged home win probability across books in that snapshot.
+ * Moneyline rows → games. Per game, takes each book's latest row captured at or
+ * before kickoff (the closing line once a game has started), then averages the
+ * de-vigged home win probability across books. Timestamps compare as dates; a
+ * captured_at that isn't a valid date ranks oldest and warns once per stamp.
+ * Stale-book guard: a book whose latest row is more than `staleHours` older than
+ * the freshest book's row for that game is dropped (staleHours: null = off).
  */
-export function buildGames(rows) {
+export function buildGames(rows, { staleHours = 24, warn = (m) => console.warn(m) } = {}) {
+  const warned = new Set();
+  const stampOf = (r) => {
+    const t = Date.parse(r.captured_at);
+    if (!Number.isNaN(t)) return t;
+    const k = String(r.captured_at);
+    if (!warned.has(k)) {
+      warned.add(k);
+      warn(`[pickem] captured_at ${JSON.stringify(r.captured_at ?? null)} (book ${r.book || '?'}) is not a valid date; ranking it oldest`);
+    }
+    return -Infinity;
+  };
   const byGame = new Map();
   for (const r of rows) {
     if (r.market && r.market !== 'moneyline') continue;
-    if (r.captured_at && r.commence_time && new Date(r.captured_at) > new Date(r.commence_time)) continue;
+    const t = stampOf(r);
+    const kick = Date.parse(r.commence_time);
+    if (Number.isFinite(t) && Number.isFinite(kick) && t > kick) continue;
     const ph = impliedProb(r.home_price);
     const pa = impliedProb(r.away_price);
     if (ph == null || pa == null) continue;
-    const g = byGame.get(r.game_id) || { rows: [] };
-    g.rows.push({ ...r, p_home: ph / (ph + pa) });
-    byGame.set(r.game_id, g);
+    const books = byGame.get(r.game_id) || new Map();
+    const book = r.book || 'unknown';
+    const prev = books.get(book);
+    if (!prev || t >= prev.t) books.set(book, { ...r, book, t, p_home: ph / (ph + pa) });
+    byGame.set(r.game_id, books);
   }
   const games = [];
-  for (const [gameId, { rows: rs }] of byGame) {
-    const latest = rs.reduce((m, r) => (String(r.captured_at || '') > m ? String(r.captured_at || '') : m), '');
-    const cur = rs.filter(r => String(r.captured_at || '') === latest);
+  for (const [gameId, books] of byGame) {
+    let cur = [...books.values()];
+    const newest = Math.max(...cur.map(r => r.t));
+    let stale = [];
+    if (staleHours != null && Number.isFinite(newest)) {
+      const cutoff = newest - staleHours * 3600e3;
+      stale = cur.filter(r => r.t < cutoff).map(r => r.book).sort();
+      cur = cur.filter(r => r.t >= cutoff);
+    }
     const pHome = cur.reduce((s, r) => s + r.p_home, 0) / cur.length;
     const home = normTeam(cur[0].home_team);
     const away = normTeam(cur[0].away_team);
@@ -65,7 +89,8 @@ export function buildGames(rows) {
       game_id: gameId, home, away, commence_time: cur[0].commence_time,
       p_home: round(pHome, 4), fav, dog: fav === home ? away : home,
       p_fav: round(Math.max(pHome, 1 - pHome), 4),
-      books: cur.length, odds_captured_at: latest || null,
+      books: cur.length, book_names: cur.map(r => r.book).sort(), stale_books: stale,
+      odds_captured_at: Number.isFinite(newest) ? cur.find(r => r.t === newest).captured_at : null,
     });
   }
   return games.sort((a, b) => String(a.commence_time).localeCompare(String(b.commence_time)) || a.game_id.localeCompare(b.game_id));

@@ -1,6 +1,6 @@
 // tests/unit/pickem.test.js — scripts/lib/pickem.mjs (pick'em / confidence pools)
 import { describe, it, expect } from 'vitest';
-import { buildGames, planPool, gradePool, normTeam, assignSlots, expectedPoints } from '../../scripts/lib/pickem.mjs';
+import { buildGames, planPool, gradePool, normTeam, assignSlots, expectedPoints, impliedProb } from '../../scripts/lib/pickem.mjs';
 
 const T0 = '2026-09-24T13:00:00Z';
 const ml = (game_id, home, away, commence_time, hp, ap, captured_at = T0, book = 'draftkings') =>
@@ -39,6 +39,51 @@ describe('buildGames', () => {
     expect(g.odds_captured_at).toBe('2026-09-24T23:00:00Z');
     expect(g.fav).toBe('GB');
     expect(g.p_fav).toBeLessThan(0.66);
+  });
+  it('takes each book\'s latest row (date compare), then averages books with different stamps', () => {
+    const K = '2026-12-11T01:15:00Z';
+    const dv = (hp, ap) => impliedProb(hp) / (impliedProb(hp) + impliedProb(ap));
+    const r = [
+      ml('g1', 'NE', 'MIN', K, -400, 320, '2026-12-08T20:00:00Z', 'bookmaker'),
+      ml('g1', 'NE', 'MIN', K, 180, -225, '2026-12-09T02:19:19.568Z', 'bookmaker'),
+      ml('g1', 'NE', 'MIN', K, 190, -230, '2026-12-09T02:09:10.518+00:00', 'betonline'),
+    ];
+    const g = buildGames(r)[0];
+    expect(g.books).toBe(2);
+    expect(g.book_names).toEqual(['betonline', 'bookmaker']);
+    expect(g.fav).toBe('MIN');
+    expect(g.p_home).toBeCloseTo((dv(180, -225) + dv(190, -230)) / 2, 4);
+    expect(g.odds_captured_at).toBe('2026-12-09T02:19:19.568Z');
+  });
+  it('a junk captured_at ranks oldest, warns once, and cannot take over', () => {
+    const K = '2026-12-11T01:15:00Z';
+    const dv = (hp, ap) => impliedProb(hp) / (impliedProb(hp) + impliedProb(ap));
+    const warns = [];
+    const r = [
+      ml('g1', 'NE', 'MIN', K, 180, -225, '2026-12-09T02:19:19.568Z', 'bookmaker'),
+      ml('g1', 'NE', 'MIN', K, -900, 600, 'bol-pregate', 'betonline'),
+      ml('g2', 'NE', 'MIN', K, -900, 600, 'bol-pregate', 'bookmaker'),
+      ml('g2', 'NE', 'MIN', K, 180, -225, '2026-12-09T02:19:19.568Z', 'bookmaker'),
+    ];
+    const [g1, g2] = buildGames(r, { warn: m => warns.push(m) });
+    expect(warns).toHaveLength(1);
+    expect(g1.books).toBe(1);
+    expect(g1.stale_books).toEqual(['betonline']);
+    expect(g1.p_home).toBeCloseTo(dv(180, -225), 4);
+    expect(g1.odds_captured_at).toBe('2026-12-09T02:19:19.568Z');
+    expect(g2.books).toBe(1);
+    expect(g2.fav).toBe('MIN');
+    expect(g2.p_home).toBeCloseTo(dv(180, -225), 4);
+  });
+  it('stale-book guard drops a book >24h behind the freshest; staleHours: null keeps it', () => {
+    const K = '2026-12-11T01:15:00Z';
+    const r = [
+      ml('g1', 'NE', 'MIN', K, 180, -225, '2026-12-09T02:19:19Z', 'bookmaker'),
+      ml('g1', 'NE', 'MIN', K, -150, 130, '2026-12-07T20:00:00Z', 'betonline'),
+    ];
+    expect(buildGames(r)[0].books).toBe(1);
+    expect(buildGames(r)[0].stale_books).toEqual(['betonline']);
+    expect(buildGames(r, { staleHours: null })[0].books).toBe(2);
   });
   it('normalizes WAS/LA/full names', () => {
     expect(normTeam('WAS')).toBe('WSH');
