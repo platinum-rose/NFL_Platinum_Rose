@@ -17,6 +17,8 @@ Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total. NO
 - Schedule: scripts/pickem/register-bowl-monitor.ps1 (Windows Task Scheduler, 07:05/12:05/17:05/22:05 daily to 1/26). Andy runs it once; -Unregister removes it.
 - Baseline 12/10 01:56: moves since open — Indiana 56%→46% (BYU now fav), Delaware 47%→56%, Baylor 30%→45%. ESPN pick page = same DK feed.
 
+- Claude review check-ins (one-shot scheduled tasks, 8 PM PT, run monitor + news check + recommend; no ESPN edits): 12/14, 12/17, 12/20, 12/25, 12/28, 12/31 (output reports/cfb-bowls/review-<date>.md). Not yet scheduled: CFP semis (1/14-1/15) and final (1/25).
+
 ## Files / history
 - S2: data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json (pick-page ML + public %); reports/cfb-bowls/bowl-mania-2026-intel-s2.md
 - S3: cards s3 (national, superseded), s3b, s3c; bowl-mania-2026-s3-linemoves.md; CFP title futures data/pickem/odds/cfb-cfp-title-futures-fd-20261207.json
