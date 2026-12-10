@@ -1,6 +1,6 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEEDS ANDY: (1) BETBIG part 2 open items - un-maximize Chrome for mobile pass; OK exact text for Cook-a-parlay Q1 / one Intel question (proposals in report end); feed vs snapshot-diff; nav IA lane; remove the 1 saved angle (Saquon U1.5 rec) from betbig My Research if unwanted; (2) cadence-report procedure belongs to the other Claude team (no W14 reports written); (3) Warmly U39.5 speaker attribution unconfirmed.
-Updated: Wed 2026-12-09 ~11:00 PM PT (Claude Team 2, lane BETBIG TEARDOWN part 2 gated pages, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+NEEDS ANDY: (1) BETBIG open items - mobile pass (Chrome window now 1770 wide, still not narrow); feed vs snapshot-diff; nav IA lane; remove the 1 saved angle (Saquon U1.5 rec) from betbig My Research if unwanted; (2) cadence-report procedure belongs to the other Claude team (no W14 reports written); (3) Warmly U39.5 speaker attribution unconfirmed.
+Updated: Wed 2026-12-09 ~11:10 PM PT (Claude Team 2, lane BETBIG TEARDOWN part 2 + 2b Cook-a-parlay/Intel run, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. NOT pushed.
@@ -10,7 +10,8 @@ Updated: Wed 2026-12-09 ~11:00 PM PT (Claude Team 2, lane BETBIG TEARDOWN part 2
 ## BETBIG teardown (12/9 eve, parts 1+2) - done
 - Report: reports/design/betbig-ai-teardown-2026-12-10.md ([P2] rows = gated findings: A9-A13, B12-B15; open questions at end).
 - Their picks/raw notes: scratch/betbig-w14-picks-20261210.md + scratch/betbig-gated-20261210.md (UNTRACKED, never commit).
-- P2 key findings: per-book drawer w/ alt ladder; research page = line vs log, "what would it take" vol/eff scenario, break-even, same-line shop, role deltas vs prior 5, opp position-group, injury feed; Intel = chat + 9-step parlay stepper (not answered); save = 1 click, client-side polling only.
+- P2 key findings: per-book drawer w/ alt ladder; research page = line vs log, "what would it take" vol/eff scenario, break-even, same-line shop, role deltas vs prior 5, opp position-group, injury feed; Intel = chat + 9-step parlay stepper; save = 1 click, client-side polling only.
+- P2b (Andy OK'd): Cook a parlay run (DK, MIN@NE, props, 4 legs, ~+600) -> +639 slip, legs ranked mechanically (no AI review), used a -343 alt line, per-leg counterpoint + shared-script warning (new A14). Intel Raridon availability Q answered with dated source + non-confirmation caveat. Slip legs in scratch only; never a proposal.
 - Their "opening" price is often one default across books (Raridon all -148, Saquon all +100) -> their pp movement is low-confidence; our A2 must use our own first-seen price per book.
 - Raridon "conflict" settled: U2.5 rec and O21.5 rec yds are compatible (low catches, high YPT). FD main rec-yds line 22.5 -> 19.5; O21.5 best +102 Novig. Info for TNF lane only.
 - Site lists MIN QB Kirk Cousins / PHI QB Joe Milton III / IND Anthony Richardson - site attribution only, NOT verified (roster rule).
