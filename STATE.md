@@ -19,7 +19,7 @@ Updated: Wed 2026-12-09 ~6:20 PM PT (Claude Team 2, lane 4 TNF). NEXT = verify M
 - Availability 23:30Z: NE Maye OUT (fibula), DeVito Active/improving; MIN Isaiah Rodgers OUT, Myles Price OUT, Cashman Q (p 0.92), Van Ginkel IR. MIN starter NOT named (Wentz/Cousins/Murray Active).
 - Fair lines fair-lines-w14-wed1814.json (MKT dk-lines-2026-12-08-1147, BKR 12/9 6:10 PM): MIN@NE fair NE +4.5/39.1 vs BKR +4.5/40 (-108/-108, o40 -103/u40 -113) -> edge 0.0, S14 FAIL; MIN ADJ +0.5 "Cousins" CARRIED/unverified.
 - S14 vs live BKR: TEN@DET DET -9 -113 fair -11.8 edge 2.8 (was -8.5 Tue) = PLAY; CHI@MIA MIA +16 -109 fair +13.9 edge 2.1 = PLAY (new). All others < 2. Model output only, no proposal made.
-- FTN pull not started.
+- FTN: newest capture data/research-intel/source-evidence/2026-12-02-ftn-stats-iq = stats THROUGH W12 (prep W13); 2026-12-08 dir empty; no W13 stats anywhere. Andy 12/9 6:29 PM: pull FTN now (fresh chat, browser lane).
 
 ## Lane 3b-Wed (12/9) carry-over
 - Antigravity pass 1+1b verified ($0); HELD Fezzik WAS +8.5 teaser (Daniels Q). Wed ADJ: ATL -1.0, DET -0.5, NE -4.5, PIT -1.0, MIA -1.5 (starter TBD), WAS -0.5, NO -2.5. Pickem odds-2026-w14-bkr-bol-1209-1411.json (re-run on a fresh BKR capture).
