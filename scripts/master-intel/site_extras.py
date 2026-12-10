@@ -19,6 +19,7 @@ from urllib.parse import urlparse
 import sc_review
 import market_captures
 import price_moves  # 2026-12-10: one movement line per Props Lab row
+import prop_scenarios  # 2026-12-10: A9 what-it-takes + A10 break-even/same-line shop per Props Lab row
 
 ROOT = Path(__file__).resolve().parents[2]
 E = lambda s: html.escape(str(s if s is not None else ''), quote=True)
@@ -598,6 +599,7 @@ def price_books(ctx):
         elif m == 'first_td': mk = 'first_td'
         else: mk = m if m in MNAME else None
         if not mk: continue
+        if mk in YES and str(r.get('side') or 'Yes').lower() not in ('yes', 'over'): continue  # 2026-12-10: BEO ATD 'No' rows were indexed as Yes (Gibbs +300 = No; Yes -400); same fix as gtmh_props 11/22
         l_, f_ = nkey(r.get('player'))
         if mk not in YES and lv is None: continue
         live_row = r.get('line_kind') == 'ou'
@@ -701,6 +703,7 @@ def digest_prop_legs(ctx):
 def props_lab(ctx):
     idx = price_books(ctx)
     _pm_idx = price_moves.prop_index(price_moves.ensure(ctx['week'], ctx.get('season', 2026), rebuild=False))  # 2026-12-10
+    _ps_use = prop_scenarios.usage_index(ctx['week'], ctx['date'], ctx.get('season', 2026))  # 2026-12-10 A9: game logs + FTN usage
     clusters = {}
     def add(gid, leg, src):
         if not leg or not leg['player']: return
@@ -1178,6 +1181,8 @@ def props_lab(ctx):
                 f'    <div class="intel-header" style="font-size:12px;font-weight:750;color:var(--primary);margin-bottom:6px;">Intel, expert quotes ({len(src)}) & book prices:</div>'
                 f'    <div class="lp-row">{cell("BKR")}{cell("BEO")}{cell("DK")}{cell("KAL")}</div>'
                 f'    {price_moves.prop_html(_pm_idx, gid, player, mkey, side, c.get("card_line") if c.get("card_line") is not None else c.get("line"))}'
+                f'    {prop_scenarios.scenario_html(_ps_use, gid, player, mkey, side, c.get("card_line") if c.get("card_line") is not None else c.get("line"), c.get("raw"))}'
+                f'    {prop_scenarios.shop_html(idx, gid, player, mkey, side, c.get("card_line") if c.get("card_line") is not None else c.get("line"), c.get("raw"))}'
                 f'    <ul class="leg-src">{"".join(whos)}</ul>'
                 f'    <p class="prop-game-link"><a href="{gpage(gid)}" class="table-link">Full {E(away)} @ {E(home)} game write-up →</a></p>'
                 f'  </div>'
