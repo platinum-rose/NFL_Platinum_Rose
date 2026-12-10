@@ -3,7 +3,7 @@
  * CFB Bowl Mania line monitor (free, read-only): ESPN public scoreboard API (DraftKings open + current lines).
  *
  *   node scripts/pickem/cfb-bowl-line-monitor.mjs [--base <ESPN pick-page JSON>] [--card <current card json>] [--field 27]
- *        [--force "37:Baylor,15:Louisiana"] [--no-card]
+ *        [--force "37:Baylor,15:Louisiana"] [--pts "45:44,46:4,47:24"] [--no-card]
  *
  * Each run: snapshot all FBS bowl/CFP lines → data/pickem/odds/monitor/espn-api-<YYYYMMDD-HHMM>pt.json; map to the
  * Bowl Mania games (team names from --base); merge current ML into a pick-page-format file (public % kept from --base)
@@ -21,9 +21,10 @@ const argv = process.argv.slice(2);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] != null && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const has = (k) => argv.includes(`--${k}`);
 const basePath = arg('base', 'data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json');
-const cardPath = arg('card', 'data/pickem/cfb-bowl-mania-2026-card-s3c.json');
+const cardPath = arg('card', 'data/pickem/cfb-bowl-mania-2026-card-s3d.json');
 const field = arg('field', '27');
 const force = arg('force', '37:Baylor,15:Louisiana');
+const pts = arg('pts', '45:44,46:4,47:24');
 const DIR = 'data/pickem/odds/monitor';
 const URL = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?seasontype=3&week=1&groups=80&limit=200';
 
@@ -94,7 +95,7 @@ fs.writeFileSync(mergedPath, JSON.stringify(merged, null, 1));
 // Re-run the card on current lines and diff against the current card.
 const pivots = [];
 if (!has('no-card')) {
-  execFileSync(process.execPath, ['scripts/pickem/cfb-bowl-card.mjs', '--espn', mergedPath, '--captured', `${ptIso} (ESPN API DK)`, '--field', field, '--force', force, '--tag', 'monitor'], { stdio: 'pipe' });
+  execFileSync(process.execPath, ['scripts/pickem/cfb-bowl-card.mjs', '--espn', mergedPath, '--captured', `${ptIso} (ESPN API DK)`, '--field', field, '--force', force, '--pts', pts, '--tag', 'monitor'], { stdio: 'pipe' });
   if (fs.existsSync(cardPath)) {
     const cur = JSON.parse(fs.readFileSync(cardPath, 'utf8')).picks, nxt = JSON.parse(fs.readFileSync('data/pickem/cfb-bowl-mania-2026-card-monitor.json', 'utf8')).picks;
     const lockedNow = (iso) => new Date(iso) <= now;

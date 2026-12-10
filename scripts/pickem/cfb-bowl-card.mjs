@@ -11,6 +11,7 @@
  * bracket reproduces no-vig title futures, with first-round games fixed to the ESPN ML. planPool gives the EV-max
  * (chalk) card. A contrarian layer then (a) flips up to --max-flips games where the dog is ≥ --min-dog-p and
  * p − α·public is higher for the dog, and (b) orders points by p − α·public (assignSlots). α grows with field size.
+ * --pts "45:44,46:4,47:24" pins POINTS for game n (pick side still floats) - used to park a hedge bank on the last CFP games.
  * --force n:Team pins the PICK (side) for game n; its points still float by the leverage key (dogs land low).
  * locked.json: { "<n>": { "team": "<picked side as on ESPN>", "confidence": <pts> } } for picks already locked.
  * Writes data/pickem/cfb-bowl-mania-2026-card-<tag>.json and reports/cfb-bowls/bowl-mania-2026-card-<tag>.md.
@@ -31,6 +32,7 @@ const maxFlips = arg('max-flips', null) != null ? Number(arg('max-flips')) : N <
 const minDogP = Number(arg('min-dog-p', 0.40));
 const tiebreak = Number(arg('tiebreak', 48));
 const tag = arg('tag', 's3');
+const pinPts = Object.fromEntries(String(arg('pts', '') || '').split(',').filter(Boolean).map(x => x.split(':').map(Number)));
 const forced = Object.fromEntries(String(arg('force', '') || '').split(',').filter(Boolean).map(x => { const i = x.indexOf(':'); return [Number(x.slice(0, i)), x.slice(i + 1).trim()]; }));
 
 const espn = JSON.parse(fs.readFileSync(espnPath, 'utf8'));
@@ -129,7 +131,7 @@ const picks = games.map(x => {
   const lp = chalk.picks.find(p => p.game_id === x.game_id && p.source === 'locked');
   const team = lp ? lp.team : forcedLabel.get(x.game_id) || (flipIds.has(x.game_id) ? x.dog : x.fav);
   return { game_id: x.game_id, team, p_true: r4(pOf(x, team)), pub: r4(pubOf(x, team)), k: r4(key(x, team)),
-    confidence: lp ? lp.confidence : null, flip: flipIds.has(x.game_id), locked: !!lp };
+    confidence: lp ? lp.confidence : (pinPts[x._g.n] ?? null), flip: flipIds.has(x.game_id), locked: !!lp };
 });
 // assignSlots sorts the floating picks by .p ascending → feed the leverage key as .p, then restore.
 assignSlots(picks.map(p => Object.assign(p, { p: p.k })), games.length);
@@ -146,7 +148,7 @@ const out = picks.map(p => { const x = gById.get(p.game_id), g = x._g; return {
   .sort((a, b) => b.pts - a.pts);
 const res = {
   generated_pt: new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' }), inputs: { espnPath, futPath, adjPath, lockedPath, captured },
-  params: { field: N, alpha: r4(alpha), max_flips: maxFlips, min_dog_p: minDogP, forced }, ev_chalk: chalk.ev, ev_contrarian: evContr,
+  params: { field: N, alpha: r4(alpha), max_flips: maxFlips, min_dog_p: minDogP, forced, pinned_pts: pinPts }, ev_chalk: chalk.ev, ev_contrarian: evContr,
   ev_cost: r4(chalk.ev - evContr), tiebreak_cfp_final_total: tiebreak,
   bracket: { title_target: Object.fromEntries(teams.map(t => [t, r4(target[t])])), title_fit: Object.fromEntries(teams.map(t => [t, r4(B.nc[t])])),
     ratings: Object.fromEntries(teams.map(t => [t, r4(rating[t])])), tbd_sides: Object.fromEntries(Object.entries(tbdSides).map(([k, v]) => [k, v.map(r4)])) },

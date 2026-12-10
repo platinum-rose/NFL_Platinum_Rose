@@ -4,15 +4,16 @@ Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bb
 Field: ~24-30 (group "RIP Super Spreadsheet"; 2024 id 92ba8981-…, 2025 id 427c0dcd-7877-4739-b9ac-d03ac8fa3c11; 2026 join status TBD). Run cards with --field 27.
 Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total. NOTHING submitted on ESPN yet.
 
-## CURRENT CARD = S3c: reports/cfb-bowls/bowl-mania-2026-card-s3c.md (+ data/pickem/cfb-bowl-mania-2026-card-s3c.json)
-- Near-chalk, field 27, forced low-point dogs: Baylor 1, Louisiana 3, plus Virginia 4 (coin flip). EV 776.3 vs chalk 776.9.
-- Before 12/12 09:00 PT: SC State 40 pts; tiebreaker 48 (provisional). W2: North Texas, Tulsa. W3: Texas 47, Alabama, Miami, Tennessee, UConn, BYU.
-- Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn <json> --captured "<ts>" --field 27 --force "37:Baylor,15:Louisiana" --tag sN [--locked locked.json]
+## CURRENT CARD = S3d: reports/cfb-bowls/bowl-mania-2026-card-s3d.md (+ .json); plan + endgame playbook: reports/cfb-bowls/bowl-mania-2026-season-plan.md
+- S3d = S3c on ESPN-API lines + HEDGE BANK on the last 3 games: --pts "45:44,46:4,47:24" (Orange SF 44, Sugar SF 4, final 24). Always pass --pts with --force on re-runs. Bank finalizes 1/2 4:30 PM PT.
+- Near-chalk, field 27, low-point dogs: Baylor 1, USC 2 (coin flip), Louisiana 3, Virginia 5. EV 774.2 vs chalk 776.1 (bank ~0.5 of that).
+- Before 12/12 09:00 PT: SC State 39 pts (enter the whole card); tiebreaker 48 (provisional). W2: North Texas 43, Tulsa 36. W3: Texas 47, Alabama 40, Miami 35, Tennessee 29, UConn 20, BYU 11.
+- Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn <json> --captured "<ts>" --field 27 --force "37:Baylor,15:Louisiana" --pts "45:44,46:4,47:24" --tag sN [--locked locked.json]
 - SDSU over UNLV researched and REJECTED (no edge, single-source line). Notes per game in data/pickem/cfb-bowl-mania-2026-adjustments.json.
 
 ## LINE MONITOR (built S3)
 - scripts/pickem/cfb-bowl-line-monitor.mjs: ESPN public scoreboard API (DraftKings open + current), free/no login; 39/40 set games matched (Celebration = FCS, not in API).
-- Each run: snapshot data/pickem/odds/monitor/espn-api-<ts>pt.json; card-input-latest.json (current ML + pick-page public %); re-runs the card (tag monitor) and diffs vs S3c;
+- Each run: snapshot data/pickem/odds/monitor/espn-api-<ts>pt.json; card-input-latest.json (current ML + pick-page public %); re-runs the card (tag monitor, with --pts bank) and diffs vs S3d;
   alerts (fav flip, ≥4pp vs last run, ≥8pp vs open, spread ≥1.5, PIVOT) → reports/cfb-bowls/line-monitor-latest.md + data/pickem/odds/monitor/alerts.jsonl.
 - Schedule: scripts/pickem/register-bowl-monitor.ps1 (Windows Task Scheduler, 07:05/12:05/17:05/22:05 daily to 1/26). Andy runs it once; -Unregister removes it.
 - Baseline 12/10 01:56: moves since open — Indiana 56%→46% (BYU now fav), Delaware 47%→56%, Baylor 30%→45%. ESPN pick page = same DK feed.
