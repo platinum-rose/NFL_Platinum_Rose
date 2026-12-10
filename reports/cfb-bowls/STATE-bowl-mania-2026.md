@@ -2,7 +2,7 @@
 
 Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa
 URL: fantasy.espn.com/games/college-football-bowl-mania-2026/ (make-picks redirects to /picks; parse body text, picks render after ~5s)
-Group: NONE. Card sized to the national leaderboard (N≈250k, an estimate). Re-run with --field <N> if Andy joins a group.
+Field: ~24-30 entries (Andy, 12/10 01:01 PT; group name/join status TBD). Run with --field 27. National ESPN public % is only a proxy for this group.
 Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total points.
 
 ## Files
@@ -13,10 +13,13 @@ Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total poi
   data/pickem/cfb-bowl-mania-2026-card-s3.json; reports/cfb-bowls/bowl-mania-2026-card-s3.md (ranked card); reports/cfb-bowls/bowl-mania-2026-s3-linemoves.md
 - Run: node scripts/pickem/cfb-bowl-card.mjs --espn <new ESPN json> --captured "<ts>" --tag s4 [--field N] [--locked locked.json] [--tiebreak T]
 
-## S3 results (proposal only; NOT submitted)
+## S3b = CURRENT card (field 27): reports/cfb-bowls/bowl-mania-2026-card-s3b.md (+ .json). alpha 0.05, 1 flip (Virginia, 50/50), EV 776.6 vs chalk 776.9.
+- S3b before 12/12 09:00 PT: SC State 40 pts; tiebreaker 48. W2: North Texas 44, Tulsa 37. W3: Texas 47, Alabama 41, Miami 36, Tennessee 28, UConn 19, BYU 10.
+- Next: Andy will open prior years' results in a session browser; capture winning scores + how chalky the winners were, then calibrate field/alpha.
+## S3 national-field version (superseded, kept for reference; proposal only; NOT submitted)
 - EV chalk 776.9 · contrarian 766.2 (cost 10.7). α=0.18, 4 flips: Virginia (Pinstripe, 50/50, pub 24%), Louisiana (New Orleans, 49%), SDSU (Hawai'i, 45%, pub 9%), Baylor (Texas Bowl, 45%, pub 9%).
 - Leverage ordering lifts market sides the public fades: Texas State 46, GaSo 45, Air Force 44, Delaware 36, Liberty 29, UConn 28, BYU 19.
-- MUST SET BEFORE 12/12 09:00 PT: #1 Celebration = South Carolina State, 38 pts (chalk card: 40). Tiebreaker 48 (provisional; set now if ESPN locks it with game 1).
+- (national version) SC State 38 pts.
 - W2 (12/15): Tulsa 34, North Texas 42. W3 (12/18-19): Texas 47, Alabama 39, Miami 37, UConn 28, Tennessee 23, BYU 19.
 - CFP path probs: QF Utah 41% vs TTU/MIA 59%; ND 65%; Georgia 78%; Wake 46% vs BOIS/TEX 54%; Orange: Peach side 68%; Sugar: Cotton side 60%; NC: Orange side 61%.
 
