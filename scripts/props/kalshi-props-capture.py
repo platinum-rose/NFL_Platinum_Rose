@@ -5,7 +5,7 @@ Kalshi lists player props as ladders ("Jared Goff: 250+ passing yards" = Over 24
 (dollars = probability), last trade, and an American price for buying Yes at the ask *including* Kalshi's taker fee
 (~0.07 * p * (1 - p) per contract), so it can be compared with sportsbook prices.
 
-Usage:  python scripts/props/kalshi-props-capture.py --week 10 [--date 2026-11-14]
+Usage:  python scripts/props/kalshi-props-capture.py [--week 10] [--date 2026-11-14]   (no --week = next week with games to play)
 Writes: data/generated/props/kalshi-props-<date>-week<N>.json   (date = Pacific capture day by default)
 """
 import argparse, datetime, json, re, urllib.request, zoneinfo
@@ -30,8 +30,13 @@ def game_of(event_ticker):
     m = re.search(r'-\d{2}[A-Z]{3}\d{2}([A-Z]+)$', event_ticker)
     return m.group(1) if m else None
 
-ap = argparse.ArgumentParser(); ap.add_argument('--week', type=int, required=True); ap.add_argument('--date'); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument('--week', type=int); ap.add_argument('--date'); a = ap.parse_args()
 now = datetime.datetime.now(datetime.timezone.utc)
+if a.week is None:  # 2026-12-10 (Claude): scheduled runs pass no week; use the earliest 2026 regular-season week with a game still to kick off
+    _all = [g for g in json.load(open(ROOT / 'public/schedule.json', encoding='utf-8')) if g.get('season') == 2026 and g.get('season_type') == 2 and g.get('kickoff_utc')]
+    _up = [g['week'] for g in _all if datetime.datetime.fromisoformat(g['kickoff_utc'].replace('Z', '+00:00')) > now]
+    if not _up: raise SystemExit('no upcoming 2026 regular-season games in public/schedule.json; pass --week')
+    a.week = min(_up); print(f'auto week: {a.week}')
 date = a.date or now.astimezone(zoneinfo.ZoneInfo('America/Los_Angeles')).date().isoformat()
 sched = [g for g in json.load(open(ROOT / 'public/schedule.json', encoding='utf-8')) if g.get('season') == 2026 and g.get('week') == a.week and g.get('season_type') == 2]
 teams = {}

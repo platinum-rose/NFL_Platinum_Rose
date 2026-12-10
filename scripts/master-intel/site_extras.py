@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 import sc_review
 import market_captures
+import price_moves  # 2026-12-10: one movement line per Props Lab row
 
 ROOT = Path(__file__).resolve().parents[2]
 E = lambda s: html.escape(str(s if s is not None else ''), quote=True)
@@ -699,6 +700,7 @@ def digest_prop_legs(ctx):
 
 def props_lab(ctx):
     idx = price_books(ctx)
+    _pm_idx = price_moves.prop_index(price_moves.ensure(ctx['week'], ctx.get('season', 2026), rebuild=False))  # 2026-12-10
     clusters = {}
     def add(gid, leg, src):
         if not leg or not leg['player']: return
@@ -1175,6 +1177,7 @@ def props_lab(ctx):
                 f'  <div class="prop-card-intel">'
                 f'    <div class="intel-header" style="font-size:12px;font-weight:750;color:var(--primary);margin-bottom:6px;">Intel, expert quotes ({len(src)}) & book prices:</div>'
                 f'    <div class="lp-row">{cell("BKR")}{cell("BEO")}{cell("DK")}{cell("KAL")}</div>'
+                f'    {price_moves.prop_html(_pm_idx, gid, player, mkey, side, c.get("card_line") if c.get("card_line") is not None else c.get("line"))}'
                 f'    <ul class="leg-src">{"".join(whos)}</ul>'
                 f'    <p class="prop-game-link"><a href="{gpage(gid)}" class="table-link">Full {E(away)} @ {E(home)} game write-up →</a></p>'
                 f'  </div>'

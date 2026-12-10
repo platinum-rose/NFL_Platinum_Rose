@@ -28,6 +28,7 @@ import argparse, math, base64, collections, datetime, glob, hashlib, html, json,
 from pathlib import Path
 import sc_review
 import sc_layout as scl4
+import price_moves  # 2026-12-10: movement from our own BKR/BEO/DKP/Kalshi/Polymarket captures
 
 ROOT = Path(__file__).resolve().parents[2]
 PT = zoneinfo.ZoneInfo('America/Los_Angeles')
@@ -694,6 +695,8 @@ def main():
         if gap_block:
             gaps.extend(ln.strip()[2:] for ln in gap_block.group(1).splitlines() if ln.strip().startswith('- '))
     OPEN = opening_lines(sched, a.season, W)
+    PM = price_moves.ensure(W, a.season)  # 2026-12-10 (Andy OK'd): data/odds/price-movement/<season>-wNN.json, rebuilt if a capture is newer
+    if not PM: gaps.append('Price movement from our own captures (scripts/odds/price_movement.py) not available')
 
     # ---------- BKR per game ----------
     ev = collections.defaultdict(list)
@@ -1338,7 +1341,8 @@ def main():
           f"| Research signals / articles / expert picks | {len(pull['signals'])} / {len(pull['notes'])} / {len(pull['expert'])} | [View Sourced Articles ({len(pull['notes'])})](#sourced-articles) |",
           f"| Podcast transcripts & YouTube picks | {len(yt.get('picks', []))} picks, {len(yt.get('analysis_notes', []))} notes | [View Sourced Shows](#sourced-podcasts) · [Expert Registry](#expert-registry) |",
           f"| Betting splits (Action Network) | {len(SPL)} games | [Jump to Market Board](#board-defs) |",
-          f"| Opening lines (line-movement baseline) | {', '.join(f'{n} games: {l}' for l, n in collections.Counter(o.get('label', o['src']) for g_, o in OPEN.items() if g_ in {x['id'] for x in live}).most_common()) or 'none'} | Verified opening numbers |"] + RE
+          f"| Opening lines (line-movement baseline) | {', '.join(f'{n} games: {l}' for l, n in collections.Counter(o.get('label', o['src']) for g_, o in OPEN.items() if g_ in {x['id'] for x in live}).most_common()) or 'none'} | Verified opening numbers |",
+          f"| Price movement (our captures) | {', '.join(f'{price_moves.VNAME[v]} {len(r_)} runs' for v, r_ in ((PM or {}).get('snapshots') or {}).items()) or 'not available'} | Same book, same line; see the line-movement section |"] + RE
     qb_notes = []
     for g in live:
         for t in (g['visitor'], g['home']):
@@ -1854,6 +1858,7 @@ def main():
         if quiet_: out_ += ['', '<details class="rollup-box section-synth"><summary>Games with no significant move (' + str(len(quiet_)) + ')</summary><div class="rollup-content">', ''] + hdr_ + [rowf(r_) for r_ in quiet_] + ['', '</div>', '</details>']
         any_open_ = next((r_['open_label'] for r_ in rows_ if r_['open_label']), '')
         if any_open_: out_ += ['', f'Opening lines: {esc(any_open_)}. Splits: Action Network, most recent pull.']
+        out_ += price_moves.game_md(PM, [g_['id'] for g_ in live if not g_.get('done')], glink) + price_moves.futures_md(PM)  # 2026-12-10
         return out_
     L += roll('section-synth', 'line-moves', '📡 Line movement and betting splits: steam &amp; reverse line movement', True) + mv_tables() + RE
     L += roll('section-synth', 'board-defs', '📖 What each column means (plain English)') + [

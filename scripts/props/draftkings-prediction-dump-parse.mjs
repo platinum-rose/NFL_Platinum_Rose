@@ -110,6 +110,9 @@ export const PLAYER_ALIAS_MAP = {
   'Jonah Coleman': 'DEN',
   // Added 2026-10-23 (W7 DKP gate): ESPN injuries API + FantasyPros list Jordan Mason as MIN RB (injured group, omitted by roster-map-latest.json)
   'Jordan Mason': 'MIN',
+  // Added 2026-12-10 (W14 DKP gate, 12/9 capture): not in roster-map-latest or espn-full-rosters-latest (12/9); giants.com
+  // 2026 game log lists him NYG RB #26 through W12 (11/29/2026), so treated as injured group omitted by the roster map
+  'Devin Singletary': 'NYG',
 };
 
 export function normalizeTeamAbbr(team) {

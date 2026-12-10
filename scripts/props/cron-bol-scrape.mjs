@@ -249,6 +249,16 @@ export function validateAcceptanceGate({ targetGames, events, allRows, masterPay
   };
 }
 
+export function writeMovementSnapshot(masterPayload, dateStr, weekNum, gateErrors = []) {
+  const out = { ...masterPayload, schema: 'betonline_movement_snapshot_v1', movementOnly: true,
+    note: 'Clean board that failed only the 500-row depth floor; for price movement only, never a report input.', gateErrors };
+  const p = path.join(REPO_ROOT, 'data', 'generated', 'props', `betonline-movement-${dateStr}-week${weekNum}.json`);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, JSON.stringify(out, null, 2), 'utf8');
+  console.log(`💾 Movement-only snapshot saved (depth gate only): ${p}`);
+  return p;
+}
+
 let currentLockToken = null;
 
 async function run() {
@@ -396,6 +406,14 @@ async function run() {
     } catch {}
 
     const gate = validateAcceptanceGate({ targetGames, events, allRows, masterPayload });
+    // 2026-12-10 (Claude, Andy OK'd): early-week boards are thin (Tue 146 / Wed 350 rows in W14) and fail ONLY the
+    // 500-row depth floor. That floor protects the master file the reports read, so it stays. But a board with full
+    // matchup coverage and zero bad rows is still a valid price snapshot, so save it as betonline-movement-*.json for
+    // scripts/odds/price_movement.py. Reports never read this name.
+    if (!gate.passed) {
+      const depthOnly = gate.errors.every((e) => e.startsWith('Row count below minimum threshold'));
+      if (depthOnly) writeMovementSnapshot(masterPayload, dateStr, weekNum, gate.errors);
+    }
     if (!gate.passed) {
       console.error('\n❌ ACCEPTANCE GATE FAILED:');
       for (const err of gate.errors) {

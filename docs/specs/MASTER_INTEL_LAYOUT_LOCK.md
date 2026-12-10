@@ -36,3 +36,7 @@ Change this layout only on Andy's say-so; record the change here with the date.
 
 ## Implementation files (Week 11 changes; backups `*.bak-claude-2026112[12]-*`)
 `scripts/master-intel/site_extras.py` (board rows from GTMH props, filters, per-category bars, SC source footnotes), `build_site.py` (board-first order, anchors, card grid dropped), `build_single.py` (tab-bar guard), `market_captures.py` (h3), `research_evidence.py` (board link), `build.py` (SC sources), `gtmh_props.py` (BEO ATD "No" rows skipped; ESPN `injuredReserveOrOut` group honored).
+
+## Changes
+- **2026-12-10 (Andy OK'd 12/10 12:03 AM PT): price movement from our own captures.** Content added inside existing sections only; no new pages, headings or nav. (1) The line-movement section (`#line-moves`) gains two collapsibles: "Our own captures: line and price moves by book" (Bookmaker, BetOnline, DK Predictions, Kalshi; same book, same bet, same line; opener = our first capture) and "Futures movers: Kalshi + Polymarket". (2) Each Props Lab row's intel panel gains one "📈 Movement, our captures" line when the same selection moved at a book (hidden when nothing moved). (3) Sources table row "Price movement (our captures)". Files: `scripts/master-intel/price_moves.py` (new), `build.py`, `site_extras.py`; data from `scripts/odds/price_movement.py`. Verified: `check_layout_lock.py --week 13` PASS on a sandbox site build with the new code.
+

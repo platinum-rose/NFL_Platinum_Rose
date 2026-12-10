@@ -84,7 +84,7 @@ def rows_of(d): return d.get('rows') or [r for e in d.get('events', []) for r in
 P = os.path.join(ROOT, 'data/generated/props')
 files_used = defaultdict(list)
 
-for f in sorted(glob.glob(os.path.join(P, 'bookmaker-live-*.json')) + glob.glob(os.path.join(P, 'betonline-live-*.json'))):
+for f in sorted(glob.glob(os.path.join(P, 'bookmaker-live-*.json')) + glob.glob(os.path.join(P, 'betonline-live-*.json')) + glob.glob(os.path.join(P, 'betonline-movement-*.json'))):
     try: d = json.load(open(f, encoding='utf-8'))
     except Exception: continue
     if not file_week_ok(f, d): continue

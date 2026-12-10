@@ -45,6 +45,8 @@ The gate writes `reports/intel/gates/w<NN>-final-gate-<stage>.md`/`.json` and ex
 `--date` is the BKR capture date (it's in the capture filenames). Use `--no-export` to skip html/docx while iterating.
 Export uses `scripts/master-intel/convert_summary.py` (vendored copy of the Week 1/2 converter; needs `python-docx`).
 
+**Price movement (since 2026-12-10).** `build.py` rebuilds `data/odds/price-movement/<season>-w<NN>.json` (`scripts/odds/price_movement.py --week N`) whenever a BKR/BEO/DKP/Kalshi capture is newer, and prints it in the line-movement section and on Props Lab rows. More capture runs during the week = better movement: BetOnline early-week boards that fail only the 500-row floor are kept as `betonline-movement-*.json`; Kalshi props run on `register-kalshi-cron.ps1` (or `kalshi` by hand).
+
 ## 2. Bookmaker SGP capture (step 1)
 
 Bookmaker has no API and it's a real-money account, so capture reads the rendered page in Andy's logged-in browser.
