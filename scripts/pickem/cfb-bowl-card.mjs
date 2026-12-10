@@ -1,0 +1,161 @@
+#!/usr/bin/env node
+/**
+ * CFB Bowl Mania confidence card (thin wrapper over scripts/lib/pickem.mjs).
+ *
+ *   node scripts/pickem/cfb-bowl-card.mjs --espn <espn-ml-public.json> [--futures <title-futures.json>]
+ *        [--adjust <adjustments.json>] [--field 250000] [--alpha a] [--max-flips k] [--min-dog-p 0.40]
+ *        [--locked <locked.json>] [--tiebreak 48] [--captured "<ts>"] [--tag s3]
+ *
+ * ESPN pick-page JSON (S2 format: games[] {n,date,lock_pt,bowl,team1,ml1,pub1,team2,ml2,pub2}) → moneyline rows →
+ * buildGames (no-vig). The 7 TBD CFP rows (QF/SF/NC) get bracket-path probabilities: team ratings are fitted so the
+ * bracket reproduces no-vig title futures, with first-round games fixed to the ESPN ML. planPool gives the EV-max
+ * (chalk) card. A contrarian layer then (a) flips up to --max-flips games where the dog is ≥ --min-dog-p and
+ * p − α·public is higher for the dog, and (b) orders points by p − α·public (assignSlots). α grows with field size.
+ * locked.json: { "<n>": { "team": "<picked side as on ESPN>", "confidence": <pts> } } for picks already locked.
+ * Writes data/pickem/cfb-bowl-mania-2026-card-<tag>.json and reports/cfb-bowls/bowl-mania-2026-card-<tag>.md.
+ * No network, no writes outside those two files.
+ */
+import fs from 'node:fs';
+import { buildGames, planPool, assignSlots, expectedPoints, impliedProb } from '../lib/pickem.mjs';
+
+const argv = process.argv.slice(2);
+const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] != null ? argv[i + 1] : d; };
+const espnPath = arg('espn', 'data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json');
+const futPath = arg('futures', 'data/pickem/odds/cfb-cfp-title-futures-fd-20261207.json');
+const adjPath = arg('adjust', 'data/pickem/cfb-bowl-mania-2026-adjustments.json');
+const lockedPath = arg('locked', null);
+const N = Number(arg('field', 250000));
+const alpha = arg('alpha', null) != null ? Number(arg('alpha')) : Math.min(0.18, 0.035 * Math.log10(Math.max(N, 1)));
+const maxFlips = arg('max-flips', null) != null ? Number(arg('max-flips')) : N < 20 ? 0 : N < 200 ? 1 : N < 5000 ? 2 : 4;
+const minDogP = Number(arg('min-dog-p', 0.40));
+const tiebreak = Number(arg('tiebreak', 48));
+const tag = arg('tag', 's3');
+
+const espn = JSON.parse(fs.readFileSync(espnPath, 'utf8'));
+const fut = JSON.parse(fs.readFileSync(futPath, 'utf8'));
+const adj = fs.existsSync(adjPath) ? JSON.parse(fs.readFileSync(adjPath, 'utf8')) : { adjust: [], notes: {} };
+const locked = lockedPath ? JSON.parse(fs.readFileSync(lockedPath, 'utf8')) : {};
+const captured = arg('captured', espn.captured_pt);
+const r4 = (x) => Math.round(x * 1e4) / 1e4;
+
+const toIso = (date, hm) => { // "SAT 12/12", "09:00" → PT ISO; Aug–Dec = 2026, Jan–Jul = 2027
+  const [, mm, dd] = date.match(/(\d+)\/(\d+)/);
+  const y = Number(mm) >= 8 ? 2026 : 2027;
+  return `${y}-${mm.padStart(2, '0')}-${dd.padStart(2, '0')}T${hm}:00-08:00`;
+};
+const gid = (n) => `BM${String(n).padStart(2, '0')}`;
+const G = espn.games.map(g => ({ ...g, game_id: gid(g.n), commence: toIso(g.date, g.lock_pt) }));
+const capIso = (String(captured).match(/^\d{4}-\d\d-\d\dT\d\d:\d\d/) ? String(captured).slice(0, 16) + ':00-08:00' : captured);
+
+// 1) Set games → moneyline rows → buildGames (team1 = away, team2 = home by convention; neutral sites mostly).
+const rows = G.filter(g => g.ml1 && g.ml2).map(g => ({
+  game_id: g.game_id, away_team: `${g.n}|${g.team1}`, home_team: `${g.n}|${g.team2}`,
+  away_price: g.ml1, home_price: g.ml2, book: 'espn-pickpage', captured_at: capIso, commence_time: g.commence, market: 'moneyline',
+}));
+const built = buildGames(rows, { staleHours: null });
+const byId = new Map(built.map(b => [b.game_id, b]));
+
+// 2) Bracket-path probabilities for TBD CFP rows.
+const sig = (x) => 1 / (1 + Math.exp(-x));
+const R1 = { peach: ['IND', 'BYU', 6], cotton: ['IOWA', 'TEN', 7], rose: ['BOIS', 'TEX', 8], fiesta: ['TTU', 'MIA', 9] };
+const BYE = { peach: 'GA', cotton: 'ND', rose: 'WAKE', fiesta: 'UTAH' };
+const r1Home = Object.fromEntries(Object.entries(R1).map(([k, [, , n]]) => [k, byId.get(gid(n)).p_home]));
+const meet = (A, B, r) => { const o = {}; for (const [a, pa] of Object.entries(A)) for (const [b, pb] of Object.entries(B)) {
+  const p = sig(r[a] - r[b]); o[a] = (o[a] || 0) + pa * pb * p; o[b] = (o[b] || 0) + pa * pb * (1 - p); } return o; };
+const bracket = (r) => {
+  const q = {};
+  for (const k of Object.keys(R1)) { const [a, h] = R1[k]; q[k + '_in'] = { [h]: r1Home[k], [a]: 1 - r1Home[k] }; q[k] = meet(q[k + '_in'], { [BYE[k]]: 1 }, r); }
+  q.orange = meet(q.rose, q.peach, r); q.sugar = meet(q.cotton, q.fiesta, r); q.nc = meet(q.sugar, q.orange, r);
+  return q;
+};
+const teams = Object.keys(fut.odds);
+const rawT = Object.fromEntries(teams.map(t => [t, impliedProb(fut.odds[t])]));
+const sumT = Object.values(rawT).reduce((s, x) => s + x, 0);
+const target = Object.fromEntries(teams.map(t => [t, rawT[t] / sumT]));
+const rating = Object.fromEntries(teams.map(t => [t, 0]));
+for (let it = 0; it < 3000; it++) { const b = bracket(rating); for (const t of teams) rating[t] += 0.5 * Math.log(target[t] / b.nc[t]); }
+const B = bracket(rating);
+const sideP = (dist, sideTeams) => sideTeams.reduce((s, t) => s + (dist[t] || 0), 0);
+const keysOf = (d) => Object.keys(d);
+// ESPN TBD rows: team1 / team2 as listed on the pick page.
+const tbdSides = {
+  33: [sideP(B.fiesta, ['TTU', 'MIA']), sideP(B.fiesta, ['UTAH'])],
+  38: [sideP(B.cotton, ['IOWA', 'TEN']), sideP(B.cotton, ['ND'])],
+  39: [sideP(B.peach, ['IND', 'BYU']), sideP(B.peach, ['GA'])],
+  40: [sideP(B.rose, ['BOIS', 'TEX']), sideP(B.rose, ['WAKE'])],
+  45: [sideP(B.orange, keysOf(B.rose)), sideP(B.orange, keysOf(B.peach))],
+  46: [sideP(B.sugar, keysOf(B.cotton)), sideP(B.sugar, keysOf(B.fiesta))],
+  47: [sideP(B.nc, keysOf(B.sugar)), sideP(B.nc, keysOf(B.orange))],
+};
+
+// 3) Game objects for planPool (adjusted), keyed by side labels "n|name".
+const games = G.map(g => {
+  let pHome;
+  if (byId.has(g.game_id)) pHome = byId.get(g.game_id).p_home;
+  else if (tbdSides[g.n]) pHome = tbdSides[g.n][1];
+  else throw new Error(`no probability for game ${g.n}`);
+  const notes = [];
+  for (const a of adj.adjust || []) if (a.n === g.n) {
+    const homeIs = a.team === g.team2; pHome = Math.min(0.99, Math.max(0.01, pHome + (homeIs ? a.delta : -a.delta)));
+    notes.push(`adj ${a.team} ${a.delta > 0 ? '+' : ''}${a.delta}: ${a.why}`);
+  }
+  const home = `${g.n}|${g.team2}`, away = `${g.n}|${g.team1}`;
+  const fav = pHome >= 0.5 ? home : away;
+  return { game_id: g.game_id, home, away, commence_time: g.commence, p_home: r4(pHome), fav, dog: fav === home ? away : home,
+    p_fav: r4(Math.max(pHome, 1 - pHome)), _g: g, _notes: notes, _tbd: !byId.has(g.game_id) };
+});
+const gById = new Map(games.map(x => [x.game_id, x]));
+const lockedMap = Object.fromEntries(Object.entries(locked).map(([n, v]) => [`${n}|${v.team}`, { confidence: v.confidence, status: 'locked' }]));
+const chalk = planPool({ id: 'bowl-mania-2026', format: 'confidence', strategy: 'market' }, games, [], lockedMap);
+const chalkPts = new Map(chalk.picks.map(p => [p.game_id, p.confidence]));
+
+// 4) Contrarian layer.
+const pubOf = (x, label) => { const g = x._g; return (label === `${g.n}|${g.team2}` ? g.pub2 : g.pub1) / 100; };
+const pOf = (x, label) => (label === x.home ? x.p_home : 1 - x.p_home);
+const key = (x, label) => pOf(x, label) - alpha * pubOf(x, label);
+const lockedIds = new Set(chalk.picks.filter(p => p.source === 'locked').map(p => p.game_id));
+const cands = games.filter(x => !lockedIds.has(x.game_id) && pOf(x, x.dog) >= minDogP && key(x, x.dog) > key(x, x.fav))
+  .map(x => ({ x, gain: key(x, x.dog) - key(x, x.fav), cost: x.p_fav - (1 - x.p_fav) }))
+  .sort((a, b) => b.gain - a.gain).slice(0, maxFlips);
+const flipIds = new Set(cands.map(c => c.x.game_id));
+const picks = games.map(x => {
+  const lp = chalk.picks.find(p => p.game_id === x.game_id && p.source === 'locked');
+  const team = lp ? lp.team : flipIds.has(x.game_id) ? x.dog : x.fav;
+  return { game_id: x.game_id, team, p_true: r4(pOf(x, team)), pub: r4(pubOf(x, team)), k: r4(key(x, team)),
+    confidence: lp ? lp.confidence : null, flip: flipIds.has(x.game_id), locked: !!lp };
+});
+// assignSlots sorts the floating picks by .p ascending → feed the leverage key as .p, then restore.
+assignSlots(picks.map(p => Object.assign(p, { p: p.k })), games.length);
+for (const p of picks) p.p = p.p_true;
+const evContr = expectedPoints(picks);
+
+// 5) Output.
+const name = (label) => label.split('|').slice(1).join('|');
+const W = (iso) => iso < '2026-12-12T09:01' ? 'W1 12/12' : iso < '2026-12-15T18:01' ? 'W2 12/15' : iso < '2026-12-19T16:31' ? 'W3 12/18-19' : 'later';
+const out = picks.map(p => { const x = gById.get(p.game_id), g = x._g; return {
+  n: g.n, game_id: p.game_id, bowl: g.bowl, lock_pt: x.commence_time, window: W(x.commence_time), matchup: `${g.team1} vs ${g.team2}`,
+  pick: name(p.team), p: p.p, public_on_pick: p.pub, leverage_key: p.k, pts: p.confidence, chalk_pts: chalkPts.get(p.game_id),
+  chalk_pick: name(x.fav), flip: p.flip, locked: p.locked, tbd: x._tbd, notes: [...x._notes, ...(adj.notes?.[String(g.n)] ? [adj.notes[String(g.n)]] : [])] }; })
+  .sort((a, b) => b.pts - a.pts);
+const res = {
+  generated_pt: new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' }), inputs: { espnPath, futPath, adjPath, lockedPath, captured },
+  params: { field: N, alpha: r4(alpha), max_flips: maxFlips, min_dog_p: minDogP }, ev_chalk: chalk.ev, ev_contrarian: evContr,
+  ev_cost: r4(chalk.ev - evContr), tiebreak_cfp_final_total: tiebreak,
+  bracket: { title_target: Object.fromEntries(teams.map(t => [t, r4(target[t])])), title_fit: Object.fromEntries(teams.map(t => [t, r4(B.nc[t])])),
+    ratings: Object.fromEntries(teams.map(t => [t, r4(rating[t])])), tbd_sides: Object.fromEntries(Object.entries(tbdSides).map(([k, v]) => [k, v.map(r4)])) },
+  picks: out,
+};
+fs.writeFileSync(`data/pickem/cfb-bowl-mania-2026-card-${tag}.json`, JSON.stringify(res, null, 1));
+
+const pct = (x) => `${Math.round(x * 100)}%`;
+const L = [];
+L.push(`# Bowl Mania 2026 — ranked confidence card (${tag.toUpperCase()})`, '');
+L.push(`Generated ${res.generated_pt} PT by \`scripts/pickem/cfb-bowl-card.mjs\`. Odds/public %: ESPN pick page (${captured}). CFP paths: ${fut.source} (published ${fut.published_utc}). **Proposal only — nothing submitted on ESPN.**`, '');
+L.push(`Field: national Confidence leaderboard, N≈${N.toLocaleString()} (estimate; no group joined) → α=${r4(alpha)}, max flips ${maxFlips}, dog floor ${pct(minDogP)}.`);
+L.push(`Expected points: chalk ${chalk.ev} · contrarian ${evContr} (cost ${r4(chalk.ev - evContr)}). Tiebreaker (CFP final total): **${tiebreak}** (provisional).`, '');
+L.push('| Pts | Chalk pts | # | Lock (PT) | Window | Game | Pick | Win p | Public on pick | Flag |', '|---|---|---|---|---|---|---|---|---|---|');
+for (const r of out) L.push(`| ${r.pts} | ${r.chalk_pts} | ${r.n} | ${r.lock_pt.slice(5, 16).replace('T', ' ')} | ${r.window} | ${r.bowl}: ${r.matchup} | ${r.pick}${r.flip ? ' (FLIP)' : ''}${r.locked ? ' (LOCKED)' : ''} | ${pct(r.p)} | ${pct(r.public_on_pick)} | ${[r.tbd ? 'path prob' : '', ...r.notes].filter(Boolean).join(' · ')} |`);
+L.push('', '## CFP bracket fit (title probability: target no-vig vs fitted)', '', '| Team | Target | Fit | Rating |', '|---|---|---|---|');
+for (const t of teams.sort((a, b) => target[b] - target[a])) L.push(`| ${t} | ${pct(target[t])} | ${pct(B.nc[t])} | ${r4(rating[t])} |`);
+fs.writeFileSync(`reports/cfb-bowls/bowl-mania-2026-card-${tag}.md`, L.join('\n') + '\n');
+console.log(JSON.stringify({ ev_chalk: chalk.ev, ev_contrarian: evContr, alpha: r4(alpha), flips: cands.map(c => `${c.x._g.n} ${name(c.x.dog)} gain=${r4(c.gain)} costPerPt=${r4(c.cost)}`) }));
