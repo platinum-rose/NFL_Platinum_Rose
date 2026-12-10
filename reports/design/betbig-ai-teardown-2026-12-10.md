@@ -89,7 +89,7 @@ Settled by Part 2:
 - Q3 (feed vs snapshot diff) **partly answered**: their pp movement leans on default openers, so A2 built on our own first-seen BKR/BOL prices is the more honest start. A paid multi-book feed is still needed for A1's best-of-N column.
 
 Still open:
-1. **Mobile capture failed again.** resize reported success but the viewport stayed 1206x773, so Chrome is still maximized. Un-maximize Chrome (or tell me to skip mobile).
+1. ~~Mobile capture~~ → **dropped by Andy (12/9 11:06 PM).** Scope is content, method and desktop browser layout. Any phone layout gets designed in our own app.
 2. ~~Cook a parlay past screen 1 / one Intel answer~~ → **done with Andy's OK** (see Intel row, B14, A14). The slip's legs stay in scratch. One leg uses a MIN QB that our roster vet has not confirmed, so treat the slip as a teardown sample only, never a proposal.
 3. A paid multi-book feed for A1 (OddsRelay trial ended 12/4), or A2 first from our own snapshots?
 4. Nav consolidation (B1): OK to scope a 4-5 group IA for NFL (mirrored in NCAA) as a separate design lane?

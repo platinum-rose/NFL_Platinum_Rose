@@ -1,11 +1,11 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEEDS ANDY: (1) BETBIG open items - mobile pass (Chrome window now 1770 wide, still not narrow); feed vs snapshot-diff; nav IA lane; remove the 1 saved angle (Saquon U1.5 rec) from betbig My Research if unwanted; (2) cadence-report procedure belongs to the other Claude team (no W14 reports written); (3) Warmly U39.5 speaker attribution unconfirmed.
-Updated: Wed 2026-12-09 ~11:10 PM PT (Claude Team 2, lane BETBIG TEARDOWN part 2 + 2b Cook-a-parlay/Intel run, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+NEEDS ANDY: (1) BETBIG open items - feed vs snapshot-diff; nav IA lane; remove the 1 saved angle (Saquon U1.5 rec) from betbig My Research if unwanted; (2) cadence-report procedure belongs to the other Claude team (no W14 reports written); (3) Warmly U39.5 speaker attribution unconfirmed.
+Updated: Wed 2026-12-09 ~11:10 PM PT (mobile pass dropped 11:06 PM) (Claude Team 2, lane BETBIG TEARDOWN part 2 + 2b Cook-a-parlay/Intel run, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. NOT pushed.
 - Python 3.12 = %TEMP%\py312b\Scripts\python.exe (Windows side); device_bash VM has python3 + node.
-- Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222, signed in 12/9 9:20 PM; 15/15). Claude in Chrome connected 12/9 ~10:45 PM (betbig part 2); Chrome window still maximized.
+- Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222, signed in 12/9 9:20 PM; 15/15). Claude in Chrome connected 12/9 ~10:45 PM (betbig part 2). Mobile/phone-layout pass DROPPED (Andy 12/9 11:06 PM): betbig scope = content, method, desktop browser layout.
 
 ## BETBIG teardown (12/9 eve, parts 1+2) - done
 - Report: reports/design/betbig-ai-teardown-2026-12-10.md ([P2] rows = gated findings: A9-A13, B12-B15; open questions at end).
@@ -30,7 +30,7 @@ Updated: Wed 2026-12-09 ~11:10 PM PT (Claude Team 2, lane BETBIG TEARDOWN part 2
 
 ## Next steps
 1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move; Raridon conflict settled (see BETBIG).
-2. Design lane (needs Andy answers): pick A/B items to spec (suggest A2+A9+A10, B2+B12+B13 first); mobile pass after un-maximize.
+2. Design lane (needs Andy answers): pick A/B items to spec (suggest A2+A9+A10, B2+B12+B13 first).
 
 ## Backlog
 - roster_vet NAME_RE false BLOCKs (Ward/Tate); Stevenson seed; vet --card overwrites w14-roster-vet.json (add --out). cron-bkr-scrape CDP_PORT env.
