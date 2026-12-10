@@ -32,7 +32,7 @@ Updated: Thu 2026-12-10 ~1:00 AM PT (Claude Team 2: price movement wired into Ma
 
 ## Next steps
 1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move; Raridon conflict settled (see BETBIG).
-2. Andy: run scripts/props/register-kalshi-cron.ps1 once. Next design items: A9 what-it-takes scenario, A10 break-even/shop, B12/B13. Uncommitted runbook §3a (11/23, not ours) still in working tree.
+2. Andy: run scripts/props/register-kalshi-cron.ps1 once. Next design items: A9 what-it-takes scenario, A10 break-even/shop, B12/B13. Runbook §3a Props Lab rules (11/23) committed 12/10.
 
 ## Backlog
 - roster_vet NAME_RE false BLOCKs (Ward/Tate); Stevenson seed; vet --card overwrites w14-roster-vet.json (add --out). cron-bkr-scrape CDP_PORT env.

@@ -78,6 +78,19 @@ The research views do not depend on the Platinum Rose recommendation gate. The m
 
 For reviewed publisher audio or transcripts, record the named speaker, source episode, publication timestamp and position of each explicit play in the weekly `reviewed-podcast-picks.json`. Attribute an explicit on-air show recap to the show when an individual speaker cannot be verified. The research HTML reads this alongside the approved weekly digest. Label contest cards, winner predictions, first-half markets, team totals, and ladder-only discussion as source context. Keep program notes, unnamed discussion fragments, parlay legs, and prediction-market references out of standalone podcast picks. Use the existing external-intel parser in dry-run mode to reconcile X extracts with their source posts. A slip image that confirms the same thread adds provenance for that entry.
 
+## 3a. Props Lab matchup rules and RB1 TD coverage check (Andy, 2026-11-23)
+
+Every prop proposal (Props Lab rows, parlay and prop-stack legs, island/MNF stacks, DKP/FDP combos) passes these checks. Hit rates ("over in 9 of 10") are a tiebreaker only, never the reason for a leg. Each check that fails or lacks data is stated on the row, not skipped silently.
+
+1. **Alignment vs defense split (WR/TE).** Record where the receiver lines up (outside vs slot route share) and what the defense allows to that alignment (yards per route / per game to outside vs slot WRs, TE yards and TDs allowed). A receiver aimed at the defense's strong side is cut or flagged "against alignment", whatever his hit rate.
+2. **Coverage-shell match.** Note the opponent's most-played coverages (Cover 1 / 2 / 3 / 4 rates) and the player's yards per route run against each. Favour legs where his best shell is one they play often; flag legs where they play his worst shell heavily.
+3. **Low-blitz defense + scrambling QB → QB rushing overs.** Check the defense's blitz rate and scramble yards allowed, and the QB's scramble rate and yards per scramble. A low-blitz defense facing a high-scramble QB is a standing look for QB rush-yards and longest-rush overs.
+4. **TE-leak defenses → TE TDs.** Pair defenses allowing many TE TDs / TE yards with teams whose TEs get red-zone volume; price the TE anytime TD against WR alternatives.
+5. **Run-defense split decides the run game.** Compare yards per designed carry allowed vs the offense's own yards per carry. When both point against the run, fade that team's RB yardage, lean its passing, and build correlated stacks (QB yards + the matched-up receiver).
+6. **RB1 / goal-line TD coverage check (hard gate before any card is locked).** List each team's lead back and goal-line back for every game on the card. For each one with no anytime-TD leg anywhere on the slate's real or paper tickets, the card summary must say so in a "Not covered: RB ATD" line with the reason (injury status, price, role). A back carried for yardage but not for a TD is a contradiction and needs an explicit reason. (Origin: W11 MNF, Croskey-Merritt was on two rush-yards legs and no ATD leg, then scored.)
+
+Data: alignment, coverage-shell, blitz and scramble splits are not yet in the repo (nflverse has scramble flags only). Source them from FTN Stats IQ (see the FTN capture runbook) or a cited public breakdown, with the source and date on the row; until then mark rows "matchup data: manual".
+
 ## 4. YouTube extraction (step 5)
 
 - `node scripts/youtube-podcast-sweep.js --lookback-days 3 --max-per-run 5` discovers new episodes. It needs the OAuth token. `invalid_grant` means re-run `node scripts/youtube-oauth-setup.js` on Andy's machine (and see TASK_BOARD `B-YT-OAUTH`: publish the Google app so tokens stop expiring every 7 days).
@@ -104,7 +117,8 @@ Articles ingest runs on its own (GitHub Actions, twice daily). The Toolbox "Rese
 4. §6: QB names match the week's starters (injury swaps: check projected starters). Any "Listed without odds" player gets a line in the chat summary.
 5. Games already played show **FINAL** and contribute nothing to §1–5/7–8.
 6. Open the html once. Sections collapse, the filters work, links resolve, logos show, the side menu works, the disclaimer is at the bottom. Confirm the five exports exist.
-7. Summary to Andy: ≤15 lines. Top clashes, sharp flags, pulled players, known gaps. Don't paste the report.
+7. §3a RB1 TD coverage: every team's lead and goal-line back either has an anytime-TD leg on the card or appears in a "Not covered: RB ATD" line with the reason. No silent omissions.
+8. Summary to Andy: ≤15 lines. Top clashes, sharp flags, pulled players, known gaps, any "Not covered: RB ATD" backs. Don't paste the report.
 
 ## 7. Known limitations
 
