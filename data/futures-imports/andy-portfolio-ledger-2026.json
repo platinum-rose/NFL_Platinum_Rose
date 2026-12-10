@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "season": 2026,
   "as_of": "2026-12-10",
-  "last_updated": "2026-12-03",
-  "last_update_note": "2026-12-03: futures-endgame M1 reconciliation (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off)): added missing GB SB cash ticket 996867475; flagged promo-funded tickets bankroll-exempt; added Kalshi DET SB and BUF–CHI positions; confirmed $17.39 BEO free-bet cash and $25.01 Kalshi bonus (exp 12/14); refreshed open_parlays from BKR paste. Backup: *.bak-claude-20261203-futures-m1.",
+  "last_updated": "2026-12-10",
+  "last_update_note": "2026-12-10: BEO promo pot beo-promos-2026-11-20 ($49.45 incl. +$2.86 free slots) deployed on ticket 1023085078 (SF-KC $35 @+900, SF-BUF $14.45 @+750, bankroll-exempt); Kalshi bonus marked spent (11/26 combo + 11/29 Jeanty hedge). | 2026-12-03: futures-endgame M1 reconciliation (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off)): added missing GB SB cash ticket 996867475; flagged promo-funded tickets bankroll-exempt; added Kalshi DET SB and BUF–CHI positions; confirmed $17.39 BEO free-bet cash and $25.01 Kalshi bonus (exp 12/14); refreshed open_parlays from BKR paste. Backup: *.bak-claude-20261203-futures-m1.",
   "units": {
     "futures_usd": 20,
     "in_season_usd": 10
@@ -240,16 +240,23 @@
       "id": "kalshi-bonus-2026-11-14",
       "amount_usd": 25.01,
       "funding_type": "promo_bonus_credit",
-      "status": "available_confirmed",
+      "status": "deployed",
       "eligible_use": "hedge",
       "expires": "2026-12-14T18:30:00-08:00",
-      "note": "Kalshi Predictions bonus from the BUF–CHI buy. Unused; must be used on a hedge before expiry (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off))."
+      "note": "Kalshi Predictions bonus from the BUF–CHI buy. Unused; must be used on a hedge before expiry (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off)). | 2026-12-10 14:22 PT (Andy, Kalshi history paste): bonus posted as \"Incentive+ $25.00\" on 11/14 6:35 PM to the Kalshi balance and was spent there on later Kalshi trades already logged as cash in user-placed-wagers-2026.json: bet_20261126_kalshi_c6507863fcd (6-market KC@BUF combo, $9.99, lost) and bet_20261129_kalshi_jeanty_1td_no_hedge ($74.98, won +$32.88). Nothing left; no expiry. Not a futures hedge.",
+      "deployed_usd": 25.0,
+      "remaining_usd": 0.0,
+      "deployed_at": "2026-11-26",
+      "applied_to": [
+        "user-placed-wagers:bet_20261126_kalshi_c6507863fcd_6mkt_kcbuf_mahomes_int_cook10rec_coleman20_allen40rush_mahomes15rush_cook_td",
+        "user-placed-wagers:bet_20261129_kalshi_jeanty_1td_no_hedge"
+      ]
     },
     {
       "id": "beo-promos-2026-11-20",
-      "amount_usd": 46.59,
+      "amount_usd": 49.45,
       "funding_type": "promo_cash_free_money",
-      "status": "available_confirmed",
+      "status": "deployed",
       "source": "Andy BetOnline transaction history paste 2026-12-10 (entries 11/14-12/07)",
       "eligible_use": "futures_portfolio",
       "components": [
@@ -364,13 +371,24 @@
           "product": "Sportsbook",
           "description": "Wager Won - Free Play (free bet from BUF futures)",
           "amount_usd": 13.04
+        },
+        {
+          "transaction_id": null,
+          "datetime": "2026-12-10T13:53:00-08:00",
+          "type": "Wager (Credit)",
+          "product": "Casino",
+          "description": "Free slots spins winnings (free cash; reported by Andy in chat 2026-12-10 13:53 PT, no transaction id)",
+          "amount_usd": 2.86
         }
       ],
-      "deployed_usd": 0.0,
-      "remaining_usd": 46.59,
-      "deployed_at": null,
-      "applied_to": [],
-      "note": "Andy 2026-12-10 13:13 PT: promo cash for the futures portfolio. Reconciled vs beo-vip-reloads-2026-10-30 (11/18 export, deployed 11/19 ticket 1016773387): 11/14-11/18 items ($7.85) already counted there and excluded here. Casino wins are free plays (Andy). $13.04 free-play win came from a free bet earned by the BUF futures (Andy). Not yet covered: transactions after 12/07. Open question: whether the 12/06 5:02 PM $8.04 wager was funded from this pot (not deducted)."
+      "deployed_usd": 49.45,
+      "remaining_usd": 0.0,
+      "deployed_at": "2026-12-10",
+      "applied_to": [
+        "sf_kc_exacta_1023085078",
+        "sf_buf_exacta_1023085078"
+      ],
+      "note": "Andy 2026-12-10 13:13 PT: promo cash for the futures portfolio. Reconciled vs beo-vip-reloads-2026-10-30 (11/18 export, deployed 11/19 ticket 1016773387): 11/14-11/18 items ($7.85) already counted there and excluded here. Casino wins are free plays (Andy). $13.04 free-play win came from a free bet earned by the BUF futures (Andy). Not yet covered: transactions after 12/07. Open question: whether the 12/06 5:02 PM $8.04 wager was funded from this pot (not deducted). | 2026-12-10 13:53 PT: +$2.86 free cash from free slots spins (Andy, chat; 15 components); total 49.45. | 2026-12-10 14:35 PT: fully deployed on BEO ticket 1023085078: SF-KC $35 @+900 and SF-BUF $14.45 @+750 (Andy)."
     }
   ],
   "positions": [
@@ -986,6 +1004,48 @@
       "estimate_note": "Official BetOnline ticket 1016773387 (accepted 2026-11-19), slip pasted by Andy. Super Bowl LXI Exact Matchup, CHI vs JAX +2300, $34.87 to win $802.01. Funded entirely by the BetOnline promo pot (VIP Reloads + boosts). JAX-vs build plan (11/10): JAX vs CHI. Gap-fill: the CHI vs JAX Super Bowl was -$440 (3.5% chance at BEO no-vig 11/17), now about +$362.",
       "bankroll_exempt": true,
       "bankroll_exempt_note": "Promo-funded; does not count toward bankroll (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off))."
+    },
+    {
+      "id": "sf_kc_exacta_1023085078",
+      "selection": "San Francisco 49ers vs Kansas City Chiefs",
+      "role": "exacta_gap_fill",
+      "stake_usd": 35.0,
+      "price": 900,
+      "to_win_usd": 315.0,
+      "funding": "promo_cash_free_money",
+      "funding_source": "beo-promos-2026-11-20",
+      "market": "superbowl_matchup",
+      "status": "open",
+      "known_input": true,
+      "book": "betonline",
+      "book_confirmed": true,
+      "ticket_number": "1023085078",
+      "accepted_date": "2026-12-10",
+      "result_status": "pending",
+      "estimate_note": "Official BetOnline ticket 1023085078 (accepted 2026-12-10), slip pasted by Andy 2026-12-10 14:35 PT. Super Bowl LXI Exact Matchup SF vs KC +900, $35.00 to win $315.00. Gap fill: SF-KC was a $0-payout pairing (-$554.89); now about -$254. Kalshi matchup KCSF 11/12c (~+770 fair) at decision time; model 15.5%. Funded from the BEO promo pot. Both SF exactas share ticket 1023085078 (same pattern as 994540980).",
+      "bankroll_exempt": true,
+      "bankroll_exempt_note": "Promo-funded (beo-promos-2026-11-20); does not count toward bankroll."
+    },
+    {
+      "id": "sf_buf_exacta_1023085078",
+      "selection": "San Francisco 49ers vs Buffalo Bills",
+      "role": "exacta_amplifier",
+      "stake_usd": 14.45,
+      "price": 750,
+      "to_win_usd": 108.38,
+      "funding": "promo_cash_free_money",
+      "funding_source": "beo-promos-2026-11-20",
+      "market": "superbowl_matchup",
+      "status": "open",
+      "known_input": true,
+      "book": "betonline",
+      "book_confirmed": true,
+      "ticket_number": "1023085078",
+      "accepted_date": "2026-12-10",
+      "result_status": "pending",
+      "estimate_note": "Official BetOnline ticket 1023085078 (accepted 2026-12-10), slip pasted by Andy 2026-12-10 14:35 PT. Super Bowl LXI Exact Matchup SF vs BUF +750, $14.45 to win $108.38. Adds to SF-BUF (existing 1005664263 $38.54). Kalshi matchup BUFSF 14/15c (~+590 fair) at decision time; model 17.5%. Funded from the BEO promo pot. Both SF exactas share ticket 1023085078 (same pattern as 994540980).",
+      "bankroll_exempt": true,
+      "bankroll_exempt_note": "Promo-funded (beo-promos-2026-11-20); does not count toward bankroll."
     },
     {
       "id": "kalshi_det_sb",

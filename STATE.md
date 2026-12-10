@@ -1,6 +1,6 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
 NEEDS ANDY: (1) run register-kalshi-cron.ps1 once; (2) BETBIG open items: nav IA lane; remove the saved Saquon U1.5 rec angle if unwanted; Warmly U39.5 speaker attribution unconfirmed. Cadence reports = other Claude team.
-Updated: Thu 2026-12-10 ~2:40 AM PT (Claude Team 2: Props Lab A9 + A10 built; GTMH category bug + BEO TD No-price bug fixed; sandbox W13 lock PASS; PUSHED 7:30 AM, origin b2cfa9b6). Betting NEXT unchanged: verify MIN starting QB + Addison, Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+Updated: Thu 2026-12-10 ~2:40 PM PT (Claude Team 2 FUTURES DEPLOY lane: BEO promo pot $49.45 deployed on ticket 1023085078 SF-KC $35 @+900 + SF-BUF $14.45 @+750; Kalshi bonus found spent; analysis reports/futures/endgame-2026/m5/). Earlier 12/10: Props Lab A9/A10 + GTMH/BEO TD fixes, pushed origin b2cfa9b6. Betting NEXT unchanged: verify MIN starting QB + Addison, re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. Bowl Mania lane commits on the same branch: re-read HEAD right before committing. Last push 12/10 ~7:30 AM (origin b2cfa9b6; Bowl Mania f136cce1 + this STATE commit local only).
@@ -28,8 +28,7 @@ Updated: Thu 2026-12-10 ~2:40 AM PT (Claude Team 2: Props Lab A9 + A10 built; GT
 - FTN 12-09 capture (39/39, thru W13; dirs local). Roster vet TNF BLOCK 2: Addison ESPN out vs Active (CONFLICT) + Stevenson seed. NE Maye OUT, DeVito; MIN starter NOT named.
 - Fair lines fair-lines-w14-wed-ftn14.json: TEN@DET fair -11.9 vs BKR -9 = PLAY; MIN@NE, CHI@MIA FAIL. Model only. Captures W14: BKR 2, BEO 3, DKP 2, KAL 1 runs.
 - Pools: standings thru W13 data/pickem/standings-2026-w13-summary.json (Kenny's -45, Duma -39, BUK BUK 126 vs 132; W14 picks NOT entered); plan-2026-w14.json (15 favorites). Card Andy got 12/10 12:10 AM: all favorites, MIN 9/10, flip TB over BAL suggested. Sat 12/12 10 PM re-check (trig_01Kr8wzCSzL3HRd7TdTZwbro). Antigravity HELD Fezzik WAS +8.5 teaser. CFB Bowl Mania: reports/cfb-bowls/STATE-bowl-mania-2026.md
-
-- Futures promo cash: ledger available_futures_funding beo-promos-2026-11-20 = $46.59 available (BEO 11/20-12/06, 14 txns; 12/6 $8.04 wager funding unconfirmed) + earmarked BEO Bills $17.39 + Kalshi bonus $25.01. Andy 12/10: deploy in a fresh futures session.
+- Futures (12/10): ledger beo-promos-2026-11-20 $49.45 (+$2.86 free slots) DEPLOYED -> sf_kc_exacta_1023085078 / sf_buf_exacta_1023085078 (bankroll-exempt). Kalshi bonus: spent 11/26-11/29 (combo + Jeanty hedge, both in wagers ledger as cash) -> no GB-NO free hedge. BEO $17.39 still held for playoff hedges (BUF -145 no edge). Book now $604.34 stake; SF-KC net -254, SF-JAX/CIN/DEN still $0 pairs. m5/DEPLOY-2026-12-10.md; BOL futures re-scrape needs Andy (CDP 9223 unreachable from VM; Chrome ext blocks betonline).
 
 ## Next steps
 1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move.
@@ -38,3 +37,4 @@ Updated: Thu 2026-12-10 ~2:40 AM PT (Claude Team 2: Props Lab A9 + A10 built; GT
 ## Backlog
 - roster_vet NAME_RE false BLOCKs (Ward/Tate); vet --card overwrites w14-roster-vet.json (add --out). cron-bkr-scrape CDP_PORT env. pickem Duma slots; settle_from_mobile_state.py OPEN-leg skip. OddsPapi rush/rec mislabels.
 Older context: git c8b9f0f5 (price movement + capture fixes), edaed2e5 (lane 4 eve).
+
