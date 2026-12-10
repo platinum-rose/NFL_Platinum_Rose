@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "season": 2026,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-10",
   "last_updated": "2026-12-03",
   "last_update_note": "2026-12-03: futures-endgame M1 reconciliation (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off)): added missing GB SB cash ticket 996867475; flagged promo-funded tickets bankroll-exempt; added Kalshi DET SB and BUF–CHI positions; confirmed $17.39 BEO free-bet cash and $25.01 Kalshi bonus (exp 12/14); refreshed open_parlays from BKR paste. Backup: *.bak-claude-20261203-futures-m1.",
   "units": {
@@ -244,6 +244,133 @@
       "eligible_use": "hedge",
       "expires": "2026-12-14T18:30:00-08:00",
       "note": "Kalshi Predictions bonus from the BUF–CHI buy. Unused; must be used on a hedge before expiry (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off))."
+    },
+    {
+      "id": "beo-promos-2026-11-20",
+      "amount_usd": 46.59,
+      "funding_type": "promo_cash_free_money",
+      "status": "available_confirmed",
+      "source": "Andy BetOnline transaction history paste 2026-12-10 (entries 11/14-12/07)",
+      "eligible_use": "futures_portfolio",
+      "components": [
+        {
+          "transaction_id": "1017078719",
+          "datetime": "2026-11-20T08:10:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Post-Monthly Reload November 2026",
+          "amount_usd": 2.31
+        },
+        {
+          "transaction_id": "1017470399",
+          "datetime": "2026-11-21T09:29:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Post-Monthly Reload November 2026",
+          "amount_usd": 2.31
+        },
+        {
+          "transaction_id": "1017470348",
+          "datetime": "2026-11-21T09:29:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Weekly Cash Boost Week 46, 2026",
+          "amount_usd": 1.76
+        },
+        {
+          "transaction_id": "1018213126",
+          "datetime": "2026-11-23T13:37:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Post-Monthly Reload November 2026",
+          "amount_usd": 2.31
+        },
+        {
+          "transaction_id": "1018325973",
+          "datetime": "2026-11-23T20:59:00-08:00",
+          "type": "Wager (Credit)",
+          "product": "Casino",
+          "description": "Casino Win (free play)",
+          "amount_usd": 0.3
+        },
+        {
+          "transaction_id": "1019390428",
+          "datetime": "2026-11-27T11:56:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Thanksgiving Day SGP Reward",
+          "amount_usd": 10.0
+        },
+        {
+          "transaction_id": "1019684588",
+          "datetime": "2026-11-28T09:19:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Weekly Cash Boost Week 47, 2026",
+          "amount_usd": 3.5
+        },
+        {
+          "transaction_id": "1020905543",
+          "datetime": "2026-12-02T14:20:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Monthly Reload November 2026",
+          "amount_usd": 1.53
+        },
+        {
+          "transaction_id": "1021279554",
+          "datetime": "2026-12-03T19:51:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Monthly Reload November 2026",
+          "amount_usd": 1.53
+        },
+        {
+          "transaction_id": "1021548288",
+          "datetime": "2026-12-04T20:33:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Monthly Reload November 2026",
+          "amount_usd": 1.53
+        },
+        {
+          "transaction_id": "1021774987",
+          "datetime": "2026-12-05T12:21:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Weekly Cash Boost Week 48, 2026",
+          "amount_usd": 3.41
+        },
+        {
+          "transaction_id": "1021942362",
+          "datetime": "2026-12-05T22:04:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Monthly Reload November 2026",
+          "amount_usd": 1.53
+        },
+        {
+          "transaction_id": "1022254433",
+          "datetime": "2026-12-06T22:47:00-08:00",
+          "type": "Bonus",
+          "product": "Marketing",
+          "description": "Monthly Reload November 2026",
+          "amount_usd": 1.53
+        },
+        {
+          "transaction_id": "1862629446",
+          "datetime": "2026-12-06T16:31:00-08:00",
+          "type": "Wager (Credit)",
+          "product": "Sportsbook",
+          "description": "Wager Won - Free Play (free bet from BUF futures)",
+          "amount_usd": 13.04
+        }
+      ],
+      "deployed_usd": 0.0,
+      "remaining_usd": 46.59,
+      "deployed_at": null,
+      "applied_to": [],
+      "note": "Andy 2026-12-10 13:13 PT: promo cash for the futures portfolio. Reconciled vs beo-vip-reloads-2026-10-30 (11/18 export, deployed 11/19 ticket 1016773387): 11/14-11/18 items ($7.85) already counted there and excluded here. Casino wins are free plays (Andy). $13.04 free-play win came from a free bet earned by the BUF futures (Andy). Not yet covered: transactions after 12/07. Open question: whether the 12/06 5:02 PM $8.04 wager was funded from this pot (not deducted)."
     }
   ],
   "positions": [
