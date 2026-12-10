@@ -29,6 +29,8 @@ Updated: Thu 2026-12-10 ~2:40 AM PT (Claude Team 2: Props Lab A9 + A10 built; GT
 - Fair lines fair-lines-w14-wed-ftn14.json: TEN@DET fair -11.9 vs BKR -9 = PLAY; MIN@NE, CHI@MIA FAIL. Model only. Captures W14: BKR 2, BEO 3, DKP 2, KAL 1 runs.
 - Pools: standings thru W13 data/pickem/standings-2026-w13-summary.json (Kenny's -45, Duma -39, BUK BUK 126 vs 132; W14 picks NOT entered); plan-2026-w14.json (15 favorites). Card Andy got 12/10 12:10 AM: all favorites, MIN 9/10, flip TB over BAL suggested. Sat 12/12 10 PM re-check (trig_01Kr8wzCSzL3HRd7TdTZwbro). Antigravity HELD Fezzik WAS +8.5 teaser. CFB Bowl Mania: reports/cfb-bowls/STATE-bowl-mania-2026.md
 
+- Futures promo cash: ledger available_futures_funding beo-promos-2026-11-20 = $46.59 available (BEO 11/20-12/06, 14 txns; 12/6 $8.04 wager funding unconfirmed) + earmarked BEO Bills $17.39 + Kalshi bonus $25.01. Andy 12/10: deploy in a fresh futures session.
+
 ## Next steps
 1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move.
 2. W14 report build picks up A9/A10 automatically (site_extras); eyeball 3 rows after build_site.
