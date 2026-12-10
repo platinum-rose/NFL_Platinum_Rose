@@ -1,33 +1,32 @@
-# STATE — CFB Bowl Mania 2026 (Claude Team 2) — rewritten 2026-12-10 ~01:05 PT, end of S3
+# STATE — CFB Bowl Mania 2026 (Claude Team 2) — rewritten 2026-12-10 ~02:05 PT, end of S3
 
-Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa
-URL: fantasy.espn.com/games/college-football-bowl-mania-2026/ (make-picks redirects to /picks; parse body text, picks render after ~5s)
-Field: ~24-30 entries; 2024 group = 'RIP Super Spreadsheet' (27, private; 2026 join status TBD). Run with --field 27. National ESPN public % is only a proxy for this group.
-Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total points.
+Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa · URL fantasy.espn.com/games/college-football-bowl-mania-2026/
+Field: ~24-30 (group "RIP Super Spreadsheet"; 2024 id 92ba8981-…, 2025 id 427c0dcd-7877-4739-b9ac-d03ac8fa3c11; 2026 join status TBD). Run cards with --field 27.
+Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total. NOTHING submitted on ESPN yet.
 
-## Files
-- S1 STILL MISSING: slate.json, odds/…-dk-20261210-0007pt.json, bowl-mania-2026-baseline.md. Andy said he'd attach them in S3; none arrived. Place + commit when attached (not blocking: the card runs off the S2 ESPN JSON).
-- S2: data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json; reports/cfb-bowls/bowl-mania-2026-intel-s2.md
-- S3: scripts/pickem/cfb-bowl-card.mjs (wrapper: ESPN JSON → buildGames → planPool chalk → contrarian layer via assignSlots; CFP TBD rows = bracket-path probs fitted to title futures)
-  data/pickem/odds/cfb-cfp-title-futures-fd-20261207.json; data/pickem/cfb-bowl-mania-2026-adjustments.json (intel deltas + per-game notes)
-  data/pickem/cfb-bowl-mania-2026-card-s3.json; reports/cfb-bowls/bowl-mania-2026-card-s3.md (ranked card); reports/cfb-bowls/bowl-mania-2026-s3-linemoves.md
-- Run: node scripts/pickem/cfb-bowl-card.mjs --espn <new ESPN json> --captured "<ts>" --tag s4 [--field N] [--locked locked.json] [--tiebreak T]
+## CURRENT CARD = S3c: reports/cfb-bowls/bowl-mania-2026-card-s3c.md (+ data/pickem/cfb-bowl-mania-2026-card-s3c.json)
+- Near-chalk, field 27, forced low-point dogs: Baylor 1, Louisiana 3, plus Virginia 4 (coin flip). EV 776.3 vs chalk 776.9.
+- Before 12/12 09:00 PT: SC State 40 pts; tiebreaker 48 (provisional). W2: North Texas, Tulsa. W3: Texas 47, Alabama, Miami, Tennessee, UConn, BYU.
+- Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn <json> --captured "<ts>" --field 27 --force "37:Baylor,15:Louisiana" --tag sN [--locked locked.json]
+- SDSU over UNLV researched and REJECTED (no edge, single-source line). Notes per game in data/pickem/cfb-bowl-mania-2026-adjustments.json.
 
-## S3b = CURRENT card (field 27): reports/cfb-bowls/bowl-mania-2026-card-s3b.md (+ .json). alpha 0.05, 1 flip (Virginia, 50/50), EV 776.6 vs chalk 776.9.
-- S3b before 12/12 09:00 PT: SC State 40 pts; tiebreaker 48. W2: North Texas 44, Tulsa 37. W3: Texas 47, Alabama 41, Miami 36, Tennessee 28, UConn 19, BYU 10.
-- 2024+2025 group reviewed (reports/cfb-bowls/bowl-mania-group-review-2024-2025.md; raw data/pickem/history/bowl-mania-202{4,5}-group-picks.json; 2025 group id 427c0dcd-7877-4739-b9ac-d03ac8fa3c11). Winners 844 / 794; top entries keep picks vs the group few and LOW-points; bottom entries lose 100-330 pts on high-point upsets → near-chalk card (field 27). Tiebreakers 43-86.
-## S3 national-field version (superseded, kept for reference; proposal only; NOT submitted)
-- EV chalk 776.9 · contrarian 766.2 (cost 10.7). α=0.18, 4 flips: Virginia (Pinstripe, 50/50, pub 24%), Louisiana (New Orleans, 49%), SDSU (Hawai'i, 45%, pub 9%), Baylor (Texas Bowl, 45%, pub 9%).
-- Leverage ordering lifts market sides the public fades: Texas State 46, GaSo 45, Air Force 44, Delaware 36, Liberty 29, UConn 28, BYU 19.
-- (national version) SC State 38 pts.
-- W2 (12/15): Tulsa 34, North Texas 42. W3 (12/18-19): Texas 47, Alabama 39, Miami 37, UConn 28, Tennessee 23, BYU 19.
-- CFP path probs: QF Utah 41% vs TTU/MIA 59%; ND 65%; Georgia 78%; Wake 46% vs BOIS/TEX 54%; Orange: Peach side 68%; Sugar: Cotton side 60%; NC: Orange side 61%.
+## LINE MONITOR (built S3)
+- scripts/pickem/cfb-bowl-line-monitor.mjs: ESPN public scoreboard API (DraftKings open + current), free/no login; 39/40 set games matched (Celebration = FCS, not in API).
+- Each run: snapshot data/pickem/odds/monitor/espn-api-<ts>pt.json; card-input-latest.json (current ML + pick-page public %); re-runs the card (tag monitor) and diffs vs S3c;
+  alerts (fav flip, ≥4pp vs last run, ≥8pp vs open, spread ≥1.5, PIVOT) → reports/cfb-bowls/line-monitor-latest.md + data/pickem/odds/monitor/alerts.jsonl.
+- Schedule: scripts/pickem/register-bowl-monitor.ps1 (Windows Task Scheduler, 07:05/12:05/17:05/22:05 daily to 1/26). Andy runs it once; -Unregister removes it.
+- Baseline 12/10 01:56: moves since open — Indiana 56%→46% (BYU now fav), Delaware 47%→56%, Baylor 30%→45%. ESPN pick page = same DK feed.
 
-## Open items / verify
-- ESPN feed static 00:20→00:51 (one source). Need a 2nd live line before W3+: GaSo -298 (single-source), UConn (-6.5 on 12/7 vs ~-3 now), IND/BYU.
-- Delaware flip likely = Miami (OH) on its 4th-string QB (TheGameHaus 12/4); confirm MOH starter before 12/22.
-- Opt-out tracker (SBD) last updated 12/09 6:32 PM ET; re-read each session. Weather ~48h before outdoor locks.
-- No BKR/BOL CFB capture tool (NFL-only scripts); Andy's call whether to build one.
+## Files / history
+- S2: data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json (pick-page ML + public %); reports/cfb-bowls/bowl-mania-2026-intel-s2.md
+- S3: cards s3 (national, superseded), s3b, s3c; bowl-mania-2026-s3-linemoves.md; CFP title futures data/pickem/odds/cfb-cfp-title-futures-fd-20261207.json
+- Group history: reports/cfb-bowls/bowl-mania-group-review-2024-2025.md; raw data/pickem/history/bowl-mania-202{4,5}-group-picks.json.
+  Winners 844 / 794; top entries keep picks vs the group few and LOW-points; bottom entries lose 100-330 pts on high-point upsets.
+- S1 files (slate, DK 00:07 capture, baseline) never arrived; not needed (monitor supplies openers).
+
+## Open items
+- 2nd-source check before W3+: Georgia Southern -298 (now API GaSo -7.5 ✓ consistent), UConn, IND/BYU; Miami (OH) QB before 12/22; opt-outs (SBD tracker) each session; weather ~48h before outdoor locks.
+- Tiebreaker: revisit when QF/SF totals post.
 
 ## Lane rules
 No ESPN submissions without Andy's OK on the final card · no paid calls · no ledger/Supabase writes · free sources, log source + timestamp · commit named paths only · rewrite this file each session.
