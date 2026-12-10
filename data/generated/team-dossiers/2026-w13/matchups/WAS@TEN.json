@@ -1,0 +1,259 @@
+{
+  "schema": "team_dossier_matchup_v1",
+  "target_week": 13,
+  "away": "WAS",
+  "home": "TEN",
+  "kickoff_pt": "Sun 12/06 10:00",
+  "market_data_included": false,
+  "dossier_refs": {
+    "away": "WAS.json",
+    "home": "TEN.json"
+  },
+  "side_by_side": {
+    "away": {
+      "off_epa_per_play": -0.0046,
+      "def_epa_per_play": 0.0259,
+      "ppg": 22.273,
+      "papg": 23.636,
+      "ypp": 5.245,
+      "opp_ypp": 5.391,
+      "srs": -1.618,
+      "turnover_margin": 12,
+      "record": "5-5-1"
+    },
+    "home": {
+      "off_epa_per_play": -0.0422,
+      "def_epa_per_play": 0.1167,
+      "ppg": 19.727,
+      "papg": 29.727,
+      "ypp": 4.982,
+      "opp_ypp": 6,
+      "srs": -10.305,
+      "turnover_margin": -2,
+      "record": "1-10-0"
+    }
+  },
+  "unit_vs_unit": {
+    "away_offense_vs_home_defense": {
+      "away_off_epa": -0.0046,
+      "home_def_epa": 0.1167,
+      "away_ypp": 5.245,
+      "home_opp_ypp": 6,
+      "away_ppg": 22.273,
+      "home_papg": 29.727
+    },
+    "home_offense_vs_away_defense": {
+      "home_off_epa": -0.0422,
+      "away_def_epa": 0.0259,
+      "home_ypp": 4.982,
+      "away_opp_ypp": 5.391,
+      "home_ppg": 19.727,
+      "away_papg": 23.636
+    },
+    "note": "EPA sign convention per nflverse: lower defensive EPA/play is better. Values side by side only; no projection."
+  },
+  "shared_opponents_so_far": [
+    "CIN",
+    "DAL",
+    "IND",
+    "NYG",
+    "PHI"
+  ],
+  "availability": {
+    "status": "partial",
+    "roster_gate": "not_run",
+    "as_of": {
+      "espn_status": null,
+      "availability_events": "2026-11-30T23:30:02.917Z",
+      "impact_digest": "2026-10-22T14:39:29.587Z",
+      "projected_starters": "2026-12-01T18:00:28.621Z",
+      "roster_snapshot": "2026-11-30T21:18:15.864898+00:00"
+    },
+    "away": {
+      "qb": null,
+      "out_ir": [],
+      "questionable_doubtful": [],
+      "operator_reported": [],
+      "ol_risk": null,
+      "dl_risk": null
+    },
+    "home": {
+      "qb": null,
+      "out_ir": [],
+      "questionable_doubtful": [],
+      "operator_reported": [],
+      "ol_risk": null,
+      "dl_risk": null
+    }
+  },
+  "freshness": {
+    "away": {
+      "standing": {
+        "status": "current",
+        "through_week": 12
+      },
+      "game_log": {
+        "status": "current",
+        "through_week": 12,
+        "byes": [
+          7
+        ]
+      },
+      "season_profile_espn": {
+        "status": "current",
+        "through_week": 12
+      },
+      "efficiency_nflverse": {
+        "status": "current",
+        "through_week": 12,
+        "null_fields": [
+          "analytic.dropback_success_rate",
+          "analytic.success_rate",
+          "analytic.explosive_play_rate",
+          "analytic.explosive_pass_rate",
+          "analytic.explosive_run_rate",
+          "analytic.pressure_rate_allowed",
+          "analytic.pressure_rate_generated",
+          "analytic.early_down_pass_rate",
+          "analytic.shotgun_rate",
+          "analytic.no_huddle_rate",
+          "analytic.play_action_rate",
+          "analytic.motion_rate",
+          "regression.fumble_recovery_pct",
+          "regression.takeaway_margin",
+          "regression.rz_td_pct_off",
+          "regression.rz_td_pct_def",
+          "regression.third_down_over_expected"
+        ]
+      },
+      "ftn": {
+        "status": "stale",
+        "through_week": 9
+      },
+      "power": {
+        "status": "current",
+        "through_week": 12
+      },
+      "scheme_context": {
+        "status": "historical_context_only",
+        "caveats": [
+          "coaching snapshot stale after 2026-12-15T21:49:01.444Z",
+          "secondary-matchup source week 12"
+        ]
+      },
+      "availability": {
+        "status": "missing",
+        "through_week": null,
+        "as_of": {
+          "espn_status": null,
+          "availability_events": "2026-11-30T23:30:02.917Z",
+          "impact_digest": "2026-10-22T14:39:29.587Z",
+          "projected_starters": "2026-12-01T18:00:28.621Z",
+          "roster_snapshot": "2026-11-30T21:18:15.864898+00:00"
+        },
+        "roster_gate": "not_run",
+        "null_fields": [],
+        "caveats": [
+          "no ESPN status data for WAS"
+        ]
+      },
+      "priors": {
+        "status": "built",
+        "through_week": null,
+        "as_of": {
+          "prior_season": "2025 w18 final",
+          "camp": "2026-07-31",
+          "trench": "2026-09-02"
+        },
+        "null_fields": [],
+        "caveats": [
+          "prior_season / preseason_prior only"
+        ]
+      }
+    },
+    "home": {
+      "standing": {
+        "status": "current",
+        "through_week": 12
+      },
+      "game_log": {
+        "status": "current",
+        "through_week": 12,
+        "byes": [
+          9
+        ]
+      },
+      "season_profile_espn": {
+        "status": "current",
+        "through_week": 12
+      },
+      "efficiency_nflverse": {
+        "status": "current",
+        "through_week": 12,
+        "null_fields": [
+          "analytic.dropback_success_rate",
+          "analytic.success_rate",
+          "analytic.explosive_play_rate",
+          "analytic.explosive_pass_rate",
+          "analytic.explosive_run_rate",
+          "analytic.pressure_rate_allowed",
+          "analytic.pressure_rate_generated",
+          "analytic.early_down_pass_rate",
+          "analytic.shotgun_rate",
+          "analytic.no_huddle_rate",
+          "analytic.play_action_rate",
+          "analytic.motion_rate",
+          "regression.fumble_recovery_pct",
+          "regression.takeaway_margin",
+          "regression.rz_td_pct_off",
+          "regression.rz_td_pct_def",
+          "regression.third_down_over_expected"
+        ]
+      },
+      "ftn": {
+        "status": "stale",
+        "through_week": 10
+      },
+      "power": {
+        "status": "current",
+        "through_week": 12
+      },
+      "scheme_context": {
+        "status": "historical_context_only",
+        "caveats": [
+          "coaching snapshot stale after 2026-12-15T21:49:01.444Z",
+          "secondary-matchup source week 12"
+        ]
+      },
+      "availability": {
+        "status": "missing",
+        "through_week": null,
+        "as_of": {
+          "espn_status": null,
+          "availability_events": "2026-11-30T23:30:02.917Z",
+          "impact_digest": "2026-10-22T14:39:29.587Z",
+          "projected_starters": "2026-12-01T18:00:28.621Z",
+          "roster_snapshot": "2026-11-30T21:18:15.864898+00:00"
+        },
+        "roster_gate": "not_run",
+        "null_fields": [],
+        "caveats": [
+          "no ESPN status data for TEN"
+        ]
+      },
+      "priors": {
+        "status": "built",
+        "through_week": null,
+        "as_of": {
+          "prior_season": "2025 w18 final",
+          "camp": "2026-07-31",
+          "trench": "2026-09-02"
+        },
+        "null_fields": [],
+        "caveats": [
+          "prior_season / preseason_prior only"
+        ]
+      }
+    }
+  }
+}

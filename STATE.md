@@ -3,7 +3,7 @@ NEEDS ANDY: (1) BETBIG open items - feed vs snapshot-diff; nav IA lane; remove t
 Updated: Wed 2026-12-09 ~11:10 PM PT (mobile pass dropped 11:06 PM) (Claude Team 2, lane BETBIG TEARDOWN part 2 + 2b Cook-a-parlay/Intel run, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
-- Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. NOT pushed.
+- Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. PUSHED to origin 12/9 ~11:35 PM (tip = dossier backfill commit). Team dossiers w09-w11,w13,w14 committed (w12 never built); FTN capture dirs stay local (Andy).
 - Python 3.12 = %TEMP%\py312b\Scripts\python.exe (Windows side); device_bash VM has python3 + node.
 - Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222, signed in 12/9 9:20 PM; 15/15). Claude in Chrome connected 12/9 ~10:45 PM (betbig part 2). Mobile/phone-layout pass DROPPED (Andy 12/9 11:06 PM): betbig scope = content, method, desktop browser layout.
 
