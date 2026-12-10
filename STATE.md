@@ -1,9 +1,9 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEEDS ANDY: (1) run register-kalshi-cron.ps1 once; (2) OK to push? (origin 8c858e69; ahead: 2 Bowl Mania commits + A9/A10 + GTMH/BEO fixes) (3) BETBIG open items: nav IA lane; remove the saved Saquon U1.5 rec angle if unwanted; Warmly U39.5 speaker attribution unconfirmed. Cadence reports = other Claude team.
-Updated: Thu 2026-12-10 ~2:40 AM PT (Claude Team 2: Props Lab A9 + A10 built; GTMH category bug + BEO TD No-price bug fixed; sandbox W13 lock PASS; committed, NOT pushed). Betting NEXT unchanged: verify MIN starting QB + Addison, Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+NEEDS ANDY: (1) run register-kalshi-cron.ps1 once; (2) BETBIG open items: nav IA lane; remove the saved Saquon U1.5 rec angle if unwanted; Warmly U39.5 speaker attribution unconfirmed. Cadence reports = other Claude team.
+Updated: Thu 2026-12-10 ~2:40 AM PT (Claude Team 2: Props Lab A9 + A10 built; GTMH category bug + BEO TD No-price bug fixed; sandbox W13 lock PASS; PUSHED 7:30 AM, origin b2cfa9b6). Betting NEXT unchanged: verify MIN starting QB + Addison, Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
-- Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. Bowl Mania lane commits on the same branch: re-read HEAD right before committing. Last push 12/10 ~1:35 AM (tip 8c858e69).
+- Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. Bowl Mania lane commits on the same branch: re-read HEAD right before committing. Last push 12/10 ~7:30 AM (origin b2cfa9b6; Bowl Mania f136cce1 + this STATE commit local only).
 - Python 3.12 = %TEMP%\py312b\Scripts\python.exe (Windows); VM: /tmp/v312/bin/python (uv). Site sandbox: /tmp/sbx (symlink farm, hot data files copied locally; build_site W13 ~90s, under the 180s call cap; background jobs die with the call).
 - Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222). Claude in Chrome connected 12/9. Mobile layout pass DROPPED (Andy 12/9).
 
