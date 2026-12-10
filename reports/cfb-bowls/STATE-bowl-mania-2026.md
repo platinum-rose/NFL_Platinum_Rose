@@ -2,7 +2,7 @@
 
 Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa
 URL: fantasy.espn.com/games/college-football-bowl-mania-2026/ (make-picks redirects to /picks; parse body text, picks render after ~5s)
-Field: ~24-30 entries (Andy, 12/10 01:01 PT; group name/join status TBD). Run with --field 27. National ESPN public % is only a proxy for this group.
+Field: ~24-30 entries; 2024 group = 'RIP Super Spreadsheet' (27, private; 2026 join status TBD). Run with --field 27. National ESPN public % is only a proxy for this group.
 Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total points.
 
 ## Files
@@ -15,7 +15,7 @@ Format: 47 games, rolling locks, max 3 entries, tiebreaker = CFP final total poi
 
 ## S3b = CURRENT card (field 27): reports/cfb-bowls/bowl-mania-2026-card-s3b.md (+ .json). alpha 0.05, 1 flip (Virginia, 50/50), EV 776.6 vs chalk 776.9.
 - S3b before 12/12 09:00 PT: SC State 40 pts; tiebreaker 48. W2: North Texas 44, Tulsa 37. W3: Texas 47, Alabama 41, Miami 36, Tennessee 28, UConn 19, BYU 10.
-- Next: Andy will open prior years' results in a session browser; capture winning scores + how chalky the winners were, then calibrate field/alpha.
+- 2024 group reviewed (reports/cfb-bowls/bowl-mania-2024-group-review.md; raw data/pickem/history/bowl-mania-2024-group-picks.json): winner 844/1128, top 10 avg 4.9 picks vs group majority, bottom 10 avg 14.9 → keep near-chalk (field 27). Tiebreakers 43-86; winner 58.
 ## S3 national-field version (superseded, kept for reference; proposal only; NOT submitted)
 - EV chalk 776.9 · contrarian 766.2 (cost 10.7). α=0.18, 4 flips: Virginia (Pinstripe, 50/50, pub 24%), Louisiana (New Orleans, 49%), SDSU (Hawai'i, 45%, pub 9%), Baylor (Texas Bowl, 45%, pub 9%).
 - Leverage ordering lifts market sides the public fades: Texas State 46, GaSo 45, Air Force 44, Delaware 36, Liberty 29, UConn 28, BYU 19.
