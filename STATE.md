@@ -28,6 +28,7 @@ Updated: Wed 2026-12-09 ~11:40 PM PT (Claude Team 2: BETBIG teardown DONE; price
 - Fair lines fair-lines-w14-wed-ftn14.json: MIN@NE -0.2 FAIL; TEN@DET fair -11.9 vs BKR -9 = PLAY; CHI@MIA 1.5 FAIL. Model only, no proposal.
 - Pool standings thru W13: data/pickem/standings-2026-w13-summary.json (Kenny's 19/54 -45; Duma 23/93 -39; BUK BUK 126 vs 132, W14 picks not entered). Card Andy got 12/10 12:10 AM: all favorites, MIN 9/10; flip TB over BAL suggested. Sat 12/12 10 PM scheduled re-check (trig_01Kr8wzCSzL3HRd7TdTZwbro).
 - Pickem plan-2026-w14.json + reports/pickem/2026-w14-pickem.md (15 favorites, 0 flips). Antigravity HELD Fezzik WAS +8.5 teaser (Daniels Q).
+- CFB Bowl Mania 2026 lane (Claude Team 2): see reports/cfb-bowls/STATE-bowl-mania-2026.md
 
 ## Next steps
 1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move; Raridon conflict settled (see BETBIG).
