@@ -1,18 +1,20 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEEDS ANDY: (1) BETBIG teardown open questions (account for gated pages? un-maximize Chrome for mobile pass? feed vs snapshot-diff? nav IA lane?) - see report end; (2) cadence-report procedure belongs to the other Claude team (no W14 reports written); (3) Warmly U39.5 speaker attribution unconfirmed.
-Updated: Wed 2026-12-09 ~10:50 PM PT (Claude Team 2, lane BETBIG TEARDOWN, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+NEEDS ANDY: (1) BETBIG part 2 open items - un-maximize Chrome for mobile pass; OK exact text for Cook-a-parlay Q1 / one Intel question (proposals in report end); feed vs snapshot-diff; nav IA lane; remove the 1 saved angle (Saquon U1.5 rec) from betbig My Research if unwanted; (2) cadence-report procedure belongs to the other Claude team (no W14 reports written); (3) Warmly U39.5 speaker attribution unconfirmed.
+Updated: Wed 2026-12-09 ~11:00 PM PT (Claude Team 2, lane BETBIG TEARDOWN part 2 gated pages, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. NOT pushed.
 - Python 3.12 = %TEMP%\py312b\Scripts\python.exe (Windows side); device_bash VM has python3 + node.
-- Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222, signed in 12/9 9:20 PM; 15/15). Claude in Chrome extension WAS connected 12/9 ~10:30 PM (teardown lane).
+- Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222, signed in 12/9 9:20 PM; 15/15). Claude in Chrome connected 12/9 ~10:45 PM (betbig part 2); Chrome window still maximized.
 
-## BETBIG teardown (12/9 eve) - done
-- Report: reports/design/betbig-ai-teardown-2026-12-10.md (exec summary, A methods ranked, W14 cross-check, B UI patterns ranked w/ NFL/NCAA targets, do-not-copy, open questions).
-- Their W14 picks: scratch/betbig-w14-picks-20261210.md (UNTRACKED, never commit). Cross-check script scratch/_tmp_betbig_xcheck.py (ignored).
-- Key findings: ranking = same-line pp movement x books + 3-game opportunity model + coverage; per-pick thesis/2 evidence lines/"key risk"; no track record. Conflict: Raridon U2.5 rec (betbig) vs AN Raridon O21.5 rec yds (our article review) - flag for TNF lane. Saquon U1.5 rec BKR -230 vs best -147 (line-shopping case).
-- Top adoptions: A1 multi-book same-line price table, A2 same-line pp movement from BKR/BOL snapshot diffs, A3 mandatory key-risk line; B2 prop shortlist cards, B3 numbered weekly tiles, B4 price-anchored watchlist (extend FuturesWatchList), B1 4-tab nav IA.
-- Not seen (account wall): player breakdowns, alt lines, Intel chat, parlay builder. Mobile capture failed (window maximized).
+## BETBIG teardown (12/9 eve, parts 1+2) - done
+- Report: reports/design/betbig-ai-teardown-2026-12-10.md ([P2] rows = gated findings: A9-A13, B12-B15; open questions at end).
+- Their picks/raw notes: scratch/betbig-w14-picks-20261210.md + scratch/betbig-gated-20261210.md (UNTRACKED, never commit).
+- P2 key findings: per-book drawer w/ alt ladder; research page = line vs log, "what would it take" vol/eff scenario, break-even, same-line shop, role deltas vs prior 5, opp position-group, injury feed; Intel = chat + 9-step parlay stepper (not answered); save = 1 click, client-side polling only.
+- Their "opening" price is often one default across books (Raridon all -148, Saquon all +100) -> their pp movement is low-confidence; our A2 must use our own first-seen price per book.
+- Raridon "conflict" settled: U2.5 rec and O21.5 rec yds are compatible (low catches, high YPT). FD main rec-yds line 22.5 -> 19.5; O21.5 best +102 Novig. Info for TNF lane only.
+- Site lists MIN QB Kirk Cousins / PHI QB Joe Milton III / IND Anthony Richardson - site attribution only, NOT verified (roster rule).
+- Top adoptions unchanged (A1-A3, B2-B4, B1) + new A9 scenario, A10 break-even/shop, B12 drawer, B13 research page.
 
 ## Standing decisions
 - Rules grade OFFICIAL placed tickets only. Max 2 OPEN slots per parlay. Podcasts = Antigravity $0 sweep only. Brandon Anderson stays excluded.
@@ -26,8 +28,8 @@ Updated: Wed 2026-12-09 ~10:50 PM PT (Claude Team 2, lane BETBIG TEARDOWN, DONE)
 - Pickem plan-2026-w14.json + reports/pickem/2026-w14-pickem.md (15 favorites, 0 flips). Antigravity HELD Fezzik WAS +8.5 teaser (Daniels Q).
 
 ## Next steps
-1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move; check Raridon conflict.
-2. Design lane (needs Andy answers): pick A/B items to spec; optional gated-page follow-up with Andy's account.
+1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move; Raridon conflict settled (see BETBIG).
+2. Design lane (needs Andy answers): pick A/B items to spec (suggest A2+A9+A10, B2+B12+B13 first); mobile pass after un-maximize.
 
 ## Backlog
 - roster_vet NAME_RE false BLOCKs (Ward/Tate); Stevenson seed; vet --card overwrites w14-roster-vet.json (add --out). cron-bkr-scrape CDP_PORT env.
