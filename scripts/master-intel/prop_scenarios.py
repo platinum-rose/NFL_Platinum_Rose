@@ -38,7 +38,7 @@ SPEC = {
 }
 BOOKS = (('BKR', 'BKR'), ('BEO', 'BEO'), ('KAL', 'Kalshi'), ('DK', 'DKP'))
 YLAB = {'atd': 'Anytime TD', 'first_td': 'First TD', 'td2': '2+ TDs'}
-# Gun to my head rows reach the board as mkey 'other' with a plain-English market label; map the label for this arithmetic only
+# Fallback: a Gun to my head row that still reaches the board as mkey 'other' with a plain-English label (pre-12/10 W13 file format)
 LABEL = {'receptions': 'rec', 'receiving yards': 'rec_yds', 'rushing yards': 'rush_yds', 'passing yards': 'pass_yds',
          'pass completions': 'pass_cmp', 'completions': 'pass_cmp', 'carries': 'carries', 'anytime td': 'atd',
          'rush + rec yds': 'rr_yds', 'rushing + receiving yards': 'rr_yds', 'passing tds': 'pass_td', 'pass attempts': 'pass_att',

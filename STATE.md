@@ -1,6 +1,6 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEEDS ANDY: (1) run register-kalshi-cron.ps1 once; (2) OK to push? (origin 8c858e69; ahead: 2 Bowl Mania commits + A9/A10 de98015c) (3) GTMH board rows sit in "Game & Team Props" (see Backlog) - recategorize? (4) BETBIG open items: nav IA lane; remove the saved Saquon U1.5 rec angle if unwanted; Warmly U39.5 speaker attribution unconfirmed. Cadence reports = other Claude team.
-Updated: Thu 2026-12-10 ~2:15 AM PT (Claude Team 2: Props Lab A9 "what would it take" + A10 break-even/shop built, sandbox W13 lock PASS, commit de98015c, NOT pushed). Betting NEXT unchanged: verify MIN starting QB + Addison, Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+NEEDS ANDY: (1) run register-kalshi-cron.ps1 once; (2) OK to push? (origin 8c858e69; ahead: 2 Bowl Mania commits + A9/A10 + GTMH/BEO fixes) (3) BETBIG open items: nav IA lane; remove the saved Saquon U1.5 rec angle if unwanted; Warmly U39.5 speaker attribution unconfirmed. Cadence reports = other Claude team.
+Updated: Thu 2026-12-10 ~2:40 AM PT (Claude Team 2: Props Lab A9 + A10 built; GTMH category bug + BEO TD No-price bug fixed; sandbox W13 lock PASS; committed, NOT pushed). Betting NEXT unchanged: verify MIN starting QB + Addison, Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. Bowl Mania lane commits on the same branch: re-read HEAD right before committing. Last push 12/10 ~1:35 AM (tip 8c858e69).
@@ -12,7 +12,8 @@ Updated: Thu 2026-12-10 ~2:15 AM PT (Claude Team 2: Props Lab A9 "what would it 
 - A9 line: last 5 logged games before the report week (nflverse player_stats_weekly) volume x efficiency vs line, efficiency needed at that volume, volume needed at that efficiency, FTN season target/carry share (newest local FTN dir <= build date). Team from logs only; ambiguous names show nothing.
 - A10 line: same selection + same line at BKR/BEO/DKP/Kalshi from price_books (latest captures), best marked (DKP before fees = not ranked), break-even at best, win per $100 best vs worst. TD rows = anytime TD only.
 - Bug fixed: price_books indexed BEO anytime-TD "No" rows as Yes; W13 TD headline prices were wrong on 4 rows (Gibbs +300 -> -400, Irving, Coleman, Cook). Live reports since W12 likely affected.
-- W13 sandbox: 84 rows, 49 A9, 75 A10, lock PASS. Backup: site_extras.py.bak-claude-20261210-a9a10.
+- GTMH fix: from W13 synth_to_report_inputs wrote display labels into gtmh-props `market` -> 56/61 GTMH rows sat in Game & Team as "other". Source now writes codes (as W11/W12); label parser fixed (rush attempts -> carries, rec yds); site_extras maps labels too; W13 gtmh file corrected (Jacobs/Barkley pass attempts -> carries per source). GTMH picks now merge into matching expert rows.
+- W13 sandbox after both: 72 rows (all 65 GTMH picks on rows with their own line), 43 A9, 69 A10, 33 movement lines, lock PASS. Backups: *.bak-claude-20261210-a9a10 / -gtmhcodes / -labels.
 
 ## BETBIG teardown (12/9 eve) - reference
 - Report: reports/design/betbig-ai-teardown-2026-12-10.md ([P2] rows A9-A14, B12-B15). Scratch notes untracked, never commit. A2 price movement wired 12/10 (price_moves.py). Next design items: B12/B13, A11-A14.
@@ -33,6 +34,5 @@ Updated: Thu 2026-12-10 ~2:15 AM PT (Claude Team 2: Props Lab A9 "what would it 
 2. W14 report build picks up A9/A10 automatically (site_extras); eyeball 3 rows after build_site.
 
 ## Backlog
-- GTMH rows: market labels ("receptions", "rushing yards") unmapped in site_extras -> mkey "other", category Game & Team, no book cells/movement line (56 W13 rows). Fix = map labels in props_lab GTMH loop (moves rows; needs Andy OK).
 - roster_vet NAME_RE false BLOCKs (Ward/Tate); vet --card overwrites w14-roster-vet.json (add --out). cron-bkr-scrape CDP_PORT env. pickem Duma slots; settle_from_mobile_state.py OPEN-leg skip. OddsPapi rush/rec mislabels.
 Older context: git c8b9f0f5 (price movement + capture fixes), edaed2e5 (lane 4 eve).

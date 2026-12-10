@@ -164,13 +164,15 @@ def pcat(s):
     if 'td' in s and 'pass' not in s or 'touchdown' in s and 'pass' not in s: return 'Touchdowns'
     if re.search(r'tackle|sack', s): return 'Defense'
     if re.search(r'field goal|kicking', s): return 'Kicking'
+    if re.search(r'rush|carries', s): return 'Rushing'   # 2026-12-10: before Passing ('rush attempts' matched 'attempt' -> Passing)
     if re.search(r'pass|completion|attempt|interception', s): return 'Passing'
-    if re.search(r'rush|carries', s): return 'Rushing'
     if re.search(r'rec|receiv', s): return 'Receiving'
     return 'Fantasy'
 def plabel(s):
     s = s.lower()
-    for k, v in (('interception', 'interceptions'), ('completion', 'pass completions'), ('attempt', 'pass attempts'), ('pass td', 'passing TDs'), ('passing td', 'passing TDs'),
+    # 2026-12-10: rush attempts and 'rec yds' first ('Josh Jacobs Under 15.5 rush attempts' was labelled pass attempts)
+    for k, v in (('rushing attempt', 'carries'), ('rush attempt', 'carries'), ('rec yd', 'receiving yards'), ('rec yard', 'receiving yards'),
+                 ('receiving yd', 'receiving yards'), ('interception', 'interceptions'), ('completion', 'pass completions'), ('attempt', 'pass attempts'), ('pass td', 'passing TDs'), ('passing td', 'passing TDs'),
                  ('passing yard', 'passing yards'), ('pass yd', 'passing yards'), ('carries', 'carries'), ('rushing attempt', 'carries'), ('rush yd', 'rushing yards'),
                  ('rushing yard', 'rushing yards'), ('rush yard', 'rushing yards'), ('reception', 'receptions'), ('receiving yard', 'receiving yards'), ('anytime', 'anytime TD')):
         if k in s: return v
@@ -195,6 +197,10 @@ for gid, g in GAMES.items():
                           reasons=[strip_src(x) for x in r.get('reasons') or []], counter=strip_src(r.get('counter_case') or ''), playable=strip_src(r.get('playable_to') or ''),
                           parlay_ok=r.get('parlay_leg_ok'), core=r.get('core_four')))
 # GTMH props: top 5 per game (PLAY first, then LEAN by edge), max 2 per category
+# 2026-12-10: 'market' is the capture code (as W11/W12 files had it; the board maps codes), 'label' stays the display text
+GTMH_CODE = {'interceptions': 'pass_int', 'pass completions': 'pass_cmp', 'pass attempts': 'pass_att', 'passing TDs': 'pass_td',
+             'passing yards': 'pass_yds', 'carries': 'carries', 'rushing yards': 'rush_yds', 'receptions': 'rec',
+             'receiving yards': 'rec_yds', 'anytime TD': 'atd_1_plus'}
 gp = {}
 for gid, g in GAMES.items():
     cand = sorted([p for p in PROPS if p['game'] == gid and p['tier'] in ('PLAY', 'LEAN') and p['price'] is not None],
@@ -204,7 +210,7 @@ for gid, g in GAMES.items():
         if cc[p['category']] >= 2 or len(out) >= 5: continue
         cc[p['category']] += 1
         ev = [dict(family='Synthesis', direction='for', detail=x) for x in p['reasons']] + ([dict(family='Counter-case', direction='against', detail=p['counter'])] if p['counter'] else [])
-        out.append(dict(game=gid, player=p['player'], team=p['team'], market=p['market'], category=p['category'], label=p['label'], side=p['side'], line=p['line'], call=p['call'],
+        out.append(dict(game=gid, player=p['player'], team=p['team'], market=GTMH_CODE.get(p['market'], p['market']), category=p['category'], label=p['label'], side=p['side'], line=p['line'], call=p['call'],
                         best=dict(book=BOOKFULL.get(p['book'], p['book']), price=int(p['price']), at='Sat 8 PM PT', fresh=True), books=[f"{BOOKFULL.get(p['book'], p['book'])} {p['call']} ({int(p['price']):+d})"],
                         implied=imp(p['price']), no_vig=None, tier=('Strong lean' if p['tier'] == 'PLAY' else 'Lean'), n_for=len(p['reasons']), n_against=1 if p['counter'] else 0,
                         strength=p['edge'], conditions=([p['playable']] if p['playable'] else []), evidence=ev, synthesis_tier=p['tier']))

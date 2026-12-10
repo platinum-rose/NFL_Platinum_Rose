@@ -736,13 +736,16 @@ def props_lab(ctx):
         c = add(x['gid'], x['leg'], dict(kind='lean', who='Platinum Rose synthesis', what=('skip' if skip else 'tier ' + x['tier']), tier=x['tier'], why=x['why']))
         if c: c['lean'] = 'skip' if skip else x['tier']
     # 2026-11-21: Gun to my head props (top 5 per matchup) feed the locked board as rows, not a separate card grid
-    _GM = {'atd_1_plus': 'atd', 'longest_rec': 'long_rec', 'longest_rush': 'long_rush'}
+    _GM = {'atd_1_plus': 'atd', 'longest_rec': 'long_rec', 'longest_rush': 'long_rush',
+           # 2026-12-10: W13 files carried display labels in 'market' (synth_to_report_inputs, fixed); map them so rows land in their category
+           'anytime td': 'atd', 'receptions': 'rec', 'receiving yards': 'rec_yds', 'rushing yards': 'rush_yds', 'passing yards': 'pass_yds',
+           'passing tds': 'pass_td', 'pass completions': 'pass_cmp', 'pass attempts': 'pass_att', 'interceptions': 'pass_int', 'carries': 'carries'}
     _GB = {'BetOnline': 'BEO', 'Bookmaker': 'BKR', 'DK Predictions': 'DK', 'Kalshi': 'KAL'}
     _gt = J(ROOT / f'data/research-intel/review/{ctx["date"][:4]}-w{int(ctx["week"]):02d}-gtmh-props.json', {}) or {}
     for _gid, _gg in (_gt.get('games') or {}).items():
         if _gid not in ctx['games']: continue
         for p in _gg.get('picks', []):
-            mk = _GM.get(p.get('market'), p.get('market'))
+            mk = _GM.get(p.get('market'), _GM.get(str(p.get('market') or '').strip().lower(), p.get('market')))
             if mk not in MNAME or mk == 'other': mk = 'other'
             sd = 'yes' if mk in YES else str(p.get('side') or '').lower()
             pl = p.get('player') or f"{_gid.replace('@', ' @ ')} game"
