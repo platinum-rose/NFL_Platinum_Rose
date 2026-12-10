@@ -1,11 +1,11 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEEDS ANDY: (1) Bookmaker login lives in the 9223 Chrome; the 9222 Chrome (relaunched by cron-bkr-scrape) is logged OUT, so scheduled NFL_Bookmaker_SGP_Sync keeps failing - sign in on 9222 or keep using a 9223 copy; (2) Claude in Chrome extension NOT connected 12/9 eve (FTN pulled via 9223 CDP instead); (3) cadence-report procedure belongs to the other Claude team (no W14 reports written; toolbox.mjs does not write them); (4) Warmly U39.5 speaker attribution unconfirmed.
-Updated: Wed 2026-12-09 ~8:05 PM PT (Claude Team 2, FTN W14 pull + pickem re-run, DONE; Andy offsite). NEXT = verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+NEEDS ANDY: (1) FIXED 9:20 PM: Andy signed in to BKR on 9222; cron-bkr-scrape on native 9222 OK (15/15, 310 s); 9223 Chrome now closed; (2) Claude in Chrome extension NOT connected 12/9 eve (FTN pulled via 9223 CDP instead); (3) cadence-report procedure belongs to the other Claude team (no W14 reports written; toolbox.mjs does not write them); (4) Warmly U39.5 speaker attribution unconfirmed.
+Updated: Wed 2026-12-09 ~9:30 PM PT (Claude Team 2, FTN W14 pull + pickem re-run + BKR 9222 login check, DONE). NEXT = verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Desktop Commander on Windows (device_bash had no connected folder). Git: fresh GIT_INDEX_FILE in %TEMP%; read-tree HEAD; add ONLY named files; write-tree; commit-tree; update-ref <new> <old full sha>. NOT pushed.
 - Python 3.12 = %TEMP%\py312b\Scripts\python.exe (exists 12/9). Recreate: UV_CACHE_DIR=%TEMP%\uvcache2 UV_PYTHON_INSTALL_DIR=%TEMP%\uvpy2 uv venv -q --python 3.12 %TEMP%\py312b, then uv pip install (numpy bs4 python-docx requests lxml) with VIRTUAL_ENV set.
-- Captures: runbolprops.cmd (9223). BKR on 9223: copy scripts/props/cron-bkr-scrape.mjs with 9222->9223 to a temp .mjs in scripts/props, run, delete (done 12/9 6:12 PM, 103 s, 15/15 games). Check ports first: Invoke-RestMethod http://127.0.0.1:<port>/json/list.
+- Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222, signed in 12/9 9:20 PM; 9:21 PM run 15/15). Lines 9:21 vs 6:10: TEN@DET/CHI@MIA/MIN@NE spreads same (MIN@NE o40 -107/u40 -108); NYG@SEA SEA -7.5; DEN@NYJ total 43. No S14 call changes. Check ports first: Invoke-RestMethod http://127.0.0.1:<port>/json/list.
 
 ## Standing decisions
 - Rules grade OFFICIAL placed tickets only. Max 2 OPEN slots per parlay. Podcasts = Antigravity $0 sweep only. Brandon Anderson stays excluded (picks -> dropped).
