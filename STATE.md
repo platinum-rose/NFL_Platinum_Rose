@@ -1,6 +1,6 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
 NEEDS ANDY: (1) FIXED 9:20 PM: Andy signed in to BKR on 9222; cron-bkr-scrape on native 9222 OK (15/15, 310 s); 9223 Chrome now closed; (2) Claude in Chrome extension NOT connected 12/9 eve (FTN pulled via 9223 CDP instead); (3) cadence-report procedure belongs to the other Claude team (no W14 reports written; toolbox.mjs does not write them); (4) Warmly U39.5 speaker attribution unconfirmed.
-Updated: Wed 2026-12-09 ~9:30 PM PT (Claude Team 2, FTN W14 pull + pickem re-run + BKR 9222 login check, DONE). NEXT = verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+Updated: Wed 2026-12-09 ~10:15 PM PT (Claude Team 2, FTN W14 pull, pickem, BKR 9222 check, dossier + article refresh, DONE). NEXT = verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Desktop Commander on Windows (device_bash had no connected folder). Git: fresh GIT_INDEX_FILE in %TEMP%; read-tree HEAD; add ONLY named files; write-tree; commit-tree; update-ref <new> <old full sha>. NOT pushed.
@@ -23,7 +23,7 @@ Updated: Wed 2026-12-09 ~9:30 PM PT (Claude Team 2, FTN W14 pull + pickem re-run
 ## FTN W14 pull (12/9 ~6:55 PM) - done
 - data/research-intel/source-evidence/2026-12-09-ftn-stats-iq: 39/39 tables, GP max 13 everywhere (12/2 = 12), headers identical to 12/2 manifest; manifest prep_week 14 / thru W13, status complete. Capture dirs stay UNCOMMITTED (12/2, 11/24 never committed).
 - Route: CDP Runtime.evaluate in the FTN tab of the 9223 Chrome (%TEMP%\ftn-cdp-eval.mjs + ftn-pull-all.js; API pageSize=500). No receiver needed. FTN added locked nfl.receiving.target_dvoa (blank) -> dropped in a scratch copy for export.
-- FTN context --week 14: 39 tables, 4983 rows, 32 teams, 0 unmapped -> review/ftn-stats-iq-weekly-synthesis-context-latest.json.
+- FTN context --week 14: 39 tables, 4983 rows, 0 unmapped. 10:10 PM refresh: team dossiers --week=14 (32, FTN thru W13, availability 12/9 23:30Z; impact_digest source stuck at 10/22 = broken/retired) + article review --since 12/8 08Z (202 articles thru 8:47 PM 12/9, 60 selections, 4 actual picks, 273 market leads).
 - Pickem re-run (8 PM, offline): odds-2026-w14-bkr-bol-1209-1810.json (BKR 12/9 6:10 PM + BOL 6:08 PM, 15/15) -> plan-2026-w14.json + reports/pickem/2026-w14-pickem.md. Same 15 sides all pools (all favorites, 0 flips, 0 leans); SSW/Yahoo conf swaps only: CAR 11/SF 10, KC 5/LV 4, BUF 3/PHI 2. SSW EV 85.12->84.95.
 - Fair lines fair-lines-w14-wed-ftn14.json (FTN EPA/PLY 12-09, MKT dk-lines-2026-12-08-1147, BKR 12/9 6:10 PM raw): MIN@NE fair NE +4.7/39.1 vs BKR +4.5/40 -> -0.2 FAIL; TEN@DET fair -11.9 vs BKR -9 -> 2.9 PLAY; CHI@MIA fair +14.5 vs BKR +16 -> 1.5 now FAIL (was 2.1). No other game >= 2. Model only, no proposal.
 
