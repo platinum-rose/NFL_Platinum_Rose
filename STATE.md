@@ -1,6 +1,6 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
 NEEDS ANDY: (1) BETBIG open items - feed vs snapshot-diff; nav IA lane; remove the 1 saved angle (Saquon U1.5 rec) from betbig My Research if unwanted; (2) cadence-report procedure belongs to the other Claude team (no W14 reports written); (3) Warmly U39.5 speaker attribution unconfirmed.
-Updated: Wed 2026-12-09 ~11:10 PM PT (mobile pass dropped 11:06 PM) (Claude Team 2, lane BETBIG TEARDOWN part 2 + 2b Cook-a-parlay/Intel run, DONE). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
+Updated: Wed 2026-12-09 ~11:40 PM PT (Claude Team 2: BETBIG teardown DONE; price-movement builder v1 DONE, not yet wired into Master Intel). Betting NEXT unchanged: verify MIN starting QB + Addison, then Thu AM re-capture before TNF (Thu 12/10 5:15 PM PT). Notes: reports/intel/w14-lane4-tnf-20261209.md
 
 ## Repo / env
 - Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. PUSHED to origin 12/9 ~11:35 PM (tip = dossier backfill commit). Team dossiers w09-w11,w13,w14 committed (w12 never built); FTN capture dirs stay local (Andy).
@@ -15,7 +15,7 @@ Updated: Wed 2026-12-09 ~11:10 PM PT (mobile pass dropped 11:06 PM) (Claude Team
 - Their "opening" price is often one default across books (Raridon all -148, Saquon all +100) -> their pp movement is low-confidence; our A2 must use our own first-seen price per book.
 - Raridon "conflict" settled: U2.5 rec and O21.5 rec yds are compatible (low catches, high YPT). FD main rec-yds line 22.5 -> 19.5; O21.5 best +102 Novig. Info for TNF lane only.
 - Site lists MIN QB Kirk Cousins / PHI QB Joe Milton III / IND Anthony Richardson - site attribution only, NOT verified (roster rule).
-- Top adoptions unchanged (A1-A3, B2-B4, B1) + new A9 scenario, A10 break-even/shop, B12 drawer, B13 research page.
+- PRICE MOVEMENT (A2, Andy 12/9 11:24 PM): NEW scripts/odds/price_movement.py --week N -> data/odds/price-movement/2026-wNN.{json,md}. Same venue+market+side+line only; opener = our first captured price; line moves separate; KAL/Polymarket futures from team-market maps. Built W13+W14. NOT yet read by Master Intel (build.py only does AN-open -> BKR-now game lines + splits; props use newest capture only; scripts/odds/line_movement.py game-line table last run W13, unused by build). Gaps: Kalshi props capture stale since W10; Polymarket = futures only; DKP W14 = 1 run (12/9 capture raw only, no JSON); BEO W14 props JSON held by gate (game lines from raw only).
 
 ## Standing decisions
 - Rules grade OFFICIAL placed tickets only. Max 2 OPEN slots per parlay. Podcasts = Antigravity $0 sweep only. Brandon Anderson stays excluded.
@@ -30,7 +30,7 @@ Updated: Wed 2026-12-09 ~11:10 PM PT (mobile pass dropped 11:06 PM) (Claude Team
 
 ## Next steps
 1. Betting lane: verify MIN starter + Addison; Thu AM re-capture BKR/BOL; re-run fair lines (OUT_NAME=fair-lines-w14-thu<hhmm>.json); pickem re-run if lines move; Raridon conflict settled (see BETBIG).
-2. Design lane (needs Andy answers): pick A/B items to spec (suggest A2+A9+A10, B2+B12+B13 first).
+2. Price movement: Andy to OK wiring price-movement into Master Intel (game-line section + Props Lab rows + futures) and adding a capture cadence (Kalshi props, DKP JSON, BEO gate); then remaining A/B items (A9, A10, B2, B12, B13).
 
 ## Backlog
 - roster_vet NAME_RE false BLOCKs (Ward/Tate); Stevenson seed; vet --card overwrites w14-roster-vet.json (add --out). cron-bkr-scrape CDP_PORT env.
