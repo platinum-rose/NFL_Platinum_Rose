@@ -2,7 +2,7 @@
 NEEDS ANDY: (1) run register-kalshi-cron.ps1 once; (2) BETBIG open items: nav IA lane; remove the saved Saquon U1.5 rec angle if unwanted; Warmly U39.5 speaker attribution unconfirmed; (3) W14 DKP prices: reconnect Claude in Chrome or OK the built-in browser. Cadence reports = other Claude team.
 Updated: Thu 2026-12-10 ~9:50 PM PT (Claude Team 2 W14 DATA CAPTURE + RE-SCORE lane). Andy flies Fri AM, no DKP access all weekend. DKP 8-pick $10 -> $712 still PENDING (McCaffrey practiced Thu = fine). nflverse pbp/snaps thru W13; runbook s5 refresh done; injuries/weather checked; leg screens built (scripts/props/leg_screen.py -> reports/intel/w14-leg-screen-20261210.md). Proposals: S1-S5 superseded; new T1 (+3850), T2 (+3166), T3 (+4296), one leg per game; R1-R4 kept with notes. Details: reports/intel/w14-sun-mnf-dkp-stacks-20261210.md (12/10 9:45 PM section). Claude in Chrome STILL disconnected: DKP prop prices never read (BEO 12/10 4:19 PM / BKR 12/9 proxies). No new DKP orders logged this lane (none pasted). VM /sessions disk 100% full (use /tmp).
 ## Repo / env
-- Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. Bowl Mania lane commits on the same branch: re-read HEAD right before committing. Last push 12/10 ~7:30 AM (origin b2cfa9b6; Bowl Mania f136cce1 + this STATE commit local only).
+- Branch `claude/w5-prop-cards-2026-10-11`. Git: fresh GIT_INDEX_FILE (tmp); read-tree HEAD; add ONLY named files; write-tree; commit-tree; write ref. Bowl Mania lane commits on the same branch: re-read HEAD right before committing. Last push 12/10 ~7:30 AM (origin b2cfa9b6; everything since, incl. Bowl Mania 5c9144ed and W14 capture lane 03abea58, LOCAL ONLY).
 - Python 3.12 = %TEMP%\py312b\Scripts\python.exe (Windows); VM: /tmp/v312/bin/python (uv). Site sandbox: /tmp/sbx (symlink farm, hot data files copied locally; build_site W13 ~90s, under the 180s call cap; background jobs die with the call).
 - Captures: runbolprops.cmd (9223). BKR: node scripts/props/cron-bkr-scrape.mjs (9222). Claude in Chrome connected 12/9. Mobile layout pass DROPPED (Andy 12/9).
 
@@ -30,7 +30,7 @@ Updated: Thu 2026-12-10 ~9:50 PM PT (Claude Team 2 W14 DATA CAPTURE + RE-SCORE l
 
 ## Next steps
 1. If Andy places T1-T3 (or variants) on DKP: log ONLY his pasted order screens to user-placed-wagers-2026.json (CRLF, indent 2, ensure_ascii False, append; DKP 8-pick format; bankroll_exempt per 11/29 cutoff), then node scripts/generate-live-tracker-mobile.mjs --week 14. DKP prices for T-legs unverified (DKP lines may differ from BEO; re-check each line on the order screen). No push without Andy's OK.
-2. Fri: final injury reports - Gibbs (DNP Wed+Thu; Pacheco in line), Willis activation (else McCord), Burrow (FP Thu), Hubbard, first PIT/JAX report. BKR rec/yds for KC@CIN, CHI@MIA, NO@CAR still uncaptured (CDP 9222 from Windows). TNF tickets: settle; sync-placed-wagers-to-bankroll.mjs still NOT run (Supabase). TNF tickets: settle; sync-placed-wagers-to-bankroll.mjs still NOT run (Supabase).
+2. Fri: final injury reports - Gibbs (DNP Wed+Thu; Pacheco in line), Willis activation (else McCord), Burrow (FP Thu), Hubbard, first PIT/JAX report. BKR rec/yds for KC@CIN, CHI@MIA, NO@CAR still uncaptured (CDP 9222 from Windows). TNF tickets: settle; sync-placed-wagers-to-bankroll.mjs still NOT run (Supabase).
 3. W14 report build picks up A9/A10 automatically (site_extras); eyeball 3 rows after build_site.
 
 ## Backlog
