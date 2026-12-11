@@ -1980,6 +1980,324 @@
    ],
    "created_at": "2026-12-11T15:28:20+00:00",
    "updated_at": "2026-12-11T15:29:25+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-h1",
+   "title": "Hybrid H1: LAC +3.5 / IND@PHI O42.5 / Brissett INT / JSN TD / Bryce Young 240+ / Josh Downs U4.5 rec",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "2.42% (~$386 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "Andy 12/11 7:40 AM: hybrid 5-6 leg DKP stacks ~30-1, no correlated legs, all categories. DKP feed/game-line prices 12/10 evening (may have moved). ~2.42% (~$386 on $10 after ~6.5% fee); blended hit (heuristic) 4.5%. Sides/totals from crude points-split model (no QB adjustments). Swift/D. Smith QUESTIONABLE excluded; Lamar IR (Brissett starts). Cash-legal (6 legs).",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "spread",
+     "team": "LAC",
+     "line": 3.5,
+     "price": "DKP -127 (56%) LAC +3.5"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "total",
+     "line": 42.5,
+     "dir": "over",
+     "price": "DKP +100 (50%)"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Jacoby Brissett",
+     "key": "int_thrown",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP +108 (48%) 1+ INT"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -104 (51%) ATD"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Bryce Young",
+     "key": "pass_yds",
+     "line": 239.5,
+     "dir": "over",
+     "price": "DKP -133 (57%) 240+ pass yds"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Josh Downs",
+     "key": "rec",
+     "line": 4.5,
+     "dir": "under",
+     "price": "DKP -163 (62%) U4.5 rec"
+    }
+   ],
+   "created_at": "2026-12-11T15:43:51+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-h2",
+   "title": "Hybrid H2: TB +2.5 / IND@PHI O42.5 / KC@CIN U48.5 / Stevens 2+ FG / Hampton TD / Kittle 30+",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "2.93% (~$320 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "Andy 12/11 7:40 AM: hybrid 5-6 leg DKP stacks ~30-1, no correlated legs, all categories. DKP feed/game-line prices 12/10 evening (may have moved). ~2.93% (~$320 on $10 after ~6.5% fee); blended hit (heuristic) 4.7%. Sides/totals from crude points-split model (no QB adjustments). Swift/D. Smith QUESTIONABLE excluded; Lamar IR (Brissett starts). Cash-legal (6 legs).",
+   "legs": [
+    {
+     "game": "TB @ BAL",
+     "kind": "spread",
+     "team": "TB",
+     "line": 2.5,
+     "price": "DKP -104 (51%) TB +2.5"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "total",
+     "line": 42.5,
+     "dir": "over",
+     "price": "DKP +100 (50%)"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "total",
+     "line": 48.5,
+     "dir": "under",
+     "price": "DKP -113 (53%)"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Drew Stevens",
+     "key": "fgm",
+     "line": 1.5,
+     "dir": "over",
+     "price": "DKP -156 (61%) 2+ FG"
+    },
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP +117 (46%) ATD"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "George Kittle",
+     "key": "rec_yds",
+     "line": 29.5,
+     "dir": "over",
+     "price": "DKP -335 (77%) 30+ rec yds"
+    }
+   ],
+   "created_at": "2026-12-11T15:43:51+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-h3",
+   "title": "Hybrid H3: LAR +5.5 / KC@CIN U48.5 / Brissett INT / Stevens 2+ FG / JSN TD / McConkey 30+",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "3.17% (~$295 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "Andy 12/11 7:40 AM: hybrid 5-6 leg DKP stacks ~30-1, no correlated legs, all categories. DKP feed/game-line prices 12/10 evening (may have moved). ~3.17% (~$295 on $10 after ~6.5% fee); blended hit (heuristic) 5.1%. Sides/totals from crude points-split model (no QB adjustments). Swift/D. Smith QUESTIONABLE excluded; Lamar IR (Brissett starts). Cash-legal (6 legs).",
+   "legs": [
+    {
+     "game": "LAR @ SF",
+     "kind": "spread",
+     "team": "LAR",
+     "line": 5.5,
+     "price": "DKP +100 (50%) LAR +5.5"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "total",
+     "line": 48.5,
+     "dir": "under",
+     "price": "DKP -113 (53%)"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Jacoby Brissett",
+     "key": "int_thrown",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP +108 (48%) 1+ INT"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Drew Stevens",
+     "key": "fgm",
+     "line": 1.5,
+     "dir": "over",
+     "price": "DKP -156 (61%) 2+ FG"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -104 (51%) ATD"
+    },
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Ladd McConkey",
+     "key": "rec_yds",
+     "line": 29.5,
+     "dir": "over",
+     "price": "DKP -400 (80%) 30+ rec yds"
+    }
+   ],
+   "created_at": "2026-12-11T15:43:51+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-h4",
+   "title": "Hybrid H4: TB +2.5 / DEN@NYJ O42.5 / Shrader 2+ FG / Hampton TD / K. Walker 2+ rec / Bryce Young 240+",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "3.03% (~$309 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "Andy 12/11 7:40 AM: hybrid 5-6 leg DKP stacks ~30-1, no correlated legs, all categories. DKP feed/game-line prices 12/10 evening (may have moved). ~3.03% (~$309 on $10 after ~6.5% fee); blended hit (heuristic) 4.2%. Sides/totals from crude points-split model (no QB adjustments). Swift/D. Smith QUESTIONABLE excluded; Lamar IR (Brissett starts). Cash-legal (6 legs).",
+   "legs": [
+    {
+     "game": "TB @ BAL",
+     "kind": "spread",
+     "team": "TB",
+     "line": 2.5,
+     "price": "DKP -104 (51%) TB +2.5"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "total",
+     "line": 42.5,
+     "dir": "over",
+     "price": "DKP -113 (53%)"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "prop",
+     "player": "Spencer Shrader",
+     "key": "fgm",
+     "line": 1.5,
+     "dir": "over",
+     "price": "DKP -127 (56%) 2+ FG"
+    },
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP +117 (46%) ATD"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "rec",
+     "line": 1.5,
+     "dir": "over",
+     "price": "DKP -317 (76%) 2+ rec"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Bryce Young",
+     "key": "pass_yds",
+     "line": 239.5,
+     "dir": "over",
+     "price": "DKP -133 (57%) 240+ pass yds"
+    }
+   ],
+   "created_at": "2026-12-11T15:43:51+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-h5",
+   "title": "Hybrid H5: CIN +2.5 / DEN@NYJ O42.5 / Shrader 2+ FG / Croskey-Merritt TD / Kittle 30+ / Mayfield INT",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "2.98% (~$314 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "Andy 12/11 7:40 AM: hybrid 5-6 leg DKP stacks ~30-1, no correlated legs, all categories. DKP feed/game-line prices 12/10 evening (may have moved). ~2.98% (~$314 on $10 after ~6.5% fee); blended hit (heuristic) 4.1%. Sides/totals from crude points-split model (no QB adjustments). Swift/D. Smith QUESTIONABLE excluded; Lamar IR (Brissett starts). Cash-legal (6 legs).",
+   "legs": [
+    {
+     "game": "KC @ CIN",
+     "kind": "spread",
+     "team": "CIN",
+     "line": 2.5,
+     "price": "DKP +104 (49%) CIN +2.5"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "total",
+     "line": 42.5,
+     "dir": "over",
+     "price": "DKP -113 (53%)"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "prop",
+     "player": "Spencer Shrader",
+     "key": "fgm",
+     "line": 1.5,
+     "dir": "over",
+     "price": "DKP -127 (56%) 2+ FG"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Jacory Croskey-Merritt",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -104 (51%) ATD"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "George Kittle",
+     "key": "rec_yds",
+     "line": 29.5,
+     "dir": "over",
+     "price": "DKP -335 (77%) 30+ rec yds"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Baker Mayfield",
+     "key": "int_thrown",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -108 (52%) 1+ INT"
+    }
+   ],
+   "created_at": "2026-12-11T15:43:51+00:00"
   }
  ]
 }
