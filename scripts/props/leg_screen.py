@@ -172,8 +172,8 @@ if a.proposals:
         ps = [x.get('est_p') for x in legs]; ds = [dec(american(x.get('price'))) for x in legs]
         st = {'id': p['id'], 'title': p.get('title'), 'n': len(legs), 'stated_price': p.get('price')}
         if all(ps): st['est_hit'] = round(float(np.prod(ps)), 4)
-        if all(ds): st['indep_dec'] = round(float(np.prod(ds)), 1); st['indep_amer'] = f"+{round((st['indep_dec'] - 1) * 100)}"
-        if all(ps) and all(ds): st['ev_per_$1_at_indep'] = round(st['est_hit'] * st['indep_dec'] - 1, 3)
+        if all(ds) and len(ds) <= 20: st['indep_dec'] = round(float(np.prod(ds)), 1); st['indep_amer'] = f"+{round((st['indep_dec'] - 1) * 100)}"
+        if all(ps) and all(ds) and len(ds) <= 20: st['ev_per_$1_at_indep'] = round(st['est_hit'] * st['indep_dec'] - 1, 3)
         st['weak_legs'] = [f"{x.get('player') or x.get('game')} {x.get('key') or x.get('kind')} {x.get('dir', '')} {x.get('line', '')} est {x.get('est_p')} edge {x.get('edge')}" + (f" [{x['status']}]" if x.get('status') and x['status'] != 'Active' else '')
                            for x in legs if (x.get('edge') is not None and x['edge'] < 0) or (x.get('status') not in (None, '', 'Active'))]
         res['stacks'].append(st)
@@ -205,7 +205,7 @@ for x in res['legs']:
         L.append(f"| {x['proposal'][-2:]} | {x['game']} {x['kind']} {x.get('team', '')} {x.get('dir', '')} {x.get('line', '')} | fair tot {x['fair_total']} / home mgn {x['fair_home_margin']} | | | H pass/rush {x['home_def_pass_rk']}/{x['home_def_rush_rk']}, A {x['away_def_pass_rk']}/{x['away_def_rush_rk']}; FGA/g {x['fga_pg']} | {x['est_p']} | {x['implied']} | {x['edge']} | {x.get('weather', '')} |")
     else:
         dr = x.get('opp_pass_epa_rk') or x.get('opp_ypc_rk') or ''
-        L.append(f"| {x['proposal'][-2:]} | {x['player']} ({x.get('team')} {x.get('pos')}) {x['key']} {x['dir']} {x['line']} | {x.get('l4')} | {x.get('l4_hit')}/{x.get('szn_hit')} | {x.get('opp_allowed_szn', '')} ({x.get('opp_allowed_rk', '')}/{x.get('opp_allowed_l6_rk', '')}) | {dr} | {x.get('est_p')} | {x.get('implied')} | {x.get('edge')} | {x.get('status', '') if x.get('status') != 'Active' else ''} {x.get('weather', '')} {x.get('note', '')} |")
+        L.append(f"| {x['proposal'][-2:]} | {x['player']} ({x.get('team')} {x.get('pos')}) {x.get('key')} {x.get('dir', '')} {x.get('line', '')} | {x.get('l4')} | {x.get('l4_hit')}/{x.get('szn_hit')} | {x.get('opp_allowed_szn', '')} ({x.get('opp_allowed_rk', '')}/{x.get('opp_allowed_l6_rk', '')}) | {dr} | {x.get('est_p')} | {x.get('implied')} | {x.get('edge')} | {x.get('status', '') if x.get('status') != 'Active' else ''} {x.get('weather', '')} {x.get('note', '')} |")
 L += ['', '## Mined short receptions overs (BEO lines <= 4.5, sorted by edge; top 25)', '| player | line | price | L4 | L4 tgt | L4/szn hit | opp rec allowed (rk szn/L6) | est | edge | notes |', '|---|---|---|---|---|---|---|---|---|---|']
 for x in res['mined'][:25]:
     L.append(f"| {x['player']} ({x['team']} {x['pos']} vs {x['opp']}) | o{x['line']} | {x['price']} | {x['l4']} | {x['l4_targets']} | {x['l4_hit']}/{x['szn_hit']} | {x.get('opp_allowed_szn', '')} ({x.get('opp_allowed_rk', '')}/{x.get('opp_allowed_l6_rk', '')}) | {x['est_p']} | {x['edge']} | {x.get('status', '') if x.get('status') != 'Active' else ''} {x.get('weather', '')} |")
