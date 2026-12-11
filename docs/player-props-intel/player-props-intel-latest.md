@@ -1,9 +1,9 @@
-# NFL Week 11 Player Prop & Parlay Intelligence Dossier
+# NFL Week 14 Player Prop & Parlay Intelligence Dossier
 
-> **Generated**: 2026-11-21T18:00:10.050Z  
-> **Scope**: Dedicated player prop extraction pass from recent intelligence articles (497 articles scanned).  
-> **Actionable Props Extracted**: **33 player props** across **10 games**.  
-> **Curated Pre-Built Parlay Stacks**: **10 correlated parlay cards** ready for execution.
+> **Generated**: 2026-12-11T04:54:25.121Z  
+> **Scope**: Dedicated player prop extraction pass from recent intelligence articles (380 articles scanned).  
+> **Actionable Props Extracted**: **16 player props** across **1 games**.  
+> **Curated Pre-Built Parlay Stacks**: **1 correlated parlay cards** ready for execution.
 
 ---
 
@@ -13,226 +13,53 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Metric | Value | Meaning |
 | :--- | :--- | :--- |
-| **Total Player Props** | **33** | Verified player prop recommendations with lines and odds |
-| **Tier 1 Best Bet Props** | **5** | Official analyst recommended best bets (Weight: 1.00) |
-| **Anytime / First TD Scorers** | **0** | High-leverage end-zone targets for multiplier legs |
-| **Curated Parlay Cards** | **10** | Positively correlated SGP & cross-game cards (+645 to +810) |
-| **Games With Extracted Props** | **10** | PIT @ PHI, MIA @ BUF, NO @ CHI, TEN @ DAL, TB @ DET, ARI @ KC |
+| **Total Player Props** | **16** | Verified player prop recommendations with lines and odds |
+| **Tier 1 Best Bet Props** | **13** | Official analyst recommended best bets (Weight: 1.00) |
+| **Anytime / First TD Scorers** | **5** | High-leverage end-zone targets for multiplier legs |
+| **Curated Parlay Cards** | **1** | Positively correlated SGP & cross-game cards (+645 to +810) |
+| **Games With Extracted Props** | **1** | MIN @ NE |
 
 ---
 
 ## 2. Curated Pre-Built Parlay Cards (Positive Correlation Synergy)
 
-### 🎯 MIA/BUF Prop Stack SGP (MIA @ BUF)
-- **Game / Slate**: `MIA @ BUF` (Sunday Early Window)
-- **Estimated Parlay Odds**: **`+652`** (Payout: **7.51x** | $10 pays $75.15, $25 pays $187.88)
+### 🎯 MIN/NE Prop Stack SGP (MIN @ NE)
+- **Game / Slate**: `MIN @ NE` (Thursday Night Football)
+- **Estimated Parlay Odds**: **`+895`** (Payout: **9.95x** | $10 pays $99.49, $25 pays $248.72)
 - **Correlation Rating**: **Cross-Team Game Stack**
 - **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Dan Servodidio (BettingPros) for MIA @ BUF.*
+- **Synergy Rationale**: *Combines 3 real props extracted this week from Action Network Staff (Action Network), Richard Janvrin (BettingPros) for MIN @ NE.*
 
 | Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Ray Davis** | BUF | Rushing Yards | `Over 19.5 Rushing Yards` | **-114** | Josh Shepardson (Sharp Football) |
-| **#2** | **Kyle McCord** | MIA | Passing Yards | `Over 190+ Passing Yards` | **+106** | Dan Servodidio (BettingPros) |
-| **#3** | **Caleb Douglas** | MIA | Receiving Yards | `Over 50+ Receiving Yards` | **-106** | Dan Servodidio (BettingPros) |
-
-### 🎯 TEN/DAL Prop Stack SGP (TEN @ DAL)
-- **Game / Slate**: `TEN @ DAL` (Sunday Early Window)
-- **Estimated Parlay Odds**: **`+428`** (Payout: **5.28x** | $10 pays $52.81, $25 pays $132.03)
-- **Correlation Rating**: **Cross-Team Game Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Dan Servodidio (BettingPros) for TEN @ DAL.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Carnell Tate** | TEN | Receiving Yards | `Over 65.5 Receiving Yards` | **-114** | Josh Shepardson (Sharp Football) |
-| **#2** | **Tony Pollard** | TEN | Receiving Yards | `Over 85.5 Receiving Yards` | **-113** | Dan Servodidio (BettingPros) |
-| **#3** | **CeeDee Lamb** | DAL | Receptions | `Over 7+ Receptions` | **-203** | Dan Servodidio (BettingPros) |
-
-### 🎯 BAL/CAR Prop Stack SGP (BAL @ CAR)
-- **Game / Slate**: `BAL @ CAR` (Sunday Early Window)
-- **Estimated Parlay Odds**: **`+568`** (Payout: **6.68x** | $10 pays $66.79, $25 pays $166.97)
-- **Correlation Rating**: **Cross-Team Game Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Dan Servodidio (BettingPros) for BAL @ CAR.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Mark Andrews** | BAL | Receiving Yards | `Over 33.5 Receiving Yards` | **-108** | Josh Shepardson (Sharp Football) |
-| **#2** | **Jacoby Brissett** | BAL | Pass Attempts | `Over 34.5 Pass Attempts` | **-118** | Dan Servodidio (BettingPros) |
-| **#3** | **Chuba Hubbard** | CAR | Rushing Yards | `Under 72.5 Rushing Yards` | **-114** | Dan Servodidio (BettingPros) |
-
-### 🎯 NYJ/LAC Prop Stack SGP (NYJ @ LAC)
-- **Game / Slate**: `NYJ @ LAC` (Sunday Late Window)
-- **Estimated Parlay Odds**: **`+557`** (Payout: **6.57x** | $10 pays $65.66, $25 pays $164.15)
-- **Correlation Rating**: **Cross-Team Game Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 3 real props extracted this week from Dan Servodidio (BettingPros) for NYJ @ LAC.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Omarion Hampton** | LAC | Rushing Yards | `Over 60+ Rushing Yards` | **-150** | Dan Servodidio (BettingPros) |
-| **#2** | **Justin Herbert** | LAC | Passing Yards | `Under 202.5 Passing Yards` | **-113** | Dan Servodidio (BettingPros) |
-| **#3** | **Garrett Wilson** | NYJ | Receiving Yards | `Over 70+ Receiving Yards` | **+109** | Dan Servodidio (BettingPros) |
-
-### 🎯 PIT/PHI Prop Stack SGP (PIT @ PHI)
-- **Game / Slate**: `PIT @ PHI` (Sunday Early Window)
-- **Estimated Parlay Odds**: **`+241`** (Payout: **3.42x** | $10 pays $34.15, $25 pays $85.38)
-- **Correlation Rating**: **Cross-Team Game Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for PIT @ PHI.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Jaylen Warren** | PIT | Rushing Yards | `Over 66.5 Rushing Yards` | **-115** | Dan Servodidio (BettingPros) |
-| **#2** | **Saquon Barkley** | PHI | Receiving Yards | `Over 10+ Receiving Yards` | **-121** | Dan Servodidio (BettingPros) |
-
-### 🎯 CHI Prop Stack SGP (NO @ CHI)
-- **Game / Slate**: `NO @ CHI` (Sunday Early Window)
-- **Estimated Parlay Odds**: **`+195`** (Payout: **2.95x** | $10 pays $29.48, $25 pays $73.70)
-- **Correlation Rating**: **Same-Team Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for NO @ CHI.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **D'Andre Swift** | CHI | Rushing Yards | `Over 60+ Rushing Yards` | **-154** | Dan Servodidio (BettingPros) |
-| **#2** | **D'Andre Swift** | CHI | Receiving Yards | `Over 15+ Receiving Yards` | **-127** | Dan Servodidio (BettingPros) |
-
-### 🎯 TB Prop Stack SGP (TB @ DET)
-- **Game / Slate**: `TB @ DET` (Sunday Early Window)
-- **Estimated Parlay Odds**: **`+262`** (Payout: **3.62x** | $10 pays $36.19, $25 pays $90.48)
-- **Correlation Rating**: **Same-Team Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for TB @ DET.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Cade Otton** | TB | Receiving Yards | `Over 30+ Receiving Yards` | **-106** | Dan Servodidio (BettingPros) |
-| **#2** | **Bucky Irving** | TB | Rush Attempts | `Over 16.5 Rush Attempts` | **-116** | Dan Servodidio (BettingPros) |
-
-### 🎯 ARI/KC Prop Stack SGP (ARI @ KC)
-- **Game / Slate**: `ARI @ KC` (Sunday Early Window)
-- **Estimated Parlay Odds**: **`+178`** (Payout: **2.78x** | $10 pays $27.81, $25 pays $69.53)
-- **Correlation Rating**: **Cross-Team Game Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 2 real props extracted this week from Zachary Cohen (VSiN), Dan Servodidio (BettingPros) for ARI @ KC.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Trey McBride** | ARI | Receptions | `Over 5.5 Receptions` | **-139** | Zachary Cohen (VSiN) |
-| **#2** | **Emmett Johnson** | KC | Rushing Yards | `Over 80+ Rushing Yards` | **-162** | Dan Servodidio (BettingPros) |
-
-### 🎯 LV/DEN Prop Stack SGP (LV @ DEN)
-- **Game / Slate**: `LV @ DEN` (Sunday Late Window)
-- **Estimated Parlay Odds**: **`+189`** (Payout: **2.89x** | $10 pays $28.94, $25 pays $72.35)
-- **Correlation Rating**: **Cross-Team Game Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for LV @ DEN.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Jonah Coleman** | DEN | Rushing Yards | `Over 60+ Rushing Yards` | **-199** | Dan Servodidio (BettingPros) |
-| **#2** | **Ashton Jeanty** | LV | Receiving Yards | `Over 30+ Receiving Yards` | **-108** | Dan Servodidio (BettingPros) |
-
-### 🎯 NYG Prop Stack SGP (JAX @ NYG)
-- **Game / Slate**: `JAX @ NYG` (Sunday Late Window)
-- **Estimated Parlay Odds**: **`+263`** (Payout: **3.63x** | $10 pays $36.29, $25 pays $90.72)
-- **Correlation Rating**: **Same-Team Stack**
-- **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 2 real props extracted this week from Dan Servodidio (BettingPros) for JAX @ NYG.*
-
-| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
-| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Cam Skattebo** | NYG | Rushing Yards | `Under 54.5 Rushing Yards` | **-111** | Dan Servodidio (BettingPros) |
-| **#2** | **Isaiah Likely** | NYG | Receiving Yards | `Under 49.5 Receiving Yards` | **-110** | Dan Servodidio (BettingPros) |
+| **#1** | **Tommy DeVito** | NE | Pass Attempts | `Over 26.5 Pass Attempts` | **-114** | Action Network Staff (Action Network) |
+| **#2** | **Eli Raridon** | NE | Receiving Yards | `Over 18.5 Receiving Yards` | **-112** | Action Network Staff (Action Network) |
+| **#3** | **Jordan Mason** | MIN | Anytime Touchdown Scorer | `Anytime Touchdown Scorer` | **+180** | Richard Janvrin (BettingPros) |
 
 ---
 
 ## 3. Master Player Prop Board (Grouped by Game & Category)
 
-### 🏈 Matchup: ARI @ KC (Sunday Early Window)
+### 🏈 Matchup: MIN @ NE (Thursday Night Football)
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Emmett Johnson** | KC | Rushing Yards | `80+ OVER` | **-162** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Leg 2: Emmett Johnson 25+ Receiving Yards ( -148 ) Leg 3: Trey McBride 50+ Receiving Yards ( -116 ) With Kenneth Walker out last week, Emmett Johnson took full advantage of his lead-back role for Kansas City. The rookie exploded for 101 rushing yards on 22 carries and added 70 receiving yards on six catches. |
-| **Emmett Johnson** | KC | Receiving Yards | `25+ OVER` | **-148** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 3: Trey McBride 50+ Receiving Yards ( -116 ) With Kenneth Walker out last week, Emmett Johnson took full advantage of his lead-back role for Kansas City. The rookie exploded for 101 rushing yards on 22 carries and added 70 receiving yards on six catches. |
-| **Trey McBride** | ARI | Receiving Yards | `50+ OVER` | **-116** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | With Kenneth Walker out last week, Emmett Johnson took full advantage of his lead-back role for Kansas City. The rookie exploded for 101 rushing yards on 22 carries and added 70 receiving yards on six catches. |
-| **Trey McBride** | ARI | Receptions | `5.5 OVER` | **-139** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Zachary Cohen (VSiN) | *Pass-Catching Piece* | vs. Chiefs Kyle McCord Over 29.5 Passing Attempts (-118) vs. |
-
-### 🏈 Matchup: BAL @ CAR (Sunday Early Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Jacoby Brissett** | BAL | Pass Attempts | `34.5 OVER` | **-118** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Passing Volume Anchor* | Leg 2: Ja'Kobi Lane Over 35.5 Receiving Yards ( -114 ) Leg 3: Chuba Hubbard Under 72.5 Rushing Yards ( -114 ) In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season. |
-| **Ja'Kobi Lane** | BAL | Receiving Yards | `35.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 3: Chuba Hubbard Under 72.5 Rushing Yards ( -114 ) In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season. |
-| **Chuba Hubbard** | CAR | Rushing Yards | `72.5 UNDER` | **-114** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | In Jacoby Brissett's debut for Baltimore last week, the veteran quarterback chucked it 49 times. This is nothing new for Brissett, who's averaging 39.3 pass attempts per game this season. |
-| **Mark Andrews** | BAL | Receiving Yards | `33.5 OVER` | **-108** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Josh Shepardson (Sharp Football) | *Pass-Catching Piece* | It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9. |
-
-### 🏈 Matchup: JAX @ NYG (Sunday Late Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Cam Skattebo** | NYG | Rushing Yards | `54.5 UNDER` | **-111** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Leg 2: Isaiah Likely Under 49.5 Receiving Yards ( -110 ) Leg 3: Malik Nabers 60+ Receiving Yards ( -152 ) Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role. |
-| **Isaiah Likely** | NYG | Receiving Yards | `49.5 UNDER` | **-110** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 3: Malik Nabers 60+ Receiving Yards ( -152 ) Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role. |
-| **Malik Nabers** | NYG | Receiving Yards | `60+ OVER` | **-152** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Cam Skattebo and Isaiah Likely have both been very productive lately. Skattebo has 78 and 144 rushing yards in his last two games, while regaining the Giants' lead-back role. |
-
-### 🏈 Matchup: LV @ DEN (Sunday Late Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Jonah Coleman** | DEN | Rushing Yards | `60+ OVER` | **-199** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Leg 2: Ashton Jeanty 30+ Receiving Yards ( -108 ) Leg 3: Courtland Sutton Over 35.5 Receiving Yards ( -111 ) Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K. |
-| **Ashton Jeanty** | LV | Receiving Yards | `30+ OVER` | **-108** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 3: Courtland Sutton Over 35.5 Receiving Yards ( -111 ) Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K. |
-| **Courtland Sutton** | DEN | Receiving Yards | `35.5 OVER` | **-111** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Jonah Coleman has fully taken over lead-back duties in Denver. The rookie had 17 carries last game, compared to just four for J.K. |
-
-### 🏈 Matchup: MIA @ BUF (Sunday Early Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Kyle McCord** | MIA | Passing Yards | `190+ OVER` | **+106** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Dan Servodidio (BettingPros) | *Passing Volume Anchor* | Leg 3: Caleb Douglas 50+ Receiving Yards ( -106 ) If you weren't aware, James Cook has been one of the NFL's best running backs this season. The Bills' tailback ranks second in rushing yards, trailing only Jahmyr Gibbs, while averaging a strong 5.2 yards per carry. |
-| **Caleb Douglas** | MIA | Receiving Yards | `50+ OVER` | **-106** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | If you weren't aware, James Cook has been one of the NFL's best running backs this season. The Bills' tailback ranks second in rushing yards, trailing only Jahmyr Gibbs, while averaging a strong 5.2 yards per carry. |
-| **Ray Davis** | BUF | Rushing Yards | `19.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Josh Shepardson (Sharp Football) | *Ground Game Piece* | Carnell Tate Over 65.5 Receiving Yards (-114) Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 11 Best Prop Bet: Mark Andrews Over 33.5 Receiving Yards (-108) It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9. |
-
-### 🏈 Matchup: NO @ CHI (Sunday Early Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **D'Andre Swift** | CHI | Rushing Yards | `60+ OVER` | **-154** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Leg 2: D'Andre Swift 15+ Receiving Yards ( -127 ) Leg 3: Colston Loveland 50+ Receiving Yards ( -111 ) New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position. |
-| **D'Andre Swift** | CHI | Receiving Yards | `15+ OVER` | **-127** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 3: Colston Loveland 50+ Receiving Yards ( -111 ) New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position. |
-| **Colston Loveland** | CHI | Receiving Yards | `50+ OVER` | **-111** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | New Orleans presents one of the league's best matchups for opposing running backs. The Saints allow the fourth-most rushing yards and the fourth-most receiving yards per game to the position. |
-
-### 🏈 Matchup: NYJ @ LAC (Sunday Late Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Omarion Hampton** | LAC | Rushing Yards | `60+ OVER` | **-150** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Leg 2: Justin Herbert Under 202.5 Passing Yards ( -113 ) Leg 3: Garrett Wilson 70+ Receiving Yards ( +109 ) Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore. |
-| **Justin Herbert** | LAC | Passing Yards | `202.5 UNDER` | **-113** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Passing Volume Anchor* | Leg 3: Garrett Wilson 70+ Receiving Yards ( +109 ) Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore. |
-| **Garrett Wilson** | NYJ | Receiving Yards | `70+ OVER` | **+109** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Omarion Hampton is coming off his best game of the season. The Chargers' running back gained 105 yards on 22 carries, averaging 4.8 yards per carry, in last week's victory over Baltimore. |
-
-### 🏈 Matchup: PIT @ PHI (Sunday Early Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Jaylen Warren** | PIT | Rushing Yards | `66.5 OVER` | **-115** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Leg 2: Saquon Barkley 10+ Receiving Yards ( -121 ) Leg 3: Joe Milton 30+ Rushing Yards ( -145 ) Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss. |
-| **Saquon Barkley** | PHI | Receiving Yards | `10+ OVER` | **-121** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 3: Joe Milton 30+ Rushing Yards ( -145 ) Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss. |
-| **Joe Milton** | PHI | Rushing Yards | `30+ OVER` | **-145** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Jaylen Warren is coming off his worst game of the season. The Bengals held him to just 15 rushing yards on seven carries in the Steelers' blowout loss. |
-
-### 🏈 Matchup: TB @ DET (Sunday Early Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Cade Otton** | TB | Receiving Yards | `30+ OVER` | **-106** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 2: Bucky Irving Over 16.5 Rushing Attempts ( -116 ) Leg 3: Jahmyr Gibbs Under 85.5 Rushing Yards ( -111 ) The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league. |
-| **Bucky Irving** | TB | Rush Attempts | `16.5 OVER` | **-116** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | Leg 3: Jahmyr Gibbs Under 85.5 Rushing Yards ( -111 ) The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league. |
-| **Jahmyr Gibbs** | DET | Rushing Yards | `85.5 UNDER` | **-111** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Ground Game Piece* | The Lions remain a favorable matchup for opposing tight ends. Detroit is allowing 81.3 receiving yards, 7.4 receptions, and 10.0 targets per game to TEs - all the most in the league. |
-
-### 🏈 Matchup: TEN @ DAL (Sunday Early Window)
-
-| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Tony Pollard** | TEN | Receiving Yards | `85.5 OVER` | **-113** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 2: CeeDee Lamb 7+ Receptions ( -203 ) Leg 3: Ryan Flournoy Over 41.5 Receiving Yards ( -110 ) The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most. |
-| **CeeDee Lamb** | DAL | Receptions | `7+ OVER` | **-203** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | Leg 3: Ryan Flournoy Over 41.5 Receiving Yards ( -110 ) The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most. |
-| **Ryan Flournoy** | DAL | Receiving Yards | `41.5 OVER` | **-110** | DraftKings/FanDuel (per source article) | 🟡 Tier 3 | Dan Servodidio (BettingPros) | *Pass-Catching Piece* | The Cowboys have the NFL's worst run defense, allowing a league-high 154.1 rushing yards per game. They're giving up 5.2 yards per carry, also the league's most. |
-| **Carnell Tate** | TEN | Receiving Yards | `65.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Josh Shepardson (Sharp Football) | *Pass-Catching Piece* | Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 11 Best Prop Bet: Mark Andrews Over 33.5 Receiving Yards (-108) It was revealed during the Week 10 Monday Night Football game that Mark Andrews broke his hand in Week 3. Well, that certainly helps explain how poorly he played from Week 3 through Week 9. |
+| **Tommy DeVito** | NE | Pass Attempts | `26.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Action Network Staff (Action Network) | *Passing Volume Anchor* | 8:15 p.m. Eli Raridon Over 18.5 Receiving Yards (-112) 8:15 p.m. |
+| **Eli Raridon** | NE | Receiving Yards | `18.5 OVER` | **-112** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Action Network Staff (Action Network) | *Pass-Catching Piece* | 8:15 p.m. Hunter Henry Anytime Touchdown Scorer (+475) 8:15 p.m. |
+| **Hunter Henry** | NE | Anytime Touchdown Scorer | `Yes ANYTIME` | **+475** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Action Network Staff (Action Network) | *End-Zone Target* | 8:15 p.m. Justin Jefferson Anytime Touchdown Scorer (+144) Specific betting recommendations come from the sportsbook offering preferred odds as of writing. |
+| **Justin Jefferson** | MIN | Anytime Touchdown Scorer | `Yes ANYTIME` | **+144** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Action Network Staff (Action Network) | *End-Zone Target* | Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our NFL Odds page , which automatically surfaces the best lines for every game. |
+| **Tommy DeVito** | NE | Passing Yards | `176.5 OVER` | **-113** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Frank Ammirante (Action Network) | *Passing Volume Anchor* | Eli Raridon Over 18.5 Receiving Yards (-116) Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings . |
+| **Eli Raridon** | NE | Receiving Yards | `18.5 OVER` | **-116** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Frank Ammirante (Action Network) | *Pass-Catching Piece* | Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings . |
+| **Tommy DeVito** | NE | Pass Attempts | `29 UNDER` | **-118** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Steve Krebs (BettingPros) | *Passing Volume Anchor* | , Eli Raridon longest reception 13+ yards (-104), Eli Raridon 20+ receiving yards (-118) and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook. |
+| **Eli Raridon** | NE | Receiving Yards | `20+ OVER` | **-118** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Steve Krebs (BettingPros) | *Pass-Catching Piece* | and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook. |
+| **Aaron Jones Sr.** | MIN | Receptions | `2+ OVER` | **-148** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Steve Krebs (BettingPros) | *Pass-Catching Piece* | , all at FanDuel Sportsbook. The Minnesota Vikings visit the New England Patriots to open Week 14 at 8:15 p.m. |
+| **Jordan Mason** | MIN | Anytime Touchdown Scorer | `Yes ANYTIME` | **+180** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Richard Janvrin (BettingPros) | *End-Zone Target* | , Aaron Jones 10+ Receiving Yards (-118) and T.J. Hockenson Over 44.5 Receiving Yards (-109) at +850 odds on DraftKings Sportsbook. |
+| **T.J. Hockenson** | MIN | Receiving Yards | `44.5 OVER` | **-109** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Richard Janvrin (BettingPros) | *Pass-Catching Piece* | at +850 odds on DraftKings Sportsbook. The Patriots have allowed a rushing touchdown to opposing running backs in five of their last six games and have also allowed 10+ receiving yards to running backs in each of their last four. |
+| **Rhamondre Stevenson** | NE | First Touchdown Scorer | `Yes ANYTIME` | **+550** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Mike Spector (BettingPros) | *End-Zone Target* | Patriots head coach Mike Vrabel may have tipped his hand on how much he plans to lean on workhorse back Rhamondre Stevenson down the stretch, especially with Tommy DeVito under center. In New England's biggest game of the season to date against its division leader, Stevenson played 85% of the team's offensive snaps, his highest rate since the season opener. |
+| **Justin Jefferson** | MIN | Anytime Touchdown Scorer | `Yes ANYTIME` | **+150** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Mike Spector (BettingPros) | *End-Zone Target* | Justin Jefferson is coming off a 13/219/1 game against the Panthers. It was his second career game with 200+ receiving yards. |
+| **Justin Jefferson** | MIN | Receiving Yards | `81.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Sam Farley (Action Network) | *Pass-Catching Piece* | I'm doubling down on Jefferson and taking the 27-year-old to go over 81.5 receiving yards. He’s covered this number in two of four games with Cousins, while averaging 113.3 yards per game over that span. |
+| **Eli Raridon** | NE | Receiving Yards | `21.5 OVER` | **-115** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Sam Farley (Action Network) | *Pass-Catching Piece* | We haven’t seen Eli Raridon truly break out yet, but he’s been putting up excellent performances, and his role is growing gradually as the rookie slowly starts to eat Hunter Henry ’s lunch. Raridon has had five 50+ yard games this year, three more than Henry, and has racked up 188 yards over the past four games to Henry’s 128. |
+| **Tommy DeVito** | NE | Passing Yards | `179.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Zachary Cohen (VSiN) | *Passing Volume Anchor* | The Vikings are the best defensive team in football, but I like the Over in this game, and I wouldn't mind a play on DeVito to go Over his passing yard total. Our OptaAI player prop projections have him finishing with 190.20 passing yards, a nice edge to the Over on a total of 179.5. |
 
 ---
 
