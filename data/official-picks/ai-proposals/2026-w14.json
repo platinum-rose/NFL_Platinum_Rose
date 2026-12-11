@@ -158,6 +158,434 @@
     }
    ],
    "created_at": "2026-12-10T23:54:49+00:00"
+  },
+  {
+   "id": "w14-mnf-dkp-f",
+   "title": "DKP F: Jaguars grind out Rudolph (PIT @ JAX, MNF)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+408 indep est",
+   "stake": 10,
+   "note": "MNF first injury report not seen at build; Friday report lands after placement",
+   "legs": [
+    {
+     "game": "PIT @ JAX",
+     "kind": "ml",
+     "team": "JAX",
+     "price": "-270"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "total",
+     "line": 39.5,
+     "dir": "under",
+     "price": "-117"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Trevor Lawrence",
+     "key": "pass_att",
+     "line": 32.5,
+     "dir": "under",
+     "price": "BEO -114"
+    }
+   ],
+   "created_at": "2026-12-11T02:46:10+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-a",
+   "title": "DKP A: Lions air it out vs TEN's 32nd pass D (TEN @ DET)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+1274 indep est",
+   "stake": 10,
+   "note": "Yardage legs priced at BEO 12/11 00:11Z as proxy until DKP read; DET is the S14 PLAY side (R13-1: straight bet first)",
+   "legs": [
+    {
+     "game": "TEN @ DET",
+     "kind": "spread",
+     "team": "DET",
+     "line": -9.5,
+     "price": "-108"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Jared Goff",
+     "key": "pass_yds",
+     "line": 282.5,
+     "dir": "over",
+     "price": "BEO -114"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Amon-Ra St. Brown",
+     "key": "rec_yds",
+     "line": 83.5,
+     "dir": "over",
+     "price": "BEO -114"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Amon-Ra St. Brown",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-127"
+    }
+   ],
+   "created_at": "2026-12-11T02:46:10+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-b",
+   "title": "DKP B: Bills ground game at Lambeau (BUF @ GB, SNF)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+1004 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "ml",
+     "team": "BUF",
+     "price": "-133"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "James Cook",
+     "key": "rush_yds",
+     "line": 92.5,
+     "dir": "over",
+     "price": "BEO -114"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "James Cook",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-144"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "James Cook",
+     "key": "carries",
+     "line": 20.5,
+     "dir": "over",
+     "price": "BEO -105"
+    }
+   ],
+   "note": "Total leg swapped for carries over (a TD leg and an Under pull against each other)",
+   "created_at": "2026-12-11T02:46:10+00:00",
+   "status": "proposed",
+   "updated_at": "2026-12-11T02:46:20+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-c",
+   "title": "DKP C: Bijan carries ATL in Cleveland (ATL @ CLE)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+1302 indep est",
+   "stake": 10,
+   "note": "Usage sample is Penix-era; Dalton starts",
+   "legs": [
+    {
+     "game": "ATL @ CLE",
+     "kind": "spread",
+     "team": "ATL",
+     "line": 3.5,
+     "price": "-117"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "prop",
+     "player": "Bijan Robinson",
+     "key": "rush_yds",
+     "line": 88.5,
+     "dir": "over",
+     "price": "BEO -127"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "prop",
+     "player": "Bijan Robinson",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+104"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "total",
+     "line": 36.5,
+     "dir": "over",
+     "price": "+104"
+    }
+   ],
+   "created_at": "2026-12-11T02:46:10+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-d",
+   "title": "DKP D: Broncos run it at the Jets (DEN @ NYJ)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+1160 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "DEN @ NYJ",
+     "kind": "ml",
+     "team": "DEN",
+     "price": "-150"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Jonah Coleman",
+     "key": "rush_yds",
+     "line": 72.5,
+     "dir": "over",
+     "price": "BEO +104"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Jonah Coleman",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-122"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Jonah Coleman",
+     "key": "carries",
+     "line": 17.5,
+     "dir": "over",
+     "price": "BEO -109"
+    }
+   ],
+   "note": "Total leg swapped for carries over (a TD leg and an Under pull against each other)",
+   "created_at": "2026-12-11T02:46:10+00:00",
+   "status": "proposed",
+   "updated_at": "2026-12-11T02:46:20+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-e",
+   "title": "DKP E: Seahawks lean on Charbonnet (NYG @ SEA)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+706 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "NYG @ SEA",
+     "kind": "ml",
+     "team": "SEA",
+     "price": "-376"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Zach Charbonnet",
+     "key": "rush_yds",
+     "line": 72.5,
+     "dir": "over",
+     "price": "BEO -116"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Zach Charbonnet",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-138"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Zach Charbonnet",
+     "key": "carries",
+     "line": 17.5,
+     "dir": "over",
+     "price": "BEO -122"
+    }
+   ],
+   "note": "Total leg swapped for carries over (a TD leg and an Under pull against each other)",
+   "created_at": "2026-12-11T02:46:10+00:00",
+   "status": "proposed",
+   "updated_at": "2026-12-11T02:46:20+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-g",
+   "title": "DKP G: Walker workhorse in Cincinnati (KC @ CIN)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+962 indep est",
+   "stake": 10,
+   "note": "Andy 12/10 8:03 PM: Burrow plays, CIN A-team assumed. Yardage/carries priced at BKR 12/9 21:22 PT as proxy",
+   "legs": [
+    {
+     "game": "KC @ CIN",
+     "kind": "ml",
+     "team": "KC",
+     "price": "-144"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "carries",
+     "line": 19.5,
+     "dir": "over",
+     "price": "BKR -106"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "rush_yds",
+     "line": 81.5,
+     "dir": "over",
+     "price": "BKR -109"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-178"
+    }
+   ],
+   "created_at": "2026-12-11T04:05:25+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-h",
+   "title": "DKP H: Panthers throw past Rattler's Saints (NO @ CAR)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+2122 indep est",
+   "stake": 10,
+   "note": "CAR players only per Andy; Hubbard DNP Thu so no Hubbard leg",
+   "legs": [
+    {
+     "game": "NO @ CAR",
+     "kind": "spread",
+     "team": "CAR",
+     "line": -5.5,
+     "price": "-108"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Bryce Young",
+     "key": "pass_yds",
+     "line": 256.5,
+     "dir": "over",
+     "price": "BKR +108"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Tetairoa McMillan",
+     "key": "rec",
+     "line": 5.5,
+     "dir": "over",
+     "price": "BKR +122"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Tetairoa McMillan",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+150"
+    }
+   ],
+   "created_at": "2026-12-11T04:05:25+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-i",
+   "title": "DKP I: Caleb carves Miami's pass D (CHI @ MIA)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+2075 indep est",
+   "stake": 10,
+   "note": "CHI players only per Andy; no CHI side (model MIA +16.5 is a 2.0-pt edge, R13-1)",
+   "legs": [
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Caleb Williams",
+     "key": "pass_yds",
+     "line": 229.5,
+     "dir": "over",
+     "price": "BKR -109"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Rome Odunze",
+     "key": "rec_yds",
+     "line": 55.5,
+     "dir": "over",
+     "price": "BKR -109"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Luther Burden III",
+     "key": "rec_yds",
+     "line": 57.5,
+     "dir": "over",
+     "price": "BKR -109"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Rome Odunze",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+170"
+    }
+   ],
+   "created_at": "2026-12-11T04:05:25+00:00",
+   "status": "proposed"
   }
  ]
 }

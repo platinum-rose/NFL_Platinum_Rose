@@ -1,0 +1,18 @@
+# W14 Sunday + MNF DKP stacks (Claude Team 2, Thu 2026-12-10 ~7:30 PM PT)
+Proposals only; Andy places (no DKP access Fri-Mon). AI record: data/official-picks/ai-proposals/2026-w14.json ids w14-sun-dkp-a..e, w14-mnf-dkp-f. $10 each.
+Prices: DKP capture 12/10 16:20 PT (game lines, ATD). Yardage/carries/attempts legs = BEO 12/10 16:10 PT lines as proxy; Claude in Chrome NOT connected, so DKP yardage pages not read. Andy checks each yardage line on the slip.
+QB gate FAIL (no combos): KC@CIN Burrow Ltd; HOU@WAS Daniels Ltd; CHI@MIA Willis/McCord open; NO@CAR Shough DNP; LAR@SF Mac Jones Ltd + CMC/Evans/Samuel/Allen DNP.
+QB gate PASS: Nix, Goff/Ward, Dalton/S.Sanders, Allen/Love, Darnold/McCarthy, Lawrence/Rudolph (Rodgers benched 11/25). Injury source: NFL.com W14 report read 12/10 13:50 PT (Thu) + DK Network Wed tracker. Every leg player has no tag.
+A TEN@DET: DET -9.5 | Goff O282.5 pass yds | St. Brown O83.5 rec yds | St. Brown ATD -127. TEN pass D 32nd EPA/db, 283 y/g; St. Brown 26% tgt, 92 y/g W9-12; Goff 266 y/g. Fair DET -11.9 = S14 PLAY (R13-1 straight first). Risk: blowout sits Goff late; Gibbs DNP.
+B BUF@GB SNF: BUF ML -133 | Cook O92.5 rush | Cook ATD -144 | Cook O20.5 car. GB run D 26th y/g (113); Cook 25.8 car, 118 y, 6 GL carries W9-12. Risk: GB 4.11 ypc is mid; Allen vultures (2 rush TD).
+C ATL@CLE: ATL +3.5 | Bijan O88.5 rush | Bijan ATD +104 | Over 36.5. CLE run D 22nd ypc; Bijan 20.7 car/107 y, 5 GL car; fair total 38.8 vs 36.5. Risk: sample is Penix-era, Dalton starts.
+D DEN@NYJ: DEN ML -150 | Coleman O72.5 rush | Coleman ATD -122 | Coleman O17.5 car. NYJ run D 29th y/g (118); Coleman 18.7 car, 4 TD in 3 games. Risk: rookie, 65 y/g so far.
+E NYG@SEA: SEA ML -376 | Charbonnet O72.5 rush | Charbonnet ATD -138 | Charbonnet O17.5 car. SEA RB room thin (Price/Holani IR, E. Wilson DNP); JSN DNP Thu pushes run share. Risk: 0 GL carries W9-12, NYG run D mid (19th ypc).
+F PIT@JAX MNF: JAX ML -270 | Under 39.5 | Lawrence U32.5 att. PIT/JAX run D 1st/2nd y/g; Rudolph offense; JAX lead = run clock. Risk: MNF injury report not out at build.
+Not covered RB ATD: NYJ Hall/B.Allen (split 14/11 car, dog); TEN Pollard (DET run D 7th, trailing script); DET Gibbs (DNP) / Pacheco (fresh off IR); CLE Judkins (DNP concussion); GB Jacobs (Ltd); NYG Skattebo DNP/Tracy Ltd; PIT Warren (0 GL car, JAX run D 2nd); JAX Tuten/Rodriguez (Tuten status unknown till Fri).
+Evidence: pbp W9-12 (W13 not in pbp), fair-lines-w14-wed-ftn14, team def splits from pbp W1-12. Matchup data (alignment/shell/blitz): manual, not checked. No Action Network picks used.
+## Added 8:15 PM PT (Andy: Burrow plays/CIN A-team assumed; CAR players in NO@CAR; CHI players in CHI@MIA)
+G KC@CIN: KC ML -144 | Walker O19.5 car | Walker O81.5 rush | Walker ATD -178. Walker back W13 as workhorse (20 car, 77% carry share, TD); CIN run D 25th ypc. Risk: 60 yds on 20 car in return; E. Johnson 3rd-down role. Prices BKR 12/9 proxy.
+H NO@CAR: CAR -5.5 | Young O256.5 pass | McMillan O5.5 rec | McMillan ATD +150. Young 32 att/258 y W9-12; McMillan 23% tgt; fair CAR -7.4. Hubbard DNP Thu = no Hubbard leg; if he sits, CAR throws more.
+I CHI@MIA: Williams O229.5 pass | Odunze O55.5 rec yds | Burden O57.5 rec yds | Odunze ATD +170. Williams 35 att/268 y; Odunze+Burden 40% tgt; Loveland DNP frees targets; MIA pass D 28th EPA/db. No CHI side: model MIA +16.5 = 2.0-pt edge (R13-1). Risk: CHI blowout = run clock late.
+Not covered RB ATD (added): KC E. Johnson (backup); CIN Brown/Perine (split 9/9 car, KC run D 5th); CAR Hubbard (DNP Thu) / Etienne (role depends on Hubbard); CHI Swift (Ltd) / Monangai (8 car); NO/MIA backs not considered (Andy scoped to CAR/CHI players).
