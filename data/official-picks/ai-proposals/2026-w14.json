@@ -1842,6 +1842,144 @@
     }
    ],
    "created_at": "2026-12-11T10:09:48+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-x1",
+   "title": "DKP X1: Goff yards + short receptions + Stafford INT + RB TDs vs soft run-TD defenses",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "3.40% (~$275 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "Rebuilt 12/11 ~7:45 AM: DeVonta Smith tagged QUESTIONABLE (ESPN) -> out; Atwell out (8-9% snaps last 2). DKP feed prices 12/10 ~9:47 PM (may have moved; some markets pulled). Combo ~3.40% (~+2842 pre-fee; ~$275 on $10 after ~6.5% fee; break-even 3.64%). Blended hit (heuristic) ~5.0%. 6 legs = cash-legal. One leg per game; no SNF/MNF; no players on Andy's 8-pick or 9-pick.",
+   "legs": [
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Jared Goff",
+     "key": "pass_yds",
+     "line": 249.5,
+     "dir": "over",
+     "price": "DKP -245 (71%) 250+"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Breece Hall",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "DKP +100 (50%) 3+"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Devaughn Vele",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "DKP -133 (57%) 3+"
+    },
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Ashton Jeanty",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP +100 (50%) ATD"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Matthew Stafford",
+     "key": "int_thrown",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -150 (60%) 1+"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "prop",
+     "player": "Jonathan Taylor",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -127 (56%) ATD"
+    }
+   ],
+   "created_at": "2026-12-11T15:28:20+00:00",
+   "updated_at": "2026-12-11T15:29:25+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-x2",
+   "title": "DKP X2: Mayfield yards + rushing floors + E. Johnson receiving + Hampton vs LV run D + Saquon TD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "3.71% (~$252 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "Rebuilt 12/11 ~7:45 AM: DeVonta Smith tagged QUESTIONABLE (ESPN) -> out; Atwell out (8-9% snaps last 2). DKP feed prices 12/10 ~9:47 PM (may have moved; some markets pulled). Combo ~3.71% (~+2598 pre-fee; ~$252 on $10 after ~6.5% fee; break-even 3.96%). Blended hit (heuristic) ~6.1%. 6 legs = cash-legal. One leg per game; no SNF/MNF; no players on Andy's 8-pick or 9-pick.",
+   "legs": [
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Baker Mayfield",
+     "key": "pass_yds",
+     "line": 179.5,
+     "dir": "over",
+     "price": "DKP -223 (69%) 180+"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Braelon Allen",
+     "key": "rush_yds",
+     "line": 39.5,
+     "dir": "over",
+     "price": "DKP -133 (57%) 40+"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Travis Etienne Jr.",
+     "key": "rush_yds",
+     "line": 39.5,
+     "dir": "over",
+     "price": "DKP -194 (66%) 40+"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Emmett Johnson",
+     "key": "rec_yds",
+     "line": 15.5,
+     "dir": "over",
+     "price": "DKP -122 (55%) 16+"
+    },
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "rush_yds",
+     "line": 69.5,
+     "dir": "over",
+     "price": "DKP -117 (54%) 70+"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "prop",
+     "player": "Saquon Barkley",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP +108 (48%) ATD"
+    }
+   ],
+   "created_at": "2026-12-11T15:28:20+00:00",
+   "updated_at": "2026-12-11T15:29:25+00:00"
   }
  ]
 }
