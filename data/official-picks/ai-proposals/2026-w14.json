@@ -1683,6 +1683,72 @@
     }
    ],
    "created_at": "2026-12-11T09:01:56+00:00"
+  },
+  {
+   "id": "w14-sun-dkp-w1",
+   "title": "DKP W1: Andy's 6-pick after DKP maintenance pulls (Cook TD, KC@CIN U54.5, Otton 3+, J. Williams 4+, Herbert 1+ INT, Hubbard TD)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "book": "DKP",
+   "price": "5.39% (~+1754 pre-fee; ~$173 on $10)",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "status": "proposed",
+   "note": "12/11 2:03 AM: DKP pulled Charbonnet 70+, M. Taylor 2+, Diggs 30+ (maintenance). Andy's 4-pick slip 15% + Herbert 1+ INT (DKP -138, 58%; INT in 9/11, 4.3% INT rate) + Hubbard ATD (DKP -163, 62%; TD in 8/12, NO allows 5th-most RB TDs). Combo 15% x .58 x .62 = 5.39%; ~$173 on $10 after ~6.5% fee (break-even ~5.8%). Blended hit (heuristic) ~10-11%. 6 legs = cash-legal (DKP max 6). One leg per game.",
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "James Cook",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -144 (59%)"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "total",
+     "line": 54.5,
+     "dir": "under",
+     "price": "DKP alt (slip-implied ~73%)"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Cade Otton",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "DKP -133 (57%) 3+"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Jameson Williams",
+     "key": "rec",
+     "line": 3.5,
+     "dir": "over",
+     "price": "DKP -156 (61%) O3.5"
+    },
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Justin Herbert",
+     "key": "int_thrown",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -138 (58%) 1+"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Chuba Hubbard",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "DKP -163 (62%)"
+    }
+   ],
+   "created_at": "2026-12-11T10:03:36+00:00"
   }
  ]
 }
