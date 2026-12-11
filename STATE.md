@@ -17,7 +17,6 @@ Updated: Thu 2026-12-10 ~4:15 PM PT (Claude Team 2 TNF ISLAND STACKS lane: 3-tie
 
 ## BETBIG teardown (12/9 eve) - reference
 - Report: reports/design/betbig-ai-teardown-2026-12-10.md ([P2] rows A9-A14, B12-B15). Scratch notes untracked, never commit. A2 price movement wired 12/10 (price_moves.py). Next design items: B12/B13, A11-A14.
-- Site attributions (MIN QB Cousins / PHI Milton / IND Richardson) NOT verified (roster rule). Raridon U2.5 rec + O21.5 rec yds compatible.
 
 ## Standing decisions
 - Rules grade OFFICIAL placed tickets only. Max 2 OPEN slots per parlay. Podcasts = Antigravity $0 sweep only. Brandon Anderson excluded.
@@ -31,10 +30,10 @@ Updated: Thu 2026-12-10 ~4:15 PM PT (Claude Team 2 TNF ISLAND STACKS lane: 3-tie
 - Futures (12/10): ALL promo funding deployed (8 entries, rem 0). BEO promo pot $49.45 -> 1023085078 (SF-KC $35 @+900, SF-BUF $14.45 @+750); Bills free-bet $17.39 -> 1023086560 (SF-KC +900); all bankroll-exempt. Kalshi bonus spent 11/26-11/29 on wagers-ledger bets logged as cash (ASK Andy: mark $25 of them promo? needs sync -> Supabase). Book $621.73 ($453.27 cash / $168.46 promo); SF-KC $52.39 @+900 net -98 (+71 bankroll view); SF-JAX/CIN/DEN still $0. m5/DEPLOY-2026-12-10.md. BOL futures re-scrape needs Andy (CDP 9223 unreachable from VM).
 
 ## Next steps
-1. TNF: log only tickets Andy confirms placed -> data/official-picks/user-placed-wagers-2026.json, then sync-placed-wagers-to-bankroll.mjs + generate-live-tracker.mjs; mark unplaced tiers superseded/withdrawn in ai_record. BKR 9222 logged out (12/10 4 PM rerun failed) - Andy re-sign before Sunday captures. Sunday: re-capture BKR/BOL, re-run fair lines.
+1. NEXT LANE (fresh chat, Thu night 12/10): W14 SUNDAY+MNF DKP STACKS before Andy flies to Wisconsin Fri AM (no DKP access there all weekend). DKP captures 12/10 16:20 PT cover all 14 remaining games but only game lines + ATD/first TD/2+TD; yardage/rec/tackle markets must be read as DKP page text (Claude in Chrome). Final injury reports come Fri: prefer players with no injury tag + confirmed QB; Q/limited players are the main void/loss risk.
+   TNF tickets (6) logged PENDING: commits ff6385ad..40d133fb local, NOT pushed (Andy asked about hosted tracker; push needs his OK). BEO #1023118435: confirm pregame vs live + cash vs promo. sync-placed-wagers-to-bankroll.mjs NOT run (Supabase). BKR 9222 logged out.
 2. W14 report build picks up A9/A10 automatically (site_extras); eyeball 3 rows after build_site.
 
 ## Backlog
 - roster_vet NAME_RE false BLOCKs (Ward/Tate); vet --card overwrites w14-roster-vet.json (add --out). cron-bkr-scrape CDP_PORT env. pickem Duma slots; settle_from_mobile_state.py OPEN-leg skip. OddsPapi rush/rec mislabels.
-Older context: git c8b9f0f5 (price movement + capture fixes), edaed2e5 (lane 4 eve).
 
