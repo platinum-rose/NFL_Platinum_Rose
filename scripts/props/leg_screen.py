@@ -17,7 +17,7 @@ import numpy as np, pandas as pd
 ap = argparse.ArgumentParser()
 ap.add_argument('--week', type=int, required=True)
 ap.add_argument('--proposals'); ap.add_argument('--id-prefix', default='')
-ap.add_argument('--beo-glob'); ap.add_argument('--out-json'); ap.add_argument('--out-md')
+ap.add_argument('--beo-glob'); ap.add_argument('--mine-markets', default='rec'); ap.add_argument('--out-json'); ap.add_argument('--out-md')
 ap.add_argument('--games', default='KC@CIN,ATL@CLE,TEN@DET,CHI@MIA,DEN@NYJ,IND@PHI,HOU@WAS,NO@CAR,TB@BAL,LAC@LV,LA@SF,NYG@SEA,BUF@GB,PIT@JAX')
 ap.add_argument('--weather', default='CLE:rain+wind,CIN:heavy rain,MIA:wind+storms,SEA:wind,CAR:light rain')
 a = ap.parse_args()
@@ -181,8 +181,9 @@ if a.proposals:
 if a.beo_glob:
     for f in sorted(glob.glob(a.beo_glob)):
         for r in json.load(open(f)).get('rows', []):
-            if r.get('market') != 'rec' or r.get('side') != 'Over' or not r.get('available', True) or r.get('line') is None or r['line'] > 4.5: continue
-            s = screen_prop(r['player'], 'rec', r['line'], 'over', r.get('team'))
+            mk = r.get('market')
+            if mk not in a.mine_markets.split(',') or r.get('side') != 'Over' or not r.get('available', True) or r.get('line') is None or (mk == 'rec' and r['line'] > 4.5): continue
+            s = screen_prop(r['player'], mk, r['line'], 'over', r.get('team'))
             if 'est_p' not in s or s.get('pos') not in ('TE', 'RB', 'WR') or not s.get('opp'): continue
             s['price'] = f"BEO {r['odds']:+d}" if isinstance(r.get('odds'), int) else None
             s['implied'] = round(implied(r['odds']), 3) if isinstance(r.get('odds'), int) else None

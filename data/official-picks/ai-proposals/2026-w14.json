@@ -1172,14 +1172,14 @@
   },
   {
    "id": "w14-sun-dkp-t1",
-   "title": "DKP T1: totals from defensive splits + 2 volume legs (one leg per game)",
+   "title": "DKP T1: totals from defensive splits + 2 volume legs (one leg per game; 1 PM/4 PM ET only)",
    "family": "prop_parlay",
    "funding": "cash",
    "book": "DKP",
-   "price": "+3850 indep est",
+   "price": "+3975 indep est",
    "source_doc": "reports/intel/w14-leg-screen-20261210.md",
    "status": "proposed",
-   "note": "Re-score 12/10 night on nflverse thru W13 (scripts/props/leg_screen.py; reports/intel/w14-leg-screen-20261210.md). Indep at capture prices +3850; shrunk hit 0.058 (0.5 screen + 0.5 market); EV/$1 +1.29 (heuristic, not calibrated). DKP prices NOT read (Chrome down): proxies BEO 12/10 4:19 PM PT / BKR 12/9. One leg per game; no Q-tagged players; no passing legs in CLE/CIN/MIA weather.",
+   "note": "Rebuilt 12/10 9:20 PM PT per Andy: day windows only (no SNF BUF@GB, no MNF). Indep at capture prices +3975; shrunk hit 0.056 (0.5 screen + 0.5 market; heuristic). DKP prices NOT read (Chrome down): proxies BEO 12/10 4:19 PM PT / BKR 12/9. One leg per game; no Q-tagged players; no passing legs in CLE/CIN/MIA weather.",
    "legs": [
     {
      "game": "IND @ PHI",
@@ -1206,12 +1206,14 @@
      "screen": "est 0.717 / shrunk 0.624 / impl 0.531"
     },
     {
-     "game": "BUF @ GB",
-     "kind": "total",
-     "line": 51.5,
-     "dir": "under",
-     "price": "BKR -122",
-     "screen": "est 0.725 / shrunk 0.637 / impl 0.550"
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -114",
+     "screen": "est 0.703 / shrunk 0.618 / impl 0.533",
+     "player": "Breece Hall",
+     "key": "rec"
     },
     {
      "game": "NYG @ SEA",
@@ -1219,9 +1221,9 @@
      "line": 72.5,
      "dir": "over",
      "price": "BEO -116",
+     "screen": "est 0.662 / shrunk 0.600 / impl 0.537",
      "player": "Zach Charbonnet",
-     "key": "rush_yds",
-     "screen": "est 0.662 / shrunk 0.600 / impl 0.537"
+     "key": "rush_yds"
     },
     {
      "game": "TB @ BAL",
@@ -1229,12 +1231,13 @@
      "line": 2.5,
      "dir": "over",
      "price": "BEO -143",
+     "screen": "est 0.699 / shrunk 0.644 / impl 0.588",
      "player": "Cade Otton",
-     "key": "rec",
-     "screen": "est 0.699 / shrunk 0.644 / impl 0.588"
+     "key": "rec"
     }
    ],
-   "created_at": "2026-12-11T05:00:44+00:00"
+   "created_at": "2026-12-11T05:00:44+00:00",
+   "updated_at": "2026-12-11T05:15:00+00:00"
   },
   {
    "id": "w14-sun-dkp-t2",
@@ -1310,24 +1313,24 @@
   },
   {
    "id": "w14-sun-dkp-t3",
-   "title": "DKP T3: RB rushing vs weak run D + totals + short receptions",
+   "title": "DKP T3: RB rushing vs weak run D + totals + short receptions (1 PM/4 PM ET only)",
    "family": "prop_parlay",
    "funding": "cash",
    "book": "DKP",
-   "price": "+4296 indep est",
+   "price": "+4772 indep est",
    "source_doc": "reports/intel/w14-leg-screen-20261210.md",
    "status": "proposed",
-   "note": "Re-score 12/10 night on nflverse thru W13 (scripts/props/leg_screen.py; reports/intel/w14-leg-screen-20261210.md). Indep at capture prices +4296; shrunk hit 0.046 (0.5 screen + 0.5 market); EV/$1 +1.03 (heuristic, not calibrated). DKP prices NOT read (Chrome down): proxies BEO 12/10 4:19 PM PT / BKR 12/9. One leg per game; no Q-tagged players; no passing legs in CLE/CIN/MIA weather.",
+   "note": "Rebuilt 12/10 9:20 PM PT per Andy: day windows only (no SNF BUF@GB, no MNF). Indep at capture prices +4772; shrunk hit 0.046 (0.5 screen + 0.5 market; heuristic). DKP prices NOT read (Chrome down): proxies BEO 12/10 4:19 PM PT / BKR 12/9. One leg per game; no Q-tagged players; no passing legs in CLE/CIN/MIA weather.",
    "legs": [
     {
-     "game": "BUF @ GB",
+     "game": "LAC @ LV",
      "kind": "prop",
-     "line": 92.5,
+     "line": 71.5,
      "dir": "over",
-     "price": "BEO -114",
-     "player": "James Cook",
-     "key": "rush_yds",
-     "screen": "est 0.557 / shrunk 0.545 / impl 0.533"
+     "price": "BEO -112",
+     "screen": "est 0.579 / shrunk 0.554 / impl 0.528",
+     "player": "Omarion Hampton",
+     "key": "rush_yds"
     },
     {
      "game": "NYG @ SEA",
@@ -1335,17 +1338,17 @@
      "line": 72.5,
      "dir": "over",
      "price": "BEO -116",
+     "screen": "est 0.662 / shrunk 0.600 / impl 0.537",
      "player": "Zach Charbonnet",
-     "key": "rush_yds",
-     "screen": "est 0.662 / shrunk 0.600 / impl 0.537"
+     "key": "rush_yds"
     },
     {
-     "game": "LAC @ LV",
+     "game": "IND @ PHI",
      "kind": "total",
      "line": 42.5,
      "dir": "over",
-     "price": "BKR -122",
-     "screen": "est 0.695 / shrunk 0.622 / impl 0.550"
+     "price": "BKR +100",
+     "screen": "est 0.717 / shrunk 0.609 / impl 0.500"
     },
     {
      "game": "KC @ CIN",
@@ -1361,9 +1364,9 @@
      "line": 2.5,
      "dir": "over",
      "price": "BEO +117",
+     "screen": "est 0.654 / shrunk 0.557 / impl 0.461",
      "player": "Jonah Coleman",
-     "key": "rec",
-     "screen": "est 0.654 / shrunk 0.557 / impl 0.461"
+     "key": "rec"
     },
     {
      "game": "NO @ CAR",
@@ -1371,12 +1374,13 @@
      "line": 2.5,
      "dir": "over",
      "price": "BEO -145",
+     "screen": "est 0.716 / shrunk 0.654 / impl 0.592",
      "player": "Devaughn Vele",
-     "key": "rec",
-     "screen": "est 0.716 / shrunk 0.654 / impl 0.592"
+     "key": "rec"
     }
    ],
-   "created_at": "2026-12-11T05:00:44+00:00"
+   "created_at": "2026-12-11T05:00:44+00:00",
+   "updated_at": "2026-12-11T05:15:00+00:00"
   }
  ]
 }
