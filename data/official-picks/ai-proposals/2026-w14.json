@@ -586,6 +586,577 @@
    ],
    "created_at": "2026-12-11T04:05:25+00:00",
    "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-s1",
+   "title": "DKP Stack 1: RB volume across the slate",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+3290 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "James Cook",
+     "key": "rush_yds",
+     "line": 92.5,
+     "dir": "over",
+     "price": "BEO -114"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "carries",
+     "line": 19.5,
+     "dir": "over",
+     "price": "BKR -106"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Jonah Coleman",
+     "key": "rush_yds",
+     "line": 72.5,
+     "dir": "over",
+     "price": "BEO +104"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Zach Charbonnet",
+     "key": "rush_yds",
+     "line": 72.5,
+     "dir": "over",
+     "price": "BEO -116"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "ml",
+     "team": "CHI",
+     "price": "-1300"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "total",
+     "line": 39.5,
+     "dir": "under",
+     "price": "-117"
+    }
+   ],
+   "created_at": "2026-12-11T04:30:46+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-s2",
+   "title": "DKP Stack 2: passing yards vs soft pass Ds",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+4120 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Jared Goff",
+     "key": "pass_yds",
+     "line": 282.5,
+     "dir": "over",
+     "price": "BEO -114"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Amon-Ra St. Brown",
+     "key": "rec_yds",
+     "line": 83.5,
+     "dir": "over",
+     "price": "BEO -114"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Caleb Williams",
+     "key": "pass_yds",
+     "line": 229.5,
+     "dir": "over",
+     "price": "BKR -109"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Bryce Young",
+     "key": "pass_yds",
+     "line": 256.5,
+     "dir": "over",
+     "price": "BKR +108"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Patrick Mahomes",
+     "key": "pass_yds",
+     "line": 262.5,
+     "dir": "over",
+     "price": "BKR -108"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "ml",
+     "team": "SEA",
+     "price": "-376"
+    }
+   ],
+   "created_at": "2026-12-11T04:30:46+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-s3",
+   "title": "DKP Stack 3: TD scorers you don't hold yet + their team MLs",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+3115 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Amon-Ra St. Brown",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-127"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "ml",
+     "team": "DET",
+     "price": "-426"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-178"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "ml",
+     "team": "KC",
+     "price": "-144"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "prop",
+     "player": "Bijan Robinson",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+104"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Rome Odunze",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+170"
+    }
+   ],
+   "created_at": "2026-12-11T04:30:46+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-s4",
+   "title": "DKP Stack 4: sides and the MNF Under, no props",
+   "family": "game_line_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+2950 indep est",
+   "stake": 10,
+   "note": "DET -9.5 is the S14 PLAY side (R13-1 straight first)",
+   "legs": [
+    {
+     "game": "TEN @ DET",
+     "kind": "spread",
+     "team": "DET",
+     "line": -9.5,
+     "price": "-108"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "spread",
+     "team": "CAR",
+     "line": -5.5,
+     "price": "-108"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "spread",
+     "team": "ATL",
+     "line": 3.5,
+     "price": "-117"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "ml",
+     "team": "BUF",
+     "price": "-133"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "ml",
+     "team": "JAX",
+     "price": "-270"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "total",
+     "line": 39.5,
+     "dir": "under",
+     "price": "-117"
+    }
+   ],
+   "created_at": "2026-12-11T04:30:46+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-s5",
+   "title": "DKP Stack 5: 2+ passing TDs + JAX ML",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+2630 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Joe Burrow",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BKR -136"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Patrick Mahomes",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BKR -108"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Jared Goff",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BKR est"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Bryce Young",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BKR -143"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Caleb Williams",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BKR -123"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "ml",
+     "team": "JAX",
+     "price": "-270"
+    }
+   ],
+   "created_at": "2026-12-11T04:30:46+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-r1",
+   "title": "DKP R1: short receptions, usage + leaky coverage (6 games)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+5200 indep est (5-leg w/o Barner +2920)",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Jonah Coleman",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO +117"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Emmett Johnson",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO +112"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Dalton Schultz",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO +107"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "prop",
+     "player": "Pat Bryant",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -161"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Xavier Hutchinson",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -154"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "AJ Barner",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -143"
+    }
+   ],
+   "created_at": "2026-12-11T04:42:05+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-r2",
+   "title": "DKP R2: volume receivers vs soft position coverage",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+3540 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Travis Kelce",
+     "key": "rec",
+     "line": 3.5,
+     "dir": "over",
+     "price": "BEO -141"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Rashee Rice",
+     "key": "rec",
+     "line": 3.5,
+     "dir": "over",
+     "price": "BEO -149"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Khalil Shakir",
+     "key": "rec",
+     "line": 3.5,
+     "dir": "over",
+     "price": "BEO -132"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Cade Otton",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -143"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Emeka Egbuka",
+     "key": "rec",
+     "line": 3.5,
+     "dir": "over",
+     "price": "BEO -123"
+    },
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Ashton Jeanty",
+     "key": "rec",
+     "line": 3.5,
+     "dir": "over",
+     "price": "BEO -108"
+    }
+   ],
+   "created_at": "2026-12-11T04:42:05+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-r3",
+   "title": "DKP R3: totals from defensive splits + weather",
+   "family": "game_line_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+4530 indep est (5-leg w/o NYG@SEA +2210)",
+   "stake": 10,
+   "note": "Do not pair with Stack 5 (KC@CIN pass TDs)",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "total",
+     "line": 42.5,
+     "dir": "over",
+     "price": "-122"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "total",
+     "line": 42.5,
+     "dir": "over",
+     "price": "+100"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "total",
+     "line": 39.5,
+     "dir": "under",
+     "price": "-117"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "total",
+     "line": 48.5,
+     "dir": "under",
+     "price": "-113"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "total",
+     "line": 51.5,
+     "dir": "under",
+     "price": "-122"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "total",
+     "line": 39.5,
+     "dir": "under",
+     "price": "+100"
+    }
+   ],
+   "created_at": "2026-12-11T04:42:05+00:00",
+   "status": "proposed"
+  },
+  {
+   "id": "w14-sun-dkp-r4",
+   "title": "DKP R4: depth receivers with a role bump",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/intel/w14-sun-mnf-dkp-stacks-20261210.md",
+   "book": "DKP",
+   "price": "+3690 indep est",
+   "stake": 10,
+   "legs": [
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Gunnar Helm",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -127"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Elic Ayomanor",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -127"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Xavier Worthy",
+     "key": "rec",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BEO -130"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Mitchell Evans",
+     "key": "rec",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BEO -141"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Justice Hill",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "BEO -156"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Keon Coleman",
+     "key": "rec",
+     "line": 1.5,
+     "dir": "over",
+     "price": "BEO -102"
+    }
+   ],
+   "created_at": "2026-12-11T04:42:05+00:00",
+   "status": "proposed"
   }
  ]
 }
