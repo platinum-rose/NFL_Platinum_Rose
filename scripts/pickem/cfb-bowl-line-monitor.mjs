@@ -21,7 +21,7 @@ const argv = process.argv.slice(2);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] != null && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const has = (k) => argv.includes(`--${k}`);
 const basePath = arg('base', 'data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json');
-const cardPath = arg('card', 'data/pickem/cfb-bowl-mania-2026-card-s3d.json');
+const cardPath = arg('card', 'data/pickem/cfb-bowl-mania-2026-card-s3e.json');
 const field = arg('field', '27');
 const force = arg('force', '37:Baylor,15:Louisiana');
 const pts = arg('pts', '45:44,46:4,47:24');
