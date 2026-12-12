@@ -1,0 +1,5045 @@
+{
+ "meta": {
+  "week": 12,
+  "generated_by": "reports/analysis/season/claude/scripts/matchup_postmortem.py",
+  "source": "data/nflverse/2026/play_by_play_2026.csv.gz",
+  "pbp_weeks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "league_avg": {
+   "epa": 0.006176460476180467,
+   "pass_epa": 0.04075900539178215,
+   "rush_epa": -0.04633473019692474,
+   "sr": 0.44049827130281244,
+   "sack_rate": 0.06624279529547074,
+   "explosive": 0.08756942501362418
+  },
+  "plays_per_game": 62.0,
+  "projection_calibration": {
+   "slope": 0.561,
+   "intercept": 0.26,
+   "games": 115,
+   "weeks": "5-12",
+   "r": 0.453,
+   "mae_model": 9.61,
+   "mae_market": 9.13,
+   "r_model_vs_market": 0.848
+  },
+  "projection_note": "proj_home_margin = slope x (home net - away net) + intercept, fit walk-forward on prior weeks; a sanity check, not a fair line (QB changes are not modeled)",
+  "grade_scale": "percentile of opponent-adjusted value among all team-games W1..N: A+>=95 A>=85 B>=65 C>=35 D>=15 F<15",
+  "caveat": "One game is noise. Grades say how a unit played relative to the opponent's usual level, not who is good."
+ },
+ "ratings": [
+  {
+   "team": "ARI",
+   "games": 12,
+   "off": -0.0867531184,
+   "deff": 0.0751837118,
+   "pass_o": -0.1164888308,
+   "rush_o": -0.0415457777,
+   "pass_d": 0.2169463689,
+   "rush_d": -0.0768721137,
+   "sack_allowed": 0.0754075875,
+   "sack_made": 0.052803333,
+   "expl_o": 0.0558135804,
+   "expl_d": 0.0829092173,
+   "st": -1.333671612,
+   "to_pg": 1.25,
+   "take_pg": 0.75,
+   "plays_pg": 62.5833333333,
+   "opp_plays_pg": 61.0833333333,
+   "neutral_pass": 0.5747916316,
+   "proe": -0.0171463295,
+   "rz_td": 0.4615384615,
+   "rz_td_allowed": 0.6590909091,
+   "third": 0.3512548182,
+   "third_allowed": 0.4404623155,
+   "pts_pg": 17.3333333333,
+   "pts_allowed_pg": 29.1666666667,
+   "last4_net": -18.8748858848,
+   "season_net": -9.9743095892,
+   "w_last_qb": "J.Johnson",
+   "qbs": {
+    "J.Brissett": 549,
+    "J.Johnson": 117,
+    "G.Minshew": 51,
+    "C.Beck": 34
+   },
+   "qb_splits": {
+    "C.Beck": {
+     "games": 1,
+     "adj_off_epa": -0.42,
+     "adj_pass_epa": -0.578,
+     "sack_rate": 0.208,
+     "pts_pg": 6.0
+    },
+    "G.Minshew": {
+     "games": 1,
+     "adj_off_epa": -0.07,
+     "adj_pass_epa": -0.051,
+     "sack_rate": 0.091,
+     "pts_pg": 3.0
+    },
+    "J.Brissett": {
+     "games": 8,
+     "adj_off_epa": -0.01,
+     "adj_pass_epa": -0.009,
+     "sack_rate": 0.054,
+     "pts_pg": 21.9
+    },
+    "J.Johnson": {
+     "games": 2,
+     "adj_off_epa": -0.132,
+     "adj_pass_epa": -0.205,
+     "sack_rate": 0.059,
+     "pts_pg": 12.0
+    }
+   },
+   "record": "3-9",
+   "net": -11.3737550859,
+   "rk_net": 29,
+   "rk_off": 27,
+   "rk_deff": 29,
+   "rk_pass_o": 28,
+   "rk_rush_o": 16,
+   "rk_pass_d": 31,
+   "rk_rush_d": 8,
+   "rk_sack_allowed": 23,
+   "rk_sack_made": 26,
+   "rk_st": 25,
+   "rk_expl_o": 32,
+   "rk_expl_d": 13
+  },
+  {
+   "team": "ATL",
+   "games": 11,
+   "off": -0.0402683825,
+   "deff": 0.0321915224,
+   "pass_o": -0.1019292407,
+   "rush_o": 0.0196284851,
+   "pass_d": -0.0101024229,
+   "rush_d": -0.0364868037,
+   "sack_allowed": 0.0593733137,
+   "sack_made": 0.0630125707,
+   "expl_o": 0.1028560019,
+   "expl_d": 0.1134109915,
+   "st": -1.4907392005,
+   "to_pg": 1.9090909091,
+   "take_pg": 1.0,
+   "plays_pg": 59.3636363636,
+   "opp_plays_pg": 62.6363636364,
+   "neutral_pass": 0.5080891331,
+   "proe": -0.0725811099,
+   "rz_td": 0.5757575758,
+   "rz_td_allowed": 0.6666666667,
+   "third": 0.3558656807,
+   "third_allowed": 0.4040723982,
+   "pts_pg": 19.5454545455,
+   "pts_allowed_pg": 26.0,
+   "last4_net": -10.7612534946,
+   "season_net": -5.2211379576,
+   "w_last_qb": "M.Penix",
+   "qbs": {
+    "M.Penix": 529,
+    "C.Rush": 124
+   },
+   "qb_splits": {
+    "C.Rush": {
+     "games": 2,
+     "adj_off_epa": -0.326,
+     "adj_pass_epa": -0.534,
+     "sack_rate": 0.115,
+     "pts_pg": 8.0
+    },
+    "M.Penix": {
+     "games": 9,
+     "adj_off_epa": 0.019,
+     "adj_pass_epa": -0.002,
+     "sack_rate": 0.047,
+     "pts_pg": 22.1
+    }
+   },
+   "record": "3-8",
+   "net": -5.9832533028,
+   "rk_net": 25,
+   "rk_off": 21,
+   "rk_deff": 21,
+   "rk_pass_o": 26,
+   "rk_rush_o": 9,
+   "rk_pass_d": 12,
+   "rk_rush_d": 18,
+   "rk_sack_allowed": 13,
+   "rk_sack_made": 21,
+   "rk_st": 26,
+   "rk_expl_o": 5,
+   "rk_expl_d": 32
+  },
+  {
+   "team": "BAL",
+   "games": 12,
+   "off": -0.0240924054,
+   "deff": 0.0205271746,
+   "pass_o": -0.0060265707,
+   "rush_o": -0.0437827934,
+   "pass_d": 0.0661845855,
+   "rush_d": -0.0271429495,
+   "sack_allowed": 0.0592534312,
+   "sack_made": 0.0667844681,
+   "expl_o": 0.0900160481,
+   "expl_d": 0.0833373438,
+   "st": -1.8990492212,
+   "to_pg": 1.25,
+   "take_pg": 0.8333333333,
+   "plays_pg": 59.5,
+   "opp_plays_pg": 62.4166666667,
+   "neutral_pass": 0.5801353565,
+   "proe": -0.0455534675,
+   "rz_td": 0.5526315789,
+   "rz_td_allowed": 0.5909090909,
+   "third": 0.3634602666,
+   "third_allowed": 0.3672723858,
+   "pts_pg": 22.0833333333,
+   "pts_allowed_pg": 26.6666666667,
+   "last4_net": -6.6996417052,
+   "season_net": -4.5496945107,
+   "w_last_qb": "J.Brissett",
+   "qbs": {
+    "L.Jackson": 232,
+    "T.Huntley": 194,
+    "J.Brissett": 186,
+    "J.Fagnano": 102
+   },
+   "qb_splits": {
+    "J.Brissett": {
+     "games": 3,
+     "adj_off_epa": 0.002,
+     "adj_pass_epa": 0.008,
+     "sack_rate": 0.03,
+     "pts_pg": 25.3
+    },
+    "J.Fagnano": {
+     "games": 2,
+     "adj_off_epa": -0.281,
+     "adj_pass_epa": -0.501,
+     "sack_rate": 0.088,
+     "pts_pg": 10.0
+    },
+    "L.Jackson": {
+     "games": 4,
+     "adj_off_epa": 0.107,
+     "adj_pass_epa": 0.24,
+     "sack_rate": 0.053,
+     "pts_pg": 29.0
+    },
+    "T.Huntley": {
+     "games": 3,
+     "adj_off_epa": -0.042,
+     "adj_pass_epa": 0.053,
+     "sack_rate": 0.094,
+     "pts_pg": 17.7
+    }
+   },
+   "record": "4-8",
+   "net": -4.6654631868,
+   "rk_net": 24,
+   "rk_off": 19,
+   "rk_deff": 19,
+   "rk_pass_o": 22,
+   "rk_rush_o": 17,
+   "rk_pass_d": 21,
+   "rk_rush_d": 23,
+   "rk_sack_allowed": 12,
+   "rk_sack_made": 17,
+   "rk_st": 28,
+   "rk_expl_o": 14,
+   "rk_expl_d": 14
+  },
+  {
+   "team": "BUF",
+   "games": 11,
+   "off": 0.1187010596,
+   "deff": -0.0930409405,
+   "pass_o": 0.1152227145,
+   "rush_o": 0.0861098261,
+   "pass_d": -0.1236381518,
+   "rush_d": -0.0254600291,
+   "sack_allowed": 0.0637285857,
+   "sack_made": 0.0559859945,
+   "expl_o": 0.1146041944,
+   "expl_d": 0.080908737,
+   "st": 2.6937144297,
+   "to_pg": 1.5454545455,
+   "take_pg": 1.3636363636,
+   "plays_pg": 63.2727272727,
+   "opp_plays_pg": 61.5454545455,
+   "neutral_pass": 0.5509929556,
+   "proe": -0.0222634145,
+   "rz_td": 0.6136363636,
+   "rz_td_allowed": 0.5555555556,
+   "third": 0.440803856,
+   "third_allowed": 0.320475358,
+   "pts_pg": 29.6363636364,
+   "pts_allowed_pg": 19.8181818182,
+   "last4_net": 20.2773174835,
+   "season_net": 14.8468294637,
+   "w_last_qb": "J.Allen",
+   "qbs": {
+    "J.Allen": 696
+   },
+   "qb_splits": {
+    "J.Allen": {
+     "games": 11,
+     "adj_off_epa": 0.128,
+     "adj_pass_epa": 0.142,
+     "sack_rate": 0.062,
+     "pts_pg": 29.6
+    }
+   },
+   "record": "10-1",
+   "net": 15.8217184389,
+   "rk_net": 1,
+   "rk_off": 5,
+   "rk_deff": 3,
+   "rk_pass_o": 9,
+   "rk_rush_o": 2,
+   "rk_pass_d": 1,
+   "rk_rush_d": 24,
+   "rk_sack_allowed": 16,
+   "rk_sack_made": 23,
+   "rk_st": 3,
+   "rk_expl_o": 1,
+   "rk_expl_d": 10
+  },
+  {
+   "team": "CAR",
+   "games": 11,
+   "off": 0.070553808,
+   "deff": 0.041372594,
+   "pass_o": 0.0965464232,
+   "rush_o": 0.0227468148,
+   "pass_d": 0.1129191935,
+   "rush_d": -0.0093251557,
+   "sack_allowed": 0.0769501869,
+   "sack_made": 0.0496828287,
+   "expl_o": 0.1010870113,
+   "expl_d": 0.0774057717,
+   "st": -0.2814148036,
+   "to_pg": 1.0,
+   "take_pg": 1.4545454545,
+   "plays_pg": 64.9090909091,
+   "opp_plays_pg": 64.5454545455,
+   "neutral_pass": 0.6294765029,
+   "proe": 0.0166901376,
+   "rz_td": 0.6590909091,
+   "rz_td_allowed": 0.75,
+   "third": 0.3722735672,
+   "third_allowed": 0.4623418248,
+   "pts_pg": 26.5454545455,
+   "pts_allowed_pg": 26.2727272727,
+   "last4_net": 4.7332305262,
+   "season_net": 0.7814794808,
+   "w_last_qb": "B.Young",
+   "qbs": {
+    "B.Young": 714
+   },
+   "qb_splits": {
+    "B.Young": {
+     "games": 11,
+     "adj_off_epa": 0.063,
+     "adj_pass_epa": 0.095,
+     "sack_rate": 0.077,
+     "pts_pg": 26.5
+    }
+   },
+   "record": "6-5",
+   "net": 1.527820465,
+   "rk_net": 13,
+   "rk_off": 8,
+   "rk_deff": 24,
+   "rk_pass_o": 10,
+   "rk_rush_o": 8,
+   "rk_pass_d": 27,
+   "rk_rush_d": 26,
+   "rk_sack_allowed": 24,
+   "rk_sack_made": 28,
+   "rk_st": 19,
+   "rk_expl_o": 6,
+   "rk_expl_d": 7
+  },
+  {
+   "team": "CHI",
+   "games": 11,
+   "off": 0.0300750646,
+   "deff": -0.0148882519,
+   "pass_o": 0.0778543131,
+   "rush_o": -0.001914768,
+   "pass_d": -0.0386344394,
+   "rush_d": 0.0113212299,
+   "sack_allowed": 0.0586428018,
+   "sack_made": 0.0876424121,
+   "expl_o": 0.0868600845,
+   "expl_d": 0.0933483053,
+   "st": 2.8494777383,
+   "to_pg": 1.8181818182,
+   "take_pg": 1.1818181818,
+   "plays_pg": 68.4545454545,
+   "opp_plays_pg": 55.5454545455,
+   "neutral_pass": 0.6104933448,
+   "proe": 0.0034552351,
+   "rz_td": 0.5777777778,
+   "rz_td_allowed": 0.5625,
+   "third": 0.4524406966,
+   "third_allowed": 0.2597629643,
+   "pts_pg": 27.3636363636,
+   "pts_allowed_pg": 21.0909090909,
+   "last4_net": 3.8165365765,
+   "season_net": 5.8220613998,
+   "w_last_qb": "C.Williams",
+   "qbs": {
+    "C.Williams": 532,
+    "T.Bagent": 154,
+    "C.Keenum": 67
+   },
+   "qb_splits": {
+    "C.Keenum": {
+     "games": 1,
+     "adj_off_epa": 0.026,
+     "adj_pass_epa": 0.087,
+     "sack_rate": 0.0,
+     "pts_pg": 27.0
+    },
+    "C.Williams": {
+     "games": 8,
+     "adj_off_epa": 0.084,
+     "adj_pass_epa": 0.152,
+     "sack_rate": 0.066,
+     "pts_pg": 30.5
+    },
+    "T.Bagent": {
+     "games": 2,
+     "adj_off_epa": -0.133,
+     "adj_pass_epa": -0.134,
+     "sack_rate": 0.056,
+     "pts_pg": 15.0
+    }
+   },
+   "record": "9-2",
+   "net": 5.6372033621,
+   "rk_net": 9,
+   "rk_off": 12,
+   "rk_deff": 14,
+   "rk_pass_o": 12,
+   "rk_rush_o": 11,
+   "rk_pass_d": 8,
+   "rk_rush_d": 28,
+   "rk_sack_allowed": 11,
+   "rk_sack_made": 3,
+   "rk_st": 2,
+   "rk_expl_o": 17,
+   "rk_expl_d": 22
+  },
+  {
+   "team": "CIN",
+   "games": 11,
+   "off": 0.1634343782,
+   "deff": 0.0414403141,
+   "pass_o": 0.2918274133,
+   "rush_o": -0.0692568144,
+   "pass_d": 0.0830327545,
+   "rush_d": -0.0395220087,
+   "sack_allowed": 0.0507754552,
+   "sack_made": 0.0697441811,
+   "expl_o": 0.0927448297,
+   "expl_d": 0.0993571987,
+   "st": 0.5826105183,
+   "to_pg": 0.8181818182,
+   "take_pg": 1.1818181818,
+   "plays_pg": 59.6363636364,
+   "opp_plays_pg": 61.8181818182,
+   "neutral_pass": 0.7027803579,
+   "proe": 0.0987728464,
+   "rz_td": 0.6976744186,
+   "rz_td_allowed": 0.3684210526,
+   "third": 0.4980216753,
+   "third_allowed": 0.435580262,
+   "pts_pg": 28.8181818182,
+   "pts_allowed_pg": 20.3636363636,
+   "last4_net": 9.2121904775,
+   "season_net": 8.0553856751,
+   "w_last_qb": "J.Burrow",
+   "qbs": {
+    "J.Burrow": 656
+   },
+   "qb_splits": {
+    "J.Burrow": {
+     "games": 11,
+     "adj_off_epa": 0.157,
+     "adj_pass_epa": 0.277,
+     "sack_rate": 0.049,
+     "pts_pg": 28.8
+    }
+   },
+   "record": "8-3",
+   "net": 8.1462424946,
+   "rk_net": 5,
+   "rk_off": 2,
+   "rk_deff": 25,
+   "rk_pass_o": 2,
+   "rk_rush_o": 19,
+   "rk_pass_d": 22,
+   "rk_rush_d": 17,
+   "rk_sack_allowed": 7,
+   "rk_sack_made": 14,
+   "rk_st": 13,
+   "rk_expl_o": 11,
+   "rk_expl_d": 24
+  },
+  {
+   "team": "CLE",
+   "games": 11,
+   "off": -0.0486804103,
+   "deff": -0.0153919111,
+   "pass_o": 0.0060576854,
+   "rush_o": -0.1650983928,
+   "pass_d": 0.0138294778,
+   "rush_d": -0.0570830008,
+   "sack_allowed": 0.0993535428,
+   "sack_made": 0.0887690174,
+   "expl_o": 0.077570065,
+   "expl_d": 0.1091867208,
+   "st": -0.3571368636,
+   "to_pg": 1.0,
+   "take_pg": 1.0909090909,
+   "plays_pg": 61.2727272727,
+   "opp_plays_pg": 61.8181818182,
+   "neutral_pass": 0.6155298029,
+   "proe": 0.0057333191,
+   "rz_td": 0.4333333333,
+   "rz_td_allowed": 0.5151515152,
+   "third": 0.3466030627,
+   "third_allowed": 0.3778588019,
+   "pts_pg": 18.2727272727,
+   "pts_allowed_pg": 21.4545454545,
+   "last4_net": -1.2892578096,
+   "season_net": -2.748477133,
+   "w_last_qb": "D.Watson",
+   "qbs": {
+    "D.Watson": 605,
+    "S.Sanders": 69
+   },
+   "qb_splits": {
+    "D.Watson": {
+     "games": 10,
+     "adj_off_epa": -0.044,
+     "adj_pass_epa": -0.001,
+     "sack_rate": 0.099,
+     "pts_pg": 17.9
+    },
+    "S.Sanders": {
+     "games": 1,
+     "adj_off_epa": -0.102,
+     "adj_pass_epa": 0.054,
+     "sack_rate": 0.116,
+     "pts_pg": 22.0
+    }
+   },
+   "record": "6-5",
+   "net": -2.4210238137,
+   "rk_net": 21,
+   "rk_off": 24,
+   "rk_deff": 13,
+   "rk_pass_o": 18,
+   "rk_rush_o": 30,
+   "rk_pass_d": 15,
+   "rk_rush_d": 14,
+   "rk_sack_allowed": 31,
+   "rk_sack_made": 2,
+   "rk_st": 20,
+   "rk_expl_o": 26,
+   "rk_expl_d": 29
+  },
+  {
+   "team": "DAL",
+   "games": 12,
+   "off": 0.1359374541,
+   "deff": 0.1530793162,
+   "pass_o": 0.2106546533,
+   "rush_o": 0.0418000309,
+   "pass_d": 0.2520728361,
+   "rush_d": 0.0251090784,
+   "sack_allowed": 0.0389288621,
+   "sack_made": 0.0759535713,
+   "expl_o": 0.0913000459,
+   "expl_d": 0.1048000412,
+   "st": -0.5575934276,
+   "to_pg": 0.9166666667,
+   "take_pg": 0.8333333333,
+   "plays_pg": 66.0833333333,
+   "opp_plays_pg": 62.25,
+   "neutral_pass": 0.5877063956,
+   "proe": 0.0169654133,
+   "rz_td": 0.7916666667,
+   "rz_td_allowed": 0.6511627907,
+   "third": 0.4830884393,
+   "third_allowed": 0.4631946757,
+   "pts_pg": 31.25,
+   "pts_allowed_pg": 29.25,
+   "last4_net": 0.5117435068,
+   "season_net": -2.4229427937,
+   "w_last_qb": "D.Prescott",
+   "qbs": {
+    "D.Prescott": 793
+   },
+   "qb_splits": {
+    "D.Prescott": {
+     "games": 12,
+     "adj_off_epa": 0.124,
+     "adj_pass_epa": 0.195,
+     "sack_rate": 0.038,
+     "pts_pg": 31.2
+    }
+   },
+   "record": "5-7",
+   "net": -1.6203888751,
+   "rk_net": 20,
+   "rk_off": 4,
+   "rk_deff": 32,
+   "rk_pass_o": 3,
+   "rk_rush_o": 6,
+   "rk_pass_d": 32,
+   "rk_rush_d": 31,
+   "rk_sack_allowed": 2,
+   "rk_sack_made": 9,
+   "rk_st": 22,
+   "rk_expl_o": 12,
+   "rk_expl_d": 27
+  },
+  {
+   "team": "DEN",
+   "games": 11,
+   "off": -0.0047304255,
+   "deff": -0.0401301105,
+   "pass_o": -0.0023777292,
+   "rush_o": -0.0075142181,
+   "pass_d": -0.0133312798,
+   "rush_d": -0.0653256001,
+   "sack_allowed": 0.0392387847,
+   "sack_made": 0.0728178781,
+   "expl_o": 0.0664049565,
+   "expl_d": 0.0812000724,
+   "st": 0.6752213297,
+   "to_pg": 0.9090909091,
+   "take_pg": 1.2727272727,
+   "plays_pg": 59.4545454545,
+   "opp_plays_pg": 65.5454545455,
+   "neutral_pass": 0.6167232905,
+   "proe": -0.0081363713,
+   "rz_td": 0.65625,
+   "rz_td_allowed": 0.5151515152,
+   "third": 0.332371461,
+   "third_allowed": 0.4189884462,
+   "pts_pg": 21.9090909091,
+   "pts_allowed_pg": 21.5454545455,
+   "last4_net": -2.8504767162,
+   "season_net": 3.7115906766,
+   "w_last_qb": "B.Nix",
+   "qbs": {
+    "B.Nix": 654
+   },
+   "qb_splits": {
+    "B.Nix": {
+     "games": 11,
+     "adj_off_epa": 0.007,
+     "adj_pass_epa": 0.01,
+     "sack_rate": 0.039,
+     "pts_pg": 21.9
+    }
+   },
+   "record": "8-3",
+   "net": 2.8700018026,
+   "rk_net": 11,
+   "rk_off": 14,
+   "rk_deff": 8,
+   "rk_pass_o": 20,
+   "rk_rush_o": 14,
+   "rk_pass_d": 11,
+   "rk_rush_d": 10,
+   "rk_sack_allowed": 3,
+   "rk_sack_made": 11,
+   "rk_st": 11,
+   "rk_expl_o": 29,
+   "rk_expl_d": 11
+  },
+  {
+   "team": "DET",
+   "games": 11,
+   "off": 0.157464224,
+   "deff": 0.0646143449,
+   "pass_o": 0.1855624163,
+   "rush_o": 0.0876036336,
+   "pass_d": 0.1116070479,
+   "rush_d": -0.0299502212,
+   "sack_allowed": 0.0596586772,
+   "sack_made": 0.0871433462,
+   "expl_o": 0.1112624386,
+   "expl_d": 0.0849359775,
+   "st": 2.2019724778,
+   "to_pg": 0.7272727273,
+   "take_pg": 0.9090909091,
+   "plays_pg": 64.1818181818,
+   "opp_plays_pg": 64.5454545455,
+   "neutral_pass": 0.5930812227,
+   "proe": 0.0014695099,
+   "rz_td": 0.6590909091,
+   "rz_td_allowed": 0.6666666667,
+   "third": 0.415001665,
+   "third_allowed": 0.4541517009,
+   "pts_pg": 29.3636363636,
+   "pts_allowed_pg": 23.5454545455,
+   "last4_net": 12.8033918582,
+   "season_net": 6.785388033,
+   "w_last_qb": "J.Goff",
+   "qbs": {
+    "J.Goff": 706
+   },
+   "qb_splits": {
+    "J.Goff": {
+     "games": 11,
+     "adj_off_epa": 0.152,
+     "adj_pass_epa": 0.191,
+     "sack_rate": 0.061,
+     "pts_pg": 29.4
+    }
+   },
+   "record": "8-3",
+   "net": 7.9586649819,
+   "rk_net": 6,
+   "rk_off": 3,
+   "rk_deff": 27,
+   "rk_pass_o": 4,
+   "rk_rush_o": 1,
+   "rk_pass_d": 26,
+   "rk_rush_d": 22,
+   "rk_sack_allowed": 14,
+   "rk_sack_made": 4,
+   "rk_st": 4,
+   "rk_expl_o": 3,
+   "rk_expl_d": 15
+  },
+  {
+   "team": "GB",
+   "games": 11,
+   "off": 0.0029051559,
+   "deff": -0.0344126526,
+   "pass_o": 0.1366846773,
+   "rush_o": -0.1894660384,
+   "pass_d": -0.0042235994,
+   "rush_d": -0.0604265328,
+   "sack_allowed": 0.0684291123,
+   "sack_made": 0.0671370626,
+   "expl_o": 0.0977126196,
+   "expl_d": 0.0822147309,
+   "st": -1.7892020862,
+   "to_pg": 1.4545454545,
+   "take_pg": 1.9090909091,
+   "plays_pg": 59.3636363636,
+   "opp_plays_pg": 66.0909090909,
+   "neutral_pass": 0.6237034066,
+   "proe": 0.0366519411,
+   "rz_td": 0.5555555556,
+   "rz_td_allowed": 0.6388888889,
+   "third": 0.3369949495,
+   "third_allowed": 0.4486393723,
+   "pts_pg": 21.7272727273,
+   "pts_allowed_pg": 22.4545454545,
+   "last4_net": -2.1589518158,
+   "season_net": 0.8048630895,
+   "w_last_qb": "J.Love",
+   "qbs": {
+    "J.Love": 653
+   },
+   "qb_splits": {
+    "J.Love": {
+     "games": 11,
+     "adj_off_epa": 0.003,
+     "adj_pass_epa": 0.133,
+     "sack_rate": 0.062,
+     "pts_pg": 21.7
+    }
+   },
+   "record": "6-5",
+   "net": 0.5245020408,
+   "rk_net": 15,
+   "rk_off": 13,
+   "rk_deff": 9,
+   "rk_pass_o": 8,
+   "rk_rush_o": 31,
+   "rk_pass_d": 13,
+   "rk_rush_d": 11,
+   "rk_sack_allowed": 18,
+   "rk_sack_made": 16,
+   "rk_st": 27,
+   "rk_expl_o": 8,
+   "rk_expl_d": 12
+  },
+  {
+   "team": "HOU",
+   "games": 11,
+   "off": 0.0435497522,
+   "deff": -0.0178500159,
+   "pass_o": 0.1553602153,
+   "rush_o": -0.1569350187,
+   "pass_d": 0.0229967507,
+   "rush_d": -0.0671641797,
+   "sack_allowed": 0.0568532089,
+   "sack_made": 0.0829847449,
+   "expl_o": 0.0941915758,
+   "expl_d": 0.0907479892,
+   "st": 0.2697643232,
+   "to_pg": 0.5454545455,
+   "take_pg": 0.9090909091,
+   "plays_pg": 62.8181818182,
+   "opp_plays_pg": 62.3636363636,
+   "neutral_pass": 0.6382502288,
+   "proe": 0.0064668077,
+   "rz_td": 0.6216216216,
+   "rz_td_allowed": 0.5806451613,
+   "third": 0.406403126,
+   "third_allowed": 0.3520429659,
+   "pts_pg": 25.9090909091,
+   "pts_allowed_pg": 22.2727272727,
+   "last4_net": 6.8581733569,
+   "season_net": 3.9211944731,
+   "w_last_qb": "C.Stroud",
+   "qbs": {
+    "C.Stroud": 691
+   },
+   "qb_splits": {
+    "C.Stroud": {
+     "games": 11,
+     "adj_off_epa": 0.042,
+     "adj_pass_epa": 0.148,
+     "sack_rate": 0.056,
+     "pts_pg": 25.9
+    }
+   },
+   "record": "5-6",
+   "net": 4.0765499429,
+   "rk_net": 10,
+   "rk_off": 10,
+   "rk_deff": 12,
+   "rk_pass_o": 7,
+   "rk_rush_o": 29,
+   "rk_pass_d": 16,
+   "rk_rush_d": 9,
+   "rk_sack_allowed": 9,
+   "rk_sack_made": 5,
+   "rk_st": 16,
+   "rk_expl_o": 10,
+   "rk_expl_d": 21
+  },
+  {
+   "team": "IND",
+   "games": 12,
+   "off": -0.1300488675,
+   "deff": 0.0352367072,
+   "pass_o": -0.2265708849,
+   "rush_o": 0.0056222717,
+   "pass_d": 0.0515227513,
+   "rush_d": 0.0255372371,
+   "sack_allowed": 0.0602225648,
+   "sack_made": 0.0736644465,
+   "expl_o": 0.0851287128,
+   "expl_d": 0.1114784065,
+   "st": 0.5011823289,
+   "to_pg": 1.75,
+   "take_pg": 0.75,
+   "plays_pg": 61.3333333333,
+   "opp_plays_pg": 58.5,
+   "neutral_pass": 0.5881363908,
+   "proe": -0.0438898075,
+   "rz_td": 0.5862068966,
+   "rz_td_allowed": 0.5806451613,
+   "third": 0.3292055167,
+   "third_allowed": 0.3300596394,
+   "pts_pg": 20.0833333333,
+   "pts_allowed_pg": 27.5833333333,
+   "last4_net": -13.2248745226,
+   "season_net": -9.1360594972,
+   "w_last_qb": "A.Richardson",
+   "qbs": {
+    "D.Jones": 676,
+    "A.Richardson": 60
+   },
+   "qb_splits": {
+    "A.Richardson": {
+     "games": 1,
+     "adj_off_epa": 0.035,
+     "adj_pass_epa": 0.128,
+     "sack_rate": 0.0,
+     "pts_pg": 30.0
+    },
+    "D.Jones": {
+     "games": 11,
+     "adj_off_epa": -0.13,
+     "adj_pass_epa": -0.242,
+     "sack_rate": 0.07,
+     "pts_pg": 19.2
+    }
+   },
+   "record": "3-9",
+   "net": -9.7465233009,
+   "rk_net": 28,
+   "rk_off": 31,
+   "rk_deff": 23,
+   "rk_pass_o": 32,
+   "rk_rush_o": 10,
+   "rk_pass_d": 18,
+   "rk_rush_d": 32,
+   "rk_sack_allowed": 15,
+   "rk_sack_made": 10,
+   "rk_st": 14,
+   "rk_expl_o": 21,
+   "rk_expl_d": 30
+  },
+  {
+   "team": "JAX",
+   "games": 11,
+   "off": 0.0890193555,
+   "deff": -0.0832893708,
+   "pass_o": 0.1803516293,
+   "rush_o": -0.0050166721,
+   "pass_d": -0.0783789538,
+   "rush_d": -0.143769105,
+   "sack_allowed": 0.0487679281,
+   "sack_made": 0.0505859138,
+   "expl_o": 0.0967290659,
+   "expl_d": 0.069387064,
+   "st": 1.1986906575,
+   "to_pg": 0.8181818182,
+   "take_pg": 1.4545454545,
+   "plays_pg": 59.7272727273,
+   "opp_plays_pg": 59.3636363636,
+   "neutral_pass": 0.5587461202,
+   "proe": -0.0071353899,
+   "rz_td": 0.575,
+   "rz_td_allowed": 0.5,
+   "third": 0.4434687787,
+   "third_allowed": 0.3232290437,
+   "pts_pg": 29.4545454545,
+   "pts_allowed_pg": 17.0,
+   "last4_net": 8.9881258228,
+   "season_net": 12.6557211179,
+   "w_last_qb": "T.Lawrence",
+   "qbs": {
+    "T.Lawrence": 657
+   },
+   "qb_splits": {
+    "T.Lawrence": {
+     "games": 11,
+     "adj_off_epa": 0.102,
+     "adj_pass_epa": 0.194,
+     "sack_rate": 0.052,
+     "pts_pg": 29.5
+    }
+   },
+   "record": "8-3",
+   "net": 11.8818316894,
+   "rk_net": 3,
+   "rk_off": 7,
+   "rk_deff": 4,
+   "rk_pass_o": 5,
+   "rk_rush_o": 13,
+   "rk_pass_d": 5,
+   "rk_rush_d": 1,
+   "rk_sack_allowed": 6,
+   "rk_sack_made": 27,
+   "rk_st": 7,
+   "rk_expl_o": 9,
+   "rk_expl_d": 4
+  },
+  {
+   "team": "KC",
+   "games": 11,
+   "off": 0.1107340104,
+   "deff": -0.0680915653,
+   "pass_o": 0.1657031902,
+   "rush_o": 0.0272055682,
+   "pass_d": -0.0531334268,
+   "rush_d": -0.0918966031,
+   "sack_allowed": 0.034073282,
+   "sack_made": 0.0593996675,
+   "expl_o": 0.1090949531,
+   "expl_d": 0.064388071,
+   "st": -3.1582273568,
+   "to_pg": 0.5454545455,
+   "take_pg": 1.2727272727,
+   "plays_pg": 60.6363636364,
+   "opp_plays_pg": 62.6363636364,
+   "neutral_pass": 0.6100722442,
+   "proe": 0.0515192277,
+   "rz_td": 0.619047619,
+   "rz_td_allowed": 0.3571428571,
+   "third": 0.3940934066,
+   "third_allowed": 0.3680524021,
+   "pts_pg": 25.5454545455,
+   "pts_allowed_pg": 16.0,
+   "last4_net": 14.8222272369,
+   "season_net": 6.3011836177,
+   "w_last_qb": "P.Mahomes",
+   "qbs": {
+    "P.Mahomes": 667
+   },
+   "qb_splits": {
+    "P.Mahomes": {
+     "games": 11,
+     "adj_off_epa": 0.107,
+     "adj_pass_epa": 0.153,
+     "sack_rate": 0.034,
+     "pts_pg": 25.5
+    }
+   },
+   "record": "8-3",
+   "net": 7.9289583366,
+   "rk_net": 7,
+   "rk_off": 6,
+   "rk_deff": 6,
+   "rk_pass_o": 6,
+   "rk_rush_o": 7,
+   "rk_pass_d": 7,
+   "rk_rush_d": 4,
+   "rk_sack_allowed": 1,
+   "rk_sack_made": 22,
+   "rk_st": 31,
+   "rk_expl_o": 4,
+   "rk_expl_d": 3
+  },
+  {
+   "team": "LAC",
+   "games": 11,
+   "off": -0.1342330225,
+   "deff": 0.0601517601,
+   "pass_o": -0.1681144154,
+   "rush_o": -0.1047355826,
+   "pass_d": 0.0952964189,
+   "rush_d": 0.0205369662,
+   "sack_allowed": 0.1085957294,
+   "sack_made": 0.0529399683,
+   "expl_o": 0.0860504947,
+   "expl_d": 0.0884629381,
+   "st": -0.5038159412,
+   "to_pg": 1.9090909091,
+   "take_pg": 1.2727272727,
+   "plays_pg": 61.4545454545,
+   "opp_plays_pg": 59.1818181818,
+   "neutral_pass": 0.5042705939,
+   "proe": -0.1016350672,
+   "rz_td": 0.5,
+   "rz_td_allowed": 0.6,
+   "third": 0.3414107951,
+   "third_allowed": 0.4023648069,
+   "pts_pg": 16.1818181818,
+   "pts_allowed_pg": 27.3636363636,
+   "last4_net": -15.8265348474,
+   "season_net": -12.0131536332,
+   "w_last_qb": "D.Uiagalelei",
+   "qbs": {
+    "J.Herbert": 608,
+    "D.Uiagalelei": 68
+   },
+   "qb_splits": {
+    "D.Uiagalelei": {
+     "games": 1,
+     "adj_off_epa": -0.306,
+     "adj_pass_epa": -0.405,
+     "sack_rate": 0.053,
+     "pts_pg": 10.0
+    },
+    "J.Herbert": {
+     "games": 10,
+     "adj_off_epa": -0.126,
+     "adj_pass_epa": -0.153,
+     "sack_rate": 0.11,
+     "pts_pg": 16.8
+    }
+   },
+   "record": "1-10",
+   "net": -12.5556724637,
+   "rk_net": 32,
+   "rk_off": 32,
+   "rk_deff": 26,
+   "rk_pass_o": 31,
+   "rk_rush_o": 24,
+   "rk_pass_d": 25,
+   "rk_rush_d": 30,
+   "rk_sack_allowed": 32,
+   "rk_sack_made": 25,
+   "rk_st": 21,
+   "rk_expl_o": 20,
+   "rk_expl_d": 18
+  },
+  {
+   "team": "LAR",
+   "games": 11,
+   "off": 0.0564188639,
+   "deff": -0.1290122922,
+   "pass_o": 0.0524370091,
+   "rush_o": 0.054292693,
+   "pass_d": -0.1226332894,
+   "rush_d": -0.1089661199,
+   "sack_allowed": 0.0394560718,
+   "sack_made": 0.0677866494,
+   "expl_o": 0.0885539297,
+   "expl_d": 0.0748502649,
+   "st": -2.099531392,
+   "to_pg": 1.4545454545,
+   "take_pg": 1.3636363636,
+   "plays_pg": 67.0,
+   "opp_plays_pg": 56.9090909091,
+   "neutral_pass": 0.6362249512,
+   "proe": -0.0109597261,
+   "rz_td": 0.6590909091,
+   "rz_td_allowed": 0.4516129032,
+   "third": 0.4376859697,
+   "third_allowed": 0.279037629,
+   "pts_pg": 24.9090909091,
+   "pts_allowed_pg": 18.1818181818,
+   "last4_net": 20.0592076546,
+   "season_net": 8.2243326553,
+   "w_last_qb": "M.Stafford",
+   "qbs": {
+    "M.Stafford": 737
+   },
+   "qb_splits": {
+    "M.Stafford": {
+     "games": 11,
+     "adj_off_epa": 0.055,
+     "adj_pass_epa": 0.049,
+     "sack_rate": 0.039,
+     "pts_pg": 24.9
+    }
+   },
+   "record": "7-4",
+   "net": 9.3972002852,
+   "rk_net": 4,
+   "rk_off": 9,
+   "rk_deff": 1,
+   "rk_pass_o": 15,
+   "rk_rush_o": 3,
+   "rk_pass_d": 2,
+   "rk_rush_d": 3,
+   "rk_sack_allowed": 4,
+   "rk_sack_made": 15,
+   "rk_st": 30,
+   "rk_expl_o": 16,
+   "rk_expl_d": 5
+  },
+  {
+   "team": "LV",
+   "games": 12,
+   "off": -0.0102619307,
+   "deff": 0.0878356213,
+   "pass_o": 0.0744511461,
+   "rush_o": -0.1389422448,
+   "pass_d": 0.1609976428,
+   "rush_d": -0.005942411,
+   "sack_allowed": 0.0748651213,
+   "sack_made": 0.0648044283,
+   "expl_o": 0.0805197079,
+   "expl_d": 0.1116133532,
+   "st": 1.5797757559,
+   "to_pg": 1.0,
+   "take_pg": 1.4166666667,
+   "plays_pg": 60.3333333333,
+   "opp_plays_pg": 61.5833333333,
+   "neutral_pass": 0.5486455749,
+   "proe": -0.0296390584,
+   "rz_td": 0.525,
+   "rz_td_allowed": 0.7173913043,
+   "third": 0.4428334465,
+   "third_allowed": 0.4565554816,
+   "pts_pg": 24.25,
+   "pts_allowed_pg": 28.3333333333,
+   "last4_net": -7.1322934082,
+   "season_net": -3.6792166019,
+   "w_last_qb": "F.Mendoza",
+   "qbs": {
+    "K.Cousins": 549,
+    "F.Mendoza": 175
+   },
+   "qb_splits": {
+    "F.Mendoza": {
+     "games": 3,
+     "adj_off_epa": -0.054,
+     "adj_pass_epa": -0.006,
+     "sack_rate": 0.168,
+     "pts_pg": 17.7
+    },
+    "K.Cousins": {
+     "games": 9,
+     "adj_off_epa": 0.024,
+     "adj_pass_epa": 0.134,
+     "sack_rate": 0.032,
+     "pts_pg": 26.4
+    }
+   },
+   "record": "5-7",
+   "net": -4.5022724665,
+   "rk_net": 23,
+   "rk_off": 15,
+   "rk_deff": 30,
+   "rk_pass_o": 13,
+   "rk_rush_o": 28,
+   "rk_pass_d": 29,
+   "rk_rush_d": 27,
+   "rk_sack_allowed": 21,
+   "rk_sack_made": 19,
+   "rk_st": 5,
+   "rk_expl_o": 24,
+   "rk_expl_d": 31
+  },
+  {
+   "team": "MIA",
+   "games": 11,
+   "off": -0.1284890102,
+   "deff": 0.0074174233,
+   "pass_o": -0.1301589613,
+   "rush_o": -0.1150999492,
+   "pass_d": 0.0623401415,
+   "rush_d": -0.0597423892,
+   "sack_allowed": 0.090639361,
+   "sack_made": 0.0533898566,
+   "expl_o": 0.0801196527,
+   "expl_d": 0.1007983017,
+   "st": -3.214452318,
+   "to_pg": 1.2727272727,
+   "take_pg": 1.0909090909,
+   "plays_pg": 57.3636363636,
+   "opp_plays_pg": 57.7272727273,
+   "neutral_pass": 0.5710758809,
+   "proe": -0.0927031441,
+   "rz_td": 0.4615384615,
+   "rz_td_allowed": 0.5714285714,
+   "third": 0.3336234473,
+   "third_allowed": 0.4550298187,
+   "pts_pg": 15.3636363636,
+   "pts_allowed_pg": 24.8181818182,
+   "last4_net": -14.6486303888,
+   "season_net": -11.4236779555,
+   "w_last_qb": "K.McCord",
+   "qbs": {
+    "M.Willis": 446,
+    "K.McCord": 185
+   },
+   "qb_splits": {
+    "K.McCord": {
+     "games": 3,
+     "adj_off_epa": -0.257,
+     "adj_pass_epa": -0.332,
+     "sack_rate": 0.08,
+     "pts_pg": 14.3
+    },
+    "M.Willis": {
+     "games": 8,
+     "adj_off_epa": -0.05,
+     "adj_pass_epa": -0.009,
+     "sack_rate": 0.096,
+     "pts_pg": 15.8
+    }
+   },
+   "record": "1-10",
+   "net": -11.6406511949,
+   "rk_net": 31,
+   "rk_off": 30,
+   "rk_deff": 17,
+   "rk_pass_o": 29,
+   "rk_rush_o": 25,
+   "rk_pass_d": 20,
+   "rk_rush_d": 12,
+   "rk_sack_allowed": 28,
+   "rk_sack_made": 24,
+   "rk_st": 32,
+   "rk_expl_o": 25,
+   "rk_expl_d": 25
+  },
+  {
+   "team": "MIN",
+   "games": 11,
+   "off": -0.0997979203,
+   "deff": -0.0823283837,
+   "pass_o": -0.0757686429,
+   "rush_o": -0.0815081196,
+   "pass_d": -0.1072941387,
+   "rush_d": -0.0832327124,
+   "sack_allowed": 0.0726672381,
+   "sack_made": 0.1120871034,
+   "expl_o": 0.0861690011,
+   "expl_d": 0.0874857014,
+   "st": 3.5053380394,
+   "to_pg": 1.0909090909,
+   "take_pg": 1.7272727273,
+   "plays_pg": 57.1818181818,
+   "opp_plays_pg": 58.8181818182,
+   "neutral_pass": 0.6031635886,
+   "proe": 0.0046410702,
+   "rz_td": 0.5,
+   "rz_td_allowed": 0.4230769231,
+   "third": 0.3439103009,
+   "third_allowed": 0.3306846748,
+   "pts_pg": 19.4545454545,
+   "pts_allowed_pg": 15.9090909091,
+   "last4_net": -1.1450284134,
+   "season_net": 2.984279143,
+   "w_last_qb": "K.Cousins",
+   "qbs": {
+    "K.Murray": 292,
+    "K.Cousins": 182,
+    "C.Wentz": 155
+   },
+   "qb_splits": {
+    "C.Wentz": {
+     "games": 3,
+     "adj_off_epa": -0.163,
+     "adj_pass_epa": -0.153,
+     "sack_rate": 0.094,
+     "pts_pg": 18.0
+    },
+    "K.Cousins": {
+     "games": 3,
+     "adj_off_epa": 0.005,
+     "adj_pass_epa": 0.024,
+     "sack_rate": 0.046,
+     "pts_pg": 22.7
+    },
+    "K.Murray": {
+     "games": 5,
+     "adj_off_epa": -0.115,
+     "adj_pass_epa": -0.062,
+     "sack_rate": 0.085,
+     "pts_pg": 18.4
+    }
+   },
+   "record": "8-3",
+   "net": 2.4222267709,
+   "rk_net": 12,
+   "rk_off": 28,
+   "rk_deff": 5,
+   "rk_pass_o": 25,
+   "rk_rush_o": 22,
+   "rk_pass_d": 4,
+   "rk_rush_d": 7,
+   "rk_sack_allowed": 19,
+   "rk_sack_made": 1,
+   "rk_st": 1,
+   "rk_expl_o": 19,
+   "rk_expl_d": 17
+  },
+  {
+   "team": "NE",
+   "games": 11,
+   "off": 0.0310670805,
+   "deff": 0.0347991816,
+   "pass_o": 0.091142896,
+   "rush_o": -0.0451054131,
+   "pass_d": 0.0944940626,
+   "rush_d": -0.0399859852,
+   "sack_allowed": 0.0753370198,
+   "sack_made": 0.0719219082,
+   "expl_o": 0.0999191305,
+   "expl_d": 0.1051740424,
+   "st": 0.1495604602,
+   "to_pg": 1.9090909091,
+   "take_pg": 1.1818181818,
+   "plays_pg": 59.5454545455,
+   "opp_plays_pg": 60.7272727273,
+   "neutral_pass": 0.588240863,
+   "proe": -0.000979093,
+   "rz_td": 0.6451612903,
+   "rz_td_allowed": 0.5714285714,
+   "third": 0.4051212676,
+   "third_allowed": 0.3766354857,
+   "pts_pg": 23.2727272727,
+   "pts_allowed_pg": 22.9090909091,
+   "last4_net": -9.9262394056,
+   "season_net": 1.2553598504,
+   "w_last_qb": "T.DeVito",
+   "qbs": {
+    "D.Maye": 547,
+    "T.DeVito": 108
+   },
+   "qb_splits": {
+    "D.Maye": {
+     "games": 9,
+     "adj_off_epa": 0.071,
+     "adj_pass_epa": 0.162,
+     "sack_rate": 0.063,
+     "pts_pg": 23.4
+    },
+    "T.DeVito": {
+     "games": 2,
+     "adj_off_epa": -0.076,
+     "adj_pass_epa": -0.088,
+     "sack_rate": 0.109,
+     "pts_pg": 22.5
+    }
+   },
+   "record": "6-5",
+   "net": -0.0818298035,
+   "rk_net": 16,
+   "rk_off": 11,
+   "rk_deff": 22,
+   "rk_pass_o": 11,
+   "rk_rush_o": 18,
+   "rk_pass_d": 24,
+   "rk_rush_d": 16,
+   "rk_sack_allowed": 22,
+   "rk_sack_made": 13,
+   "rk_st": 17,
+   "rk_expl_o": 7,
+   "rk_expl_d": 28
+  },
+  {
+   "team": "NO",
+   "games": 11,
+   "off": -0.0682596516,
+   "deff": 0.0142091295,
+   "pass_o": 0.0050270152,
+   "rush_o": -0.1946568281,
+   "pass_d": 0.0578679382,
+   "rush_d": -0.0329079076,
+   "sack_allowed": 0.0647419537,
+   "sack_made": 0.0770912931,
+   "expl_o": 0.0602506933,
+   "expl_d": 0.0940000583,
+   "st": -1.0285670873,
+   "to_pg": 1.6363636364,
+   "take_pg": 0.8181818182,
+   "plays_pg": 66.1818181818,
+   "opp_plays_pg": 62.0,
+   "neutral_pass": 0.6095801475,
+   "proe": 0.0073488941,
+   "rz_td": 0.6571428571,
+   "rz_td_allowed": 0.5476190476,
+   "third": 0.4227133161,
+   "third_allowed": 0.4641996076,
+   "pts_pg": 20.3636363636,
+   "pts_allowed_pg": 25.0909090909,
+   "last4_net": -3.6012301055,
+   "season_net": -6.791473317,
+   "w_last_qb": "T.Shough",
+   "qbs": {
+    "T.Shough": 728
+   },
+   "qb_splits": {
+    "T.Shough": {
+     "games": 11,
+     "adj_off_epa": -0.058,
+     "adj_pass_epa": 0.014,
+     "sack_rate": 0.061,
+     "pts_pg": 20.4
+    }
+   },
+   "record": "3-8",
+   "net": -6.1416315209,
+   "rk_net": 26,
+   "rk_off": 26,
+   "rk_deff": 18,
+   "rk_pass_o": 19,
+   "rk_rush_o": 32,
+   "rk_pass_d": 19,
+   "rk_rush_d": 21,
+   "rk_sack_allowed": 17,
+   "rk_sack_made": 8,
+   "rk_st": 23,
+   "rk_expl_o": 31,
+   "rk_expl_d": 23
+  },
+  {
+   "team": "NYG",
+   "games": 11,
+   "off": -0.0189396915,
+   "deff": -0.0007669068,
+   "pass_o": 0.0226932265,
+   "rush_o": -0.0865154618,
+   "pass_d": 0.0423203275,
+   "rush_d": -0.0351279411,
+   "sack_allowed": 0.0868030582,
+   "sack_made": 0.0461253794,
+   "expl_o": 0.0866883406,
+   "expl_d": 0.0861263345,
+   "st": 0.6210307215,
+   "to_pg": 1.2727272727,
+   "take_pg": 1.2727272727,
+   "plays_pg": 63.2727272727,
+   "opp_plays_pg": 60.7272727273,
+   "neutral_pass": 0.5705642776,
+   "proe": -0.0321827497,
+   "rz_td": 0.625,
+   "rz_td_allowed": 0.6428571429,
+   "third": 0.3811211664,
+   "third_allowed": 0.3952429478,
+   "pts_pg": 23.6363636364,
+   "pts_allowed_pg": 22.1818181818,
+   "last4_net": 2.6140874762,
+   "season_net": -1.0456066231,
+   "w_last_qb": "J.McCarthy",
+   "qbs": {
+    "J.Winston": 327,
+    "J.McCarthy": 304,
+    "J.Dart": 65
+   },
+   "qb_splits": {
+    "J.Dart": {
+     "games": 1,
+     "adj_off_epa": 0.221,
+     "adj_pass_epa": 0.44,
+     "sack_rate": 0.061,
+     "pts_pg": 28.0
+    },
+    "J.McCarthy": {
+     "games": 5,
+     "adj_off_epa": 0.044,
+     "adj_pass_epa": 0.091,
+     "sack_rate": 0.093,
+     "pts_pg": 24.8
+    },
+    "J.Winston": {
+     "games": 5,
+     "adj_off_epa": -0.134,
+     "adj_pass_epa": -0.145,
+     "sack_rate": 0.085,
+     "pts_pg": 21.6
+    }
+   },
+   "record": "7-3-1",
+   "net": -0.505681929,
+   "rk_net": 17,
+   "rk_off": 18,
+   "rk_deff": 15,
+   "rk_pass_o": 17,
+   "rk_rush_o": 23,
+   "rk_pass_d": 17,
+   "rk_rush_d": 19,
+   "rk_sack_allowed": 26,
+   "rk_sack_made": 32,
+   "rk_st": 12,
+   "rk_expl_o": 18,
+   "rk_expl_d": 16
+  },
+  {
+   "team": "NYJ",
+   "games": 12,
+   "off": -0.0111109257,
+   "deff": 0.0677892193,
+   "pass_o": 0.0416738695,
+   "rush_o": -0.0707691862,
+   "pass_d": 0.1281645901,
+   "rush_d": 0.0114070668,
+   "sack_allowed": 0.0851744754,
+   "sack_made": 0.0813579123,
+   "expl_o": 0.0894966338,
+   "expl_d": 0.0896256724,
+   "st": 0.7441493198,
+   "to_pg": 0.8333333333,
+   "take_pg": 1.0,
+   "plays_pg": 58.5833333333,
+   "opp_plays_pg": 61.5,
+   "neutral_pass": 0.5671140238,
+   "proe": -0.0414754955,
+   "rz_td": 0.4166666667,
+   "rz_td_allowed": 0.6829268293,
+   "third": 0.3518286581,
+   "third_allowed": 0.3993395493,
+   "pts_pg": 20.3333333333,
+   "pts_allowed_pg": 24.1666666667,
+   "last4_net": -4.9529193975,
+   "season_net": -3.5129280289,
+   "w_last_qb": "G.Smith",
+   "qbs": {
+    "G.Smith": 635,
+    "C.Klubnik": 68
+   },
+   "qb_splits": {
+    "C.Klubnik": {
+     "games": 1,
+     "adj_off_epa": -0.041,
+     "adj_pass_epa": -0.069,
+     "sack_rate": 0.083,
+     "pts_pg": 12.0
+    },
+    "G.Smith": {
+     "games": 11,
+     "adj_off_epa": -0.004,
+     "adj_pass_epa": 0.049,
+     "sack_rate": 0.085,
+     "pts_pg": 21.1
+    }
+   },
+   "record": "4-8",
+   "net": -4.1476596691,
+   "rk_net": 22,
+   "rk_off": 16,
+   "rk_deff": 28,
+   "rk_pass_o": 16,
+   "rk_rush_o": 20,
+   "rk_pass_d": 28,
+   "rk_rush_d": 29,
+   "rk_sack_allowed": 25,
+   "rk_sack_made": 6,
+   "rk_st": 10,
+   "rk_expl_o": 15,
+   "rk_expl_d": 20
+  },
+  {
+   "team": "PHI",
+   "games": 11,
+   "off": -0.1061974348,
+   "deff": 0.0255839054,
+   "pass_o": -0.1044723403,
+   "rush_o": -0.1156778064,
+   "pass_d": 0.0923109192,
+   "rush_d": -0.0588541144,
+   "sack_allowed": 0.0968267867,
+   "sack_made": 0.0648527614,
+   "expl_o": 0.0651332555,
+   "expl_d": 0.0886604564,
+   "st": 0.7965193521,
+   "to_pg": 0.9090909091,
+   "take_pg": 0.4545454545,
+   "plays_pg": 58.8181818182,
+   "opp_plays_pg": 66.0909090909,
+   "neutral_pass": 0.6065865005,
+   "proe": -0.0257370927,
+   "rz_td": 0.7083333333,
+   "rz_td_allowed": 0.5897435897,
+   "third": 0.3376104288,
+   "third_allowed": 0.4080282463,
+   "pts_pg": 18.7272727273,
+   "pts_allowed_pg": 25.0,
+   "last4_net": -2.1590991329,
+   "season_net": -7.9061413578,
+   "w_last_qb": "J.Milton",
+   "qbs": {
+    "J.Hurts": 287,
+    "T.McKee": 191,
+    "J.Milton": 169
+   },
+   "qb_splits": {
+    "J.Hurts": {
+     "games": 5,
+     "adj_off_epa": -0.067,
+     "adj_pass_epa": -0.037,
+     "sack_rate": 0.075,
+     "pts_pg": 18.4
+    },
+    "J.Milton": {
+     "games": 3,
+     "adj_off_epa": -0.116,
+     "adj_pass_epa": -0.104,
+     "sack_rate": 0.134,
+     "pts_pg": 23.0
+    },
+    "T.McKee": {
+     "games": 3,
+     "adj_off_epa": -0.157,
+     "adj_pass_epa": -0.217,
+     "sack_rate": 0.077,
+     "pts_pg": 15.0
+    }
+   },
+   "record": "4-7",
+   "net": -7.373923741,
+   "rk_net": 27,
+   "rk_off": 29,
+   "rk_deff": 20,
+   "rk_pass_o": 27,
+   "rk_rush_o": 26,
+   "rk_pass_d": 23,
+   "rk_rush_d": 13,
+   "rk_sack_allowed": 30,
+   "rk_sack_made": 18,
+   "rk_st": 9,
+   "rk_expl_o": 30,
+   "rk_expl_d": 19
+  },
+  {
+   "team": "PIT",
+   "games": 11,
+   "off": -0.0408916886,
+   "deff": -0.0332737342,
+   "pass_o": -0.0297264789,
+   "rush_o": -0.0021696995,
+   "pass_d": -0.0148514912,
+   "rush_d": -0.0892285541,
+   "sack_allowed": 0.0729611135,
+   "sack_made": 0.0796025209,
+   "expl_o": 0.0908985918,
+   "expl_d": 0.0799322586,
+   "st": -0.149810324,
+   "to_pg": 0.8181818182,
+   "take_pg": 1.3636363636,
+   "plays_pg": 60.7272727273,
+   "opp_plays_pg": 60.5454545455,
+   "neutral_pass": 0.5855494475,
+   "proe": -0.0089788754,
+   "rz_td": 0.4137931034,
+   "rz_td_allowed": 0.4583333333,
+   "third": 0.3757790783,
+   "third_allowed": 0.3318383371,
+   "pts_pg": 21.9090909091,
+   "pts_allowed_pg": 18.7272727273,
+   "last4_net": -2.2360762011,
+   "season_net": -0.1412764017,
+   "w_last_qb": "M.Rudolph",
+   "qbs": {
+    "A.Rodgers": 621,
+    "M.Rudolph": 47
+   },
+   "qb_splits": {
+    "A.Rodgers": {
+     "games": 10,
+     "adj_off_epa": -0.019,
+     "adj_pass_epa": -0.06,
+     "sack_rate": 0.073,
+     "pts_pg": 21.4
+    },
+    "M.Rudolph": {
+     "games": 1,
+     "adj_off_epa": -0.154,
+     "adj_pass_epa": 0.233,
+     "sack_rate": 0.062,
+     "pts_pg": 27.0
+    }
+   },
+   "record": "7-4",
+   "net": -0.6221234966,
+   "rk_net": 18,
+   "rk_off": 22,
+   "rk_deff": 10,
+   "rk_pass_o": 23,
+   "rk_rush_o": 12,
+   "rk_pass_d": 10,
+   "rk_rush_d": 6,
+   "rk_sack_allowed": 20,
+   "rk_sack_made": 7,
+   "rk_st": 18,
+   "rk_expl_o": 13,
+   "rk_expl_d": 9
+  },
+  {
+   "team": "SEA",
+   "games": 11,
+   "off": -0.0264356342,
+   "deff": -0.1069979396,
+   "pass_o": 0.0725064235,
+   "rush_o": -0.1338228335,
+   "pass_d": -0.1151393459,
+   "rush_d": -0.1110105877,
+   "sack_allowed": 0.0873504624,
+   "sack_made": 0.0725006759,
+   "expl_o": 0.0837300399,
+   "expl_d": 0.0576028266,
+   "st": 1.3216738974,
+   "to_pg": 1.6363636364,
+   "take_pg": 1.0909090909,
+   "plays_pg": 61.0909090909,
+   "opp_plays_pg": 58.8181818182,
+   "neutral_pass": 0.5488726542,
+   "proe": -0.0545261081,
+   "rz_td": 0.5,
+   "rz_td_allowed": 0.6666666667,
+   "third": 0.3882054888,
+   "third_allowed": 0.3237858176,
+   "pts_pg": 21.8181818182,
+   "pts_allowed_pg": 17.7272727273,
+   "last4_net": 8.8419837611,
+   "season_net": 5.7367412632,
+   "w_last_qb": "S.Darnold",
+   "qbs": {
+    "S.Darnold": 448,
+    "D.Lock": 224
+   },
+   "qb_splits": {
+    "D.Lock": {
+     "games": 4,
+     "adj_off_epa": 0.019,
+     "adj_pass_epa": 0.158,
+     "sack_rate": 0.062,
+     "pts_pg": 20.5
+    },
+    "S.Darnold": {
+     "games": 7,
+     "adj_off_epa": -0.058,
+     "adj_pass_epa": 0.024,
+     "sack_rate": 0.094,
+     "pts_pg": 22.6
+    }
+   },
+   "record": "6-5",
+   "net": 6.3165368327,
+   "rk_net": 8,
+   "rk_off": 20,
+   "rk_deff": 2,
+   "rk_pass_o": 14,
+   "rk_rush_o": 27,
+   "rk_pass_d": 3,
+   "rk_rush_d": 2,
+   "rk_sack_allowed": 27,
+   "rk_sack_made": 12,
+   "rk_st": 6,
+   "rk_expl_o": 22,
+   "rk_expl_d": 1
+  },
+  {
+   "team": "SF",
+   "games": 11,
+   "off": 0.2204004847,
+   "deff": -0.0289816855,
+   "pass_o": 0.3733963589,
+   "rush_o": 0.0484011616,
+   "pass_d": -0.0213041905,
+   "rush_d": -0.0502574167,
+   "sack_allowed": 0.0419818158,
+   "sack_made": 0.0637666014,
+   "expl_o": 0.1145224153,
+   "expl_d": 0.0624441731,
+   "st": -1.9898863919,
+   "to_pg": 0.9090909091,
+   "take_pg": 1.5454545455,
+   "plays_pg": 58.3636363636,
+   "opp_plays_pg": 62.1818181818,
+   "neutral_pass": 0.5819814463,
+   "proe": 0.0349451771,
+   "rz_td": 0.8108108108,
+   "rz_td_allowed": 0.5151515152,
+   "third": 0.5234712257,
+   "third_allowed": 0.4141683257,
+   "pts_pg": 30.5454545455,
+   "pts_allowed_pg": 20.2727272727,
+   "last4_net": 17.8964476481,
+   "season_net": 12.7186965032,
+   "w_last_qb": "M.Jones",
+   "qbs": {
+    "B.Purdy": 580,
+    "M.Jones": 62
+   },
+   "qb_splits": {
+    "B.Purdy": {
+     "games": 10,
+     "adj_off_epa": 0.231,
+     "adj_pass_epa": 0.385,
+     "sack_rate": 0.04,
+     "pts_pg": 31.6
+    },
+    "M.Jones": {
+     "games": 1,
+     "adj_off_epa": 0.063,
+     "adj_pass_epa": 0.154,
+     "sack_rate": 0.027,
+     "pts_pg": 20.0
+    }
+   },
+   "record": "10-1",
+   "net": 13.4718081617,
+   "rk_net": 2,
+   "rk_off": 1,
+   "rk_deff": 11,
+   "rk_pass_o": 1,
+   "rk_rush_o": 5,
+   "rk_pass_d": 9,
+   "rk_rush_d": 15,
+   "rk_sack_allowed": 5,
+   "rk_sack_made": 20,
+   "rk_st": 29,
+   "rk_expl_o": 2,
+   "rk_expl_d": 2
+  },
+  {
+   "team": "TB",
+   "games": 11,
+   "off": -0.0546499645,
+   "deff": -0.061397822,
+   "pass_o": -0.1409503761,
+   "rush_o": 0.0504800003,
+   "pass_d": -0.0743881786,
+   "rush_d": -0.0349290838,
+   "sack_allowed": 0.0961161049,
+   "sack_made": 0.0466798025,
+   "expl_o": 0.083271851,
+   "expl_d": 0.0789454932,
+   "st": 0.8984906252,
+   "to_pg": 1.4545454545,
+   "take_pg": 1.7272727273,
+   "plays_pg": 62.7272727273,
+   "opp_plays_pg": 57.1818181818,
+   "neutral_pass": 0.5070219108,
+   "proe": -0.0889273528,
+   "rz_td": 0.5135135135,
+   "rz_td_allowed": 0.5757575758,
+   "third": 0.4019865712,
+   "third_allowed": 0.3718375059,
+   "pts_pg": 22.0909090909,
+   "pts_allowed_pg": 22.4545454545,
+   "last4_net": -6.4255557293,
+   "season_net": 2.2427915504,
+   "w_last_qb": "B.Mayfield",
+   "qbs": {
+    "B.Mayfield": 493,
+    "J.Daniels": 197
+   },
+   "qb_splits": {
+    "B.Mayfield": {
+     "games": 8,
+     "adj_off_epa": -0.054,
+     "adj_pass_epa": -0.173,
+     "sack_rate": 0.104,
+     "pts_pg": 23.2
+    },
+    "J.Daniels": {
+     "games": 3,
+     "adj_off_epa": -0.068,
+     "adj_pass_epa": -0.085,
+     "sack_rate": 0.071,
+     "pts_pg": 19.0
+    }
+   },
+   "record": "3-8",
+   "net": 1.316857786,
+   "rk_net": 14,
+   "rk_off": 25,
+   "rk_deff": 7,
+   "rk_pass_o": 30,
+   "rk_rush_o": 4,
+   "rk_pass_d": 6,
+   "rk_rush_d": 20,
+   "rk_sack_allowed": 29,
+   "rk_sack_made": 31,
+   "rk_st": 8,
+   "rk_expl_o": 23,
+   "rk_expl_d": 8
+  },
+  {
+   "team": "TEN",
+   "games": 11,
+   "off": -0.0482650868,
+   "deff": 0.1186771371,
+   "pass_o": -0.0536126601,
+   "rush_o": -0.0348915367,
+   "pass_d": 0.2127080093,
+   "rush_d": -0.0204320689,
+   "sack_allowed": 0.0567314238,
+   "sack_made": 0.0472672987,
+   "expl_o": 0.0745210117,
+   "expl_d": 0.1027780728,
+   "st": -1.0792457426,
+   "to_pg": 1.0909090909,
+   "take_pg": 1.0909090909,
+   "plays_pg": 58.0909090909,
+   "opp_plays_pg": 64.7272727273,
+   "neutral_pass": 0.5788952179,
+   "proe": -0.0491477718,
+   "rz_td": 0.5483870968,
+   "rz_td_allowed": 0.6875,
+   "third": 0.3417779191,
+   "third_allowed": 0.4373384192,
+   "pts_pg": 19.7272727273,
+   "pts_allowed_pg": 29.7272727273,
+   "last4_net": -9.5209930871,
+   "season_net": -11.6935434845,
+   "w_last_qb": "C.Ward",
+   "qbs": {
+    "C.Ward": 639
+   },
+   "qb_splits": {
+    "C.Ward": {
+     "games": 11,
+     "adj_off_epa": -0.059,
+     "adj_pass_epa": -0.067,
+     "sack_rate": 0.054,
+     "pts_pg": 19.7
+    }
+   },
+   "record": "1-10",
+   "net": -11.4296636195,
+   "rk_net": 30,
+   "rk_off": 23,
+   "rk_deff": 31,
+   "rk_pass_o": 24,
+   "rk_rush_o": 15,
+   "rk_pass_d": 30,
+   "rk_rush_d": 25,
+   "rk_sack_allowed": 8,
+   "rk_sack_made": 30,
+   "rk_st": 24,
+   "rk_expl_o": 28,
+   "rk_expl_d": 26
+  },
+  {
+   "team": "WAS",
+   "games": 11,
+   "off": -0.0188989508,
+   "deff": 0.003523225,
+   "pass_o": -0.0027083773,
+   "rush_o": -0.0758336499,
+   "pass_d": 0.0081755273,
+   "rush_d": -0.0906609416,
+   "sack_allowed": 0.0579075702,
+   "sack_made": 0.0491094111,
+   "expl_o": 0.0746073545,
+   "expl_d": 0.0751922436,
+   "st": 0.4309178714,
+   "to_pg": 0.7272727273,
+   "take_pg": 1.7272727273,
+   "plays_pg": 61.3636363636,
+   "opp_plays_pg": 63.3636363636,
+   "neutral_pass": 0.6178496689,
+   "proe": 0.004503802,
+   "rz_td": 0.5,
+   "rz_td_allowed": 0.7222222222,
+   "third": 0.3321345321,
+   "third_allowed": 0.3980012857,
+   "pts_pg": 22.2727272727,
+   "pts_allowed_pg": 23.6363636364,
+   "last4_net": 3.552423651,
+   "season_net": -1.5632453785,
+   "w_last_qb": "J.Daniels",
+   "qbs": {
+    "J.Daniels": 551,
+    "M.Mariota": 63,
+    "A.Kaliakmanis": 61
+   },
+   "qb_splits": {
+    "A.Kaliakmanis": {
+     "games": 1,
+     "adj_off_epa": -0.266,
+     "adj_pass_epa": -0.27,
+     "sack_rate": 0.049,
+     "pts_pg": 13.0
+    },
+    "J.Daniels": {
+     "games": 9,
+     "adj_off_epa": -0.001,
+     "adj_pass_epa": 0.006,
+     "sack_rate": 0.059,
+     "pts_pg": 22.1
+    },
+    "M.Mariota": {
+     "games": 1,
+     "adj_off_epa": 0.062,
+     "adj_pass_epa": 0.204,
+     "sack_rate": 0.057,
+     "pts_pg": 33.0
+    }
+   },
+   "record": "5-5-1",
+   "net": -0.9592570252,
+   "rk_net": 19,
+   "rk_off": 17,
+   "rk_deff": 16,
+   "rk_pass_o": 21,
+   "rk_rush_o": 21,
+   "rk_pass_d": 14,
+   "rk_rush_d": 5,
+   "rk_sack_allowed": 10,
+   "rk_sack_made": 29,
+   "rk_st": 15,
+   "rk_expl_o": 27,
+   "rk_expl_d": 6
+  }
+ ],
+ "vetoes": {
+  "ARI": [
+   "Gardner Minshew II QB (IR)",
+   "Carson Beck QB (OUT)",
+   "Jeremiyah Love RB (IR)",
+   "Michael Wilson WR (IR)",
+   "Kendrick Bourne WR (IR)",
+   "Jon Gaines II G (OUT)",
+   "Andrew Wingard S (IR)"
+  ],
+  "MIN": [
+   "Carson Wentz QB (OUT)",
+   "Max Brosmer QB (OUT)",
+   "Demond Claiborne RB (IR)",
+   "Jordan Addison WR (OUT)",
+   "Christian Darrisaw OT (OUT)",
+   "Blake Cashman LB (OUT)",
+   "Isaiah Rodgers CB (OUT)"
+  ],
+  "TB": [
+   "Antoine Winfield Jr. S (OUT)"
+  ],
+  "CLE": [
+   "Deshaun Watson QB (OUT)"
+  ],
+  "BAL": [
+   "Lamar Jackson QB (IR)"
+  ],
+  "JAX": [
+   "Bhayshul Tuten RB (OUT)"
+  ],
+  "LAC": [
+   "Justin Herbert QB (OUT)"
+  ],
+  "MIA": [
+   "Malik Willis QB (IR)"
+  ],
+  "NE": [
+   "Drake Maye QB (OUT)"
+  ],
+  "SF": [
+   "Brock Purdy QB (OUT)"
+  ],
+  "NYJ": [
+   "David Onyemata DT (IR)"
+  ],
+  "LAR": [
+   "Davante Adams WR (IR)"
+  ]
+ },
+ "remaining_schedule": {
+  "ARI": {
+   "remaining": [
+    "W13 vs PHI",
+    "W15 vs NYJ",
+    "W16 @ NO",
+    "W17 vs LV",
+    "W18 vs SF"
+   ],
+   "games": 5,
+   "avg_opp_net": -1.74,
+   "rank_hardest": 27
+  },
+  "ATL": {
+   "remaining": [
+    "W13 vs DET",
+    "W14 @ CLE",
+    "W15 @ WAS",
+    "W16 vs TB",
+    "W17 vs NO",
+    "W18 @ CAR"
+   ],
+   "games": 6,
+   "avg_opp_net": 0.21,
+   "rank_hardest": 16
+  },
+  "BAL": {
+   "remaining": [
+    "W14 vs TB",
+    "W15 @ PIT",
+    "W16 vs CLE",
+    "W17 @ CIN",
+    "W18 vs PIT"
+   ],
+   "games": 5,
+   "avg_opp_net": 1.16,
+   "rank_hardest": 13
+  },
+  "BUF": {
+   "remaining": [
+    "W13 @ NE",
+    "W14 @ GB",
+    "W15 vs CHI",
+    "W16 @ DEN",
+    "W17 @ MIA",
+    "W18 vs NYJ"
+   ],
+   "games": 6,
+   "avg_opp_net": -1.14,
+   "rank_hardest": 23
+  },
+  "CAR": {
+   "remaining": [
+    "W13 @ MIN",
+    "W14 vs NO",
+    "W15 vs CIN",
+    "W16 @ PIT",
+    "W17 vs SEA",
+    "W18 vs ATL"
+   ],
+   "games": 6,
+   "avg_opp_net": 0.69,
+   "rank_hardest": 14
+  },
+  "CHI": {
+   "remaining": [
+    "W13 vs JAX",
+    "W14 @ MIA",
+    "W15 @ BUF",
+    "W16 vs GB",
+    "W17 vs DET",
+    "W18 @ MIN"
+   ],
+   "games": 6,
+   "avg_opp_net": 4.49,
+   "rank_hardest": 3
+  },
+  "CIN": {
+   "remaining": [
+    "W13 @ CLE",
+    "W14 vs KC",
+    "W15 @ CAR",
+    "W16 @ IND",
+    "W17 vs BAL",
+    "W18 vs CLE"
+   ],
+   "games": 6,
+   "avg_opp_net": -1.63,
+   "rank_hardest": 26
+  },
+  "CLE": {
+   "remaining": [
+    "W13 vs CIN",
+    "W14 vs ATL",
+    "W15 @ NYG",
+    "W16 @ BAL",
+    "W17 vs IND",
+    "W18 @ CIN"
+   ],
+   "games": 6,
+   "avg_opp_net": -0.77,
+   "rank_hardest": 22
+  },
+  "DAL": {
+   "remaining": [
+    "W13 @ SEA",
+    "W15 @ LAR",
+    "W16 vs JAX",
+    "W17 vs NYG",
+    "W18 @ WAS"
+   ],
+   "games": 5,
+   "avg_opp_net": 5.23,
+   "rank_hardest": 2
+  },
+  "DEN": {
+   "remaining": [
+    "W13 vs MIA",
+    "W14 @ NYJ",
+    "W15 @ LV",
+    "W16 vs BUF",
+    "W17 @ NE",
+    "W18 vs LAC"
+   ],
+   "games": 6,
+   "avg_opp_net": -2.85,
+   "rank_hardest": 30
+  },
+  "DET": {
+   "remaining": [
+    "W13 @ ATL",
+    "W14 vs TEN",
+    "W15 @ MIN",
+    "W16 vs NYG",
+    "W17 @ CHI",
+    "W18 @ GB"
+   ],
+   "games": 6,
+   "avg_opp_net": -1.56,
+   "rank_hardest": 25
+  },
+  "GB": {
+   "remaining": [
+    "W13 @ NO",
+    "W14 vs BUF",
+    "W15 vs MIA",
+    "W16 @ CHI",
+    "W17 vs HOU",
+    "W18 vs DET"
+   ],
+   "games": 6,
+   "avg_opp_net": 2.62,
+   "rank_hardest": 5
+  },
+  "HOU": {
+   "remaining": [
+    "W13 @ PIT",
+    "W14 @ WAS",
+    "W15 vs JAX",
+    "W16 @ PHI",
+    "W17 @ GB",
+    "W18 vs TEN"
+   ],
+   "games": 6,
+   "avg_opp_net": -1.33,
+   "rank_hardest": 24
+  },
+  "IND": {
+   "remaining": [
+    "W14 @ PHI",
+    "W15 @ TEN",
+    "W16 vs CIN",
+    "W17 @ CLE",
+    "W18 vs JAX"
+   ],
+   "games": 5,
+   "avg_opp_net": -0.24,
+   "rank_hardest": 18
+  },
+  "JAX": {
+   "remaining": [
+    "W13 @ CHI",
+    "W14 vs PIT",
+    "W15 @ HOU",
+    "W16 @ DAL",
+    "W17 vs WAS",
+    "W18 @ IND"
+   ],
+   "games": 6,
+   "avg_opp_net": -0.54,
+   "rank_hardest": 19
+  },
+  "KC": {
+   "remaining": [
+    "W13 @ LAR",
+    "W14 @ CIN",
+    "W15 vs NE",
+    "W16 vs SF",
+    "W17 @ LAC",
+    "W18 vs LV"
+   ],
+   "games": 6,
+   "avg_opp_net": 2.31,
+   "rank_hardest": 6
+  },
+  "LAC": {
+   "remaining": [
+    "W13 @ TB",
+    "W14 @ LV",
+    "W15 vs SF",
+    "W16 @ MIA",
+    "W17 vs KC",
+    "W18 @ DEN"
+   ],
+   "games": 6,
+   "avg_opp_net": 1.57,
+   "rank_hardest": 12
+  },
+  "LAR": {
+   "remaining": [
+    "W13 vs KC",
+    "W14 @ SF",
+    "W15 vs DAL",
+    "W16 @ SEA",
+    "W17 @ TB",
+    "W18 vs SEA"
+   ],
+   "games": 6,
+   "avg_opp_net": 5.62,
+   "rank_hardest": 1
+  },
+  "LV": {
+   "remaining": [
+    "W14 vs LAC",
+    "W15 vs DEN",
+    "W16 vs TEN",
+    "W17 @ ARI",
+    "W18 @ KC"
+   ],
+   "games": 5,
+   "avg_opp_net": -4.91,
+   "rank_hardest": 32
+  },
+  "MIA": {
+   "remaining": [
+    "W13 @ DEN",
+    "W14 vs CHI",
+    "W15 @ GB",
+    "W16 vs LAC",
+    "W17 vs BUF",
+    "W18 @ NE"
+   ],
+   "games": 6,
+   "avg_opp_net": 2.04,
+   "rank_hardest": 8
+  },
+  "MIN": {
+   "remaining": [
+    "W13 vs CAR",
+    "W14 @ NE",
+    "W15 vs DET",
+    "W16 vs WAS",
+    "W17 @ NYJ",
+    "W18 vs CHI"
+   ],
+   "games": 6,
+   "avg_opp_net": 1.66,
+   "rank_hardest": 11
+  },
+  "NE": {
+   "remaining": [
+    "W13 vs BUF",
+    "W14 vs MIN",
+    "W15 @ KC",
+    "W16 @ NYJ",
+    "W17 vs DEN",
+    "W18 vs MIA"
+   ],
+   "games": 6,
+   "avg_opp_net": 2.21,
+   "rank_hardest": 7
+  },
+  "NO": {
+   "remaining": [
+    "W13 vs GB",
+    "W14 @ CAR",
+    "W15 @ TB",
+    "W16 vs ARI",
+    "W17 @ ATL",
+    "W18 vs TB"
+   ],
+   "games": 6,
+   "avg_opp_net": -2.11,
+   "rank_hardest": 28
+  },
+  "NYG": {
+   "remaining": [
+    "W13 vs SF",
+    "W14 @ SEA",
+    "W15 vs CLE",
+    "W16 @ DET",
+    "W17 @ DAL",
+    "W18 vs PHI"
+   ],
+   "games": 6,
+   "avg_opp_net": 2.72,
+   "rank_hardest": 4
+  },
+  "NYJ": {
+   "remaining": [
+    "W14 vs DEN",
+    "W15 @ ARI",
+    "W16 vs NE",
+    "W17 vs MIN",
+    "W18 @ BUF"
+   ],
+   "games": 5,
+   "avg_opp_net": 1.93,
+   "rank_hardest": 9
+  },
+  "PHI": {
+   "remaining": [
+    "W13 @ ARI",
+    "W14 vs IND",
+    "W15 vs SEA",
+    "W16 vs HOU",
+    "W17 @ SF",
+    "W18 @ NYG"
+   ],
+   "games": 6,
+   "avg_opp_net": 0.37,
+   "rank_hardest": 15
+  },
+  "PIT": {
+   "remaining": [
+    "W13 vs HOU",
+    "W14 @ JAX",
+    "W15 vs BAL",
+    "W16 vs CAR",
+    "W17 @ TEN",
+    "W18 @ BAL"
+   ],
+   "games": 6,
+   "avg_opp_net": -0.55,
+   "rank_hardest": 20
+  },
+  "SEA": {
+   "remaining": [
+    "W13 vs DAL",
+    "W14 vs NYG",
+    "W15 @ PHI",
+    "W16 vs LAR",
+    "W17 @ CAR",
+    "W18 @ LAR"
+   ],
+   "games": 6,
+   "avg_opp_net": 1.8,
+   "rank_hardest": 10
+  },
+  "SF": {
+   "remaining": [
+    "W13 @ NYG",
+    "W14 vs LAR",
+    "W15 @ LAC",
+    "W16 @ KC",
+    "W17 vs PHI",
+    "W18 @ ARI"
+   ],
+   "games": 6,
+   "avg_opp_net": -2.41,
+   "rank_hardest": 29
+  },
+  "TB": {
+   "remaining": [
+    "W13 vs LAC",
+    "W14 @ BAL",
+    "W15 vs NO",
+    "W16 @ ATL",
+    "W17 vs LAR",
+    "W18 @ NO"
+   ],
+   "games": 6,
+   "avg_opp_net": -4.35,
+   "rank_hardest": 31
+  },
+  "TEN": {
+   "remaining": [
+    "W13 vs WAS",
+    "W14 @ DET",
+    "W15 vs IND",
+    "W16 @ LV",
+    "W17 vs PIT",
+    "W18 @ HOU"
+   ],
+   "games": 6,
+   "avg_opp_net": -0.63,
+   "rank_hardest": 21
+  },
+  "WAS": {
+   "remaining": [
+    "W13 @ TEN",
+    "W14 vs HOU",
+    "W15 vs ATL",
+    "W16 @ MIN",
+    "W17 @ JAX",
+    "W18 vs DAL"
+   ],
+   "games": 6,
+   "avg_opp_net": -0.11,
+   "rank_hardest": 17
+  }
+ },
+ "games": [
+  {
+   "week": 13,
+   "game": "KC@LAR",
+   "away": "KC",
+   "home": "LAR",
+   "kickoff_utc": "2026-12-04T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.64,
+    "rush_edge": -0.62,
+    "protection_edge": 1.68,
+    "explosive_edge": 0.55
+   },
+   "home_edges": {
+    "pass_edge": -0.77,
+    "rush_edge": 0.13,
+    "protection_edge": 1.96,
+    "explosive_edge": -1.57
+   },
+   "proj_home_margin": 1.1,
+   "market_home_margin": -2.5,
+   "market_total": 43.5,
+   "model_minus_market": 3.6,
+   "notes": []
+  },
+  {
+   "week": 13,
+   "game": "DET@ATL",
+   "away": "DET",
+   "home": "ATL",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.64,
+    "rush_edge": 1.87,
+    "protection_edge": 0.68,
+    "explosive_edge": 3.33
+   },
+   "home_edges": {
+    "pass_edge": -0.25,
+    "rush_edge": 1.18,
+    "protection_edge": -0.88,
+    "explosive_edge": 0.81
+   },
+   "proj_home_margin": -7.6,
+   "market_home_margin": -5.5,
+   "market_total": 52.5,
+   "model_minus_market": -2.1,
+   "notes": [
+    "DET run game (1) vs ATL run D (18): rushing-lane spot",
+    "DET explosives (rk 3) vs ATL (allowed rk 32): long-play spot"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "JAX@CHI",
+   "away": "JAX",
+   "home": "CHI",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.31,
+    "rush_edge": 1.86,
+    "protection_edge": -0.37,
+    "explosive_edge": 0.97
+   },
+   "home_edges": {
+    "pass_edge": -0.84,
+    "rush_edge": -1.82,
+    "protection_edge": 1.55,
+    "explosive_edge": -1.35
+   },
+   "proj_home_margin": -3.2,
+   "market_home_margin": 3.5,
+   "market_total": 47.5,
+   "model_minus_market": -6.7,
+   "notes": [
+    "JAX run game (13) vs CHI run D (28): rushing-lane spot",
+    "CHI run game (11) into JAX run D (1): fade rushing overs"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "CIN@CLE",
+   "away": "CIN",
+   "home": "CLE",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.66,
+    "rush_edge": -0.58,
+    "protection_edge": -0.55,
+    "explosive_edge": 1.78
+   },
+   "home_edges": {
+    "pass_edge": 0.26,
+    "rush_edge": -1.36,
+    "protection_edge": -1.79,
+    "explosive_edge": 0.07
+   },
+   "proj_home_margin": -5.7,
+   "market_home_margin": -7.0,
+   "market_total": 43.5,
+   "model_minus_market": 1.3,
+   "notes": [
+    "CIN pass O (2) vs CLE pass D (15): big edge",
+    "CIN explosives (rk 11) vs CLE (allowed rk 29): long-play spot",
+    "CIN pass rush (sack rate rk 14) vs CLE protection (rk 31): sack/pressure spot",
+    "CLE: Deshaun Watson QB (OUT)"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "WAS@TEN",
+   "away": "WAS",
+   "home": "TEN",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.49,
+    "rush_edge": 0.22,
+    "protection_edge": 1.81,
+    "explosive_edge": 0.1
+   },
+   "home_edges": {
+    "pass_edge": -0.93,
+    "rush_edge": -0.96,
+    "protection_edge": 1.75,
+    "explosive_edge": -1.79
+   },
+   "proj_home_margin": -5.6,
+   "market_home_margin": -5.5,
+   "market_total": 47.5,
+   "model_minus_market": -0.1,
+   "notes": []
+  },
+  {
+   "week": 13,
+   "game": "GB@NO",
+   "away": "GB",
+   "home": "NO",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.96,
+    "rush_edge": -1.5,
+    "protection_edge": -0.69,
+    "explosive_edge": 1.08
+   },
+   "home_edges": {
+    "pass_edge": -0.63,
+    "rush_edge": -2.23,
+    "protection_edge": 0.15,
+    "explosive_edge": -2.29
+   },
+   "proj_home_margin": -3.5,
+   "market_home_margin": -7.0,
+   "market_total": 44.5,
+   "model_minus_market": 3.5,
+   "notes": [
+    "GB run game (31) into NO run D (21): fade rushing overs",
+    "NO run game (32) into GB run D (11): fade rushing overs"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "SF@NYG",
+   "away": "SF",
+   "home": "NYG",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 2.54,
+    "rush_edge": 1.41,
+    "protection_edge": 2.7,
+    "explosive_edge": 1.69
+   },
+   "home_edges": {
+    "pass_edge": -0.67,
+    "rush_edge": -0.63,
+    "protection_edge": -0.76,
+    "explosive_edge": -1.83
+   },
+   "proj_home_margin": -7.6,
+   "market_home_margin": -6.5,
+   "market_total": 46.5,
+   "model_minus_market": -1.1,
+   "notes": [
+    "SF pass O (1) vs NYG pass D (17): big edge",
+    "SF explosives (rk 2) vs NYG (allowed rk 16): long-play spot",
+    "SF: Brock Purdy QB (OUT)"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "LAC@TB",
+   "away": "LAC",
+   "home": "TB",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -2.6,
+    "rush_edge": -0.49,
+    "protection_edge": -0.75,
+    "explosive_edge": -0.75
+   },
+   "home_edges": {
+    "pass_edge": -0.7,
+    "rush_edge": 2.77,
+    "protection_edge": -0.53,
+    "explosive_edge": -0.29
+   },
+   "proj_home_margin": 8.0,
+   "market_home_margin": 7.0,
+   "market_total": 40.5,
+   "model_minus_market": 1.0,
+   "notes": [
+    "LAC pass O (31) into TB pass D (6): tough spot",
+    "TB run game (4) vs LAC run D (30): rushing-lane spot",
+    "LAC: Justin Herbert QB (OUT)"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "MIA@DEN",
+   "away": "MIA",
+   "home": "DEN",
+   "kickoff_utc": "2026-12-06T21:05:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.71,
+    "rush_edge": -1.35,
+    "protection_edge": -1.55,
+    "explosive_edge": -1.0
+   },
+   "home_edges": {
+    "pass_edge": -0.01,
+    "rush_edge": 0.13,
+    "protection_edge": 2.36,
+    "explosive_edge": -0.6
+   },
+   "proj_home_margin": 8.4,
+   "market_home_margin": 14.5,
+   "market_total": 35.5,
+   "model_minus_market": -6.1,
+   "notes": [
+    "MIA pass O (29) into DEN pass D (11): tough spot",
+    "DEN pass rush (sack rate rk 11) vs MIA protection (rk 28): sack/pressure spot",
+    "MIA: Malik Willis QB (IR)"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "PHI@ARI",
+   "away": "PHI",
+   "home": "ARI",
+   "kickoff_utc": "2026-12-06T21:05:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.79,
+    "rush_edge": -1.63,
+    "protection_edge": -0.55,
+    "explosive_edge": -1.91
+   },
+   "home_edges": {
+    "pass_edge": -0.55,
+    "rush_edge": -0.28,
+    "protection_edge": -0.24,
+    "explosive_edge": -2.15
+   },
+   "proj_home_margin": -2.0,
+   "market_home_margin": -4.5,
+   "market_total": 38.5,
+   "model_minus_market": 2.5,
+   "notes": [
+    "PHI run game (26) into ARI run D (8): fade rushing overs",
+    "ARI: Gardner Minshew II QB (IR)",
+    "ARI: Carson Beck QB (OUT)"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "CAR@MIN",
+   "away": "CAR",
+   "home": "MIN",
+   "kickoff_utc": "2026-12-06T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.99,
+    "rush_edge": -0.06,
+    "protection_edge": -3.42,
+    "explosive_edge": 0.86
+   },
+   "home_edges": {
+    "pass_edge": -0.04,
+    "rush_edge": 0.41,
+    "protection_edge": 0.89,
+    "explosive_edge": -0.85
+   },
+   "proj_home_margin": 0.8,
+   "market_home_margin": 6.5,
+   "market_total": 43.5,
+   "model_minus_market": -5.7,
+   "notes": [
+    "MIN pass rush (sack rate rk 1) vs CAR protection (rk 24): sack/pressure spot",
+    "MIN: Carson Wentz QB (OUT)",
+    "MIN: Max Brosmer QB (OUT)"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "BUF@NE",
+   "away": "BUF",
+   "home": "NE",
+   "kickoff_utc": "2026-12-06T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.17,
+    "rush_edge": 1.77,
+    "protection_edge": -0.11,
+    "explosive_edge": 3.0
+   },
+   "home_edges": {
+    "pass_edge": -1.2,
+    "rush_edge": 0.48,
+    "protection_edge": 0.34,
+    "explosive_edge": 0.33
+   },
+   "proj_home_margin": -8.7,
+   "market_home_margin": -9.5,
+   "market_total": 42.5,
+   "model_minus_market": 0.8,
+   "notes": [
+    "BUF run game (2) vs NE run D (16): rushing-lane spot",
+    "BUF explosives (rk 1) vs NE (allowed rk 28): long-play spot",
+    "NE: Drake Maye QB (OUT)"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "HOU@PIT",
+   "away": "HOU",
+   "home": "PIT",
+   "kickoff_utc": "2026-12-07T01:20:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.37,
+    "rush_edge": -2.44,
+    "protection_edge": -0.26,
+    "explosive_edge": -0.12
+   },
+   "home_edges": {
+    "pass_edge": -0.61,
+    "rush_edge": 0.02,
+    "protection_edge": -1.31,
+    "explosive_edge": 0.39
+   },
+   "proj_home_margin": -2.4,
+   "market_home_margin": -2.5,
+   "market_total": 40.5,
+   "model_minus_market": 0.1,
+   "notes": [
+    "HOU run game (29) into PIT run D (6): fade rushing overs"
+   ]
+  },
+  {
+   "week": 13,
+   "game": "DAL@SEA",
+   "away": "DAL",
+   "home": "SEA",
+   "kickoff_utc": "2026-12-08T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.23,
+    "rush_edge": -0.49,
+    "protection_edge": 1.12,
+    "explosive_edge": -1.85
+   },
+   "home_edges": {
+    "pass_edge": 2.44,
+    "rush_edge": 0.58,
+    "protection_edge": -1.59,
+    "explosive_edge": 0.86
+   },
+   "proj_home_margin": 4.7,
+   "market_home_margin": 6.5,
+   "market_total": 51.5,
+   "model_minus_market": -1.8,
+   "notes": [
+    "SEA pass O (14) vs DAL pass D (32): big edge",
+    "DAL pass rush (sack rate rk 9) vs SEA protection (rk 27): sack/pressure spot"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "MIN@NE",
+   "away": "MIN",
+   "home": "NE",
+   "kickoff_utc": "2026-12-11T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.23,
+    "rush_edge": -0.32,
+    "protection_edge": -0.57,
+    "explosive_edge": 1.05
+   },
+   "home_edges": {
+    "pass_edge": -1.03,
+    "rush_edge": -0.91,
+    "protection_edge": -3.34,
+    "explosive_edge": 0.78
+   },
+   "proj_home_margin": -1.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "MIN pass rush (sack rate rk 1) vs NE protection (rk 22): sack/pressure spot",
+    "MIN: Carson Wentz QB (OUT)",
+    "MIN: Max Brosmer QB (OUT)",
+    "NE: Drake Maye QB (OUT)"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "ATL@CLE",
+   "away": "ATL",
+   "home": "CLE",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.23,
+    "rush_edge": 0.53,
+    "protection_edge": -0.99,
+    "explosive_edge": 2.47
+   },
+   "home_edges": {
+    "pass_edge": -0.68,
+    "rush_edge": -1.28,
+    "protection_edge": -1.35,
+    "explosive_edge": 1.03
+   },
+   "proj_home_margin": 2.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "ATL explosives (rk 5) vs CLE (allowed rk 29): long-play spot",
+    "CLE: Deshaun Watson QB (OUT)"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "TEN@DET",
+   "away": "TEN",
+   "home": "DET",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.1,
+    "rush_edge": 0.5,
+    "protection_edge": -0.75,
+    "explosive_edge": -1.13
+   },
+   "home_edges": {
+    "pass_edge": 2.88,
+    "rush_edge": 2.26,
+    "protection_edge": 1.72,
+    "explosive_edge": 2.6
+   },
+   "proj_home_margin": 11.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "DET pass O (4) vs TEN pass D (30): big edge",
+    "DET run game (1) vs TEN run D (25): rushing-lane spot",
+    "DET explosives (rk 3) vs TEN (allowed rk 26): long-play spot"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "CHI@MIA",
+   "away": "CHI",
+   "home": "MIA",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.58,
+    "rush_edge": 0.2,
+    "protection_edge": 1.37,
+    "explosive_edge": 0.8
+   },
+   "home_edges": {
+    "pass_edge": -1.97,
+    "rush_edge": 0.49,
+    "protection_edge": -2.52,
+    "explosive_edge": -0.17
+   },
+   "proj_home_margin": -9.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "MIA pass O (29) into CHI pass D (8): tough spot",
+    "CHI pass rush (sack rate rk 3) vs MIA protection (rk 28): sack/pressure spot",
+    "MIA: Malik Willis QB (IR)"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "DEN@NYJ",
+   "away": "DEN",
+   "home": "NYJ",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.65,
+    "rush_edge": 1.83,
+    "protection_edge": 0.53,
+    "explosive_edge": -1.36
+   },
+   "home_edges": {
+    "pass_edge": -0.45,
+    "rush_edge": -0.8,
+    "protection_edge": -1.27,
+    "explosive_edge": -0.36
+   },
+   "proj_home_margin": -3.7,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "DEN run game (14) vs NYJ run D (29): rushing-lane spot"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "IND@PHI",
+   "away": "IND",
+   "home": "PHI",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.36,
+    "rush_edge": 0.31,
+    "protection_edge": 0.53,
+    "explosive_edge": -0.15
+   },
+   "home_edges": {
+    "pass_edge": -0.87,
+    "rush_edge": 0.82,
+    "protection_edge": -1.92,
+    "explosive_edge": 0.04
+   },
+   "proj_home_margin": 1.6,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "IND pass rush (sack rate rk 10) vs PHI protection (rk 30): sack/pressure spot"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "HOU@WAS",
+   "away": "HOU",
+   "home": "WAS",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.6,
+    "rush_edge": -2.48,
+    "protection_edge": 1.74,
+    "explosive_edge": -0.45
+   },
+   "home_edges": {
+    "pass_edge": -0.41,
+    "rush_edge": -0.9,
+    "protection_edge": -0.54,
+    "explosive_edge": -0.72
+   },
+   "proj_home_margin": -2.6,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "HOU run game (29) into WAS run D (5): fade rushing overs"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "NO@CAR",
+   "away": "NO",
+   "home": "CAR",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.55,
+    "rush_edge": -1.0,
+    "protection_edge": 1.3,
+    "explosive_edge": -2.62
+   },
+   "home_edges": {
+    "pass_edge": 0.67,
+    "rush_edge": 1.15,
+    "protection_edge": -1.13,
+    "explosive_edge": 1.31
+   },
+   "proj_home_margin": 4.6,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 14,
+   "game": "TB@BAL",
+   "away": "TB",
+   "home": "BAL",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.99,
+    "rush_edge": 1.63,
+    "protection_edge": -1.43,
+    "explosive_edge": -0.64
+   },
+   "home_edges": {
+    "pass_edge": -1.41,
+    "rush_edge": 0.27,
+    "protection_edge": 1.78,
+    "explosive_edge": -0.48
+   },
+   "proj_home_margin": -3.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "TB run game (4) vs BAL run D (23): rushing-lane spot",
+    "BAL: Lamar Jackson QB (IR)"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "LAC@LV",
+   "away": "LAC",
+   "home": "LV",
+   "kickoff_utc": "2026-12-13T21:05:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.24,
+    "rush_edge": 0.2,
+    "protection_edge": -1.94,
+    "explosive_edge": 1.48
+   },
+   "home_edges": {
+    "pass_edge": 0.88,
+    "rush_edge": 0.41,
+    "protection_edge": 0.56,
+    "explosive_edge": -0.48
+   },
+   "proj_home_margin": 4.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LV pass rush (sack rate rk 19) vs LAC protection (rk 32): sack/pressure spot",
+    "LAC: Justin Herbert QB (OUT)"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "KC@CIN",
+   "away": "KC",
+   "home": "CIN",
+   "kickoff_utc": "2026-12-13T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.43,
+    "rush_edge": 1.04,
+    "protection_edge": 1.55,
+    "explosive_edge": 2.22
+   },
+   "home_edges": {
+    "pass_edge": 0.99,
+    "rush_edge": -1.41,
+    "protection_edge": 1.38,
+    "explosive_edge": -1.29
+   },
+   "proj_home_margin": 0.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "KC explosives (rk 4) vs CIN (allowed rk 24): long-play spot"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "LAR@SF",
+   "away": "LAR",
+   "home": "SF",
+   "kickoff_utc": "2026-12-13T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.45,
+    "rush_edge": 1.13,
+    "protection_edge": 1.67,
+    "explosive_edge": -1.71
+   },
+   "home_edges": {
+    "pass_edge": 0.89,
+    "rush_edge": -0.36,
+    "protection_edge": 1.28,
+    "explosive_edge": 0.92
+   },
+   "proj_home_margin": 2.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "SF: Brock Purdy QB (OUT)"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "NYG@SEA",
+   "away": "NYG",
+   "home": "SEA",
+   "kickoff_utc": "2026-12-13T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.61,
+    "rush_edge": -2.09,
+    "protection_edge": -1.33,
+    "explosive_edge": -2.16
+   },
+   "home_edges": {
+    "pass_edge": 0.33,
+    "rush_edge": -0.86,
+    "protection_edge": 0.37,
+    "explosive_edge": -0.42
+   },
+   "proj_home_margin": 4.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NYG pass O (17) into SEA pass D (3): tough spot",
+    "NYG run game (23) into SEA run D (2): fade rushing overs"
+   ]
+  },
+  {
+   "week": 14,
+   "game": "BUF@GB",
+   "away": "BUF",
+   "home": "GB",
+   "kickoff_utc": "2026-12-14T01:20:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.18,
+    "rush_edge": 1.28,
+    "protection_edge": 0.2,
+    "explosive_edge": 1.43
+   },
+   "home_edges": {
+    "pass_edge": -0.86,
+    "rush_edge": -1.32,
+    "protection_edge": 0.69,
+    "explosive_edge": 0.18
+   },
+   "proj_home_margin": -8.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 14,
+   "game": "PIT@JAX",
+   "away": "PIT",
+   "home": "JAX",
+   "kickoff_utc": "2026-12-15T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.63,
+    "rush_edge": -1.82,
+    "protection_edge": 0.82,
+    "explosive_edge": -1.07
+   },
+   "home_edges": {
+    "pass_edge": 0.55,
+    "rush_edge": -0.55,
+    "protection_edge": 0.15,
+    "explosive_edge": 0.05
+   },
+   "proj_home_margin": 7.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "PIT pass O (23) into JAX pass D (5): tough spot",
+    "PIT run game (12) into JAX run D (1): fade rushing overs"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "SF@LAC",
+   "away": "SF",
+   "home": "LAC",
+   "kickoff_utc": "2026-12-18T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": 3.08,
+    "rush_edge": 2.75,
+    "protection_edge": 2.25,
+    "explosive_edge": 1.85
+   },
+   "home_edges": {
+    "pass_edge": -2.07,
+    "rush_edge": -0.86,
+    "protection_edge": -1.88,
+    "explosive_edge": -1.88
+   },
+   "proj_home_margin": -14.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "SF pass O (1) vs LAC pass D (25): big edge",
+    "SF run game (5) vs LAC run D (30): rushing-lane spot",
+    "SF explosives (rk 2) vs LAC (allowed rk 18): long-play spot",
+    "LAC pass O (31) into SF pass D (9): tough spot",
+    "SF pass rush (sack rate rk 20) vs LAC protection (rk 32): sack/pressure spot",
+    "SF: Brock Purdy QB (OUT)",
+    "LAC: Justin Herbert QB (OUT)"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "SEA@PHI",
+   "away": "SEA",
+   "home": "PHI",
+   "kickoff_utc": "2026-12-19T22:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.84,
+    "rush_edge": -1.43,
+    "protection_edge": -0.86,
+    "explosive_edge": -0.24
+   },
+   "home_edges": {
+    "pass_edge": -2.55,
+    "rush_edge": -2.45,
+    "protection_edge": -1.84,
+    "explosive_edge": -3.64
+   },
+   "proj_home_margin": -7.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "PHI pass O (27) into SEA pass D (3): tough spot",
+    "PHI run game (26) into SEA run D (2): fade rushing overs",
+    "SEA pass rush (sack rate rk 12) vs PHI protection (rk 30): sack/pressure spot"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "CHI@BUF",
+   "away": "CHI",
+   "home": "BUF",
+   "kickoff_utc": "2026-12-20T01:20:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.29,
+    "rush_edge": 1.02,
+    "protection_edge": 1.2,
+    "explosive_edge": -0.56
+   },
+   "home_edges": {
+    "pass_edge": -0.16,
+    "rush_edge": 3.0,
+    "protection_edge": -1.14,
+    "explosive_edge": 2.19
+   },
+   "proj_home_margin": 6.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "BUF run game (2) vs CHI run D (28): rushing-lane spot",
+    "BUF explosives (rk 1) vs CHI (allowed rk 22): long-play spot"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "MIA@GB",
+   "away": "MIA",
+   "home": "GB",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.62,
+    "rush_edge": -1.23,
+    "protection_edge": -1.18,
+    "explosive_edge": -0.93
+   },
+   "home_edges": {
+    "pass_edge": 1.01,
+    "rush_edge": -2.14,
+    "protection_edge": 0.86,
+    "explosive_edge": 1.54
+   },
+   "proj_home_margin": 7.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "MIA pass O (29) into GB pass D (13): tough spot",
+    "GB run game (31) into MIA run D (12): fade rushing overs",
+    "GB explosives (rk 8) vs MIA (allowed rk 25): long-play spot",
+    "MIA: Malik Willis QB (IR)"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "IND@TEN",
+   "away": "IND",
+   "home": "TEN",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.15,
+    "rush_edge": 1.23,
+    "protection_edge": 1.69,
+    "explosive_edge": 0.82
+   },
+   "home_edges": {
+    "pass_edge": -0.5,
+    "rush_edge": 1.83,
+    "protection_edge": 0.13,
+    "explosive_edge": 0.69
+   },
+   "proj_home_margin": -0.7,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "TEN run game (15) vs IND run D (32): rushing-lane spot"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "CLE@NYG",
+   "away": "CLE",
+   "home": "NYG",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.15,
+    "rush_edge": -1.25,
+    "protection_edge": -0.24,
+    "explosive_edge": -0.84
+   },
+   "home_edges": {
+    "pass_edge": -0.32,
+    "rush_edge": -0.8,
+    "protection_edge": -2.4,
+    "explosive_edge": 1.36
+   },
+   "proj_home_margin": 1.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "CLE pass rush (sack rate rk 2) vs NYG protection (rk 26): sack/pressure spot",
+    "CLE: Deshaun Watson QB (OUT)"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "BAL@PIT",
+   "away": "BAL",
+   "home": "PIT",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.82,
+    "rush_edge": -1.03,
+    "protection_edge": -0.38,
+    "explosive_edge": -0.41
+   },
+   "home_edges": {
+    "pass_edge": -0.18,
+    "rush_edge": 0.97,
+    "protection_edge": -0.25,
+    "explosive_edge": -0.12
+   },
+   "proj_home_margin": 2.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "BAL: Lamar Jackson QB (IR)"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "NO@TB",
+   "away": "NO",
+   "home": "TB",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.33,
+    "rush_edge": -1.61,
+    "protection_edge": 1.49,
+    "explosive_edge": -2.51
+   },
+   "home_edges": {
+    "pass_edge": -1.08,
+    "rush_edge": 1.49,
+    "protection_edge": -2.11,
+    "explosive_edge": 0.09
+   },
+   "proj_home_margin": 4.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NO run game (32) into TB run D (20): fade rushing overs",
+    "NO pass rush (sack rate rk 8) vs TB protection (rk 29): sack/pressure spot"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "ATL@WAS",
+   "away": "ATL",
+   "home": "WAS",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.29,
+    "rush_edge": -0.28,
+    "protection_edge": 1.61,
+    "explosive_edge": 0.14
+   },
+   "home_edges": {
+    "pass_edge": -0.74,
+    "rush_edge": -0.17,
+    "protection_edge": 0.77,
+    "explosive_edge": 0.82
+   },
+   "proj_home_margin": 3.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 15,
+   "game": "CIN@CAR",
+   "away": "CIN",
+   "home": "CAR",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 2.65,
+    "rush_edge": 0.56,
+    "protection_edge": 2.01,
+    "explosive_edge": -0.4
+   },
+   "home_edges": {
+    "pass_edge": 0.92,
+    "rush_edge": 0.99,
+    "protection_edge": -0.64,
+    "explosive_edge": 1.67
+   },
+   "proj_home_margin": -3.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "CIN pass O (2) vs CAR pass D (27): big edge",
+    "CAR explosives (rk 6) vs CIN (allowed rk 24): long-play spot"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "JAX@HOU",
+   "away": "JAX",
+   "home": "HOU",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.93,
+    "rush_edge": -0.02,
+    "protection_edge": -0.07,
+    "explosive_edge": 0.79
+   },
+   "home_edges": {
+    "pass_edge": -0.27,
+    "rush_edge": -3.75,
+    "protection_edge": 1.64,
+    "explosive_edge": -0.85
+   },
+   "proj_home_margin": -4.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "HOU run game (29) into JAX run D (1): fade rushing overs"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "NYJ@ARI",
+   "away": "NYJ",
+   "home": "ARI",
+   "kickoff_utc": "2026-12-20T21:05:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.86,
+    "rush_edge": -1.07,
+    "protection_edge": 0.04,
+    "explosive_edge": -0.24
+   },
+   "home_edges": {
+    "pass_edge": -0.19,
+    "rush_edge": 1.41,
+    "protection_edge": -1.33,
+    "explosive_edge": -2.09
+   },
+   "proj_home_margin": -3.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NYJ pass O (16) vs ARI pass D (31): big edge",
+    "ARI: Gardner Minshew II QB (IR)",
+    "ARI: Carson Beck QB (OUT)"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "DEN@LV",
+   "away": "DEN",
+   "home": "LV",
+   "kickoff_utc": "2026-12-20T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.98,
+    "rush_edge": 1.42,
+    "protection_edge": 1.61,
+    "explosive_edge": 0.14
+   },
+   "home_edges": {
+    "pass_edge": -0.21,
+    "rush_edge": -1.65,
+    "protection_edge": -0.74,
+    "explosive_edge": -0.97
+   },
+   "proj_home_margin": -3.9,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LV run game (28) into DEN run D (10): fade rushing overs"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "DAL@LAR",
+   "away": "DAL",
+   "home": "LAR",
+   "kickoff_utc": "2026-12-20T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.31,
+    "rush_edge": -0.44,
+    "protection_edge": 1.43,
+    "explosive_edge": -0.67
+   },
+   "home_edges": {
+    "pass_edge": 2.29,
+    "rush_edge": 2.93,
+    "protection_edge": 0.87,
+    "explosive_edge": 1.19
+   },
+   "proj_home_margin": 6.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LAR pass O (15) vs DAL pass D (32): big edge",
+    "LAR run game (3) vs DAL run D (31): rushing-lane spot"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "DET@MIN",
+   "away": "DET",
+   "home": "MIN",
+   "kickoff_utc": "2026-12-21T01:20:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.34,
+    "rush_edge": 0.75,
+    "protection_edge": -2.54,
+    "explosive_edge": 1.56
+   },
+   "home_edges": {
+    "pass_edge": -0.06,
+    "rush_edge": -0.08,
+    "protection_edge": -1.57,
+    "explosive_edge": -0.33
+   },
+   "proj_home_margin": -2.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "MIN pass rush (sack rate rk 1) vs DET protection (rk 14): sack/pressure spot",
+    "DET explosives (rk 3) vs MIN (allowed rk 17): long-play spot",
+    "DET pass rush (sack rate rk 4) vs MIN protection (rk 19): sack/pressure spot",
+    "MIN: Carson Wentz QB (OUT)",
+    "MIN: Max Brosmer QB (OUT)"
+   ]
+  },
+  {
+   "week": 15,
+   "game": "NE@KC",
+   "away": "NE",
+   "home": "KC",
+   "kickoff_utc": "2026-12-22T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.49,
+    "rush_edge": -1.11,
+    "protection_edge": 0.12,
+    "explosive_edge": -0.8
+   },
+   "home_edges": {
+    "pass_edge": 1.54,
+    "rush_edge": 1.03,
+    "protection_edge": 1.41,
+    "explosive_edge": 2.62
+   },
+   "proj_home_margin": 4.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "KC pass O (6) vs NE pass D (24): big edge",
+    "KC explosives (rk 4) vs NE (allowed rk 28): long-play spot",
+    "NE: Drake Maye QB (OUT)"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "HOU@PHI",
+   "away": "HOU",
+   "home": "PHI",
+   "kickoff_utc": "2026-12-25T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.45,
+    "rush_edge": -1.72,
+    "protection_edge": 0.71,
+    "explosive_edge": 0.47
+   },
+   "home_edges": {
+    "pass_edge": -1.16,
+    "rush_edge": -1.4,
+    "protection_edge": -2.53,
+    "explosive_edge": -1.37
+   },
+   "proj_home_margin": -6.2,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "HOU run game (29) into PHI run D (13): fade rushing overs",
+    "HOU pass rush (sack rate rk 5) vs PHI protection (rk 30): sack/pressure spot"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "GB@CHI",
+   "away": "GB",
+   "home": "CHI",
+   "kickoff_utc": "2026-12-25T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.01,
+    "rush_edge": -0.44,
+    "protection_edge": -1.38,
+    "explosive_edge": 1.03
+   },
+   "home_edges": {
+    "pass_edge": -0.09,
+    "rush_edge": 0.18,
+    "protection_edge": 0.46,
+    "explosive_edge": -0.47
+   },
+   "proj_home_margin": 3.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 16,
+   "game": "BUF@DEN",
+   "away": "BUF",
+   "home": "DEN",
+   "kickoff_utc": "2026-12-25T21:30:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.09,
+    "rush_edge": 1.16,
+    "protection_edge": -0.17,
+    "explosive_edge": 1.36
+   },
+   "home_edges": {
+    "pass_edge": -1.88,
+    "rush_edge": 0.95,
+    "protection_edge": 2.19,
+    "explosive_edge": -1.96
+   },
+   "proj_home_margin": -7.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "DEN pass O (20) into BUF pass D (1): tough spot"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "LAR@SEA",
+   "away": "LAR",
+   "home": "SEA",
+   "kickoff_utc": "2026-12-26T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.39,
+    "rush_edge": -0.33,
+    "protection_edge": 1.1,
+    "explosive_edge": -2.04
+   },
+   "home_edges": {
+    "pass_edge": -1.32,
+    "rush_edge": -2.63,
+    "protection_edge": -1.05,
+    "explosive_edge": -1.19
+   },
+   "proj_home_margin": -1.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "SEA run game (27) into LAR run D (3): fade rushing overs"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "TB@ATL",
+   "away": "TB",
+   "home": "ATL",
+   "kickoff_utc": "2026-12-27T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.76,
+    "rush_edge": 1.41,
+    "protection_edge": -1.19,
+    "explosive_edge": 1.42
+   },
+   "home_edges": {
+    "pass_edge": -2.12,
+    "rush_edge": 1.06,
+    "protection_edge": 1.77,
+    "explosive_edge": 0.4
+   },
+   "proj_home_margin": -3.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "TB pass O (30) into ATL pass D (12): tough spot",
+    "ATL pass O (26) into TB pass D (6): tough spot"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "CIN@IND",
+   "away": "CIN",
+   "home": "IND",
+   "kickoff_utc": "2026-12-27T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 2.04,
+    "rush_edge": 1.4,
+    "protection_edge": 0.44,
+    "explosive_edge": 1.93
+   },
+   "home_edges": {
+    "pass_edge": -1.45,
+    "rush_edge": 0.77,
+    "protection_edge": 0.21,
+    "explosive_edge": 0.58
+   },
+   "proj_home_margin": -9.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "CIN pass O (2) vs IND pass D (18): big edge",
+    "CIN explosives (rk 11) vs IND (allowed rk 30): long-play spot"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "WAS@MIN",
+   "away": "WAS",
+   "home": "MIN",
+   "kickoff_utc": "2026-12-27T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.72,
+    "rush_edge": -1.29,
+    "protection_edge": -2.45,
+    "explosive_edge": -0.95
+   },
+   "home_edges": {
+    "pass_edge": -1.1,
+    "rush_edge": -1.54,
+    "protection_edge": 0.93,
+    "explosive_edge": -1.0
+   },
+   "proj_home_margin": 2.2,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "WAS pass O (21) into MIN pass D (4): tough spot",
+    "MIN pass rush (sack rate rk 1) vs WAS protection (rk 10): sack/pressure spot",
+    "MIN run game (22) into WAS run D (5): fade rushing overs",
+    "MIN: Carson Wentz QB (OUT)",
+    "MIN: Max Brosmer QB (OUT)"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "CAR@PIT",
+   "away": "CAR",
+   "home": "PIT",
+   "kickoff_utc": "2026-12-27T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.06,
+    "rush_edge": -0.2,
+    "protection_edge": -1.29,
+    "explosive_edge": 0.35
+   },
+   "home_edges": {
+    "pass_edge": 0.29,
+    "rush_edge": 1.4,
+    "protection_edge": 0.88,
+    "explosive_edge": -0.52
+   },
+   "proj_home_margin": -0.9,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 16,
+   "game": "LAC@MIA",
+   "away": "LAC",
+   "home": "MIA",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.23,
+    "rush_edge": -1.09,
+    "protection_edge": -1.19,
+    "explosive_edge": 0.74
+   },
+   "home_edges": {
+    "pass_edge": -0.62,
+    "rush_edge": 0.71,
+    "protection_edge": -0.24,
+    "explosive_edge": -0.5
+   },
+   "proj_home_margin": 0.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LAC: Justin Herbert QB (OUT)",
+    "MIA: Malik Willis QB (IR)"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "ARI@NO",
+   "away": "ARI",
+   "home": "NO",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.9,
+    "rush_edge": 0.34,
+    "protection_edge": -1.05,
+    "explosive_edge": -1.79
+   },
+   "home_edges": {
+    "pass_edge": 1.59,
+    "rush_edge": -2.62,
+    "protection_edge": 1.09,
+    "explosive_edge": -2.24
+   },
+   "proj_home_margin": 3.2,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NO pass O (19) vs ARI pass D (31): big edge",
+    "NO run game (32) into ARI run D (8): fade rushing overs",
+    "ARI: Gardner Minshew II QB (IR)",
+    "ARI: Carson Beck QB (OUT)"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "NE@NYJ",
+   "away": "NE",
+   "home": "NYJ",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.33,
+    "rush_edge": 1.36,
+    "protection_edge": -1.32,
+    "explosive_edge": 0.93
+   },
+   "home_edges": {
+    "pass_edge": 0.63,
+    "rush_edge": -0.19,
+    "protection_edge": -1.21,
+    "explosive_edge": 1.28
+   },
+   "proj_home_margin": -2.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NE: Drake Maye QB (OUT)"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "CLE@BAL",
+   "away": "CLE",
+   "home": "BAL",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.09,
+    "rush_edge": -1.06,
+    "protection_edge": -1.6,
+    "explosive_edge": -1.03
+   },
+   "home_edges": {
+    "pass_edge": -0.53,
+    "rush_edge": -0.26,
+    "protection_edge": -0.99,
+    "explosive_edge": 1.59
+   },
+   "proj_home_margin": -1.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "BAL pass rush (sack rate rk 17) vs CLE protection (rk 31): sack/pressure spot",
+    "BAL explosives (rk 14) vs CLE (allowed rk 29): long-play spot",
+    "CLE: Deshaun Watson QB (OUT)",
+    "BAL: Lamar Jackson QB (IR)"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "TEN@LV",
+   "away": "TEN",
+   "home": "LV",
+   "kickoff_utc": "2026-12-27T21:05:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.6,
+    "rush_edge": 1.07,
+    "protection_edge": 0.72,
+    "explosive_edge": 0.7
+   },
+   "home_edges": {
+    "pass_edge": 2.06,
+    "rush_edge": -0.57,
+    "protection_edge": 0.94,
+    "explosive_edge": 0.5
+   },
+   "proj_home_margin": 4.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LV pass O (13) vs TEN pass D (30): big edge"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "SF@KC",
+   "away": "SF",
+   "home": "KC",
+   "kickoff_utc": "2026-12-27T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.59,
+    "rush_edge": 0.05,
+    "protection_edge": 1.83,
+    "explosive_edge": 0.2
+   },
+   "home_edges": {
+    "pass_edge": 0.38,
+    "rush_edge": 0.79,
+    "protection_edge": 1.95,
+    "explosive_edge": -0.3
+   },
+   "proj_home_margin": -2.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "SF pass O (1) vs KC pass D (7): big edge",
+    "SF: Brock Purdy QB (OUT)"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "JAX@DAL",
+   "away": "JAX",
+   "home": "DAL",
+   "kickoff_utc": "2026-12-28T01:20:00.000Z",
+   "away_edges": {
+    "pass_edge": 3.23,
+    "rush_edge": 2.19,
+    "protection_edge": 0.39,
+    "explosive_edge": 1.75
+   },
+   "home_edges": {
+    "pass_edge": 0.14,
+    "rush_edge": -1.27,
+    "protection_edge": 2.56,
+    "explosive_edge": -1.04
+   },
+   "proj_home_margin": -7.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "JAX pass O (5) vs DAL pass D (32): big edge",
+    "JAX run game (13) vs DAL run D (31): rushing-lane spot",
+    "JAX explosives (rk 9) vs DAL (allowed rk 27): long-play spot"
+   ]
+  },
+  {
+   "week": 16,
+   "game": "NYG@DET",
+   "away": "NYG",
+   "home": "DET",
+   "kickoff_utc": "2026-12-29T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.67,
+    "rush_edge": -0.15,
+    "protection_edge": -2.29,
+    "explosive_edge": -0.3
+   },
+   "home_edges": {
+    "pass_edge": 1.16,
+    "rush_edge": 1.9,
+    "protection_edge": 1.79,
+    "explosive_edge": 1.47
+   },
+   "proj_home_margin": 5.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "DET pass rush (sack rate rk 4) vs NYG protection (rk 26): sack/pressure spot",
+    "DET run game (1) vs NYG run D (19): rushing-lane spot"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "BAL@CIN",
+   "away": "BAL",
+   "home": "CIN",
+   "kickoff_utc": "2027-01-01T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.17,
+    "rush_edge": 0.16,
+    "protection_edge": 0.26,
+    "explosive_edge": 0.92
+   },
+   "home_edges": {
+    "pass_edge": 2.18,
+    "rush_edge": 0.14,
+    "protection_edge": 0.89,
+    "explosive_edge": 0.01
+   },
+   "proj_home_margin": 7.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "CIN pass O (2) vs BAL pass D (21): big edge",
+    "BAL: Lamar Jackson QB (IR)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "DEN@NE",
+   "away": "DEN",
+   "home": "NE",
+   "kickoff_utc": "2027-01-03T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.31,
+    "rush_edge": 0.6,
+    "protection_edge": 1.15,
+    "explosive_edge": -0.3
+   },
+   "home_edges": {
+    "pass_edge": -0.09,
+    "rush_edge": -0.48,
+    "protection_edge": -0.76,
+    "explosive_edge": 0.35
+   },
+   "proj_home_margin": -1.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NE: Drake Maye QB (OUT)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "KC@LAC",
+   "away": "KC",
+   "home": "LAC",
+   "kickoff_utc": "2027-01-03T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.55,
+    "rush_edge": 2.48,
+    "protection_edge": 2.66,
+    "explosive_edge": 1.48
+   },
+   "home_edges": {
+    "pass_edge": -2.39,
+    "rush_edge": -1.86,
+    "protection_edge": -1.59,
+    "explosive_edge": -1.74
+   },
+   "proj_home_margin": -11.2,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "KC pass O (6) vs LAC pass D (25): big edge",
+    "KC run game (7) vs LAC run D (30): rushing-lane spot",
+    "LAC pass O (31) into KC pass D (7): tough spot",
+    "LAC run game (24) into KC run D (4): fade rushing overs",
+    "KC pass rush (sack rate rk 22) vs LAC protection (rk 32): sack/pressure spot",
+    "LAC: Justin Herbert QB (OUT)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "LAR@TB",
+   "away": "LAR",
+   "home": "TB",
+   "kickoff_utc": "2027-01-03T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.98,
+    "rush_edge": 1.49,
+    "protection_edge": 2.79,
+    "explosive_edge": -0.58
+   },
+   "home_edges": {
+    "pass_edge": -2.89,
+    "rush_edge": -0.33,
+    "protection_edge": -1.5,
+    "explosive_edge": -1.22
+   },
+   "proj_home_margin": -4.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "TB pass O (30) into LAR pass D (2): tough spot",
+    "LAR pass rush (sack rate rk 15) vs TB protection (rk 29): sack/pressure spot"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "WAS@JAX",
+   "away": "WAS",
+   "home": "JAX",
+   "kickoff_utc": "2027-01-03T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.43,
+    "rush_edge": -2.74,
+    "protection_edge": 1.59,
+    "explosive_edge": -2.18
+   },
+   "home_edges": {
+    "pass_edge": 0.78,
+    "rush_edge": -0.58,
+    "protection_edge": 2.15,
+    "explosive_edge": -0.28
+   },
+   "proj_home_margin": 7.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "WAS run game (21) into JAX run D (1): fade rushing overs"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "NO@ATL",
+   "away": "NO",
+   "home": "ATL",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.69,
+    "rush_edge": -1.65,
+    "protection_edge": 0.42,
+    "explosive_edge": -0.16
+   },
+   "home_edges": {
+    "pass_edge": -0.79,
+    "rush_edge": 1.11,
+    "protection_edge": -0.23,
+    "explosive_edge": 1.43
+   },
+   "proj_home_margin": 0.3,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NO run game (32) into ATL run D (18): fade rushing overs"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "IND@CLE",
+   "away": "IND",
+   "home": "CLE",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -2.15,
+    "rush_edge": 0.35,
+    "protection_edge": -1.03,
+    "explosive_edge": 1.25
+   },
+   "home_edges": {
+    "pass_edge": -0.06,
+    "rush_edge": 0.2,
+    "protection_edge": -2.05,
+    "explosive_edge": 0.89
+   },
+   "proj_home_margin": 4.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "IND pass O (32) into CLE pass D (15): tough spot",
+    "IND pass rush (sack rate rk 10) vs CLE protection (rk 31): sack/pressure spot",
+    "CLE: Deshaun Watson QB (OUT)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "NYG@DAL",
+   "away": "NYG",
+   "home": "DAL",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 2.08,
+    "rush_edge": 1.17,
+    "protection_edge": -1.56,
+    "explosive_edge": 1.06
+   },
+   "home_edges": {
+    "pass_edge": 1.35,
+    "rush_edge": 1.33,
+    "protection_edge": 2.85,
+    "explosive_edge": 0.1
+   },
+   "proj_home_margin": -0.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NYG pass O (17) vs DAL pass D (32): big edge",
+    "DAL pass rush (sack rate rk 9) vs NYG protection (rk 26): sack/pressure spot"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "PIT@TEN",
+   "away": "PIT",
+   "home": "TEN",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.3,
+    "rush_edge": 1.14,
+    "protection_edge": 1.03,
+    "explosive_edge": 1.21
+   },
+   "home_edges": {
+    "pass_edge": -1.17,
+    "rush_edge": -0.92,
+    "protection_edge": -0.25,
+    "explosive_edge": -1.47
+   },
+   "proj_home_margin": -5.8,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 17,
+   "game": "BUF@MIA",
+   "away": "BUF",
+   "home": "MIA",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.85,
+    "rush_edge": 1.29,
+    "protection_edge": 1.11,
+    "explosive_edge": 2.7
+   },
+   "home_edges": {
+    "pass_edge": -2.82,
+    "rush_edge": -0.39,
+    "protection_edge": -0.44,
+    "explosive_edge": -1.02
+   },
+   "proj_home_margin": -15.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "BUF explosives (rk 1) vs MIA (allowed rk 25): long-play spot",
+    "MIA pass O (29) into BUF pass D (1): tough spot",
+    "MIA: Malik Willis QB (IR)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "MIN@NYJ",
+   "away": "MIN",
+   "home": "NYJ",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.11,
+    "rush_edge": 0.91,
+    "protection_edge": -1.19,
+    "explosive_edge": -0.01
+   },
+   "home_edges": {
+    "pass_edge": -1.39,
+    "rush_edge": -1.23,
+    "protection_edge": -3.84,
+    "explosive_edge": 0.07
+   },
+   "proj_home_margin": -3.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "MIN pass rush (sack rate rk 1) vs NYJ protection (rk 25): sack/pressure spot",
+    "MIN: Carson Wentz QB (OUT)",
+    "MIN: Max Brosmer QB (OUT)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "SEA@CAR",
+   "away": "SEA",
+   "home": "CAR",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.04,
+    "rush_edge": -0.24,
+    "protection_edge": 0.14,
+    "explosive_edge": -1.01
+   },
+   "home_edges": {
+    "pass_edge": -1.07,
+    "rush_edge": -0.72,
+    "protection_edge": -0.83,
+    "explosive_edge": -1.18
+   },
+   "proj_home_margin": -2.4,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 17,
+   "game": "LV@ARI",
+   "away": "LV",
+   "home": "ARI",
+   "kickoff_utc": "2027-01-03T21:05:00.000Z",
+   "away_edges": {
+    "pass_edge": 2.1,
+    "rush_edge": -1.92,
+    "protection_edge": 0.57,
+    "explosive_edge": -0.86
+   },
+   "home_edges": {
+    "pass_edge": 0.14,
+    "rush_edge": 0.99,
+    "protection_edge": -0.24,
+    "explosive_edge": -0.58
+   },
+   "proj_home_margin": -3.6,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LV pass O (13) vs ARI pass D (31): big edge",
+    "LV run game (28) into ARI run D (8): fade rushing overs",
+    "ARI: Gardner Minshew II QB (IR)",
+    "ARI: Carson Beck QB (OUT)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "DET@CHI",
+   "away": "DET",
+   "home": "CHI",
+   "kickoff_utc": "2027-01-03T21:25:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.35,
+    "rush_edge": 3.02,
+    "protection_edge": -0.93,
+    "explosive_edge": 1.96
+   },
+   "home_edges": {
+    "pass_edge": 1.07,
+    "rush_edge": 0.91,
+    "protection_edge": -0.85,
+    "explosive_edge": -0.28
+   },
+   "proj_home_margin": -1.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "DET run game (1) vs CHI run D (28): rushing-lane spot",
+    "DET explosives (rk 3) vs CHI (allowed rk 22): long-play spot"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "PHI@SF",
+   "away": "PHI",
+   "home": "SF",
+   "kickoff_utc": "2027-01-04T01:20:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.6,
+    "rush_edge": -1.0,
+    "protection_edge": -1.27,
+    "explosive_edge": -3.31
+   },
+   "home_edges": {
+    "pass_edge": 3.05,
+    "rush_edge": 0.85,
+    "protection_edge": 1.47,
+    "explosive_edge": 1.86
+   },
+   "proj_home_margin": 12.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "PHI pass O (27) into SF pass D (9): tough spot",
+    "SF pass O (1) vs PHI pass D (23): big edge",
+    "SF explosives (rk 2) vs PHI (allowed rk 19): long-play spot",
+    "SF: Brock Purdy QB (OUT)"
+   ]
+  },
+  {
+   "week": 17,
+   "game": "HOU@GB",
+   "away": "HOU",
+   "home": "GB",
+   "kickoff_utc": "2027-01-05T01:15:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.48,
+    "rush_edge": -1.75,
+    "protection_edge": 0.56,
+    "explosive_edge": 0.03
+   },
+   "home_edges": {
+    "pass_edge": 0.61,
+    "rush_edge": -2.32,
+    "protection_edge": -1.08,
+    "explosive_edge": 0.86
+   },
+   "proj_home_margin": -1.7,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "HOU run game (29) into GB run D (11): fade rushing overs",
+    "GB run game (31) into HOU run D (9): fade rushing overs"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "NYJ@BUF",
+   "away": "NYJ",
+   "home": "BUF",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.56,
+    "rush_edge": 0.16,
+    "protection_edge": -0.16,
+    "explosive_edge": -0.38
+   },
+   "home_edges": {
+    "pass_edge": 1.51,
+    "rush_edge": 3.0,
+    "protection_edge": -0.73,
+    "explosive_edge": 1.93
+   },
+   "proj_home_margin": 11.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NYJ pass O (16) into BUF pass D (1): tough spot",
+    "BUF pass O (9) vs NYJ pass D (28): big edge",
+    "BUF run game (2) vs NYJ run D (29): rushing-lane spot",
+    "BUF explosives (rk 1) vs NYJ (allowed rk 20): long-play spot"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "CLE@CIN",
+   "away": "CLE",
+   "home": "CIN",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.26,
+    "rush_edge": -1.36,
+    "protection_edge": -1.79,
+    "explosive_edge": 0.07
+   },
+   "home_edges": {
+    "pass_edge": 1.66,
+    "rush_edge": -0.58,
+    "protection_edge": -0.55,
+    "explosive_edge": 1.78
+   },
+   "proj_home_margin": 6.2,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "CIN pass rush (sack rate rk 14) vs CLE protection (rk 31): sack/pressure spot",
+    "CIN pass O (2) vs CLE pass D (15): big edge",
+    "CIN explosives (rk 11) vs CLE (allowed rk 29): long-play spot",
+    "CLE: Deshaun Watson QB (OUT)"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "LAC@DEN",
+   "away": "LAC",
+   "home": "DEN",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.99,
+    "rush_edge": -1.22,
+    "protection_edge": -2.47,
+    "explosive_edge": -0.59
+   },
+   "home_edges": {
+    "pass_edge": 0.32,
+    "rush_edge": 2.05,
+    "protection_edge": 2.39,
+    "explosive_edge": -1.44
+   },
+   "proj_home_margin": 8.9,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LAC pass O (31) into DEN pass D (11): tough spot",
+    "DEN pass rush (sack rate rk 11) vs LAC protection (rk 32): sack/pressure spot",
+    "DEN run game (14) vs LAC run D (30): rushing-lane spot",
+    "LAC: Justin Herbert QB (OUT)"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "DET@GB",
+   "away": "DET",
+   "home": "GB",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 0.7,
+    "rush_edge": 1.3,
+    "protection_edge": 0.41,
+    "explosive_edge": 1.2
+   },
+   "home_edges": {
+    "pass_edge": 1.5,
+    "rush_edge": -1.43,
+    "protection_edge": -1.35,
+    "explosive_edge": 0.46
+   },
+   "proj_home_margin": -3.9,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "GB pass O (8) vs DET pass D (26): big edge"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "JAX@IND",
+   "away": "JAX",
+   "home": "IND",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.22,
+    "rush_edge": 2.2,
+    "protection_edge": 0.54,
+    "explosive_edge": 2.2
+   },
+   "home_edges": {
+    "pass_edge": -3.07,
+    "rush_edge": -1.72,
+    "protection_edge": 1.47,
+    "explosive_edge": -1.47
+   },
+   "proj_home_margin": -11.9,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "JAX run game (13) vs IND run D (32): rushing-lane spot",
+    "JAX explosives (rk 9) vs IND (allowed rk 30): long-play spot",
+    "IND pass O (32) into JAX pass D (5): tough spot",
+    "IND run game (10) into JAX run D (1): fade rushing overs"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "LV@KC",
+   "away": "LV",
+   "home": "KC",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.61,
+    "rush_edge": -2.28,
+    "protection_edge": 0.14,
+    "explosive_edge": -2.12
+   },
+   "home_edges": {
+    "pass_edge": 2.21,
+    "rush_edge": 1.85,
+    "protection_edge": 1.88,
+    "explosive_edge": 3.06
+   },
+   "proj_home_margin": 7.2,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "LV run game (28) into KC run D (4): fade rushing overs",
+    "KC pass O (6) vs LV pass D (29): big edge",
+    "KC run game (7) vs LV run D (27): rushing-lane spot",
+    "KC explosives (rk 4) vs LV (allowed rk 31): long-play spot"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "SEA@LAR",
+   "away": "SEA",
+   "home": "LAR",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.32,
+    "rush_edge": -2.63,
+    "protection_edge": -1.05,
+    "explosive_edge": -1.19
+   },
+   "home_edges": {
+    "pass_edge": -1.39,
+    "rush_edge": -0.33,
+    "protection_edge": 1.1,
+    "explosive_edge": -2.04
+   },
+   "proj_home_margin": 2.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "SEA run game (27) into LAR run D (3): fade rushing overs"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "CHI@MIN",
+   "away": "CHI",
+   "home": "MIN",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.13,
+    "rush_edge": -0.37,
+    "protection_edge": -2.48,
+    "explosive_edge": -0.11
+   },
+   "home_edges": {
+    "pass_edge": -1.57,
+    "rush_edge": 0.91,
+    "protection_edge": -1.6,
+    "explosive_edge": 0.24
+   },
+   "proj_home_margin": -1.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "MIN pass rush (sack rate rk 1) vs CHI protection (rk 11): sack/pressure spot",
+    "MIN pass O (25) into CHI pass D (8): tough spot",
+    "CHI pass rush (sack rate rk 3) vs MIN protection (rk 19): sack/pressure spot",
+    "MIN: Carson Wentz QB (OUT)",
+    "MIN: Max Brosmer QB (OUT)"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "MIA@NE",
+   "away": "MIA",
+   "home": "NE",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.63,
+    "rush_edge": -0.74,
+    "protection_edge": -1.49,
+    "explosive_edge": 0.64
+   },
+   "home_edges": {
+    "pass_edge": 0.67,
+    "rush_edge": -0.34,
+    "protection_edge": 0.51,
+    "explosive_edge": 1.69
+   },
+   "proj_home_margin": 6.7,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NE explosives (rk 7) vs MIA (allowed rk 25): long-play spot",
+    "MIA: Malik Willis QB (IR)",
+    "NE: Drake Maye QB (OUT)"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "TB@NO",
+   "away": "TB",
+   "home": "NO",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -1.08,
+    "rush_edge": 1.49,
+    "protection_edge": -2.11,
+    "explosive_edge": 0.09
+   },
+   "home_edges": {
+    "pass_edge": -1.33,
+    "rush_edge": -1.61,
+    "protection_edge": 1.49,
+    "explosive_edge": -2.51
+   },
+   "proj_home_margin": -3.9,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "NO pass rush (sack rate rk 8) vs TB protection (rk 29): sack/pressure spot",
+    "NO run game (32) into TB run D (20): fade rushing overs"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "PHI@NYG",
+   "away": "PHI",
+   "home": "NYG",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.96,
+    "rush_edge": -0.63,
+    "protection_edge": -0.11,
+    "explosive_edge": -1.69
+   },
+   "home_edges": {
+    "pass_edge": 0.47,
+    "rush_edge": -0.84,
+    "protection_edge": -0.83,
+    "explosive_edge": -0.04
+   },
+   "proj_home_margin": 4.1,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": []
+  },
+  {
+   "week": 18,
+   "game": "SF@ARI",
+   "away": "SF",
+   "home": "ARI",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 4.3,
+    "rush_edge": 0.41,
+    "protection_edge": 2.26,
+    "explosive_edge": 1.47
+   },
+   "home_edges": {
+    "pass_edge": -1.69,
+    "rush_edge": -0.07,
+    "protection_edge": -0.17,
+    "explosive_edge": -3.94
+   },
+   "proj_home_margin": -13.7,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "SF pass O (1) vs ARI pass D (31): big edge",
+    "ARI pass O (28) into SF pass D (9): tough spot",
+    "SF: Brock Purdy QB (OUT)",
+    "ARI: Gardner Minshew II QB (IR)",
+    "ARI: Carson Beck QB (OUT)"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "DAL@WAS",
+   "away": "DAL",
+   "home": "WAS",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": 1.01,
+    "rush_edge": 0.0,
+    "protection_edge": 2.66,
+    "explosive_edge": -0.65
+   },
+   "home_edges": {
+    "pass_edge": 1.89,
+    "rush_edge": 1.31,
+    "protection_edge": -0.08,
+    "explosive_edge": 0.24
+   },
+   "proj_home_margin": 0.6,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "WAS pass O (21) vs DAL pass D (32): big edge"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "ATL@CAR",
+   "away": "ATL",
+   "home": "CAR",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.24,
+    "rush_edge": 1.67,
+    "protection_edge": 1.57,
+    "explosive_edge": 0.29
+   },
+   "home_edges": {
+    "pass_edge": -0.02,
+    "rush_edge": 1.06,
+    "protection_edge": -0.2,
+    "explosive_edge": 2.63
+   },
+   "proj_home_margin": 4.5,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "ATL run game (9) vs CAR run D (26): rushing-lane spot",
+    "CAR explosives (rk 6) vs ATL (allowed rk 32): long-play spot"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "PIT@BAL",
+   "away": "PIT",
+   "home": "BAL",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.18,
+    "rush_edge": 0.97,
+    "protection_edge": -0.25,
+    "explosive_edge": -0.12
+   },
+   "home_edges": {
+    "pass_edge": -0.82,
+    "rush_edge": -1.03,
+    "protection_edge": -0.38,
+    "explosive_edge": -0.41
+   },
+   "proj_home_margin": -2.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "BAL: Lamar Jackson QB (IR)"
+   ]
+  },
+  {
+   "week": 18,
+   "game": "TEN@HOU",
+   "away": "TEN",
+   "home": "HOU",
+   "kickoff_utc": "2027-01-10T05:00:00.000Z",
+   "away_edges": {
+    "pass_edge": -0.79,
+    "rush_edge": -0.39,
+    "protection_edge": -0.48,
+    "explosive_edge": -0.73
+   },
+   "home_edges": {
+    "pass_edge": 2.65,
+    "rush_edge": -0.8,
+    "protection_edge": 1.86,
+    "explosive_edge": 1.44
+   },
+   "proj_home_margin": 9.0,
+   "market_home_margin": null,
+   "market_total": null,
+   "model_minus_market": null,
+   "notes": [
+    "HOU pass O (7) vs TEN pass D (30): big edge"
+   ]
+  }
+ ]
+}

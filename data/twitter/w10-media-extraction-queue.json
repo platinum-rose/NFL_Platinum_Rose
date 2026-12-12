@@ -1,0 +1,307 @@
+{
+ "schema": "twitter_media_queue_v1",
+ "season": 2026,
+ "week": 10,
+ "built_at": "2026-11-14T04:08:47.969617Z",
+ "sources": 3,
+ "note": "Built Fri 11/13 ~8:25 PM PT from the bookmark video queue (items since Tue 11/10), the Fri 11/13 Grok thread packet (6 sent, 10 moot W9) and the image/chart bookmarks OCR-ed by the 7:51 PM bookmark sync. Pending: Lock & Cash W10 Best Bets show (video + YouTube) for the Saturday pass.",
+ "counts": {
+  "video:done": 3,
+  "linked_youtube:done": 1,
+  "thread_text:done": 16,
+  "image_or_chart:done": 9
+ },
+ "items": [
+  {
+   "kind": "video",
+   "author": "lockandcash",
+   "tweet_url": "https://x.com/lockandcash/status/2121294474873810989",
+   "tweet_created_at": "Fri Nov 13 17:29 UTC 2026",
+   "relevance": "Sunday slate (W10 Best Bets show: three plays)",
+   "status": "done",
+   "method": "YouTube transcript (auto-captions) via browser; picks in data/twitter/twitter-video-picks-2026-w10.json",
+   "processed_at": "2026-11-13T20:40:00-08:00",
+   "picks_count": 3
+  },
+  {
+   "kind": "linked_youtube",
+   "author": "lockandcash",
+   "tweet_url": "https://x.com/lockandcash/status/2121294474873810989",
+   "relevance": "Sunday slate (same show on YouTube)",
+   "status": "done",
+   "method": "same show as the X video; counted once under the video item",
+   "processed_at": "2026-11-13T20:40:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "video",
+   "author": "Covers (JTFOz)",
+   "tweet_url": "https://x.com/Covers/status/2120973757217206687",
+   "relevance": "moot (W10 TNF WAS@NYG, final)",
+   "status": "done",
+   "method": "not extracted: game already played",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "video",
+   "author": "HarryLockPicks",
+   "tweet_url": "https://x.com/HarryLockPicks/status/2120627451139342420",
+   "relevance": "moot (W10 TNF WAS@NYG, final; 4 clips)",
+   "status": "done",
+   "method": "not extracted: game already played",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "Rusty_Bill",
+   "tweet_url": "https://x.com/Rusty_Bill/status/2120266980137767335",
+   "relevance": "W10",
+   "status": "done",
+   "method": "Grok thread extraction -> data/vault-seed/manual/grok-week10-threads/grok-twitter-picks-2026-11-13.csv",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "0 picks: model-audit prompts (summarized for the mid-season post-mortem)"
+  },
+  {
+   "kind": "thread_text",
+   "author": "PFF",
+   "tweet_url": "https://x.com/PFF/status/2120332418439905301",
+   "relevance": "W10",
+   "status": "done",
+   "method": "Grok thread extraction -> data/vault-seed/manual/grok-week10-threads/grok-twitter-picks-2026-11-13.csv",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "0 picks: QB accuracy index"
+  },
+  {
+   "kind": "thread_text",
+   "author": "johnewing",
+   "tweet_url": "https://x.com/johnewing/status/2120324378865152341",
+   "relevance": "W10",
+   "status": "done",
+   "method": "Grok thread extraction -> data/vault-seed/manual/grok-week10-threads/grok-twitter-picks-2026-11-13.csv",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "1 trend row: double-digit road favorites 58-81-1 ATS -> TEN +10.5"
+  },
+  {
+   "kind": "thread_text",
+   "author": "SharpFootball",
+   "tweet_url": "https://x.com/SharpFootball/status/2120203250389459398",
+   "relevance": "W10",
+   "status": "done",
+   "method": "Grok thread extraction -> data/vault-seed/manual/grok-week10-threads/grok-twitter-picks-2026-11-13.csv",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "0 picks: strength of schedule"
+  },
+  {
+   "kind": "thread_text",
+   "author": "FantasyBowl",
+   "tweet_url": "https://x.com/FantasyBowl/status/2120176265051168773",
+   "relevance": "W10",
+   "status": "done",
+   "method": "Grok thread extraction -> data/vault-seed/manual/grok-week10-threads/grok-twitter-picks-2026-11-13.csv",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "0 picks: fantasy news"
+  },
+  {
+   "kind": "thread_text",
+   "author": "BFawkes22",
+   "tweet_url": "https://x.com/BFawkes22/status/2120173222964367801",
+   "relevance": "W10",
+   "status": "done",
+   "method": "Grok thread extraction -> data/vault-seed/manual/grok-week10-threads/grok-twitter-picks-2026-11-13.csv",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "0 picks: season ATS table"
+  },
+  {
+   "kind": "thread_text",
+   "author": "AEProps",
+   "tweet_url": "https://x.com/AEProps/status/2119334993055060084",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "thepropguru_",
+   "tweet_url": "https://x.com/thepropguru_/status/2119269185738183013",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "PFN365",
+   "tweet_url": "https://x.com/PFN365/status/2119173508664009204",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "JimmySportPicks",
+   "tweet_url": "https://x.com/JimmySportPicks/status/2119099436630491326",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "JimmySportPicks",
+   "tweet_url": "https://x.com/JimmySportPicks/status/2119088488914337979",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "thepropdealer",
+   "tweet_url": "https://x.com/thepropdealer/status/2118820373118787909",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "thepropdealer",
+   "tweet_url": "https://x.com/thepropdealer/status/2118820368282751304",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "thepropdealer",
+   "tweet_url": "https://x.com/thepropdealer/status/2118820352025661926",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "johnewing",
+   "tweet_url": "https://x.com/johnewing/status/2118761580762443965",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "thread_text",
+   "author": "JimmySportPicks",
+   "tweet_url": "https://x.com/JimmySportPicks/status/2118727355149766884",
+   "relevance": "moot (posted Fri 11/6 - Sat 11/7: Week 9 Sunday picks)",
+   "status": "done",
+   "method": "not sent to Grok: tweet predates the W10 slate",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "picks_count": 0
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "thepropdealer",
+   "tweet_url": "https://x.com/thepropdealer/status/2120989139973861756",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "6 OCR props (TNF lotto: moot)"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "DanGambleAI",
+   "tweet_url": "https://x.com/DanGambleAI/status/2120981498371477863",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "1 OCR prop"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "reekopicks",
+   "tweet_url": "https://x.com/reekopicks/status/2120811453582397635",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "2 OCR props (TNF: moot)"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "salbets_",
+   "tweet_url": "https://x.com/salbets_/status/2120516662851993855",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "5 OCR props"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "salbets_",
+   "tweet_url": "https://x.com/salbets_/status/2120879048083587563",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "4 OCR props (TNF: moot)"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "VSiNLive",
+   "tweet_url": "https://x.com/VSiNLive/status/2120970542396445159",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "2 OCR game rows (TNF line move)"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "nflrefstats1",
+   "tweet_url": "https://x.com/nflrefstats1/status/2120618927441269095",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "officiating cheat sheet MIN@GB (context)"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "thepropguru_",
+   "tweet_url": "https://x.com/thepropguru_/status/2121359195023028459",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "0 OCR props; 7 text picks"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "UnabatedSports",
+   "tweet_url": "https://x.com/UnabatedSports/status/2121309503228613081",
+   "relevance": "W10",
+   "status": "done",
+   "method": "bookmark agent (Gemini Vision OCR) during the Fri 11/13 7:51 PM PT sync",
+   "processed_at": "2026-11-13T20:25:00-08:00",
+   "result": "Massey-Peabody ratings chart (context; vault only)"
+  }
+ ]
+}

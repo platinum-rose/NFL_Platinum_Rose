@@ -1,0 +1,129 @@
+{
+ "schema": "week_weather_venue_review_v1",
+ "season": 2026,
+ "week": 9,
+ "captured_at": "2026-11-08T02:29:12Z",
+ "provider": "Open-Meteo forecast API (read through Claude in Chrome; VM/container proxy blocks the API)",
+ "status": "research_context_only_not_picks",
+ "caveats": [
+  "Forecast, not observed conditions; refresh Sunday morning.",
+  "Hour at kickoff (UTC).",
+  "Domes/covered omitted: NO (Superdome), IND (Lucas Oil, retractable), LAC (SoFi), MIN (U.S. Bank, MNF). JAX@BAL already played.",
+  "Only TB@CHI crosses a threshold (gusts 42 km/h)."
+ ],
+ "materiality_thresholds": "review_required if wind>=25 km/h or gusts>=40 km/h or precip prob>=40% or precip>=1 mm or temp<=0 C",
+ "rows": [
+  {
+   "game": "CIN@ATL",
+   "venue_team": "ATL",
+   "kickoff_hour_utc": "2026-11-08T14",
+   "temp_c": 14.7,
+   "precip_prob_pct": 5,
+   "precip_mm": 0,
+   "wind_kmh": 6.5,
+   "gust_kmh": 16.2,
+   "materiality": "none",
+   "note": "Played in Madrid (Santiago Bernabeu, retractable roof); forecast for the stadium location"
+  },
+  {
+   "game": "NYG@PHI",
+   "venue_team": "PHI",
+   "kickoff_hour_utc": "2026-11-08T18",
+   "temp_c": 13.7,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 16.6,
+   "gust_kmh": 26.3,
+   "materiality": "none"
+  },
+  {
+   "game": "DEN@CAR",
+   "venue_team": "CAR",
+   "kickoff_hour_utc": "2026-11-08T18",
+   "temp_c": 18.5,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 9.9,
+   "gust_kmh": 16.6,
+   "materiality": "none"
+  },
+  {
+   "game": "DET@MIA",
+   "venue_team": "MIA",
+   "kickoff_hour_utc": "2026-11-08T18",
+   "temp_c": 29.2,
+   "precip_prob_pct": 2,
+   "precip_mm": 0,
+   "wind_kmh": 6.2,
+   "gust_kmh": 7.2,
+   "materiality": "none"
+  },
+  {
+   "game": "NYJ@KC",
+   "venue_team": "KC",
+   "kickoff_hour_utc": "2026-11-08T18",
+   "temp_c": 14.7,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 9,
+   "gust_kmh": 14.4,
+   "materiality": "none"
+  },
+  {
+   "game": "LAR@WAS",
+   "venue_team": "WAS",
+   "kickoff_hour_utc": "2026-11-08T18",
+   "temp_c": 15.5,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 14.9,
+   "gust_kmh": 28.8,
+   "materiality": "none"
+  },
+  {
+   "game": "LV@SF",
+   "venue_team": "SF",
+   "kickoff_hour_utc": "2026-11-08T21",
+   "temp_c": 19.4,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 11.4,
+   "gust_kmh": 15.1,
+   "materiality": "none"
+  },
+  {
+   "game": "ARI@SEA",
+   "venue_team": "SEA",
+   "kickoff_hour_utc": "2026-11-08T21",
+   "temp_c": 11.5,
+   "precip_prob_pct": 4,
+   "precip_mm": 0,
+   "wind_kmh": 16.5,
+   "gust_kmh": 27.4,
+   "materiality": "none"
+  },
+  {
+   "game": "GB@NE",
+   "venue_team": "NE",
+   "kickoff_hour_utc": "2026-11-08T21",
+   "temp_c": 9.2,
+   "precip_prob_pct": 1,
+   "precip_mm": 0,
+   "wind_kmh": 14.1,
+   "gust_kmh": 38.2,
+   "materiality": "none"
+  },
+  {
+   "game": "TB@CHI",
+   "venue_team": "CHI",
+   "kickoff_hour_utc": "2026-11-09T01",
+   "temp_c": 9.2,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 14.2,
+   "gust_kmh": 42.1,
+   "materiality": "review_required",
+   "note": "SNF at Soldier Field: gusts ~42 km/h (26 mph) at kickoff; sustained wind 14 km/h. Kicking/deep-ball watch; TB +6 and the Under 47.5 lean are not weather-driven."
+  }
+ ]
+}

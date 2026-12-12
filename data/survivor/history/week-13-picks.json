@@ -1,6 +1,6 @@
 {
   "schema": "yahoo_survivor_week_snapshot_v1",
-  "generated_at": "2026-12-07T01:00:05.080Z",
+  "generated_at": "2026-12-10T14:03:15.501Z",
   "season": 2026,
   "week": 13,
   "leagues": [
@@ -9,8 +9,8 @@
       "group_id": "6151",
       "name": "LMS 2022",
       "week": 13,
-      "is_locked": true,
-      "lock_time_iso": "2026-12-06T18:00:00.000Z",
+      "is_locked": false,
+      "lock_time_iso": "2026-12-13T18:00:00.000Z",
       "total_entrants": 100,
       "alive_count": 1,
       "eliminated_count": 99,
@@ -1925,30 +1925,14 @@
       "group_id": "4571",
       "name": "Ken's Survival League",
       "week": 13,
-      "is_locked": true,
-      "lock_time_iso": "2026-12-06T18:00:00.000Z",
+      "is_locked": false,
+      "lock_time_iso": "2026-12-13T18:00:00.000Z",
       "total_entrants": 100,
-      "alive_count": 3,
-      "eliminated_count": 97,
+      "alive_count": 2,
+      "eliminated_count": 98,
       "user_pick": "UNSELECTED",
-      "distribution": [
-        {
-          "team": "HOU",
-          "count": 1,
-          "percentage": 33.3
-        },
-        {
-          "team": "CIN",
-          "count": 1,
-          "percentage": 33.3
-        },
-        {
-          "team": "NE",
-          "count": 1,
-          "percentage": 33.3
-        }
-      ],
-      "unpicked_count": 0,
+      "distribution": [],
+      "unpicked_count": 2,
       "entrants": [
         {
           "team_key": "476.g.4571.t.1",
@@ -2112,7 +2096,7 @@
           "eliminated": false,
           "elimination_week": null,
           "elimination_pick": null,
-          "current_pick": "HOU",
+          "current_pick": null,
           "manager": {
             "manager_id": "9",
             "nickname": "Jesse Walker",
@@ -2886,12 +2870,12 @@
           "team_id": "52",
           "team_name": "Steve",
           "is_user_team": false,
-          "status": "alive",
+          "status": "dead",
           "total_strikes": 1,
-          "eliminated": false,
-          "elimination_week": null,
-          "elimination_pick": null,
-          "current_pick": "CIN",
+          "eliminated": true,
+          "elimination_week": "13",
+          "elimination_pick": "BUF",
+          "current_pick": null,
           "manager": {
             "manager_id": "52",
             "nickname": "Stephen",
@@ -3632,7 +3616,7 @@
           "eliminated": false,
           "elimination_week": null,
           "elimination_pick": null,
-          "current_pick": "NE",
+          "current_pick": null,
           "manager": {
             "manager_id": "23",
             "nickname": "Cathy",

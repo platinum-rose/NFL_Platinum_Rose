@@ -1,12 +1,12 @@
 # Yahoo Survival Football — Week 8 Intelligence Report
 
-**Generated:** 2026-10-29T01:00:05.291Z | **Season:** 2026 | **Week:** 8
+**Generated:** 2026-11-05T18:19:40.537Z | **Season:** 2026 | **Week:** 8
 
 ---
 
 ## LMS 2022 (100 Total Entrants)
 
-- **Lock Status:** ⏳ Pre-Lock (Locking at `2026-11-01T18:00:00.000Z`)
+- **Lock Status:** ⏳ Pre-Lock (Locking at `2026-11-08T18:00:00.000Z`)
 - **Field Status:** 2 Alive | 98 Eliminated
 - **Your Selection:** **`UNSELECTED`** (UNSELECTED)
 
@@ -18,7 +18,7 @@
 
 ## Ken's Survival League (100 Total Entrants)
 
-- **Lock Status:** ⏳ Pre-Lock (Locking at `2026-11-01T18:00:00.000Z`)
+- **Lock Status:** ⏳ Pre-Lock (Locking at `2026-11-08T18:00:00.000Z`)
 - **Field Status:** 4 Alive | 96 Eliminated
 - **Your Selection:** **`UNSELECTED`** (UNSELECTED)
 

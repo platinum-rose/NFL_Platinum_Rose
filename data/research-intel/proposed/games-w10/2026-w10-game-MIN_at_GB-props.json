@@ -1,0 +1,109 @@
+{
+  "game": "MIN@GB",
+  "pass": "props-SAT-RERUN-claude",
+  "generated_at": "2026-11-15T04:22Z",
+  "packet_built_at": "2026-11-15T03:01Z",
+  "recommendations": [
+    {
+      "market": "player_prop",
+      "selection": "Tucker Kraft receptions Under 4.5",
+      "line": 4.5,
+      "price": -160,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": 0.62,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Kalshi 62% vs 61.5% breakeven - thin; Erickson U4.5"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "Christian Watson receiving yards Over 75.5",
+      "line": 75.5,
+      "price": -109,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Also -116 on a second BKR row / -115 BEO; no reference price"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "ATD: Justin Jefferson +145 BEO",
+      "line": null,
+      "price": 145,
+      "book": "BEO",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": 0.405,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Kalshi 39-40% = fair +150; no edge"
+      ],
+      "counter_case": []
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 0.75,
+    "total_adj": -0.5,
+    "reasons": [
+      "Friday adjustments carried; no Saturday delta justified a change"
+    ]
+  },
+  "sim_runs": [],
+  "sources": [
+    "bookmaker-live-2026-11-14-week10.json (7:01 PM PT)",
+    "betonline-live-2026-11-15-week10.json (DOM + Props Builder, 936 builder rows)",
+    "kalshi-props-2026-11-14-week10.json (reference only)",
+    "draftkings-predictions-feed-2026-11-14-week10.json (reference only)",
+    "w10-pull.json (AN splits Sat)",
+    "w10-expert-verified.json",
+    "youtube-extracted-picks-2026-w10.json",
+    "player-availability/latest.json"
+  ],
+  "ambiguities": [
+    "Excluded Q/D/O per Andy 2026-11-14"
+  ],
+  "delta_checklist": [
+    "lines",
+    "prices",
+    "splits",
+    "experts",
+    "injuries",
+    "weather"
+  ],
+  "gate_notes": [
+    "No tickets/stakes; no ledger edits"
+  ]
+}

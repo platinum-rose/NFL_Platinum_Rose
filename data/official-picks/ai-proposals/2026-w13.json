@@ -939,42 +939,52 @@
         {
           "game": "CIN @ CLE",
           "kind": "prop",
-          "team": "Ja'Marr Chase Under rec yds",
           "line": 71.5,
           "price": -110,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Ja'Marr Chase",
+          "dir": "under",
+          "key": "rec_yds"
         },
         {
           "game": "SF @ NYG",
           "kind": "prop",
-          "team": "Devin Singletary Under rush yds",
           "line": 43.5,
           "price": -114,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Devin Singletary",
+          "dir": "under",
+          "key": "rush_yds"
         },
         {
           "game": "JAX @ CHI",
           "kind": "prop",
-          "team": "Chris Rodriguez Jr. Under rush yds",
           "line": 47.5,
           "price": -115,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Chris Rodriguez Jr.",
+          "dir": "under",
+          "key": "rush_yds"
         },
         {
           "game": "DET @ ATL",
           "kind": "prop",
-          "team": "Bijan Robinson Over rec yds",
           "line": 31.5,
           "price": -123,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Bijan Robinson",
+          "dir": "over",
+          "key": "rec_yds"
         },
         {
           "game": "BUF @ NE",
           "kind": "prop",
-          "team": "Rhamondre Stevenson Under carries",
           "line": 13.5,
           "price": -128,
-          "window": "Sun 1:25"
+          "window": "Sun 1:25",
+          "player": "Rhamondre Stevenson",
+          "dir": "under",
+          "key": "carries"
         }
       ],
       "created_at": "2026-12-06T00:45:49+00:00",
@@ -995,26 +1005,32 @@
         {
           "game": "WAS @ TEN",
           "kind": "prop",
-          "team": "Jayden Daniels ATD",
           "line": null,
           "price": 250,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Jayden Daniels",
+          "key": "atd",
+          "dir": "over"
         },
         {
           "game": "JAX @ CHI",
           "kind": "prop",
-          "team": "Rome Odunze ATD",
           "line": null,
           "price": 220,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Rome Odunze",
+          "key": "atd",
+          "dir": "over"
         },
         {
           "game": "GB @ NO",
           "kind": "prop",
-          "team": "Tucker Kraft ATD",
           "line": null,
           "price": 200,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Tucker Kraft",
+          "key": "atd",
+          "dir": "over"
         }
       ],
       "created_at": "2026-12-06T00:45:49+00:00"
@@ -1138,26 +1154,26 @@
         {
           "game": "DET @ ATL",
           "kind": "total",
-          "team": "Under",
           "line": 53.5,
           "price": -103,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "dir": "under"
         },
         {
           "game": "PHI @ ARI",
           "kind": "total",
-          "team": "Over",
           "line": 38,
           "price": -108,
-          "window": "Sun 1:05"
+          "window": "Sun 1:05",
+          "dir": "over"
         },
         {
           "game": "MIA @ DEN",
           "kind": "total",
-          "team": "Over",
           "line": 36,
           "price": -108,
-          "window": "Sun 1:05"
+          "window": "Sun 1:05",
+          "dir": "over"
         },
         {
           "game": "HOU @ PIT",
@@ -2130,42 +2146,52 @@
         {
           "game": "CIN @ CLE",
           "kind": "prop",
-          "team": "Samaje Perine Over rush yds",
           "line": 38.5,
           "price": -105,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Samaje Perine",
+          "dir": "over",
+          "key": "rush_yds"
         },
         {
           "game": "JAX @ CHI",
           "kind": "prop",
-          "team": "Sam Roush Over rec yds",
           "line": 20.5,
           "price": 100,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Sam Roush",
+          "dir": "over",
+          "key": "rec_yds"
         },
         {
           "game": "LAC @ TB",
           "kind": "prop",
-          "team": "Quentin Johnston Over rec yds",
           "line": 18.5,
           "price": -112,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Quentin Johnston",
+          "dir": "over",
+          "key": "rec_yds"
         },
         {
           "game": "MIA @ DEN",
           "kind": "prop",
-          "team": "Kevin Coleman Jr. Over rec yds",
           "line": 11.5,
           "price": -111,
-          "window": "Sun 1:05"
+          "window": "Sun 1:05",
+          "player": "Kevin Coleman Jr.",
+          "dir": "over",
+          "key": "rec_yds"
         },
         {
           "game": "BUF @ NE",
           "kind": "prop",
-          "team": "Eli Raridon Over receptions",
           "line": 2.5,
           "price": 141,
-          "window": "Sun 1:25"
+          "window": "Sun 1:25",
+          "player": "Eli Raridon",
+          "dir": "over",
+          "key": "rec"
         }
       ],
       "funding": "proposal",
@@ -2185,18 +2211,22 @@
         {
           "game": "DET @ ATL",
           "kind": "prop",
-          "team": "Bijan Robinson ATD",
           "line": null,
           "price": -210,
-          "window": "Sun 10:00"
+          "window": "Sun 10:00",
+          "player": "Bijan Robinson",
+          "key": "atd",
+          "dir": "over"
         },
         {
           "game": "BUF @ NE",
           "kind": "prop",
-          "team": "James Cook ATD",
           "line": null,
           "price": -165,
-          "window": "Sun 1:25"
+          "window": "Sun 1:25",
+          "player": "James Cook",
+          "key": "atd",
+          "dir": "over"
         }
       ],
       "funding": "proposal",
@@ -2216,10 +2246,12 @@
         {
           "game": "DAL @ SEA",
           "kind": "prop",
-          "team": "Jaxon Smith-Njigba ATD",
           "line": null,
           "price": -209,
-          "window": "MNF 5:15"
+          "window": "MNF 5:15",
+          "player": "Jaxon Smith-Njigba",
+          "key": "atd",
+          "dir": "over"
         }
       ],
       "funding": "proposal",
@@ -2239,34 +2271,42 @@
         {
           "game": "HOU @ PIT",
           "kind": "prop",
-          "team": "Woody Marks Over rec yds",
           "line": 11.5,
           "price": -107,
-          "window": "SNF 5:20"
+          "window": "SNF 5:20",
+          "player": "Woody Marks",
+          "dir": "over",
+          "key": "rec_yds"
         },
         {
           "game": "HOU @ PIT",
           "kind": "prop",
-          "team": "Tank Dell Over receptions",
           "line": 2.5,
           "price": -108,
-          "window": "SNF 5:20"
+          "window": "SNF 5:20",
+          "player": "Tank Dell",
+          "dir": "over",
+          "key": "rec"
         },
         {
           "game": "HOU @ PIT",
           "kind": "prop",
-          "team": "DK Metcalf Over receptions",
           "line": 2.5,
           "price": -122,
-          "window": "SNF 5:20"
+          "window": "SNF 5:20",
+          "player": "DK Metcalf",
+          "dir": "over",
+          "key": "rec"
         },
         {
           "game": "HOU @ PIT",
           "kind": "prop",
-          "team": "C.J. Stroud Over completions",
           "line": 20.5,
           "price": 110,
-          "window": "SNF 5:20"
+          "window": "SNF 5:20",
+          "player": "C.J. Stroud",
+          "dir": "over",
+          "key": "completions"
         }
       ],
       "price_note": "SGP builder prices correlation; independent product shown is an upper bound. Holka Montgomery U40 dropped (Cody Brown has O39.5 = coin flip).",

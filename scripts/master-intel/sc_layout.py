@@ -112,17 +112,18 @@ def _plural(v):
     return '' if abs(v) == 1 else 's'
 
 
-def plain_summary(z):
+def plain_summary(z, *, market_implied=False):
     """One plain-English sentence ahead of the tiles."""
     side, lc, marg, cush, val = z['side'], z['lc'], z.get('marg'), z.get('cush'), z.get('val')
     bits = []
     if marg is not None:
+        lead = 'the captured market projects' if market_implied else 'we project'
         if marg > 0:
-            res = f'we project {side} to win by {pts(marg, False)}'
+            res = f'{lead} {side} to win by {pts(marg, False)}'
         elif marg < 0:
-            res = f'we project {side} to lose by {pts(-marg, False)}'
+            res = f'{lead} {side} to lose by {pts(-marg, False)}'
         else:
-            res = 'we project a tie'
+            res = f'{lead} a tie'
         if cush is not None:
             if cush > 0:
                 res += f', which clears the contest line of {side} {ln(lc)} by {pts(cush, False)} point{_plural(cush)}'
@@ -144,14 +145,14 @@ def plain_summary(z):
     return f'<div class="sc4-plain"><b>In plain English:</b> {H(txt[0].upper() + txt[1:])}.</div>'
 
 
-def stat_tiles(z, nf, na, proj, tl):
+def stat_tiles(z, nf, na, proj, tl, *, market_implied=False):
     side, opp, lc, lm = z['side'], z['opp'], z['lc'], z.get('lm')
     val, key, marg, cush, price = z.get('val'), z.get('key') or '', z.get('marg'), z.get('cush'), z.get('lm_price')
     t = []
     t.append(_tile('Contest line', f'{tl(side)}{H(side)} {ln(lc)}', H(cover_rule(side, lc)),
                    'The SuperContest’s own spread, locked for the whole week. The pick is graded against this number.'))
     mk = f'{H(side)} {ln(lm)}' + (f' <small>({price:+d})</small>' if (lm is not None and price is not None) else '')
-    t.append(_tile('Sportsbook now', mk, 'Bookmaker, latest capture',
+    t.append(_tile('Sportsbook snapshot' if market_implied else 'Sportsbook now', mk, 'Bookmaker, saved capture' if market_implied else 'Bookmaker, latest capture',
                    'Where the betting market has this side right now. Comparing it with the contest line shows whether the contest is giving us a better or worse number.'))
     if val is None:
         vsub = 'no sportsbook line to compare'
@@ -170,17 +171,19 @@ def stat_tiles(z, nf, na, proj, tl):
         mv, msub = '—', 'no projection saved'
     else:
         mv = (f'{H(side)} by {pts(marg, False)}' if marg > 0 else (f'{H(opp)} by {pts(-marg, False)}' if marg < 0 else 'Tie'))
-        msub = H(f'projected score {proj}') if proj else 'Platinum Rose projection'
-    t.append(_tile('Our projected result', mv, msub,
+        msub = H(f'{"reference score" if market_implied else "projected score"} {proj}') if proj else 'Platinum Rose projection'
+    t.append(_tile('Market-implied result' if market_implied else 'Our projected result', mv, msub,
+                   'The implied result from the saved Bookmaker line.' if market_implied else
                    'Our written projection of the final margin (an analyst estimate, not a computer model).'))
+    baseline = 'the captured market margin' if market_implied else 'our projection'
     if cush is None:
         csub = 'needs a projection'
     elif cush > 0:
-        csub = f'our projection beats the contest line by {pts(cush, False)}'
+        csub = f'{baseline} beats the contest line by {pts(cush, False)}'
     elif cush < 0:
-        csub = f'our projection falls {pts(-cush, False)} short of covering'
+        csub = f'{baseline} falls {pts(-cush, False)} short of covering'
     else:
-        csub = 'our projection lands exactly on the line'
+        csub = f'{baseline} lands exactly on the line'
     t.append(_tile('Room to cover', (pts(cush) + ' pts') if cush is not None else '—', H(csub),
                    'Projected margin compared with the contest line. Bigger positive room means more cushion if the game goes a little differently than expected.',
                    _tone(cush)))
@@ -431,7 +434,7 @@ def game_header(a, h, rows, tl, full_name):
     return f'<div class="gh">{big(a)}<div class="gh-mid">{tbl}</div>{big(h)}</div>'
 
 
-def game_header4(a, h, info, ranks, links, n_sides, tl, full_name, proj_html=''):
+def game_header4(a, h, info, ranks, links, n_sides, tl, full_name, proj_html='', *, market_implied=False):
     """Logo header: contest/market lines under each logo; center = ranking + jump links.
     info: {team: [(label, value_html)]}; ranks: [dict(team, rank, score, conf, status)]; links: [(label, href)]."""
     def team(t):
@@ -447,7 +450,9 @@ def game_header4(a, h, info, ranks, links, n_sides, tl, full_name, proj_html='')
         rk += (f'<div class="sc4-rk{" pick" if r.get("status") else ""}"><span class="sc4-rk-t">{tl(r["team"])}{H(r["team"])}</span>'
                f'<span class="sc4-rk-n">{rank}</span>{score}{conf}{st}</div>')
     lk = ''.join(f'<a href="{H(href)}">{H(lbl)}</a>' for lbl, href in links)
-    pj = (f'<div class="sc4-ghc-t">Projected score</div><div class="sc4-pj" title="Our written projection of the final score (an analyst estimate, not a computer model)">{proj_html}</div>'
+    score_label = 'Market-implied score' if market_implied else 'Projected score'
+    score_title = 'Implied score from the saved Bookmaker spread and scoring line' if market_implied else 'Our written projection of the final score (an analyst estimate, not a computer model)'
+    pj = (f'<div class="sc4-ghc-t">{score_label}</div><div class="sc4-pj" title="{score_title}">{proj_html}</div>'
           if proj_html else '')
     center = (f'<div class="gh-mid sc4-ghc">{pj}<div class="sc4-ghc-t">Contest ranking</div>{rk}'
               f'<div class="sc4-ghc-t">Jump to</div><div class="sc4-links">{lk}</div></div>')

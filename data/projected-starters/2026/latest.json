@@ -2,7 +2,7 @@
   "meta": {
     "schema": "projected_starters_snapshot_v1",
     "season": 2026,
-    "generated_at": "2026-12-11T04:54:13.430Z",
+    "generated_at": "2026-12-12T17:08:14.885Z",
     "source_policy": "manual_depth_chart_rows_plus_local_availability_starter_language",
     "superseded_week1_locks": [
       "GB MarShawn Lloyd RB",
@@ -14,30 +14,25 @@
     ],
     "availability_vetoes": [
       "ARI Gardner Minshew II QB (IR)",
-      "ARI Carson Beck QB (OUT)",
-      "ARI Jeremiyah Love RB (IR)",
-      "ARI Bam Knight RB (OUT)",
       "ARI Michael Wilson WR (IR)",
       "ARI Kendrick Bourne WR (IR)",
-      "ARI Jon Gaines II G (OUT)",
-      "ARI Max Melton CB (OUT)",
       "ARI Andrew Wingard S (IR)",
       "MIN Carson Wentz QB (OUT)",
       "MIN Max Brosmer QB (OUT)",
       "MIN Demond Claiborne RB (IR)",
       "MIN Myles Price WR (OUT)",
-      "MIN Andrew Van Ginkel LB (OUT)",
-      "MIN Isaiah Rodgers CB (OUT)",
+      "MIN Andrew Van Ginkel LB (IR)",
       "TB Kenny Gainwell RB (IR)",
+      "TB Antoine Winfield Jr. S (OUT)",
       "BAL Lamar Jackson QB (IR)",
-      "MIA Malik Willis QB (IR)",
+      "CLE Quinshon Judkins RB (OUT)",
       "NYG Jaxson Dart QB (IR)",
       "PHI Jalen Hurts QB (IR)"
     ],
-    "player_count": 178,
+    "player_count": 160,
     "manual_row_count": 166,
     "eligible_manual_row_count": 160,
-    "estimated_row_count": 22,
+    "estimated_row_count": 0,
     "withheld_named_manual_row_count": 6,
     "human_review_approved_count": 206,
     "human_review_rejected_count": 0,
@@ -59,16 +54,16 @@
     },
     "inputs": {
       "availability": {
-        "path": "data/player-availability/latest.json",
-        "generated_at": "2026-12-11T04:54:09.456Z",
+        "path": "data\\player-availability\\latest.json",
+        "generated_at": "2026-12-12T17:07:18.746Z",
         "evidence_validation_status": "pass"
       },
       "named_status_review": {
-        "path": "data/projected-starters/2026/named-status-review.json",
+        "path": "data\\projected-starters\\2026\\named-status-review.json",
         "reviewed_at": "2026-10-10T00:00:00-07:00",
         "validation_status": "pass"
       },
-      "manual_directory": "data/projected-starters/2026/manual"
+      "manual_directory": "data\\projected-starters\\2026\\manual"
     },
     "recommendation_status": "research_context_only_not_picks",
     "guardrails": {
@@ -172,6 +167,9 @@
       "coverage_status": "manual_and_estimated_signals",
       "known": [
         "Jacoby Brissett QB",
+        "Carson Beck QB",
+        "Jeremiyah Love RB",
+        "Bam Knight RB",
         "Tyler Allgeier RB",
         "Evan Hull RB",
         "Simi Fehoko WR",
@@ -182,6 +180,7 @@
         "Jayden Williams OT",
         "Isaac Seumalo G",
         "Hjalte Froholdt C",
+        "Jon Gaines II G",
         "Hayden Conner G",
         "Elijah Wilkinson OT",
         "Walter Nolen III DT",
@@ -191,6 +190,7 @@
         "Josh Sweat LB",
         "Mack Wilson Sr. LB",
         "Jack Gibbens LB",
+        "Max Melton CB",
         "Denzel Burke CB",
         "Garrett Williams CB",
         "Budda Baker S",
@@ -199,9 +199,7 @@
         "Josh Johnson QB",
         "Kedon Slovis QB"
       ],
-      "estimated": [
-        "Ke'Shawn Williams WR"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -475,7 +473,7 @@
           "human_review_decided_at": "2026-09-16T03:10:05.798Z",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -714,7 +712,7 @@
           "source_file": "ari-depth-chart-2026-10-27.json",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -786,7 +784,7 @@
           "role": "starter",
           "starter_confidence": 0.7,
           "roster_confidence": 0.95,
-          "source_count": 3,
+          "source_count": 2,
           "sources": [
             {
               "source": "qb-starters-2026-w11.json",
@@ -801,20 +799,12 @@
               "source_url": "https://x.com/fantasycouch/status/2123946936550244760",
               "published_at": "2026-11-21T01:09:45Z",
               "evidence": "Fantasy Couch: ARI QB Carson Beck (back) is Questionable; Josh Johnson is set to start at QB @ KC."
-            },
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-03T16:05:00.000Z",
-              "evidence": "Cardinals head coach Mike LaFleur said Monday that Kedon Slovis rather than Johnson will start Sunday versus the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports."
             }
           ],
           "evidence_tags": [
             "manual_projection",
             "week11_qb_correction",
-            "qb_conflict",
-            "starter"
+            "qb_conflict"
           ],
           "impact_bucket": "qb_major",
           "needs_human_review": true,
@@ -828,7 +818,7 @@
           "player_name": "Bam Knight",
           "position": "RB",
           "unit": "offense",
-          "role": "unavailable",
+          "role": "rotation",
           "starter_confidence": 0.55,
           "roster_confidence": 0.9,
           "source_count": 2,
@@ -843,18 +833,12 @@
           ],
           "evidence_tags": [
             "manual_projection",
-            "manual_all_position_depth_chart",
-            "availability_veto"
+            "manual_all_position_depth_chart"
           ],
           "impact_bucket": "rb_major",
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "ari-depth-chart-2026-10-27.json",
-          "availability_veto": {
-            "status": "OUT",
-            "published_at": "2026-12-07T16:06:00.000Z",
-            "source": "ESPN injuries API"
-          }
+          "source_file": "ari-depth-chart-2026-10-27.json"
         },
         {
           "id": "starter_cde44794978ebedf",
@@ -863,7 +847,7 @@
           "player_name": "Jeremiyah Love",
           "position": "RB",
           "unit": "offense",
-          "role": "unavailable",
+          "role": "starter",
           "starter_confidence": 0.5,
           "roster_confidence": 0.9,
           "source_count": 2,
@@ -879,18 +863,12 @@
           "evidence_tags": [
             "manual_projection",
             "manual_all_position_depth_chart",
-            "independent_depth_chart_review",
-            "availability_veto"
+            "independent_depth_chart_review"
           ],
           "impact_bucket": "rb_major",
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "ari-depth-chart-2026-10-27.json",
-          "availability_veto": {
-            "status": "IR",
-            "published_at": "2026-12-07T22:02:00.000Z",
-            "source": "ESPN injuries API"
-          }
+          "source_file": "ari-depth-chart-2026-10-27.json"
         },
         {
           "id": "starter_a4736d4718756e12",
@@ -958,7 +936,7 @@
           "player_name": "Jon Gaines II",
           "position": "G",
           "unit": "offensive_line",
-          "role": "unavailable",
+          "role": "starter",
           "starter_confidence": 0.5,
           "roster_confidence": 0.9,
           "source_count": 2,
@@ -973,18 +951,12 @@
           ],
           "evidence_tags": [
             "manual_projection",
-            "manual_all_position_depth_chart",
-            "availability_veto"
+            "manual_all_position_depth_chart"
           ],
           "impact_bucket": "oline",
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "ari-depth-chart-2026-10-27.json",
-          "availability_veto": {
-            "status": "OUT",
-            "published_at": "2026-12-08T12:18:00.000Z",
-            "source": "ESPN injuries API"
-          }
+          "source_file": "ari-depth-chart-2026-10-27.json"
         },
         {
           "id": "starter_fadc760cd855a522",
@@ -1017,7 +989,7 @@
           "source_file": "ari-depth-chart-2026-10-27.json",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -1083,40 +1055,13 @@
           "human_review_decided_at": "2026-09-16T03:10:05.798Z"
         },
         {
-          "id": "starter_c7ce43d057fd46b1",
-          "team": "ARI",
-          "team_nick": "Cardinals",
-          "player_name": "Ke'Shawn Williams",
-          "position": "WR",
-          "unit": "offense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-01T21:22:00.000Z",
-              "evidence": "The Cardinals signed Williams on Tuesday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "skill_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
-        },
-        {
           "id": "starter_59a00466c510515c",
           "team": "ARI",
           "team_nick": "Cardinals",
           "player_name": "Max Melton",
           "position": "CB",
           "unit": "defense",
-          "role": "unavailable",
+          "role": "starter",
           "starter_confidence": 0.4,
           "roster_confidence": 0.9,
           "source_count": 2,
@@ -1131,18 +1076,12 @@
           ],
           "evidence_tags": [
             "manual_projection",
-            "manual_all_position_depth_chart",
-            "availability_veto"
+            "manual_all_position_depth_chart"
           ],
           "impact_bucket": "secondary",
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "ari-depth-chart-2026-10-27.json",
-          "availability_veto": {
-            "status": "OUT",
-            "published_at": "2026-12-08T12:18:00.000Z",
-            "source": "ESPN injuries API"
-          }
+          "source_file": "ari-depth-chart-2026-10-27.json"
         },
         {
           "id": "starter_2e9993463e99950c",
@@ -1211,7 +1150,7 @@
           "player_name": "Carson Beck",
           "position": "QB",
           "unit": "offense",
-          "role": "unavailable",
+          "role": "backup",
           "starter_confidence": 0.3,
           "roster_confidence": 0.9,
           "source_count": 2,
@@ -1227,18 +1166,12 @@
           "evidence_tags": [
             "manual_all_position_depth_chart",
             "manual_projection",
-            "week11_qb_correction",
-            "availability_veto"
+            "week11_qb_correction"
           ],
           "impact_bucket": "qb_major",
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "ari-depth-chart-2026-10-27.json",
-          "availability_veto": {
-            "status": "OUT",
-            "published_at": "2026-12-08T12:18:00.000Z",
-            "source": "ESPN injuries API"
-          }
+          "source_file": "ari-depth-chart-2026-10-27.json"
         },
         {
           "id": "starter_a5665ce82562198e",
@@ -1330,7 +1263,7 @@
           "source_file": "ari-depth-chart-2026-10-27.json",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -1370,13 +1303,8 @@
       "named_status_reviews": [],
       "unavailable": [
         "Gardner Minshew II QB",
-        "Carson Beck QB",
-        "Jeremiyah Love RB",
-        "Bam Knight RB",
         "Michael Wilson WR",
         "Kendrick Bourne WR",
-        "Jon Gaines II G",
-        "Max Melton CB",
         "Andrew Wingard S"
       ]
     },
@@ -1388,9 +1316,7 @@
         "Andy Dalton QB",
         "Bijan Robinson RB"
       ],
-      "estimated": [
-        "Sydney Brown S"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -1405,7 +1331,7 @@
           "role": "starter",
           "starter_confidence": 0.95,
           "roster_confidence": 0.95,
-          "source_count": 2,
+          "source_count": 1,
           "sources": [
             {
               "source": "week-usage-locks.json",
@@ -1413,20 +1339,11 @@
               "source_url": null,
               "published_at": null,
               "evidence": "Week 13 2026 usage leader at QB for ATL (usage score 40.0 vs runner-up 1.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-            },
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-09T17:16:00.000Z",
-              "evidence": "Atlanta head coach Kevin Stefanski confirmed Wednesday that Dalton will start at quarterback in Sunday's game against the Browns, while Daniel Jones will be called up from the practice squad to serve as his backup, Will McFadden of the Falcons' official site reports."
             }
           ],
           "evidence_tags": [
             "locked_starter",
-            "weekly_usage_dominant",
-            "starter",
-            "competition"
+            "weekly_usage_dominant"
           ],
           "impact_bucket": "qb_major",
           "needs_human_review": false,
@@ -1463,33 +1380,6 @@
           "source_file": "week1-usage-locks.json",
           "human_review_decision": "approved",
           "human_review_decided_at": "2026-09-16T03:10:05.798Z"
-        },
-        {
-          "id": "starter_8d5e48f8389286f7",
-          "team": "ATL",
-          "team_nick": "Falcons",
-          "player_name": "Sydney Brown",
-          "position": "S",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-09T20:49:00.000Z",
-              "evidence": "The Falcons signed Brown (calf) to a two-year contract extension Wednesday, Tori McElhaney of the Falcons' official site reports."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -1501,9 +1391,7 @@
       "known": [
         "Jacoby Brissett QB"
       ],
-      "estimated": [
-        "Riley Patterson PK"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -1539,7 +1427,7 @@
           "source_file": "week1-usage-locks.json",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -1578,33 +1466,6 @@
           "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
           "source_file": "qb-starters-2026-w11.json"
-        },
-        {
-          "id": "starter_167c9f7601c6e936",
-          "team": "BAL",
-          "team_nick": "Ravens",
-          "player_name": "Riley Patterson",
-          "position": "PK",
-          "unit": "special_teams",
-          "role": "likely_starter_or_primary",
-          "starter_confidence": 0.7,
-          "roster_confidence": 0.66,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-10T00:09:00.000Z",
-              "evidence": "Patterson could be nearing the end of his time as Baltimore's starting kicker, Ryan Mink of the Ravens' official website reports."
-            }
-          ],
-          "evidence_tags": [
-            "starter"
-          ],
-          "impact_bucket": "starter_uncertain",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": [],
@@ -1962,13 +1823,9 @@
       "team_name": "Cleveland Browns",
       "coverage_status": "manual_and_estimated_signals",
       "known": [
-        "Shedeur Sanders QB",
-        "Quinshon Judkins RB"
+        "Shedeur Sanders QB"
       ],
-      "estimated": [
-        "Zaire Mitchell-Paden TE",
-        "Easton Mascarenas-Arnold LB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -2011,7 +1868,7 @@
           "player_name": "Quinshon Judkins",
           "position": "RB",
           "unit": "offense",
-          "role": "starter",
+          "role": "unavailable",
           "starter_confidence": 0.8,
           "roster_confidence": 0.85,
           "source_count": 1,
@@ -2026,71 +1883,26 @@
           ],
           "evidence_tags": [
             "locked_starter",
-            "week1_usage_dominant"
+            "week1_usage_dominant",
+            "availability_veto"
           ],
           "impact_bucket": "rb_major",
-          "needs_human_review": false,
+          "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week1-usage-locks.json",
           "human_review_decision": "approved",
-          "human_review_decided_at": "2026-09-16T03:10:05.798Z"
-        },
-        {
-          "id": "starter_1d35a44e3da61070",
-          "team": "CLE",
-          "team_nick": "Browns",
-          "player_name": "Easton Mascarenas-Arnold",
-          "position": "LB",
-          "unit": "defense",
-          "role": "likely_starter_or_primary",
-          "starter_confidence": 0.7,
-          "roster_confidence": 0.66,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-07T22:32:00.000Z",
-              "evidence": "Mascarenas-Arnold is expected move into a starting role at linebacker after Carson Schwesinger sustained a season-ending leg fracture in Sunday's 27-10 win over the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports."
-            }
-          ],
-          "evidence_tags": [
-            "starter"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
-        },
-        {
-          "id": "starter_bd338f58d5c6bdb8",
-          "team": "CLE",
-          "team_nick": "Browns",
-          "player_name": "Zaire Mitchell-Paden",
-          "position": "TE",
-          "unit": "offense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-08T20:12:00.000Z",
-              "evidence": "The Browns signed Mitchell-Paden to the active roster off the practice squad Tuesday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "skill_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
+          "human_review_decided_at": "2026-09-16T03:10:05.798Z",
+          "availability_veto": {
+            "status": "OUT",
+            "published_at": "2026-12-12T20:45:25.000Z",
+            "source": "FantasyPros injuries API"
+          }
         }
       ],
-      "named_status_reviews": []
+      "named_status_reviews": [],
+      "unavailable": [
+        "Quinshon Judkins RB"
+      ]
     },
     "DAL": {
       "team": "DAL",
@@ -2175,9 +1987,7 @@
       "known": [
         "Bo Nix QB"
       ],
-      "estimated": [
-        "Ja'Quan McMillian CB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -2210,33 +2020,6 @@
           "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week1-usage-locks.json"
-        },
-        {
-          "id": "starter_fe9e11a9bd57e926",
-          "team": "DEN",
-          "team_nick": "Broncos",
-          "player_name": "Ja'Quan McMillian",
-          "position": "CB",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-03T19:28:00.000Z",
-              "evidence": "McMillian and the Broncos agreed Thursday on a four-year, $52 million contract extension, Ian Rapoport of NFL Network reports."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -2441,10 +2224,7 @@
       "known": [
         "C.J. Stroud QB"
       ],
-      "estimated": [
-        "Woody Marks RB",
-        "Chad Muma LB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -2477,62 +2257,6 @@
           "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week1-usage-locks.json"
-        },
-        {
-          "id": "starter_062fe86118b46391",
-          "team": "HOU",
-          "team_nick": "Texans",
-          "player_name": "Woody Marks",
-          "position": "RB",
-          "unit": "offense",
-          "role": "likely_starter_or_primary",
-          "starter_confidence": 0.7,
-          "roster_confidence": 0.66,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-09T17:58:00.000Z",
-              "evidence": "Marks is in line to serve as the Texans' lead back for Sunday's game against the Commanders and beyond after David Montgomery was placed on injured reserve Wednesday with what Adam Schefter of ESPN relays is a season-ending foot injury, DJ Bien-Aime of ESPN.com reports."
-            }
-          ],
-          "evidence_tags": [
-            "starter"
-          ],
-          "impact_bucket": "skill_major",
-          "needs_human_review": false,
-          "confidence_basis": "local_availability_starter_language",
-          "human_review_decision": "approved",
-          "human_review_decided_at": "2026-10-15T15:08:48.411Z"
-        },
-        {
-          "id": "starter_318bf6c2947c2af8",
-          "team": "HOU",
-          "team_nick": "Texans",
-          "player_name": "Chad Muma",
-          "position": "LB",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-05T19:56:00.000Z",
-              "evidence": "The Texans signed Muma off the practice squad to the active roster Saturday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -2546,10 +2270,7 @@
         "Jonathan Taylor RB",
         "Tyler Warren TE"
       ],
-      "estimated": [
-        "Anthony Richardson Sr. QB",
-        "Carl Lawson DE"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -2582,36 +2303,6 @@
           "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week1-usage-locks.json"
-        },
-        {
-          "id": "starter_40a84377f9a02617",
-          "team": "IND",
-          "team_nick": "Colts",
-          "player_name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "unit": "offense",
-          "role": "likely_starter_or_primary",
-          "starter_confidence": 0.9,
-          "roster_confidence": 0.86,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-07T19:46:00.000Z",
-              "evidence": "Colts coach Shane Steichen said Monday that Richardson is expected to remain the starting quarterback for the rest of the season, Jake Arthur of Colts Roundtable reports."
-            }
-          ],
-          "evidence_tags": [
-            "starter",
-            "primary_role"
-          ],
-          "impact_bucket": "qb_major",
-          "needs_human_review": false,
-          "confidence_basis": "local_availability_starter_language",
-          "human_review_decision": "approved",
-          "human_review_decided_at": "2026-09-16T03:10:05.798Z"
         },
         {
           "id": "starter_c93c6235bc0ae1d5",
@@ -2674,33 +2365,6 @@
           "source_file": "week1-usage-locks.json",
           "human_review_decision": "approved",
           "human_review_decided_at": "2026-09-16T03:10:05.798Z"
-        },
-        {
-          "id": "starter_9bd2fff24d6670ff",
-          "team": "IND",
-          "team_nick": "Colts",
-          "player_name": "Carl Lawson",
-          "position": "DE",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-11-25T01:32:00.000Z",
-              "evidence": "Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_front_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -2791,9 +2455,7 @@
         "Patrick Mahomes QB",
         "Kenneth Walker III RB"
       ],
-      "estimated": [
-        "John FitzPatrick TE"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -2857,33 +2519,6 @@
           "source_file": "week1-usage-locks.json",
           "human_review_decision": "approved",
           "human_review_decided_at": "2026-09-16T03:10:05.798Z"
-        },
-        {
-          "id": "starter_a666fc9b814a1387",
-          "team": "KC",
-          "team_nick": "Chiefs",
-          "player_name": "John FitzPatrick",
-          "position": "TE",
-          "unit": "offense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-03T02:26:00.000Z",
-              "evidence": "The Chiefs signed FitzPatrick to their active roster from the practice squad Wednesday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "skill_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -2896,9 +2531,7 @@
         "Fernando Mendoza QB",
         "Ashton Jeanty RB"
       ],
-      "estimated": [
-        "Carter Runyon TE"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -2964,33 +2597,6 @@
           "source_file": "week1-usage-locks.json",
           "human_review_decision": "approved",
           "human_review_decided_at": "2026-09-16T03:10:05.798Z"
-        },
-        {
-          "id": "starter_40817be2ee050f9e",
-          "team": "LV",
-          "team_nick": "Raiders",
-          "player_name": "Carter Runyon",
-          "position": "TE",
-          "unit": "offense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-11-29T01:02:00.000Z",
-              "evidence": "The Raiders signed Runyon from the practice squad Saturday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "skill_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -3182,11 +2788,10 @@
       "team_name": "Miami Dolphins",
       "coverage_status": "manual_and_estimated_signals",
       "known": [
-        "Kyle McCord QB"
+        "Kyle McCord QB",
+        "Malik Willis QB"
       ],
-      "estimated": [
-        "Tyrique Stevenson Sr. CB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -3198,7 +2803,7 @@
           "player_name": "Malik Willis",
           "position": "QB",
           "unit": "offense",
-          "role": "unavailable",
+          "role": "starter",
           "starter_confidence": 0.95,
           "roster_confidence": 0.95,
           "source_count": 1,
@@ -3213,18 +2818,12 @@
           ],
           "evidence_tags": [
             "locked_starter",
-            "week1_usage_dominant",
-            "availability_veto"
+            "week1_usage_dominant"
           ],
           "impact_bucket": "qb_major",
-          "needs_human_review": true,
+          "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "week1-usage-locks.json",
-          "availability_veto": {
-            "status": "IR",
-            "published_at": "2026-12-10T21:36:00.000Z",
-            "source": "ESPN injuries API"
-          }
+          "source_file": "week1-usage-locks.json"
         },
         {
           "id": "starter_d45fb6efa8a65efc",
@@ -3236,7 +2835,7 @@
           "role": "starter",
           "starter_confidence": 0.9,
           "roster_confidence": 0.95,
-          "source_count": 3,
+          "source_count": 2,
           "sources": [
             {
               "source": "qb-starters-2026-w11.json",
@@ -3251,57 +2850,19 @@
               "source_url": "https://www.lanacion.com.ar/usa/dolphins-backup-kyle-mccord-shows-promise-in-first-nfl-start-in-place-of-the-injured-malik-willis-nid16112026/",
               "published_at": null,
               "evidence": "Malik Willis on IR (11/16); McCord started Week 10 (AP)."
-            },
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-09T16:56:00.000Z",
-              "evidence": "Head coach Jeff Hafley said that McCord will share first-team reps at quarterback with Malik Willis (core) during Wednesday's practice, Travis Wingfield of the Dolphins' official site reports."
             }
           ],
           "evidence_tags": [
             "manual_projection",
-            "week11_qb_correction",
-            "starter"
+            "week11_qb_correction"
           ],
           "impact_bucket": "qb_major",
           "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
           "source_file": "qb-starters-2026-w11.json"
-        },
-        {
-          "id": "starter_70a2142281547a2f",
-          "team": "MIA",
-          "team_nick": "Dolphins",
-          "player_name": "Tyrique Stevenson Sr.",
-          "position": "CB",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-11T01:29:00.000Z",
-              "evidence": "The Dolphins signed Stevenson on Thursday, Ian Rapoport of NFL Network reports."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
-      "named_status_reviews": [],
-      "unavailable": [
-        "Malik Willis QB"
-      ]
+      "named_status_reviews": []
     },
     "MIN": {
       "team": "MIN",
@@ -3328,6 +2889,7 @@
         "Dallas Turner LB",
         "Blake Cashman LB",
         "Eric Wilson LB",
+        "Isaiah Rodgers CB",
         "Byron Murphy Jr. CB",
         "Jay Ward CB",
         "Joshua Metellus S",
@@ -3583,9 +3145,9 @@
           "confidence_basis": "manual_depth_chart",
           "source_file": "min-depth-chart-2026-10-27.json",
           "availability_veto": {
-            "status": "OUT",
-            "published_at": "2026-12-10T23:48:00.000Z",
-            "source": "ESPN injuries API"
+            "status": "IR",
+            "published_at": "2026-12-09T08:00:00.000Z",
+            "source": "FantasyPros injuries API"
           }
         },
         {
@@ -3711,7 +3273,7 @@
           "player_name": "Isaiah Rodgers",
           "position": "CB",
           "unit": "defense",
-          "role": "unavailable",
+          "role": "starter",
           "starter_confidence": 0.85,
           "roster_confidence": 0.9,
           "source_count": 2,
@@ -3726,18 +3288,12 @@
           ],
           "evidence_tags": [
             "manual_projection",
-            "manual_all_position_depth_chart",
-            "availability_veto"
+            "manual_all_position_depth_chart"
           ],
           "impact_bucket": "secondary",
-          "needs_human_review": true,
+          "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "min-depth-chart-2026-10-27.json",
-          "availability_veto": {
-            "status": "OUT",
-            "published_at": "2026-12-10T23:48:00.000Z",
-            "source": "ESPN injuries API"
-          }
+          "source_file": "min-depth-chart-2026-10-27.json"
         },
         {
           "id": "starter_a6692093b32472fc",
@@ -4212,8 +3768,8 @@
           "source_file": "min-depth-chart-2026-10-27.json",
           "availability_veto": {
             "status": "OUT",
-            "published_at": "2026-12-10T23:48:00.000Z",
-            "source": "ESPN injuries API"
+            "published_at": "2026-12-09T08:00:00.000Z",
+            "source": "FantasyPros injuries API"
           }
         },
         {
@@ -4278,8 +3834,8 @@
           "human_review_decided_at": "2026-09-16T03:10:05.798Z",
           "availability_veto": {
             "status": "OUT",
-            "published_at": "2026-12-11T00:35:00.000Z",
-            "source": "ESPN injuries API"
+            "published_at": "2026-12-11T07:50:02.000Z",
+            "source": "FantasyPros injuries API"
           }
         },
         {
@@ -4314,7 +3870,7 @@
           "source_file": "min-depth-chart-2026-10-27.json",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:02.000Z",
+            "published_at": "2026-12-13T01:00:03.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -4349,7 +3905,7 @@
           "source_file": "min-depth-chart-2026-10-27.json",
           "availability_veto": {
             "status": "OUT",
-            "published_at": "2026-12-10T23:50:02.000Z",
+            "published_at": "2026-12-11T07:50:02.000Z",
             "source": "FantasyPros injuries API"
           }
         }
@@ -4360,8 +3916,7 @@
         "Max Brosmer QB",
         "Demond Claiborne RB",
         "Myles Price WR",
-        "Andrew Van Ginkel LB",
-        "Isaiah Rodgers CB"
+        "Andrew Van Ginkel LB"
       ]
     },
     "NE": {
@@ -4447,9 +4002,7 @@
       "known": [
         "Spencer Rattler QB"
       ],
-      "estimated": [
-        "Christian Braswell CB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -4482,33 +4035,6 @@
           "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week-usage-locks.json"
-        },
-        {
-          "id": "starter_6fd3643b7a915a20",
-          "team": "NO",
-          "team_nick": "Saints",
-          "player_name": "Christian Braswell",
-          "position": "CB",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-08T01:12:00.000Z",
-              "evidence": "The Saints signed Braswell from the Eagles' practice squad to the active roster Monday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -4556,7 +4082,7 @@
           "source_file": "week1-usage-locks.json",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -4620,7 +4146,7 @@
           "role": "starter",
           "starter_confidence": 0.95,
           "roster_confidence": 0.95,
-          "source_count": 2,
+          "source_count": 1,
           "sources": [
             {
               "source": "week1-usage-locks.json",
@@ -4628,19 +4154,11 @@
               "source_url": null,
               "published_at": null,
               "evidence": "Week 1 2026 usage leader at QB for NYJ (usage score 24.0 vs runner-up 0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-            },
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-07T19:21:00.000Z",
-              "evidence": "When asked Monday if Cade Klubnik would get playing time over the final five weeks of the season, Jets coach Aaron Glenn said Smith will remain the starting quarterback for as long as he's healthy, Rich Cimini of ESPN.com reports."
             }
           ],
           "evidence_tags": [
             "locked_starter",
-            "week1_usage_dominant",
-            "starter"
+            "week1_usage_dominant"
           ],
           "impact_bucket": "qb_major",
           "needs_human_review": false,
@@ -4690,9 +4208,7 @@
         "Saquon Barkley RB",
         "Eli Stowers TE"
       ],
-      "estimated": [
-        "Mason Reiger LB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -4757,7 +4273,7 @@
           "source_file": "week1-usage-locks.json",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -4825,33 +4341,6 @@
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week-usage-locks.json"
-        },
-        {
-          "id": "starter_53c1dd775a42899b",
-          "team": "PHI",
-          "team_nick": "Eagles",
-          "player_name": "Mason Reiger",
-          "position": "LB",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-10T19:36:00.000Z",
-              "evidence": "Reiger signed with the Eagles on Thursday."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": [],
@@ -4942,9 +4431,7 @@
       "known": [
         "Brock Purdy QB"
       ],
-      "estimated": [
-        "Brandin Cooks WR"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -4977,33 +4464,6 @@
           "needs_human_review": false,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week1-usage-locks.json"
-        },
-        {
-          "id": "starter_7e6d5f2a0c7f9fda",
-          "team": "SF",
-          "team_nick": "49ers",
-          "player_name": "Brandin Cooks",
-          "position": "WR",
-          "unit": "offense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-09T20:42:00.000Z",
-              "evidence": "Cooks was promoted to the 49ers' active roster Wednesday, Adam Schefter of ESPN reports."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "skill_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -5054,14 +4514,11 @@
         "Jacob Parrish CB",
         "Keionte Scott CB",
         "Tykee Smith S",
-        "Antoine Winfield Jr. S",
         "Ifeatu Melifonwu S",
         "Chase McLaughlin K",
         "Riley Dixon P"
       ],
-      "estimated": [
-        "Josh Williams RB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -5775,7 +5232,7 @@
           "player_name": "Antoine Winfield Jr.",
           "position": "S",
           "unit": "defense",
-          "role": "starter",
+          "role": "unavailable",
           "starter_confidence": 0.55,
           "roster_confidence": 0.9,
           "source_count": 2,
@@ -5790,12 +5247,18 @@
           ],
           "evidence_tags": [
             "manual_projection",
-            "manual_all_position_depth_chart"
+            "manual_all_position_depth_chart",
+            "availability_veto"
           ],
           "impact_bucket": "secondary",
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
-          "source_file": "tb-depth-chart-2026-10-27.json"
+          "source_file": "tb-depth-chart-2026-10-27.json",
+          "availability_veto": {
+            "status": "OUT",
+            "published_at": "2026-12-11T08:00:00.000Z",
+            "source": "FantasyPros injuries API"
+          }
         },
         {
           "id": "starter_67e5b402e1b35220",
@@ -5859,7 +5322,7 @@
           "human_review_decided_at": "2026-09-16T03:10:05.798Z",
           "availability_veto": {
             "status": "IR",
-            "published_at": "2026-12-11T04:50:01.000Z",
+            "published_at": "2026-12-13T01:00:02.000Z",
             "source": "FantasyPros injuries API"
           }
         },
@@ -5891,33 +5354,6 @@
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
           "source_file": "tb-depth-chart-2026-10-27.json"
-        },
-        {
-          "id": "starter_d9fb4f5678ec17bd",
-          "team": "TB",
-          "team_nick": "Buccaneers",
-          "player_name": "Josh Williams",
-          "position": "RB",
-          "unit": "offense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-09T16:46:00.000Z",
-              "evidence": "The Buccaneers signed Williams off their practice squad Wednesday, Brianna Dix of the team's official site reports."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "skill_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         },
         {
           "id": "starter_1be14addd007457b",
@@ -6069,7 +5505,8 @@
       ],
       "named_status_reviews": [],
       "unavailable": [
-        "Kenny Gainwell RB"
+        "Kenny Gainwell RB",
+        "Antoine Winfield Jr. S"
       ]
     },
     "TEN": {
@@ -6080,9 +5517,7 @@
         "Daniel Bellinger TE",
         "Cam Ward QB"
       ],
-      "estimated": [
-        "Tatum Bethune LB"
-      ],
+      "estimated": [],
       "missing": [
         "independent second-source depth-chart reconciliation"
       ],
@@ -6144,33 +5579,6 @@
           "needs_human_review": true,
           "confidence_basis": "manual_depth_chart",
           "source_file": "week-usage-locks.json"
-        },
-        {
-          "id": "starter_1b412348e727f9a1",
-          "team": "TEN",
-          "team_nick": "Titans",
-          "player_name": "Tatum Bethune",
-          "position": "LB",
-          "unit": "defense",
-          "role": "roster_depth_signal",
-          "starter_confidence": 0.42,
-          "roster_confidence": 0.6,
-          "source_count": 1,
-          "sources": [
-            {
-              "source": "ESPN injuries API",
-              "source_type": "structured_injury",
-              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-              "published_at": "2026-12-01T01:38:00.000Z",
-              "evidence": "The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports."
-            }
-          ],
-          "evidence_tags": [
-            "roster_signal"
-          ],
-          "impact_bucket": "defensive_major",
-          "needs_human_review": true,
-          "confidence_basis": "local_availability_starter_language"
         }
       ],
       "named_status_reviews": []
@@ -6318,7 +5726,7 @@
       "source_file": "ari-depth-chart-2026-10-27.json",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -6329,7 +5737,7 @@
       "player_name": "Carson Beck",
       "position": "QB",
       "unit": "offense",
-      "role": "unavailable",
+      "role": "backup",
       "starter_confidence": 0.3,
       "roster_confidence": 0.9,
       "source_count": 2,
@@ -6345,18 +5753,12 @@
       "evidence_tags": [
         "manual_all_position_depth_chart",
         "manual_projection",
-        "week11_qb_correction",
-        "availability_veto"
+        "week11_qb_correction"
       ],
       "impact_bucket": "qb_major",
       "needs_human_review": true,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "ari-depth-chart-2026-10-27.json",
-      "availability_veto": {
-        "status": "OUT",
-        "published_at": "2026-12-08T12:18:00.000Z",
-        "source": "ESPN injuries API"
-      }
+      "source_file": "ari-depth-chart-2026-10-27.json"
     },
     {
       "id": "starter_cde44794978ebedf",
@@ -6365,7 +5767,7 @@
       "player_name": "Jeremiyah Love",
       "position": "RB",
       "unit": "offense",
-      "role": "unavailable",
+      "role": "starter",
       "starter_confidence": 0.5,
       "roster_confidence": 0.9,
       "source_count": 2,
@@ -6381,18 +5783,12 @@
       "evidence_tags": [
         "manual_projection",
         "manual_all_position_depth_chart",
-        "independent_depth_chart_review",
-        "availability_veto"
+        "independent_depth_chart_review"
       ],
       "impact_bucket": "rb_major",
       "needs_human_review": true,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "ari-depth-chart-2026-10-27.json",
-      "availability_veto": {
-        "status": "IR",
-        "published_at": "2026-12-07T22:02:00.000Z",
-        "source": "ESPN injuries API"
-      }
+      "source_file": "ari-depth-chart-2026-10-27.json"
     },
     {
       "id": "starter_aad25a558a5d792b",
@@ -6401,7 +5797,7 @@
       "player_name": "Bam Knight",
       "position": "RB",
       "unit": "offense",
-      "role": "unavailable",
+      "role": "rotation",
       "starter_confidence": 0.55,
       "roster_confidence": 0.9,
       "source_count": 2,
@@ -6416,18 +5812,12 @@
       ],
       "evidence_tags": [
         "manual_projection",
-        "manual_all_position_depth_chart",
-        "availability_veto"
+        "manual_all_position_depth_chart"
       ],
       "impact_bucket": "rb_major",
       "needs_human_review": true,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "ari-depth-chart-2026-10-27.json",
-      "availability_veto": {
-        "status": "OUT",
-        "published_at": "2026-12-07T16:06:00.000Z",
-        "source": "ESPN injuries API"
-      }
+      "source_file": "ari-depth-chart-2026-10-27.json"
     },
     {
       "id": "starter_a27e3f1fecab167c",
@@ -6523,7 +5913,7 @@
       "human_review_decided_at": "2026-09-16T03:10:05.798Z",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -6558,7 +5948,7 @@
       "source_file": "ari-depth-chart-2026-10-27.json",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -6809,7 +6199,7 @@
       "player_name": "Jon Gaines II",
       "position": "G",
       "unit": "offensive_line",
-      "role": "unavailable",
+      "role": "starter",
       "starter_confidence": 0.5,
       "roster_confidence": 0.9,
       "source_count": 2,
@@ -6824,18 +6214,12 @@
       ],
       "evidence_tags": [
         "manual_projection",
-        "manual_all_position_depth_chart",
-        "availability_veto"
+        "manual_all_position_depth_chart"
       ],
       "impact_bucket": "oline",
       "needs_human_review": true,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "ari-depth-chart-2026-10-27.json",
-      "availability_veto": {
-        "status": "OUT",
-        "published_at": "2026-12-08T12:18:00.000Z",
-        "source": "ESPN injuries API"
-      }
+      "source_file": "ari-depth-chart-2026-10-27.json"
     },
     {
       "id": "starter_597178b46f9dbcdf",
@@ -7106,7 +6490,7 @@
       "player_name": "Max Melton",
       "position": "CB",
       "unit": "defense",
-      "role": "unavailable",
+      "role": "starter",
       "starter_confidence": 0.4,
       "roster_confidence": 0.9,
       "source_count": 2,
@@ -7121,18 +6505,12 @@
       ],
       "evidence_tags": [
         "manual_projection",
-        "manual_all_position_depth_chart",
-        "availability_veto"
+        "manual_all_position_depth_chart"
       ],
       "impact_bucket": "secondary",
       "needs_human_review": true,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "ari-depth-chart-2026-10-27.json",
-      "availability_veto": {
-        "status": "OUT",
-        "published_at": "2026-12-08T12:18:00.000Z",
-        "source": "ESPN injuries API"
-      }
+      "source_file": "ari-depth-chart-2026-10-27.json"
     },
     {
       "id": "starter_c15b0d76c016cec5",
@@ -7252,7 +6630,7 @@
       "source_file": "ari-depth-chart-2026-10-27.json",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -7378,8 +6756,8 @@
       "human_review_decided_at": "2026-09-16T03:10:05.798Z",
       "availability_veto": {
         "status": "OUT",
-        "published_at": "2026-12-11T00:35:00.000Z",
-        "source": "ESPN injuries API"
+        "published_at": "2026-12-11T07:50:02.000Z",
+        "source": "FantasyPros injuries API"
       }
     },
     {
@@ -7413,7 +6791,7 @@
       "source_file": "min-depth-chart-2026-10-27.json",
       "availability_veto": {
         "status": "OUT",
-        "published_at": "2026-12-10T23:50:02.000Z",
+        "published_at": "2026-12-11T07:50:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -7513,7 +6891,7 @@
       "source_file": "min-depth-chart-2026-10-27.json",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:02.000Z",
+        "published_at": "2026-12-13T01:00:03.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -7635,8 +7013,8 @@
       "source_file": "min-depth-chart-2026-10-27.json",
       "availability_veto": {
         "status": "OUT",
-        "published_at": "2026-12-10T23:48:00.000Z",
-        "source": "ESPN injuries API"
+        "published_at": "2026-12-09T08:00:00.000Z",
+        "source": "FantasyPros injuries API"
       }
     },
     {
@@ -8017,9 +7395,9 @@
       "confidence_basis": "manual_depth_chart",
       "source_file": "min-depth-chart-2026-10-27.json",
       "availability_veto": {
-        "status": "OUT",
-        "published_at": "2026-12-10T23:48:00.000Z",
-        "source": "ESPN injuries API"
+        "status": "IR",
+        "published_at": "2026-12-09T08:00:00.000Z",
+        "source": "FantasyPros injuries API"
       }
     },
     {
@@ -8087,7 +7465,7 @@
       "player_name": "Isaiah Rodgers",
       "position": "CB",
       "unit": "defense",
-      "role": "unavailable",
+      "role": "starter",
       "starter_confidence": 0.85,
       "roster_confidence": 0.9,
       "source_count": 2,
@@ -8102,18 +7480,12 @@
       ],
       "evidence_tags": [
         "manual_projection",
-        "manual_all_position_depth_chart",
-        "availability_veto"
+        "manual_all_position_depth_chart"
       ],
       "impact_bucket": "secondary",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "min-depth-chart-2026-10-27.json",
-      "availability_veto": {
-        "status": "OUT",
-        "published_at": "2026-12-10T23:48:00.000Z",
-        "source": "ESPN injuries API"
-      }
+      "source_file": "min-depth-chart-2026-10-27.json"
     },
     {
       "id": "starter_6f44fbc0b1a5444d",
@@ -8300,7 +7672,7 @@
       "role": "starter",
       "starter_confidence": 0.9,
       "roster_confidence": 0.95,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         {
           "source": "qb-starters-2026-w11.json",
@@ -8315,19 +7687,11 @@
           "source_url": "https://www.lanacion.com.ar/usa/dolphins-backup-kyle-mccord-shows-promise-in-first-nfl-start-in-place-of-the-injured-malik-willis-nid16112026/",
           "published_at": null,
           "evidence": "Malik Willis on IR (11/16); McCord started Week 10 (AP)."
-        },
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-09T16:56:00.000Z",
-          "evidence": "Head coach Jeff Hafley said that McCord will share first-team reps at quarterback with Malik Willis (core) during Wednesday's practice, Travis Wingfield of the Dolphins' official site reports."
         }
       ],
       "evidence_tags": [
         "manual_projection",
-        "week11_qb_correction",
-        "starter"
+        "week11_qb_correction"
       ],
       "impact_bucket": "qb_major",
       "needs_human_review": false,
@@ -8514,7 +7878,7 @@
       "role": "starter",
       "starter_confidence": 0.7,
       "roster_confidence": 0.95,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         {
           "source": "qb-starters-2026-w11.json",
@@ -8529,20 +7893,12 @@
           "source_url": "https://x.com/fantasycouch/status/2123946936550244760",
           "published_at": "2026-11-21T01:09:45Z",
           "evidence": "Fantasy Couch: ARI QB Carson Beck (back) is Questionable; Josh Johnson is set to start at QB @ KC."
-        },
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-03T16:05:00.000Z",
-          "evidence": "Cardinals head coach Mike LaFleur said Monday that Kedon Slovis rather than Johnson will start Sunday versus the Eagles if Carson Beck (back) is unable to play, Josh Weinfuss of ESPN.com reports."
         }
       ],
       "evidence_tags": [
         "manual_projection",
         "week11_qb_correction",
-        "qb_conflict",
-        "starter"
+        "qb_conflict"
       ],
       "impact_bucket": "qb_major",
       "needs_human_review": true,
@@ -8704,7 +8060,7 @@
       "human_review_decided_at": "2026-09-16T03:10:05.798Z",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -9442,7 +8798,7 @@
       "player_name": "Antoine Winfield Jr.",
       "position": "S",
       "unit": "defense",
-      "role": "starter",
+      "role": "unavailable",
       "starter_confidence": 0.55,
       "roster_confidence": 0.9,
       "source_count": 2,
@@ -9457,12 +8813,18 @@
       ],
       "evidence_tags": [
         "manual_projection",
-        "manual_all_position_depth_chart"
+        "manual_all_position_depth_chart",
+        "availability_veto"
       ],
       "impact_bucket": "secondary",
       "needs_human_review": true,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "tb-depth-chart-2026-10-27.json"
+      "source_file": "tb-depth-chart-2026-10-27.json",
+      "availability_veto": {
+        "status": "OUT",
+        "published_at": "2026-12-11T08:00:00.000Z",
+        "source": "FantasyPros injuries API"
+      }
     },
     {
       "id": "starter_67e5b402e1b35220",
@@ -9590,7 +8952,7 @@
       "role": "starter",
       "starter_confidence": 0.95,
       "roster_confidence": 0.95,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
         {
           "source": "week-usage-locks.json",
@@ -9598,20 +8960,11 @@
           "source_url": null,
           "published_at": null,
           "evidence": "Week 13 2026 usage leader at QB for ATL (usage score 40.0 vs runner-up 1.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-        },
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-09T17:16:00.000Z",
-          "evidence": "Atlanta head coach Kevin Stefanski confirmed Wednesday that Dalton will start at quarterback in Sunday's game against the Browns, while Daniel Jones will be called up from the practice squad to serve as his backup, Will McFadden of the Falcons' official site reports."
         }
       ],
       "evidence_tags": [
         "locked_starter",
-        "weekly_usage_dominant",
-        "starter",
-        "competition"
+        "weekly_usage_dominant"
       ],
       "impact_bucket": "qb_major",
       "needs_human_review": false,
@@ -10005,7 +9358,7 @@
       "source_file": "week1-usage-locks.json",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -10256,7 +9609,7 @@
       "player_name": "Quinshon Judkins",
       "position": "RB",
       "unit": "offense",
-      "role": "starter",
+      "role": "unavailable",
       "starter_confidence": 0.8,
       "roster_confidence": 0.85,
       "source_count": 1,
@@ -10271,14 +9624,20 @@
       ],
       "evidence_tags": [
         "locked_starter",
-        "week1_usage_dominant"
+        "week1_usage_dominant",
+        "availability_veto"
       ],
       "impact_bucket": "rb_major",
-      "needs_human_review": false,
+      "needs_human_review": true,
       "confidence_basis": "manual_depth_chart",
       "source_file": "week1-usage-locks.json",
       "human_review_decision": "approved",
-      "human_review_decided_at": "2026-09-16T03:10:05.798Z"
+      "human_review_decided_at": "2026-09-16T03:10:05.798Z",
+      "availability_veto": {
+        "status": "OUT",
+        "published_at": "2026-12-12T20:45:25.000Z",
+        "source": "FantasyPros injuries API"
+      }
     },
     {
       "id": "starter_bc8bbaeaad1f1f70",
@@ -10858,7 +10217,7 @@
       "player_name": "Malik Willis",
       "position": "QB",
       "unit": "offense",
-      "role": "unavailable",
+      "role": "starter",
       "starter_confidence": 0.95,
       "roster_confidence": 0.95,
       "source_count": 1,
@@ -10873,18 +10232,12 @@
       ],
       "evidence_tags": [
         "locked_starter",
-        "week1_usage_dominant",
-        "availability_veto"
+        "week1_usage_dominant"
       ],
       "impact_bucket": "qb_major",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "confidence_basis": "manual_depth_chart",
-      "source_file": "week1-usage-locks.json",
-      "availability_veto": {
-        "status": "IR",
-        "published_at": "2026-12-10T21:36:00.000Z",
-        "source": "ESPN injuries API"
-      }
+      "source_file": "week1-usage-locks.json"
     },
     {
       "id": "starter_5a5c76d8856c3899",
@@ -10948,7 +10301,7 @@
       "source_file": "week1-usage-locks.json",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -10993,7 +10346,7 @@
       "role": "starter",
       "starter_confidence": 0.95,
       "roster_confidence": 0.95,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
         {
           "source": "week1-usage-locks.json",
@@ -11001,19 +10354,11 @@
           "source_url": null,
           "published_at": null,
           "evidence": "Week 1 2026 usage leader at QB for NYJ (usage score 24.0 vs runner-up 0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-        },
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-07T19:21:00.000Z",
-          "evidence": "When asked Monday if Cade Klubnik would get playing time over the final five weeks of the season, Jets coach Aaron Glenn said Smith will remain the starting quarterback for as long as he's healthy, Rich Cimini of ESPN.com reports."
         }
       ],
       "evidence_tags": [
         "locked_starter",
-        "week1_usage_dominant",
-        "starter"
+        "week1_usage_dominant"
       ],
       "impact_bucket": "qb_major",
       "needs_human_review": false,
@@ -11082,7 +10427,7 @@
       "source_file": "week1-usage-locks.json",
       "availability_veto": {
         "status": "IR",
-        "published_at": "2026-12-11T04:50:01.000Z",
+        "published_at": "2026-12-13T01:00:02.000Z",
         "source": "FantasyPros injuries API"
       }
     },
@@ -11174,497 +10519,6 @@
       "source_file": "week1-usage-locks.json",
       "human_review_decision": "approved",
       "human_review_decided_at": "2026-09-16T03:10:05.798Z"
-    },
-    {
-      "id": "starter_70a2142281547a2f",
-      "team": "MIA",
-      "team_nick": "Dolphins",
-      "player_name": "Tyrique Stevenson Sr.",
-      "position": "CB",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-11T01:29:00.000Z",
-          "evidence": "The Dolphins signed Stevenson on Thursday, Ian Rapoport of NFL Network reports."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_53c1dd775a42899b",
-      "team": "PHI",
-      "team_nick": "Eagles",
-      "player_name": "Mason Reiger",
-      "position": "LB",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-10T19:36:00.000Z",
-          "evidence": "Reiger signed with the Eagles on Thursday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_167c9f7601c6e936",
-      "team": "BAL",
-      "team_nick": "Ravens",
-      "player_name": "Riley Patterson",
-      "position": "PK",
-      "unit": "special_teams",
-      "role": "likely_starter_or_primary",
-      "starter_confidence": 0.7,
-      "roster_confidence": 0.66,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-10T00:09:00.000Z",
-          "evidence": "Patterson could be nearing the end of his time as Baltimore's starting kicker, Ryan Mink of the Ravens' official website reports."
-        }
-      ],
-      "evidence_tags": [
-        "starter"
-      ],
-      "impact_bucket": "starter_uncertain",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_8d5e48f8389286f7",
-      "team": "ATL",
-      "team_nick": "Falcons",
-      "player_name": "Sydney Brown",
-      "position": "S",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-09T20:49:00.000Z",
-          "evidence": "The Falcons signed Brown (calf) to a two-year contract extension Wednesday, Tori McElhaney of the Falcons' official site reports."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_7e6d5f2a0c7f9fda",
-      "team": "SF",
-      "team_nick": "49ers",
-      "player_name": "Brandin Cooks",
-      "position": "WR",
-      "unit": "offense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-09T20:42:00.000Z",
-          "evidence": "Cooks was promoted to the 49ers' active roster Wednesday, Adam Schefter of ESPN reports."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "skill_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_062fe86118b46391",
-      "team": "HOU",
-      "team_nick": "Texans",
-      "player_name": "Woody Marks",
-      "position": "RB",
-      "unit": "offense",
-      "role": "likely_starter_or_primary",
-      "starter_confidence": 0.7,
-      "roster_confidence": 0.66,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-09T17:58:00.000Z",
-          "evidence": "Marks is in line to serve as the Texans' lead back for Sunday's game against the Commanders and beyond after David Montgomery was placed on injured reserve Wednesday with what Adam Schefter of ESPN relays is a season-ending foot injury, DJ Bien-Aime of ESPN.com reports."
-        }
-      ],
-      "evidence_tags": [
-        "starter"
-      ],
-      "impact_bucket": "skill_major",
-      "needs_human_review": false,
-      "confidence_basis": "local_availability_starter_language",
-      "human_review_decision": "approved",
-      "human_review_decided_at": "2026-10-15T15:08:48.411Z"
-    },
-    {
-      "id": "starter_d9fb4f5678ec17bd",
-      "team": "TB",
-      "team_nick": "Buccaneers",
-      "player_name": "Josh Williams",
-      "position": "RB",
-      "unit": "offense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-09T16:46:00.000Z",
-          "evidence": "The Buccaneers signed Williams off their practice squad Wednesday, Brianna Dix of the team's official site reports."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "skill_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_bd338f58d5c6bdb8",
-      "team": "CLE",
-      "team_nick": "Browns",
-      "player_name": "Zaire Mitchell-Paden",
-      "position": "TE",
-      "unit": "offense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-08T20:12:00.000Z",
-          "evidence": "The Browns signed Mitchell-Paden to the active roster off the practice squad Tuesday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "skill_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_6fd3643b7a915a20",
-      "team": "NO",
-      "team_nick": "Saints",
-      "player_name": "Christian Braswell",
-      "position": "CB",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-08T01:12:00.000Z",
-          "evidence": "The Saints signed Braswell from the Eagles' practice squad to the active roster Monday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_1d35a44e3da61070",
-      "team": "CLE",
-      "team_nick": "Browns",
-      "player_name": "Easton Mascarenas-Arnold",
-      "position": "LB",
-      "unit": "defense",
-      "role": "likely_starter_or_primary",
-      "starter_confidence": 0.7,
-      "roster_confidence": 0.66,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-07T22:32:00.000Z",
-          "evidence": "Mascarenas-Arnold is expected move into a starting role at linebacker after Carson Schwesinger sustained a season-ending leg fracture in Sunday's 27-10 win over the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports."
-        }
-      ],
-      "evidence_tags": [
-        "starter"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_40a84377f9a02617",
-      "team": "IND",
-      "team_nick": "Colts",
-      "player_name": "Anthony Richardson Sr.",
-      "position": "QB",
-      "unit": "offense",
-      "role": "likely_starter_or_primary",
-      "starter_confidence": 0.9,
-      "roster_confidence": 0.86,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-07T19:46:00.000Z",
-          "evidence": "Colts coach Shane Steichen said Monday that Richardson is expected to remain the starting quarterback for the rest of the season, Jake Arthur of Colts Roundtable reports."
-        }
-      ],
-      "evidence_tags": [
-        "starter",
-        "primary_role"
-      ],
-      "impact_bucket": "qb_major",
-      "needs_human_review": false,
-      "confidence_basis": "local_availability_starter_language",
-      "human_review_decision": "approved",
-      "human_review_decided_at": "2026-09-16T03:10:05.798Z"
-    },
-    {
-      "id": "starter_318bf6c2947c2af8",
-      "team": "HOU",
-      "team_nick": "Texans",
-      "player_name": "Chad Muma",
-      "position": "LB",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-05T19:56:00.000Z",
-          "evidence": "The Texans signed Muma off the practice squad to the active roster Saturday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_fe9e11a9bd57e926",
-      "team": "DEN",
-      "team_nick": "Broncos",
-      "player_name": "Ja'Quan McMillian",
-      "position": "CB",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-03T19:28:00.000Z",
-          "evidence": "McMillian and the Broncos agreed Thursday on a four-year, $52 million contract extension, Ian Rapoport of NFL Network reports."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_a666fc9b814a1387",
-      "team": "KC",
-      "team_nick": "Chiefs",
-      "player_name": "John FitzPatrick",
-      "position": "TE",
-      "unit": "offense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-03T02:26:00.000Z",
-          "evidence": "The Chiefs signed FitzPatrick to their active roster from the practice squad Wednesday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "skill_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_c7ce43d057fd46b1",
-      "team": "ARI",
-      "team_nick": "Cardinals",
-      "player_name": "Ke'Shawn Williams",
-      "position": "WR",
-      "unit": "offense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-01T21:22:00.000Z",
-          "evidence": "The Cardinals signed Williams on Tuesday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "skill_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_1b412348e727f9a1",
-      "team": "TEN",
-      "team_nick": "Titans",
-      "player_name": "Tatum Bethune",
-      "position": "LB",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-12-01T01:38:00.000Z",
-          "evidence": "The Titans claimed Bethune off waivers from the 49ers on Monday, Jim Wyatt of the Titans' official site reports."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_40817be2ee050f9e",
-      "team": "LV",
-      "team_nick": "Raiders",
-      "player_name": "Carter Runyon",
-      "position": "TE",
-      "unit": "offense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-11-29T01:02:00.000Z",
-          "evidence": "The Raiders signed Runyon from the practice squad Saturday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "skill_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
-    },
-    {
-      "id": "starter_9bd2fff24d6670ff",
-      "team": "IND",
-      "team_nick": "Colts",
-      "player_name": "Carl Lawson",
-      "position": "DE",
-      "unit": "defense",
-      "role": "roster_depth_signal",
-      "starter_confidence": 0.42,
-      "roster_confidence": 0.6,
-      "source_count": 1,
-      "sources": [
-        {
-          "source": "ESPN injuries API",
-          "source_type": "structured_injury",
-          "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-          "published_at": "2026-11-25T01:32:00.000Z",
-          "evidence": "Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday."
-        }
-      ],
-      "evidence_tags": [
-        "roster_signal"
-      ],
-      "impact_bucket": "defensive_front_major",
-      "needs_human_review": true,
-      "confidence_basis": "local_availability_starter_language"
     }
   ]
 }

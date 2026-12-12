@@ -1,0 +1,253 @@
+{
+ "schema": "supercontest_pitches_v1",
+ "season": 2026,
+ "week": 9,
+ "as_of": "2026-11-07T14:15:00-08:00",
+ "method": "analytics-first fair lines + calibrated simulator at the contest line; experts as dissent only",
+ "picks": {
+  "ARI": {
+   "game": "ARI@SEA",
+   "pick": "ARI +12.5",
+   "pitch": [
+    {
+     "text": "At the contest line the calibrated simulator gives Arizona 60.1% to cover, the best number on the board. The market moved to SEA -8.5 after Sam Darnold was ruled out, so +12.5 is four points better than any sportsbook.",
+     "ref": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Drew Lock starts for Seattle, worth a 2.5-point downgrade in the model, and Seattle's offense already ranked #22 by FTN DVOA (#29 rushing). Covering 12.5 requires roughly 24-plus points from that offense.",
+     "ref": [
+      1,
+      3,
+      4
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Seattle's defense ranks #2 by DVOA and #2 in pressure rate, and Arizona's offense is #18. Arizona starts Gardner Minshew after the Brissett trade and loses running back Bam Knight (concussion).",
+     "ref": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Four podcast picks back Seattle, and the money splits are even (52/51), so the market is not leaning Arizona; the edge is entirely the stale contest number. A two-touchdown Seattle win beats it.",
+     "ref": [
+      2
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "TB": {
+   "game": "TB@CHI",
+   "pick": "TB +6.5",
+   "pitch": [
+    {
+     "text": "The model has Chicago by only 0.8 on its own field and the fair line at CHI -3.7, so +6.5 covers 58.4% in the simulator, the largest market edge on the slate.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Tampa Bay's defense ranks #1 by FTN DVOA and #4 against the run, and Baker Mayfield returns after a stretch in which the offense completed zero passes in Week 8 (a +1 point adjustment).",
+     "ref": [
+      1,
+      3,
+      4
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Tampa Bay's pass protection allows pressure at the league's second-worst rate (#31), left tackle Tristan Wirfs (toe) missed Thursday, and Chicago generates pressure at the #8 rate.",
+     "ref": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Without the Mayfield adjustment the edge shrinks to about two points. The public holds Chicago at 68% of tickets and 76% of money, and the line moved from -6 to -6.5 toward Chicago.",
+     "ref": [
+      1,
+      2
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "HOU": {
+   "game": "HOU@LAC",
+   "pick": "HOU -4.5",
+   "pitch": [
+    {
+     "text": "The market has moved to HOU -6 at DraftKings and -5.5 elsewhere, close to the model's -6.9, so the contest's -4.5 sits 1.5 points under the market and covers 55.2% in the simulator.",
+     "ref": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The Chargers' offense ranks #32 by FTN DVOA and allows pressure at the league's worst rate; Houston arrives off a bye with 76% of the spread money behind it.",
+     "ref": [
+      2,
+      3
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "A 40.5 total compresses every margin, so a late Chargers field goal can turn a Houston win into a push or loss at -4.5. Low-total favorites cover less often than the line suggests.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "David Montgomery is out, leaving Woody Marks (15-19 carries a game) to carry Houston's run game against a Chargers run defense ranked #27; Houston's own offense is only #9.",
+     "ref": [
+      3,
+      4
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "CLE": {
+   "game": "CLE@NO",
+   "pick": "CLE +3",
+   "pitch": [
+    {
+     "text": "The model makes New Orleans only a 1.3-point favorite at home, so Cleveland at +3 covers 55.4% in the simulator even after a one-point downgrade for Shedeur Sanders starting.",
+     "ref": [
+      1,
+      4
+     ]
+    },
+    {
+     "text": "New Orleans' defense ranks #31 by FTN DVOA (16.1%) and #32 against the run, and its offense is #28; the DVOA and yards-per-play components both favor Cleveland.",
+     "ref": [
+      1,
+      3
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "The market disagrees: the line opened NO -2.5 and moved through 3 to -3.5 while 64% of tickets were on Cleveland, a classic sharp signal on New Orleans. A 3-point Saints win is a push.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Sanders has thrown three passes this season; a first 2026 start carries more variance than the one-point adjustment captures, and Cleveland's pass protection ranks #29.",
+     "ref": [
+      3,
+      4
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "IND": {
+   "game": "DAL@IND",
+   "pick": "IND +5.5",
+   "pitch": [
+    {
+     "text": "The model has Dallas by 2.8 and the fair line at IND +3.9, so +5.5 covers 55.0% in the simulator. That is 1.6 points of value against the model.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "The line fell from IND +6 to +5 even though 79% of the spread money backed Dallas, the kind of reverse movement that usually reflects sharp money on the home dog.",
+     "ref": [
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Dallas's offense ranks #8 by FTN DVOA against an Indianapolis defense ranked #27 that generates the least pressure in the league (#32), so Dallas can score freely.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "George Pickens and Jake Ferguson were limited in practice; if both play at full strength, Dallas's passing game can open a margin beyond a touchdown.",
+     "ref": [
+      4
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "SF": {
+   "game": "LV@SF",
+   "pick": "SF -9.5",
+   "pitch": [
+    {
+     "text": "The model has San Francisco by 12.4 and the fair line at SF -11.2 against Bookmaker's -10, so the contest's -9.5 covers 54.8% in the simulator, half a point better than any book.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "San Francisco's offense ranks #1 by FTN DVOA and the Raiders' defense #30 (rush defense #31); even without Mike Evans and Deebo Samuel the matchup gap is the widest on the slate.",
+     "ref": [
+      3,
+      4
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Double-digit favorites invite a backdoor cover, and San Francisco is thin at receiver with Christian Kirk and Demarcus Robinson questionable behind the two receivers ruled out.",
+     "ref": [
+      4
+     ]
+    },
+    {
+     "text": "Christian McCaffrey (hamstring) was limited this week; if his workload is managed, San Francisco's margin depends on a passing game missing its top targets. Public money is split 53/55.",
+     "ref": [
+      2,
+      4
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  }
+ }
+}

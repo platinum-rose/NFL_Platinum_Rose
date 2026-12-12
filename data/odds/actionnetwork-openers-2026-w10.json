@@ -1,0 +1,251 @@
+{
+ "schema": "actionnetwork_openers_v1",
+ "season": 2026,
+ "week": 10,
+ "cutoff_utc": "2026-11-09T01:00:00Z",
+ "label": "Action Network open, Sun 11/8 5:00 PM PT",
+ "pulled_at_utc": "2026-11-14T04:16:37+00:00",
+ "source": "https://api.actionnetwork.com/web/v2/scoreboard/nfl + https://api.actionnetwork.com/web/v2/markets/event/<id>/history, book_id 30 (\"Open\")",
+ "definition": "first line recorded by the AN \"Open\" book on/after cutoff_utc; spreads are each team's handicap",
+ "raw_history_dir": "data\\generated\\odds\\actionnetwork-history-2026-w10",
+ "games": {
+  "WAS@NYG": {
+   "an_game_id": 290970,
+   "kickoff_utc": "2026-11-13T01:15:00.000Z",
+   "sp": {
+    "NYG": -2.5,
+    "WAS": 2.5
+   },
+   "sp_odds_home": -111,
+   "sp_at": "2026-11-09T23:00:55Z",
+   "tot": 43.0,
+   "tot_at": "2026-11-09T01:02:45Z",
+   "ml": {
+    "WAS": 105,
+    "NYG": -127
+   },
+   "carried_from_before_cutoff": false
+  },
+  "NE@DET": {
+   "an_game_id": 290823,
+   "kickoff_utc": "2026-11-15T14:30:00.000Z",
+   "sp": {
+    "DET": -2.5,
+    "NE": 2.5
+   },
+   "sp_odds_home": -111,
+   "sp_at": "2026-11-09T01:03:15Z",
+   "tot": 50.5,
+   "tot_at": "2026-11-09T01:03:15Z",
+   "ml": {
+    "NE": 114,
+    "DET": -137
+   },
+   "carried_from_before_cutoff": false
+  },
+  "HOU@CLE": {
+   "an_game_id": 290971,
+   "kickoff_utc": "2026-11-15T18:00:00.000Z",
+   "sp": {
+    "CLE": 4.5,
+    "HOU": -4.5
+   },
+   "sp_odds_home": -112,
+   "sp_at": "2026-11-09T02:31:25Z",
+   "tot": 39.5,
+   "tot_at": "2026-11-09T01:06:25Z",
+   "ml": {
+    "HOU": -210,
+    "CLE": 170
+   },
+   "carried_from_before_cutoff": false
+  },
+  "JAX@TEN": {
+   "an_game_id": 290972,
+   "kickoff_utc": "2026-11-15T18:00:00.000Z",
+   "sp": {
+    "TEN": 9.5,
+    "JAX": -9.5
+   },
+   "sp_odds_home": -106,
+   "sp_at": "2026-11-09T02:30:25Z",
+   "tot": 45.5,
+   "tot_at": "2026-11-09T01:04:55Z",
+   "ml": {
+    "JAX": -545,
+    "TEN": 400
+   },
+   "carried_from_before_cutoff": false
+  },
+  "MIN@GB": {
+   "an_game_id": 290973,
+   "kickoff_utc": "2026-11-15T18:00:00.000Z",
+   "sp": {
+    "GB": -3.0,
+    "MIN": 3.0
+   },
+   "sp_odds_home": -118,
+   "sp_at": "2026-11-09T02:31:25Z",
+   "tot": 42.5,
+   "tot_at": "2026-11-09T01:27:05Z",
+   "ml": {
+    "MIN": 145,
+    "GB": -172
+   },
+   "carried_from_before_cutoff": false
+  },
+  "MIA@IND": {
+   "an_game_id": 290974,
+   "kickoff_utc": "2026-11-15T18:00:00.000Z",
+   "sp": {
+    "IND": -2.5,
+    "MIA": 2.5
+   },
+   "sp_odds_home": -108,
+   "sp_at": "2026-11-09T05:04:55Z",
+   "tot": 42.5,
+   "tot_at": "2026-11-09T01:04:55Z",
+   "ml": {
+    "MIA": 111,
+    "IND": -136
+   },
+   "carried_from_before_cutoff": false
+  },
+  "BUF@NYJ": {
+   "an_game_id": 290975,
+   "kickoff_utc": "2026-11-15T18:00:00.000Z",
+   "sp": {
+    "NYJ": 8.5,
+    "BUF": -8.5
+   },
+   "sp_odds_home": -111,
+   "sp_at": "2026-11-09T05:41:15Z",
+   "tot": 51.5,
+   "tot_at": "2026-11-09T02:31:25Z",
+   "ml": {
+    "BUF": -522,
+    "NYJ": 392
+   },
+   "carried_from_before_cutoff": false
+  },
+  "CAR@NO": {
+   "an_game_id": 290976,
+   "kickoff_utc": "2026-11-15T18:00:00.000Z",
+   "sp": {
+    "NO": 1.5,
+    "CAR": -1.5
+   },
+   "sp_odds_home": -111,
+   "sp_at": "2026-11-09T01:06:45Z",
+   "tot": 48.0,
+   "tot_at": "2026-11-09T01:01:05Z",
+   "ml": {
+    "CAR": -123,
+    "NO": 100
+   },
+   "carried_from_before_cutoff": false
+  },
+  "KC@ATL": {
+   "an_game_id": 290977,
+   "kickoff_utc": "2026-11-15T18:00:00.000Z",
+   "sp": {
+    "ATL": 3.5,
+    "KC": -3.5
+   },
+   "sp_odds_home": -116,
+   "sp_at": "2026-11-09T01:30:55Z",
+   "tot": 46.5,
+   "tot_at": "2026-11-09T01:07:05Z",
+   "ml": {
+    "KC": -177,
+    "ATL": 146
+   },
+   "carried_from_before_cutoff": false
+  },
+  "LAR@ARI": {
+   "an_game_id": 290978,
+   "kickoff_utc": "2026-11-15T21:05:00.000Z",
+   "sp": {
+    "ARI": 7.5,
+    "LAR": -7.5
+   },
+   "sp_odds_home": -117,
+   "sp_at": "2026-11-09T01:01:05Z",
+   "tot": 46.5,
+   "tot_at": "2026-11-09T01:05:25Z",
+   "ml": {
+    "LAR": -352,
+    "ARI": 292
+   },
+   "carried_from_before_cutoff": false
+  },
+  "SEA@LV": {
+   "an_game_id": 290979,
+   "kickoff_utc": "2026-11-15T21:05:00.000Z",
+   "sp": {
+    "LV": 3.5,
+    "SEA": -3.5
+   },
+   "sp_odds_home": -113,
+   "sp_at": "2026-11-09T01:25:35Z",
+   "tot": 43.5,
+   "tot_at": "2026-11-09T01:09:05Z",
+   "ml": {
+    "SEA": -164,
+    "LV": 136
+   },
+   "carried_from_before_cutoff": false
+  },
+  "SF@DAL": {
+   "an_game_id": 290980,
+   "kickoff_utc": "2026-11-15T21:25:00.000Z",
+   "sp": {
+    "DAL": 4.5,
+    "SF": -4.5
+   },
+   "sp_odds_home": -112,
+   "sp_at": "2026-11-09T01:07:10Z",
+   "tot": 55.5,
+   "tot_at": "2026-11-09T01:06:25Z",
+   "ml": {
+    "SF": -225,
+    "DAL": 187
+   },
+   "carried_from_before_cutoff": false
+  },
+  "PIT@CIN": {
+   "an_game_id": 290981,
+   "kickoff_utc": "2026-11-16T01:20:00.000Z",
+   "sp": {
+    "CIN": -3.5,
+    "PIT": 3.5
+   },
+   "sp_odds_home": -114,
+   "sp_at": "2026-11-09T01:15:05Z",
+   "tot": 47.5,
+   "tot_at": "2026-11-09T02:29:55Z",
+   "ml": {
+    "PIT": 160,
+    "CIN": -194
+   },
+   "carried_from_before_cutoff": false
+  },
+  "LAC@BAL": {
+   "an_game_id": 290982,
+   "kickoff_utc": "2026-11-17T01:15:00.000Z",
+   "sp": {
+    "BAL": -3.5,
+    "LAC": 3.5
+   },
+   "sp_odds_home": -106,
+   "sp_at": "2026-11-09T01:09:05Z",
+   "tot": 38.5,
+   "tot_at": "2026-11-09T01:06:25Z",
+   "ml": {
+    "LAC": 148,
+    "BAL": -175
+   },
+   "carried_from_before_cutoff": false
+  }
+ }
+}

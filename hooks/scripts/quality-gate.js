@@ -40,7 +40,7 @@ const absPath = path.isAbsolute(filePath)
 
 try {
   const result = execSync(
-    `npx eslint "${absPath}" --max-warnings 0 --format compact 2>&1`,
+    `npx eslint "${absPath}" --max-warnings 0 2>&1`,
     { cwd: PROJECT_ROOT, encoding: 'utf8', stdio: 'pipe' }
   );
   if (result.trim()) {

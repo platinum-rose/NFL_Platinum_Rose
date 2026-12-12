@@ -1,9 +1,9 @@
 # NFL Week 14 Player Prop & Parlay Intelligence Dossier
 
-> **Generated**: 2026-12-11T04:54:25.121Z  
-> **Scope**: Dedicated player prop extraction pass from recent intelligence articles (380 articles scanned).  
-> **Actionable Props Extracted**: **16 player props** across **1 games**.  
-> **Curated Pre-Built Parlay Stacks**: **1 correlated parlay cards** ready for execution.
+> **Generated**: 2026-12-12T18:00:20.674Z  
+> **Scope**: Dedicated player prop extraction pass from recent intelligence articles (468 articles scanned).  
+> **Actionable Props Extracted**: **10 player props** across **6 games**.  
+> **Curated Pre-Built Parlay Stacks**: **3 correlated parlay cards** ready for execution.
 
 ---
 
@@ -13,53 +13,96 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Metric | Value | Meaning |
 | :--- | :--- | :--- |
-| **Total Player Props** | **16** | Verified player prop recommendations with lines and odds |
-| **Tier 1 Best Bet Props** | **13** | Official analyst recommended best bets (Weight: 1.00) |
-| **Anytime / First TD Scorers** | **5** | High-leverage end-zone targets for multiplier legs |
-| **Curated Parlay Cards** | **1** | Positively correlated SGP & cross-game cards (+645 to +810) |
-| **Games With Extracted Props** | **1** | MIN @ NE |
+| **Total Player Props** | **10** | Verified player prop recommendations with lines and odds |
+| **Tier 1 Best Bet Props** | **7** | Official analyst recommended best bets (Weight: 1.00) |
+| **Anytime / First TD Scorers** | **0** | High-leverage end-zone targets for multiplier legs |
+| **Curated Parlay Cards** | **3** | Positively correlated SGP & cross-game cards (+645 to +810) |
+| **Games With Extracted Props** | **6** | ATL @ CLE, IND @ PHI, LAC @ LV, TEN @ DET, KC @ CIN, BUF @ GB |
 
 ---
 
 ## 2. Curated Pre-Built Parlay Cards (Positive Correlation Synergy)
 
-### 🎯 MIN/NE Prop Stack SGP (MIN @ NE)
-- **Game / Slate**: `MIN @ NE` (Thursday Night Football)
-- **Estimated Parlay Odds**: **`+895`** (Payout: **9.95x** | $10 pays $99.49, $25 pays $248.72)
+### 🎯 LAC/LV Prop Stack SGP (LAC @ LV)
+- **Game / Slate**: `LAC @ LV` (Sunday Late Window)
+- **Estimated Parlay Odds**: **`+606`** (Payout: **7.05x** | $10 pays $70.55, $25 pays $176.38)
 - **Correlation Rating**: **Cross-Team Game Stack**
 - **Recommended Sportsbook**: DraftKings / FanDuel
-- **Synergy Rationale**: *Combines 3 real props extracted this week from Action Network Staff (Action Network), Richard Janvrin (BettingPros) for MIN @ NE.*
+- **Synergy Rationale**: *Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Adam Burke (VSiN) for LAC @ LV.*
 
 | Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| **#1** | **Tommy DeVito** | NE | Pass Attempts | `Over 26.5 Pass Attempts` | **-114** | Action Network Staff (Action Network) |
-| **#2** | **Eli Raridon** | NE | Receiving Yards | `Over 18.5 Receiving Yards` | **-112** | Action Network Staff (Action Network) |
-| **#3** | **Jordan Mason** | MIN | Anytime Touchdown Scorer | `Anytime Touchdown Scorer` | **+180** | Richard Janvrin (BettingPros) |
+| **#1** | **Omarion Hampton** | LAC | Rushing Yards | `Over 70.5 Rushing Yards` | **-114** | Josh Shepardson (Sharp Football) |
+| **#2** | **Brock Bowers** | LV | Receiving Yards | `Over 70+ Receiving Yards` | **+105** | Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) |
+| **#3** | **Justin Herbert** | LAC | Pass Attempts | `Over 28.5 Pass Attempts` | **-120** | Adam Burke (VSiN) |
+
+### 🎯 KC Prop Stack SGP (KC @ CIN)
+- **Game / Slate**: `KC @ CIN` (Sunday Early Window)
+- **Estimated Parlay Odds**: **`+356`** (Payout: **4.56x** | $10 pays $45.62, $25 pays $114.05)
+- **Correlation Rating**: **Same-Team Stack**
+- **Recommended Sportsbook**: DraftKings / FanDuel
+- **Synergy Rationale**: *Combines 2 real props extracted this week from Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Josh Shepardson (Sharp Football) for KC @ CIN.*
+
+| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
+| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| **#1** | **Josh Downs** | KC | Receiving Yards | `Over 60+ Receiving Yards` | **+142** | Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) |
+| **#2** | **Josh Downs** | KC | Receiving Yards | `Over 48.5 Receiving Yards` | **-113** | Josh Shepardson (Sharp Football) |
+
+### 🎯 GB Prop Stack SGP (BUF @ GB)
+- **Game / Slate**: `BUF @ GB` (Sunday Night Football)
+- **Estimated Parlay Odds**: **`+307`** (Payout: **4.07x** | $10 pays $40.74, $25 pays $101.85)
+- **Correlation Rating**: **Same-Team Stack**
+- **Recommended Sportsbook**: DraftKings / FanDuel
+- **Synergy Rationale**: *Combines 2 real props extracted this week from Zachary Cohen (VSiN), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) for BUF @ GB.*
+
+| Leg # | Player | Team | Category | Selection | Stated Odds | Source Analyst |
+| :---: | :--- | :---: | :--- | :--- | :---: | :--- |
+| **#1** | **Matthew Golden** | GB | Receiving Yards | `Over 70.5 Receiving Yards` | **-114** | Zachary Cohen (VSiN) |
+| **#2** | **Savion Williams** | GB | Receiving Yards | `Over 15+ Receiving Yards` | **+117** | Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) |
 
 ---
 
 ## 3. Master Player Prop Board (Grouped by Game & Category)
 
-### 🏈 Matchup: MIN @ NE (Thursday Night Football)
+### 🏈 Matchup: ATL @ CLE (Sunday Early Window)
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| **Tommy DeVito** | NE | Pass Attempts | `26.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Action Network Staff (Action Network) | *Passing Volume Anchor* | 8:15 p.m. Eli Raridon Over 18.5 Receiving Yards (-112) 8:15 p.m. |
-| **Eli Raridon** | NE | Receiving Yards | `18.5 OVER` | **-112** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Action Network Staff (Action Network) | *Pass-Catching Piece* | 8:15 p.m. Hunter Henry Anytime Touchdown Scorer (+475) 8:15 p.m. |
-| **Hunter Henry** | NE | Anytime Touchdown Scorer | `Yes ANYTIME` | **+475** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Action Network Staff (Action Network) | *End-Zone Target* | 8:15 p.m. Justin Jefferson Anytime Touchdown Scorer (+144) Specific betting recommendations come from the sportsbook offering preferred odds as of writing. |
-| **Justin Jefferson** | MIN | Anytime Touchdown Scorer | `Yes ANYTIME` | **+144** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Action Network Staff (Action Network) | *End-Zone Target* | Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our NFL Odds page , which automatically surfaces the best lines for every game. |
-| **Tommy DeVito** | NE | Passing Yards | `176.5 OVER` | **-113** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Frank Ammirante (Action Network) | *Passing Volume Anchor* | Eli Raridon Over 18.5 Receiving Yards (-116) Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings . |
-| **Eli Raridon** | NE | Receiving Yards | `18.5 OVER` | **-116** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Frank Ammirante (Action Network) | *Pass-Catching Piece* | Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings . |
-| **Tommy DeVito** | NE | Pass Attempts | `29 UNDER` | **-118** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Steve Krebs (BettingPros) | *Passing Volume Anchor* | , Eli Raridon longest reception 13+ yards (-104), Eli Raridon 20+ receiving yards (-118) and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook. |
-| **Eli Raridon** | NE | Receiving Yards | `20+ OVER` | **-118** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Steve Krebs (BettingPros) | *Pass-Catching Piece* | and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook. |
-| **Aaron Jones Sr.** | MIN | Receptions | `2+ OVER` | **-148** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Steve Krebs (BettingPros) | *Pass-Catching Piece* | , all at FanDuel Sportsbook. The Minnesota Vikings visit the New England Patriots to open Week 14 at 8:15 p.m. |
-| **Jordan Mason** | MIN | Anytime Touchdown Scorer | `Yes ANYTIME` | **+180** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Richard Janvrin (BettingPros) | *End-Zone Target* | , Aaron Jones 10+ Receiving Yards (-118) and T.J. Hockenson Over 44.5 Receiving Yards (-109) at +850 odds on DraftKings Sportsbook. |
-| **T.J. Hockenson** | MIN | Receiving Yards | `44.5 OVER` | **-109** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Richard Janvrin (BettingPros) | *Pass-Catching Piece* | at +850 odds on DraftKings Sportsbook. The Patriots have allowed a rushing touchdown to opposing running backs in five of their last six games and have also allowed 10+ receiving yards to running backs in each of their last four. |
-| **Rhamondre Stevenson** | NE | First Touchdown Scorer | `Yes ANYTIME` | **+550** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Mike Spector (BettingPros) | *End-Zone Target* | Patriots head coach Mike Vrabel may have tipped his hand on how much he plans to lean on workhorse back Rhamondre Stevenson down the stretch, especially with Tommy DeVito under center. In New England's biggest game of the season to date against its division leader, Stevenson played 85% of the team's offensive snaps, his highest rate since the season opener. |
-| **Justin Jefferson** | MIN | Anytime Touchdown Scorer | `Yes ANYTIME` | **+150** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Mike Spector (BettingPros) | *End-Zone Target* | Justin Jefferson is coming off a 13/219/1 game against the Panthers. It was his second career game with 200+ receiving yards. |
-| **Justin Jefferson** | MIN | Receiving Yards | `81.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Sam Farley (Action Network) | *Pass-Catching Piece* | I'm doubling down on Jefferson and taking the 27-year-old to go over 81.5 receiving yards. He’s covered this number in two of four games with Cousins, while averaging 113.3 yards per game over that span. |
-| **Eli Raridon** | NE | Receiving Yards | `21.5 OVER` | **-115** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Sam Farley (Action Network) | *Pass-Catching Piece* | We haven’t seen Eli Raridon truly break out yet, but he’s been putting up excellent performances, and his role is growing gradually as the rookie slowly starts to eat Hunter Henry ’s lunch. Raridon has had five 50+ yard games this year, three more than Henry, and has racked up 188 yards over the past four games to Henry’s 128. |
-| **Tommy DeVito** | NE | Passing Yards | `179.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Zachary Cohen (VSiN) | *Passing Volume Anchor* | The Vikings are the best defensive team in football, but I like the Over in this game, and I wouldn't mind a play on DeVito to go Over his passing yard total. Our OptaAI player prop projections have him finishing with 190.20 passing yards, a nice edge to the Over on a total of 179.5. |
+| **Bijan Robinson** | ATL | Rushing Yards | `87.5 UNDER` | **-113** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Adam Burke (VSiN) | *Ground Game Piece* | This play may seem counterintuitive for two reasons. One, Cleveland is a rain and wind game location. |
+
+### 🏈 Matchup: BUF @ GB (Sunday Night Football)
+
+| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
+| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Matthew Golden** | GB | Receiving Yards | `70.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Zachary Cohen (VSiN) | *Pass-Catching Piece* | Our OptaAI player prop projections page has Golden finishing with 80.96 receiving yards against this underwhelming Bills secondary. Golden is a little banged up entering this game, but he comes in having just gone for 136 yards in a win over New Orleans. |
+| **Savion Williams** | GB | Receiving Yards | `15+ OVER` | **+117** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) | *Pass-Catching Piece* | One of my favorite players to bet this season has been Williams, the Packers' undisputed-but-rarely-targeted WR3. Williams has run a route on 57% of the team's dropbacks since he was activated off IR. |
+
+### 🏈 Matchup: IND @ PHI (Sunday Early Window)
+
+| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
+| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Tyler Warren** | IND | Receptions | `4.5 OVER` | **+109** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Adam Burke (VSiN) | *Pass-Catching Piece* | A modest plus price here, as QB Anthony Richardson was just 14-of-25 in his first start of the season last week against the Giants. It should be noted, though, that Warren had six grabs on nine targets in that one. |
+
+### 🏈 Matchup: KC @ CIN (Sunday Early Window)
+
+| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
+| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Josh Downs** | KC | Receiving Yards | `48.5 OVER` | **-113** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Josh Shepardson (Sharp Football) | *Pass-Catching Piece* | It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the Fantasy Points Data Suite, Downs had highs with the Chiefs of a 43.5% snap share, 44.4% route participation rate, 20.9% target share, 9 targets, 8 receptions, and 86 receiving yards in Week 13. |
+| **Josh Downs** | KC | Receiving Yards | `60+ OVER` | **+142** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) | *Pass-Catching Piece* | Downs' role has been steadily increasing in Kansas City. Over his four weeks as a Kansas City Chief, his route share has climbed from 21% to 33% to 36% to 46%. |
+
+### 🏈 Matchup: LAC @ LV (Sunday Late Window)
+
+| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
+| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Justin Herbert** | LAC | Pass Attempts | `28.5 OVER` | **-120** | DraftKings/FanDuel (per source article) | 🔵 Tier 2 | Adam Burke (VSiN) | *Passing Volume Anchor* | Interim OC Shane Day has voiced a desire to get Justin Herbert back to being himself. To me, that means reintroducing volume into his game. |
+| **Omarion Hampton** | LAC | Rushing Yards | `70.5 OVER` | **-114** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Josh Shepardson (Sharp Football) | *Ground Game Piece* | Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 14 Best Prop Bet: Josh Downs Over 48.5 Receiving Yards (-113) It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the F |
+| **Brock Bowers** | LV | Receiving Yards | `70+ OVER` | **+105** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) | *Pass-Catching Piece* | Been waiting all month to bet Bowers in the Fernando Mendoza starts. He's been laid up with an ankle injury for three weeks, but got healthy over the bye week and is expected to go against the Chargers. |
+
+### 🏈 Matchup: TEN @ DET (Sunday Early Window)
+
+| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
+| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Jameson Williams** | DET | Receiving Yards | `60.5 OVER` | **-120** | DraftKings/FanDuel (per source article) | 🟢 Tier 1 | Josh Shepardson (Sharp Football) | *Pass-Catching Piece* | Omarion Hampton Over 70.5 Rushing Yards (-114) Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 14 Best Prop Bet: Josh Downs Over 48.5 Receiving Yards (-113) It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursda |
 
 ---
 

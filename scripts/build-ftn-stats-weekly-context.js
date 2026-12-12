@@ -37,6 +37,8 @@ const REQUIRED_EXPORTS = [
   'team-offense/rushing-analytics', 'team-offense/tendencies', 'team-offense/pass-protection',
   'team-defense/overview', 'team-defense/efficiency', 'team-defense/passing-analytics', 'team-defense/rush-analytics',
   'team-defense/pass-rush',
+  // added 2026-11-24 (Andy): coverage shell for runbook §3a #2
+  'team-defense/coverage', 'receiving/coverage-types', 'receiving/coverage-quality',
 ];
 
 const arg = (name, fallback = null) => {

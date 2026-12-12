@@ -1,0 +1,201 @@
+{
+  "game": "LV@DEN",
+  "pass_type": "sides",
+  "generated_at": "2026-11-20T16:47:53.754373-08:00",
+  "packet_built_at": "2026-11-20T15:08:03.908205+00:00",
+  "status": "friday_provisional",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "DEN -10",
+      "line": -10,
+      "price": -114,
+      "book": "Bookmaker",
+      "captured_at": "2026-11-19T21:02:53.369Z",
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": true,
+      "straight_up_winner": "DEN",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "Denver -10 is a conditional lean and one of the contest pitches. Friday DraftKings had -10.5 and FanDuel -9.5, so the contest number sits between them. The raw SRS gap of about 6.2 points before home effects does not independently confirm a double-digit cover. Under 40 is driven by a low Las Vegas scoring floor and Denver's potential to sit on a lead, with very little room for waste."
+      ],
+      "counter_case": "Denver can win with room and still miss the spread if two of its scoring drives end in field goals and Las Vegas gets a late touchdown. A defensive touchdown, short fields or a healthy Bowers adding explosive catches can beat the Under. Matt Perrault's Denver -10 is a directly comparable contextual view. Denver teaser legs and historical rookie-start patterns are different evidence."
+    },
+    {
+      "market": "total",
+      "selection": "Under 40",
+      "line": 40,
+      "price": -104,
+      "book": "Bookmaker",
+      "captured_at": "2026-11-19T21:02:53.369Z",
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "Denver -10 is a conditional lean and one of the contest pitches. Friday DraftKings had -10.5 and FanDuel -9.5, so the contest number sits between them. The raw SRS gap of about 6.2 points before home effects does not independently confirm a double-digit cover. Under 40 is driven by a low Las Vegas scoring floor and Denver's potential to sit on a lead, with very little room for waste."
+      ],
+      "counter_case": "Denver can win with room and still miss the spread if two of its scoring drives end in field goals and Las Vegas gets a late touchdown. A defensive touchdown, short fields or a healthy Bowers adding explosive catches can beat the Under. Matt Perrault's Denver -10 is a directly comparable contextual view. Denver teaser legs and historical rookie-start patterns are different evidence."
+    },
+    {
+      "market": "moneyline",
+      "selection": "DEN",
+      "line": null,
+      "price": null,
+      "book": null,
+      "captured_at": null,
+      "tier": "PASS",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "DEN",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "Straight-up preference only. No value assessment or quoted ticket."
+      ],
+      "counter_case": "Denver can win with room and still miss the spread if two of its scoring drives end in field goals and Las Vegas gets a late touchdown. A defensive touchdown, short fields or a healthy Bowers adding explosive catches can beat the Under. Matt Perrault's Denver -10 is a directly comparable contextual view. Denver teaser legs and historical rookie-start patterns are different evidence."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": null,
+    "total_adj": null,
+    "reasons": [
+      "Independent fair line unavailable. Score reference is market-implied."
+    ]
+  },
+  "sim_runs": [],
+  "sources": [
+    {
+      "path": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json",
+      "evidence_date": "2026-11-20T23:00:11.532Z"
+    },
+    {
+      "path": "data/generated/master-intel/w11-pull.json",
+      "evidence_date": "2026-11-20T05:44:24.062Z"
+    },
+    {
+      "path": "data/intel/extracted/2026-w11-primer-intel.json",
+      "evidence_date": "2026-11-20T05:34:18.920Z"
+    },
+    {
+      "path": "data/player-availability/latest.json",
+      "evidence_date": "2026-11-20 local availability snapshot, individual reports dated in text"
+    },
+    {
+      "path": "data/projected-starters/2026/latest.json",
+      "evidence_date": "2026-11-20 projected snapshot"
+    },
+    {
+      "path": "data/generated/player-usage-trends-2026.json",
+      "evidence_date": "2026-11-17T18:00:27.353Z"
+    },
+    {
+      "path": "data/nfl-rosters/espn-full-rosters-latest.json",
+      "evidence_date": "2026-11-20T05:35:06.971167+00:00"
+    },
+    {
+      "path": "data/generated/master-intel/w11-roster-vet.json",
+      "evidence_date": "2026-11-20T05:35:06.971167+00:00"
+    },
+    {
+      "path": "data/secondary-matchups/secondary-matchup-vulnerability-2026-w11.json",
+      "evidence_date": "2026-11-20T05:36:01.786770+00:00"
+    },
+    {
+      "path": "data/generated/props/bookmaker-live-2026-11-19-week11.json",
+      "evidence_date": "2026-11-19T21:01:11.138Z"
+    },
+    {
+      "path": "data/generated/props/draftkings-predictions-feed-2026-11-19-week11.json",
+      "evidence_date": "2026-11-19T21:12:27.168Z"
+    },
+    {
+      "path": "data/supercontest/week-11-lines.json",
+      "evidence_date": "2026-11-20T01:49:33.703Z"
+    },
+    {
+      "path": "data/supercontest/live-market-comparison.json",
+      "evidence_date": "2026-11-20T22:00:00.000Z"
+    },
+    {
+      "path": "data/prediction-markets/cross-market-coherence-latest.json",
+      "evidence_date": "2026-11-20T23:01:14.824Z"
+    },
+    {
+      "path": "data/odds/actionnetwork-openers-2026-w11.json",
+      "evidence_date": "2026-11-15 opening cutoff"
+    },
+    {
+      "path": "data/vault-seed/manual/grok-week11-threads/grok-twitter-picks-2026-11-20.csv",
+      "evidence_date": "2026-11-20 extraction, original 2026-11-18"
+    },
+    {
+      "path": "data/intel/articles/2026-w11/bookmark-text-intelligence-digest.md",
+      "evidence_date": "2026-11-20"
+    },
+    {
+      "path": "data/podcasts/youtube-extracted-picks-2026-w11.json",
+      "evidence_date": "2026-11-18 local extraction"
+    },
+    {
+      "path": "reports/intel/gates/w11-final-gate-friday.json",
+      "evidence_date": "2026-11-20T16:38:33.317275-08:00"
+    },
+    {
+      "path": "data/generated/props/bookmaker-live-2026-11-19-raiders-at-broncos.json",
+      "evidence_date": "2026-11-19T21:02:53.369Z"
+    },
+    {
+      "path": "data/generated/team-dossiers/2026-w11/LV.json",
+      "evidence_date": "through Week 10"
+    },
+    {
+      "path": "data/generated/team-dossiers/2026-w11/DEN.json",
+      "evidence_date": "through Week 10"
+    }
+  ],
+  "ambiguities": [
+    "Bowers' availability, the Raiders starter feed gap and Denver's post-bye carry split remain material."
+  ],
+  "delta_checklist": [
+    "Sun Nov 22, 1:25 pm PT kickoff. Recheck inactives at about Sun Nov 22, 11:55 am PT.",
+    "Verify status and intended role. Check exact market row and capture age."
+  ],
+  "gate_notes": [
+    "Action Network splits were captured November 17 at 6:45 p.m. PT and are stale. Context only.",
+    "No fresh BetOnline player-prop board. Use only row-verified Bookmaker evidence. DraftKings Predictions prices are contract references before fees.",
+    "The Week 11 weather and venue feed is absent. Venue labels, where supported, do not establish conditions.",
+    "Usage trends end with Week 10. The running-back measure is carries plus half a target. Game-by-game QB and receiver counts reflect attempts and targets.",
+    "Two media-intake items remain pending, one image/chart and one linked article.",
+    "Late injury and QB checks are deferred. The Friday provisional override covers only manual QB and news confirmations."
+  ],
+  "pass": "sides"
+}

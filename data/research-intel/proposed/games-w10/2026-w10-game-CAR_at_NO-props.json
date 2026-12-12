@@ -1,0 +1,155 @@
+{
+  "game": "CAR@NO",
+  "pass": "props-SAT-RERUN-claude",
+  "generated_at": "2026-11-15T04:22Z",
+  "packet_built_at": "2026-11-15T03:01Z",
+  "recommendations": [
+    {
+      "market": "player_prop",
+      "selection": "Chris Olave receiving yards Over 73.5",
+      "line": 73.5,
+      "price": -115,
+      "book": "BEO",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": 0.53,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: DOWNGRADE (B -> C)",
+        "DKP 53% vs 53.5% breakeven; BKR now 74.5 -116"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "Bryce Young passing yards Over 244.5",
+      "line": 244.5,
+      "price": -118,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "No reference price; -120 BEO"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "Juwan Johnson receiving yards Over 23.5",
+      "line": 23.5,
+      "price": -114,
+      "book": "BEO",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "BKR row gone; BEO -114"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "Chuba Hubbard first TD +489",
+      "line": null,
+      "price": 489,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP (Friday price; Saturday BKR capture has no first-TD board for this game - re-verify)",
+        "Kalshi ATD 57-58%"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "PASS Audric Estime rushing yards Under 23.5",
+      "line": 23.5,
+      "price": 102,
+      "book": "BEO",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": 0.54,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: NEW lean only",
+        "DKP 54% under, but NO Etienne is Q - if he sits Estime gets volume"
+      ],
+      "counter_case": []
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -1.0,
+    "total_adj": 0.5,
+    "reasons": [
+      "Friday adjustments carried; no Saturday delta justified a change"
+    ]
+  },
+  "sim_runs": [],
+  "sources": [
+    "bookmaker-live-2026-11-14-week10.json (7:01 PM PT)",
+    "betonline-live-2026-11-15-week10.json (DOM + Props Builder, 936 builder rows)",
+    "kalshi-props-2026-11-14-week10.json (reference only)",
+    "draftkings-predictions-feed-2026-11-14-week10.json (reference only)",
+    "w10-pull.json (AN splits Sat)",
+    "w10-expert-verified.json",
+    "youtube-extracted-picks-2026-w10.json",
+    "player-availability/latest.json"
+  ],
+  "ambiguities": [
+    "Excluded Q/D/O per Andy 2026-11-14"
+  ],
+  "delta_checklist": [
+    "lines",
+    "prices",
+    "splits",
+    "experts",
+    "injuries",
+    "weather"
+  ],
+  "gate_notes": [
+    "No tickets/stakes; no ledger edits"
+  ]
+}

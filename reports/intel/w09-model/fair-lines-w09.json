@@ -1,0 +1,710 @@
+{
+ "meta": {
+  "generated_at": "2026-11-08T02:31:46+00:00",
+  "weights": {
+   "srs": 0.4,
+   "dvoa": 0.4,
+   "ypp": 0.2
+  },
+  "shrink": 0.5,
+  "hfa": 1.5,
+  "neutral": [
+   "CIN@ATL"
+  ],
+  "calibration": {
+   "dvoa_pts_per_pct": 0.28,
+   "dvoa_r": 0.886,
+   "ypp_pts_per_yard": 5.131,
+   "ypp_r": 0.697
+  },
+  "adjustments": {
+   "SEA": {
+    "pts": -2.5,
+    "why": "Drew Lock for Sam Darnold (Darnold started W3-W8)"
+   },
+   "MIN": {
+    "pts": -1.5,
+    "why": "Carson Wentz for Kyler Murray (Murray started W3-W8)"
+   },
+   "CLE": {
+    "pts": -1.0,
+    "why": "Shedeur Sanders for Deshaun Watson"
+   },
+   "ARI": {
+    "pts": -1.0,
+    "why": "Gardner Minshew for Jacoby Brissett (traded); Bam Knight OUT"
+   },
+   "PHI": {
+    "pts": -1.5,
+    "why": "Joe Milton III starts (McKee benched Wed 11/04 per ESPN/NFL Network; season numbers include 5 Hurts starts); D. Smith OUT, Barkley no designation"
+   },
+   "TB": {
+    "pts": 1.0,
+    "why": "Baker Mayfield back; W4-W6 Jalon Daniels and 0 completions in W8 depress season numbers"
+   },
+   "NE": {
+    "pts": -1.0,
+    "why": "A.J. Brown, Hunter Henry, TreVeyon Henderson OUT"
+   },
+   "SF": {
+    "pts": -0.5,
+    "why": "Mike Evans OUT (Deebo already out W6-W7)"
+   },
+   "NYJ": {
+    "pts": -0.5,
+    "why": "Garrett Wilson OUT"
+   },
+   "HOU": {
+    "pts": -0.3,
+    "why": "David Montgomery OUT"
+   }
+  },
+  "inputs": {
+   "power": "data/generated/team-profiles/team-power-ratings-2026.json (through W8 + W9 TNF)",
+   "ftn": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq",
+   "team_weeks": "data/archive/2026/season/team-weeks.csv",
+   "market": "Bookmaker 2026-11-07 ~12:20-1:45 PM PT capture (AN splits Sat 12:50 PM PT)",
+   "openers": "data/odds/actionnetwork-openers-2026-w09.json",
+   "sc": "data/supercontest/week-09-lines.json"
+  }
+ },
+ "games": [
+  {
+   "game": "CIN@ATL",
+   "market_home_line": 3,
+   "market_total": 52,
+   "components": {
+    "srs": -5.98,
+    "dvoa_pts": -6.04,
+    "ypp_pts": -0.15,
+    "hfa": 0,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 4.8,
+   "fair_line": 3.9,
+   "edge_pts": -0.9,
+   "base_total": 48.5,
+   "fair_total": 50.2,
+   "sim_market": {
+    "home_cover": 0.474,
+    "away_cover": 0.526,
+    "over": 0.445,
+    "under": 0.555,
+    "home_win": 0.364
+   },
+   "splits": {
+    "home_spread_tix": 54,
+    "home_spread_money": 40,
+    "over_tix": 11,
+    "over_money": 9
+   },
+   "opener_home_line": 3.5,
+   "opener_total": 51.5,
+   "kalshi_home_win": 39,
+   "sc": {
+    "home_line": 3.0,
+    "home_cover": 0.474,
+    "away_cover": 0.526,
+    "push": 0.082
+   },
+   "expert_votes": {
+    "ATL": 3,
+    "CIN": 1
+   },
+   "dissent_flag": true,
+   "model_side": "CIN"
+  },
+  {
+   "game": "NYG@PHI",
+   "market_home_line": 3,
+   "market_total": 38.5,
+   "components": {
+    "srs": -5.05,
+    "dvoa_pts": -2.85,
+    "ypp_pts": -5.19,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": 0
+   },
+   "model_line": 4.2,
+   "fair_line": 3.6,
+   "edge_pts": -0.6,
+   "base_total": 43.4,
+   "fair_total": 41.0,
+   "sim_market": {
+    "home_cover": 0.483,
+    "away_cover": 0.517,
+    "over": 0.574,
+    "under": 0.426,
+    "home_win": 0.372
+   },
+   "splits": {
+    "home_spread_tix": 34,
+    "home_spread_money": 27,
+    "over_tix": 77,
+    "over_money": 71
+   },
+   "opener_home_line": 2.5,
+   "opener_total": 40.0,
+   "kalshi_home_win": 38,
+   "sc": {
+    "home_line": 3.5,
+    "home_cover": 0.497,
+    "away_cover": 0.503,
+    "push": 0
+   },
+   "expert_votes": {
+    "NYG": 1,
+    "PHI": 1
+   },
+   "dissent_flag": false,
+   "model_side": "NYG"
+  },
+  {
+   "game": "DEN@CAR",
+   "market_home_line": 2.5,
+   "market_total": 44,
+   "components": {
+    "srs": -3.39,
+    "dvoa_pts": -2.55,
+    "ypp_pts": 2.94,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 0.3,
+   "fair_line": 1.4,
+   "edge_pts": 1.1,
+   "base_total": 47.6,
+   "fair_total": 45.8,
+   "sim_market": {
+    "home_cover": 0.529,
+    "away_cover": 0.471,
+    "over": 0.556,
+    "under": 0.444,
+    "home_win": 0.456
+   },
+   "splits": {
+    "home_spread_tix": 27,
+    "home_spread_money": 32,
+    "over_tix": 73,
+    "over_money": 70
+   },
+   "opener_home_line": 3.0,
+   "opener_total": 44.5,
+   "kalshi_home_win": 44,
+   "sc": {
+    "home_line": 2.5,
+    "home_cover": 0.529,
+    "away_cover": 0.471,
+    "push": 0
+   },
+   "expert_votes": {
+    "CAR": 3,
+    "DEN": 1
+   },
+   "dissent_flag": false,
+   "model_side": "CAR"
+  },
+  {
+   "game": "DET@MIA",
+   "market_home_line": 6,
+   "market_total": 49.5,
+   "components": {
+    "srs": -8.96,
+    "dvoa_pts": -8.0,
+    "ypp_pts": -5.86,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 6.5,
+   "fair_line": 6.2,
+   "edge_pts": -0.2,
+   "base_total": 48.6,
+   "fair_total": 49.1,
+   "sim_market": {
+    "home_cover": 0.494,
+    "away_cover": 0.506,
+    "over": 0.487,
+    "under": 0.513,
+    "home_win": 0.289
+   },
+   "splits": {
+    "home_spread_tix": 15,
+    "home_spread_money": 13,
+    "over_tix": 64,
+    "over_money": 79
+   },
+   "opener_home_line": 7.0,
+   "opener_total": 49.0,
+   "kalshi_home_win": 26,
+   "sc": {
+    "home_line": 7.0,
+    "home_cover": 0.523,
+    "away_cover": 0.477,
+    "push": 0.056
+   },
+   "expert_votes": {
+    "MIA": 3
+   },
+   "dissent_flag": false,
+   "model_side": null
+  },
+  {
+   "game": "NYJ@KC",
+   "market_home_line": -9.5,
+   "market_total": 48,
+   "components": {
+    "srs": 5.28,
+    "dvoa_pts": 9.29,
+    "ypp_pts": 3.81,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": -0.5
+   },
+   "model_line": -8.6,
+   "fair_line": -9.0,
+   "edge_pts": -0.5,
+   "base_total": 43.4,
+   "fair_total": 45.7,
+   "sim_market": {
+    "home_cover": 0.487,
+    "away_cover": 0.513,
+    "over": 0.428,
+    "under": 0.572,
+    "home_win": 0.769
+   },
+   "splits": {
+    "home_spread_tix": 73,
+    "home_spread_money": 72,
+    "over_tix": 64,
+    "over_money": 71
+   },
+   "opener_home_line": -9.5,
+   "opener_total": 46.0,
+   "kalshi_home_win": 81,
+   "sc": {
+    "home_line": -9.5,
+    "home_cover": 0.487,
+    "away_cover": 0.513,
+    "push": 0
+   },
+   "expert_votes": {
+    "NYJ": 2
+   },
+   "dissent_flag": false,
+   "model_side": null
+  },
+  {
+   "game": "CLE@NO",
+   "market_home_line": -3,
+   "market_total": 42.5,
+   "components": {
+    "srs": -0.2,
+    "dvoa_pts": -5.71,
+    "ypp_pts": -4.76,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": -1.0
+   },
+   "model_line": 0.8,
+   "fair_line": -1.1,
+   "edge_pts": -1.9,
+   "base_total": 44.3,
+   "fair_total": 43.4,
+   "sim_market": {
+    "home_cover": 0.446,
+    "away_cover": 0.554,
+    "over": 0.528,
+    "under": 0.472,
+    "home_win": 0.54
+   },
+   "splits": {
+    "home_spread_tix": 37,
+    "home_spread_money": 45,
+    "over_tix": 66,
+    "over_money": 65
+   },
+   "opener_home_line": -2.5,
+   "opener_total": 43.5,
+   "kalshi_home_win": 61,
+   "sc": {
+    "home_line": -3.0,
+    "home_cover": 0.446,
+    "away_cover": 0.554,
+    "push": 0.082
+   },
+   "expert_votes": {
+    "NO": 1
+   },
+   "dissent_flag": false,
+   "model_side": "CLE"
+  },
+  {
+   "game": "LAR@WAS",
+   "market_home_line": 4,
+   "market_total": 47.5,
+   "components": {
+    "srs": -7.28,
+    "dvoa_pts": -10.35,
+    "ypp_pts": -5.23,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 6.6,
+   "fair_line": 5.3,
+   "edge_pts": -1.3,
+   "base_total": 47.0,
+   "fair_total": 47.2,
+   "sim_market": {
+    "home_cover": 0.464,
+    "away_cover": 0.536,
+    "over": 0.492,
+    "under": 0.508,
+    "home_win": 0.306
+   },
+   "splits": {
+    "home_spread_tix": 34,
+    "home_spread_money": 29,
+    "over_tix": 68,
+    "over_money": 62
+   },
+   "opener_home_line": 5.5,
+   "opener_total": 48.5,
+   "kalshi_home_win": 34,
+   "sc": {
+    "home_line": 5.5,
+    "home_cover": 0.505,
+    "away_cover": 0.495,
+    "push": 0
+   },
+   "expert_votes": {
+    "WAS": 2,
+    "LAR": 1
+   },
+   "dissent_flag": false,
+   "model_side": "LAR"
+  },
+  {
+   "game": "DAL@IND",
+   "market_home_line": 4.5,
+   "market_total": 51.5,
+   "components": {
+    "srs": -3.44,
+    "dvoa_pts": -5.29,
+    "ypp_pts": -4.04,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 2.8,
+   "fair_line": 3.7,
+   "edge_pts": 0.8,
+   "base_total": 50.9,
+   "fair_total": 51.2,
+   "sim_market": {
+    "home_cover": 0.523,
+    "away_cover": 0.477,
+    "over": 0.491,
+    "under": 0.509,
+    "home_win": 0.347
+   },
+   "splits": {
+    "home_spread_tix": 29,
+    "home_spread_money": 32,
+    "over_tix": 63,
+    "over_money": 78
+   },
+   "opener_home_line": 6.0,
+   "opener_total": 52.5,
+   "kalshi_home_win": 32,
+   "sc": {
+    "home_line": 5.5,
+    "home_cover": 0.55,
+    "away_cover": 0.45,
+    "push": 0
+   },
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "IND"
+  },
+  {
+   "game": "HOU@LAC",
+   "market_home_line": 5,
+   "market_total": 40.5,
+   "components": {
+    "srs": -9.35,
+    "dvoa_pts": -10.24,
+    "ypp_pts": -4.1,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": -0.3
+   },
+   "model_line": 6.9,
+   "fair_line": 5.9,
+   "edge_pts": -0.9,
+   "base_total": 43.3,
+   "fair_total": 41.9,
+   "sim_market": {
+    "home_cover": 0.474,
+    "away_cover": 0.526,
+    "over": 0.543,
+    "under": 0.457,
+    "home_win": 0.293
+   },
+   "splits": {
+    "home_spread_tix": 36,
+    "home_spread_money": 22,
+    "over_tix": 72,
+    "over_money": 63
+   },
+   "opener_home_line": 4.0,
+   "opener_total": 42.5,
+   "kalshi_home_win": 32,
+   "sc": {
+    "home_line": 4.5,
+    "home_cover": 0.461,
+    "away_cover": 0.539,
+    "push": 0
+   },
+   "expert_votes": {
+    "LAC": 1,
+    "HOU": 2
+   },
+   "dissent_flag": false,
+   "model_side": "HOU"
+  },
+  {
+   "game": "LV@SF",
+   "market_home_line": -10,
+   "market_total": 52.5,
+   "components": {
+    "srs": 7.83,
+    "dvoa_pts": 14.4,
+    "ypp_pts": 12.31,
+    "hfa": 1.5,
+    "adj_home": -0.5,
+    "adj_away": 0
+   },
+   "model_line": -12.4,
+   "fair_line": -11.2,
+   "edge_pts": 1.2,
+   "base_total": 51.9,
+   "fair_total": 52.2,
+   "sim_market": {
+    "home_cover": 0.535,
+    "away_cover": 0.465,
+    "over": 0.491,
+    "under": 0.509,
+    "home_win": 0.81
+   },
+   "splits": {
+    "home_spread_tix": 53,
+    "home_spread_money": 55,
+    "over_tix": 71,
+    "over_money": 78
+   },
+   "opener_home_line": -9.5,
+   "opener_total": 51.5,
+   "kalshi_home_win": 80,
+   "sc": {
+    "home_line": -9.5,
+    "home_cover": 0.548,
+    "away_cover": 0.452,
+    "push": 0
+   },
+   "expert_votes": {
+    "SF": 1,
+    "LV": 1
+   },
+   "dissent_flag": false,
+   "model_side": "SF"
+  },
+  {
+   "game": "ARI@SEA",
+   "market_home_line": -9,
+   "market_total": 39.5,
+   "components": {
+    "srs": 11.22,
+    "dvoa_pts": 5.48,
+    "ypp_pts": 11.74,
+    "hfa": 1.5,
+    "adj_home": -2.5,
+    "adj_away": -1.0
+   },
+   "model_line": -9.0,
+   "fair_line": -9.0,
+   "edge_pts": 0.0,
+   "base_total": 45.2,
+   "fair_total": 42.4,
+   "sim_market": {
+    "home_cover": 0.5,
+    "away_cover": 0.5,
+    "over": 0.586,
+    "under": 0.414,
+    "home_win": 0.77
+   },
+   "splits": {
+    "home_spread_tix": 53,
+    "home_spread_money": 52,
+    "over_tix": 74,
+    "over_money": 46
+   },
+   "opener_home_line": -11.5,
+   "opener_total": 45.5,
+   "kalshi_home_win": 78,
+   "sc": {
+    "home_line": -12.5,
+    "home_cover": 0.399,
+    "away_cover": 0.601,
+    "push": 0
+   },
+   "expert_votes": {
+    "SEA": 4,
+    "ARI": 2
+   },
+   "dissent_flag": false,
+   "model_side": null
+  },
+  {
+   "game": "GB@NE",
+   "market_home_line": -3,
+   "market_total": 44.5,
+   "components": {
+    "srs": 2.7,
+    "dvoa_pts": 1.37,
+    "ypp_pts": 0.32,
+    "hfa": 1.5,
+    "adj_home": -1.0,
+    "adj_away": 0
+   },
+   "model_line": -2.2,
+   "fair_line": -2.6,
+   "edge_pts": -0.4,
+   "base_total": 42.0,
+   "fair_total": 43.2,
+   "sim_market": {
+    "home_cover": 0.488,
+    "away_cover": 0.512,
+    "over": 0.462,
+    "under": 0.538,
+    "home_win": 0.579
+   },
+   "splits": {
+    "home_spread_tix": 28,
+    "home_spread_money": 24,
+    "over_tix": 72,
+    "over_money": 69
+   },
+   "opener_home_line": -2.5,
+   "opener_total": 47.5,
+   "kalshi_home_win": 62,
+   "sc": {
+    "home_line": -3.0,
+    "home_cover": 0.488,
+    "away_cover": 0.512,
+    "push": 0.083
+   },
+   "expert_votes": {
+    "NE": 1
+   },
+   "dissent_flag": false,
+   "model_side": null
+  },
+  {
+   "game": "TB@CHI",
+   "market_home_line": -6,
+   "market_total": 47.5,
+   "components": {
+    "srs": 3.21,
+    "dvoa_pts": -1.26,
+    "ypp_pts": -2.37,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 1.0
+   },
+   "model_line": -0.8,
+   "fair_line": -3.4,
+   "edge_pts": -2.6,
+   "base_total": 43.9,
+   "fair_total": 45.7,
+   "sim_market": {
+    "home_cover": 0.428,
+    "away_cover": 0.572,
+    "over": 0.446,
+    "under": 0.554,
+    "home_win": 0.621
+   },
+   "splits": {
+    "home_spread_tix": 66,
+    "home_spread_money": 71,
+    "over_tix": 66,
+    "over_money": 75
+   },
+   "opener_home_line": -6.0,
+   "opener_total": 47.0,
+   "kalshi_home_win": 72,
+   "sc": {
+    "home_line": -6.5,
+    "home_cover": 0.416,
+    "away_cover": 0.584,
+    "push": 0
+   },
+   "expert_votes": {
+    "TB": 4,
+    "CHI": 1
+   },
+   "dissent_flag": false,
+   "model_side": "TB"
+  },
+  {
+   "game": "BUF@MIN",
+   "market_home_line": 3,
+   "market_total": 44.5,
+   "components": {
+    "srs": 1.03,
+    "dvoa_pts": -4.62,
+    "ypp_pts": -5.35,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": 0
+   },
+   "model_line": 2.5,
+   "fair_line": 2.8,
+   "edge_pts": 0.2,
+   "base_total": 45.3,
+   "fair_total": 44.9,
+   "sim_market": {
+    "home_cover": 0.507,
+    "away_cover": 0.493,
+    "over": 0.512,
+    "under": 0.488,
+    "home_win": 0.393
+   },
+   "splits": {
+    "home_spread_tix": 32,
+    "home_spread_money": 21,
+    "over_tix": 67,
+    "over_money": 63
+   },
+   "opener_home_line": 3.0,
+   "opener_total": 46.5,
+   "kalshi_home_win": 39,
+   "sc": {
+    "home_line": 3.5,
+    "home_cover": 0.52,
+    "away_cover": 0.48,
+    "push": 0
+   },
+   "expert_votes": {
+    "BUF": 2,
+    "MIN": 2
+   },
+   "dissent_flag": false,
+   "model_side": null
+  }
+ ]
+}

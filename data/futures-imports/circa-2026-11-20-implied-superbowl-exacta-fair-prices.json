@@ -1,0 +1,2530 @@
+{
+  "schema": "implied_superbowl_exacta_fair_prices_v1",
+  "generated_at": "2026-11-21T00:22:30.519Z",
+  "reference_only": true,
+  "source": {
+    "conference_snapshot": "data/futures-imports/circa-2026-11-20-conference-screenshots.json",
+    "snapshot_times": [
+      "2026-11-20T17:54:55Z",
+      "2026-11-20T17:58:08Z"
+    ],
+    "book": "circa",
+    "rows": 32
+  },
+  "method": {
+    "raw_product": "(1 + NFC American odds / 100) × (1 + AFC American odds / 100) − 1; retains both conference boards' vig.",
+    "fair_price": "Normalize displayed implied probabilities within each conference board, then multiply AFC and NFC no-vig probabilities.",
+    "assumption": "AFC and NFC conference outcomes are modeled as independent. This is a pricing reference, not a posted exacta market.",
+    "execution": "Neither the raw product nor the no-vig fair price is an executable sportsbook quote or a recommendation."
+  },
+  "conference_boards": {
+    "conference_afc": {
+      "overround": 1.162582,
+      "rows": [
+        {
+          "team": "Buffalo Bills",
+          "odds": 215,
+          "displayed_implied_probability": 0.31746032,
+          "no_vig_conference_probability": 0.27306493
+        },
+        {
+          "team": "Miami Dolphins",
+          "odds": 500000,
+          "displayed_implied_probability": 0.00019996,
+          "no_vig_conference_probability": 0.000172
+        },
+        {
+          "team": "New York Jets",
+          "odds": 200000,
+          "displayed_implied_probability": 0.00049975,
+          "no_vig_conference_probability": 0.00042986
+        },
+        {
+          "team": "New England Patriots",
+          "odds": 8000,
+          "displayed_implied_probability": 0.01234568,
+          "no_vig_conference_probability": 0.01061919
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "odds": 410,
+          "displayed_implied_probability": 0.19607843,
+          "no_vig_conference_probability": 0.16865775
+        },
+        {
+          "team": "Cleveland Browns",
+          "odds": 7000,
+          "displayed_implied_probability": 0.01408451,
+          "no_vig_conference_probability": 0.01211485
+        },
+        {
+          "team": "Baltimore Ravens",
+          "odds": 13500,
+          "displayed_implied_probability": 0.00735294,
+          "no_vig_conference_probability": 0.00632467
+        },
+        {
+          "team": "Pittsburgh Steelers",
+          "odds": 3500,
+          "displayed_implied_probability": 0.02777778,
+          "no_vig_conference_probability": 0.02389318
+        },
+        {
+          "team": "Indianapolis Colts",
+          "odds": 200000,
+          "displayed_implied_probability": 0.00049975,
+          "no_vig_conference_probability": 0.00042986
+        },
+        {
+          "team": "Jacksonville Jaguars",
+          "odds": 320,
+          "displayed_implied_probability": 0.23809524,
+          "no_vig_conference_probability": 0.2047987
+        },
+        {
+          "team": "Houston Texans",
+          "odds": 3000,
+          "displayed_implied_probability": 0.03225806,
+          "no_vig_conference_probability": 0.02774692
+        },
+        {
+          "team": "Tennessee Titans",
+          "odds": 200000,
+          "displayed_implied_probability": 0.00049975,
+          "no_vig_conference_probability": 0.00042986
+        },
+        {
+          "team": "Denver Broncos",
+          "odds": 750,
+          "displayed_implied_probability": 0.11764706,
+          "no_vig_conference_probability": 0.10119465
+        },
+        {
+          "team": "Los Angeles Chargers",
+          "odds": 200000,
+          "displayed_implied_probability": 0.00049975,
+          "no_vig_conference_probability": 0.00042986
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "odds": 420,
+          "displayed_implied_probability": 0.19230769,
+          "no_vig_conference_probability": 0.16541433
+        },
+        {
+          "team": "Las Vegas Raiders",
+          "odds": 20000,
+          "displayed_implied_probability": 0.00497512,
+          "no_vig_conference_probability": 0.00427938
+        }
+      ]
+    },
+    "conference_nfc": {
+      "overround": 1.162696,
+      "rows": [
+        {
+          "team": "Washington Commanders",
+          "odds": 8500,
+          "displayed_implied_probability": 0.01162791,
+          "no_vig_conference_probability": 0.01000082
+        },
+        {
+          "team": "Dallas Cowboys",
+          "odds": 4000,
+          "displayed_implied_probability": 0.02439024,
+          "no_vig_conference_probability": 0.02097733
+        },
+        {
+          "team": "Philadelphia Eagles",
+          "odds": 40000,
+          "displayed_implied_probability": 0.00249377,
+          "no_vig_conference_probability": 0.00214481
+        },
+        {
+          "team": "New York Giants",
+          "odds": 3000,
+          "displayed_implied_probability": 0.03225806,
+          "no_vig_conference_probability": 0.0277442
+        },
+        {
+          "team": "Chicago Bears",
+          "odds": 370,
+          "displayed_implied_probability": 0.21276596,
+          "no_vig_conference_probability": 0.18299369
+        },
+        {
+          "team": "Detroit Lions",
+          "odds": 850,
+          "displayed_implied_probability": 0.10526316,
+          "no_vig_conference_probability": 0.09053372
+        },
+        {
+          "team": "Green Bay Packers",
+          "odds": 1600,
+          "displayed_implied_probability": 0.05882353,
+          "no_vig_conference_probability": 0.05059237
+        },
+        {
+          "team": "Minnesota Vikings",
+          "odds": 650,
+          "displayed_implied_probability": 0.13333333,
+          "no_vig_conference_probability": 0.11467604
+        },
+        {
+          "team": "Tampa Bay Buccaneers",
+          "odds": 4000,
+          "displayed_implied_probability": 0.02439024,
+          "no_vig_conference_probability": 0.02097733
+        },
+        {
+          "team": "Atlanta Falcons",
+          "odds": 8000,
+          "displayed_implied_probability": 0.01234568,
+          "no_vig_conference_probability": 0.01061815
+        },
+        {
+          "team": "Carolina Panthers",
+          "odds": 5500,
+          "displayed_implied_probability": 0.01785714,
+          "no_vig_conference_probability": 0.0153584
+        },
+        {
+          "team": "New Orleans Saints",
+          "odds": 20000,
+          "displayed_implied_probability": 0.00497512,
+          "no_vig_conference_probability": 0.00427896
+        },
+        {
+          "team": "San Francisco 49ers",
+          "odds": 220,
+          "displayed_implied_probability": 0.3125,
+          "no_vig_conference_probability": 0.26877198
+        },
+        {
+          "team": "Arizona Cardinals",
+          "odds": 30000,
+          "displayed_implied_probability": 0.00332226,
+          "no_vig_conference_probability": 0.00285738
+        },
+        {
+          "team": "Los Angeles Rams",
+          "odds": 800,
+          "displayed_implied_probability": 0.11111111,
+          "no_vig_conference_probability": 0.09556337
+        },
+        {
+          "team": "Seattle Seahawks",
+          "odds": 950,
+          "displayed_implied_probability": 0.0952381,
+          "no_vig_conference_probability": 0.08191146
+        }
+      ]
+    }
+  },
+  "exactas": [
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Washington Commanders vs Buffalo Bills",
+      "raw_product_implied_probability": 0.0036914,
+      "raw_product_american_price": 26990,
+      "no_vig_fair_implied_probability": 0.00273087,
+      "no_vig_fair_american_price": 36518
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Washington Commanders vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00000233,
+      "raw_product_american_price": 43008491,
+      "no_vig_fair_implied_probability": 0.00000172,
+      "no_vig_fair_american_price": 58134668
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "New York Jets",
+      "matchup": "Washington Commanders vs New York Jets",
+      "raw_product_implied_probability": 0.00000581,
+      "raw_product_american_price": 17208500,
+      "no_vig_fair_implied_probability": 0.0000043,
+      "no_vig_fair_american_price": 23261381
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "New England Patriots",
+      "matchup": "Washington Commanders vs New England Patriots",
+      "raw_product_implied_probability": 0.00014355,
+      "raw_product_american_price": 696500,
+      "no_vig_fair_implied_probability": 0.0001062,
+      "no_vig_fair_american_price": 941514
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Washington Commanders vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.00227998,
+      "raw_product_american_price": 43760,
+      "no_vig_fair_implied_probability": 0.00168672,
+      "no_vig_fair_american_price": 59187
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Washington Commanders vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00016377,
+      "raw_product_american_price": 610500,
+      "no_vig_fair_implied_probability": 0.00012116,
+      "no_vig_fair_american_price": 825266
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Washington Commanders vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.0000855,
+      "raw_product_american_price": 1169500,
+      "no_vig_fair_implied_probability": 0.00006325,
+      "no_vig_fair_american_price": 1580881
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Washington Commanders vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.000323,
+      "raw_product_american_price": 309500,
+      "no_vig_fair_implied_probability": 0.00023895,
+      "no_vig_fair_american_price": 418395
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Washington Commanders vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00000581,
+      "raw_product_american_price": 17208500,
+      "no_vig_fair_implied_probability": 0.0000043,
+      "no_vig_fair_american_price": 23261381
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Washington Commanders vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.00276855,
+      "raw_product_american_price": 36020,
+      "no_vig_fair_implied_probability": 0.00204815,
+      "no_vig_fair_american_price": 48724
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Houston Texans",
+      "matchup": "Washington Commanders vs Houston Texans",
+      "raw_product_implied_probability": 0.00037509,
+      "raw_product_american_price": 266500,
+      "no_vig_fair_implied_probability": 0.00027749,
+      "no_vig_fair_american_price": 360271
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Washington Commanders vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00000581,
+      "raw_product_american_price": 17208500,
+      "no_vig_fair_implied_probability": 0.0000043,
+      "no_vig_fair_american_price": 23261381
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Denver Broncos",
+      "matchup": "Washington Commanders vs Denver Broncos",
+      "raw_product_implied_probability": 0.00136799,
+      "raw_product_american_price": 73000,
+      "no_vig_fair_implied_probability": 0.00101203,
+      "no_vig_fair_american_price": 98711
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Washington Commanders vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00000581,
+      "raw_product_american_price": 17208500,
+      "no_vig_fair_implied_probability": 0.0000043,
+      "no_vig_fair_american_price": 23261381
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Washington Commanders vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00223614,
+      "raw_product_american_price": 44620,
+      "no_vig_fair_implied_probability": 0.00165428,
+      "no_vig_fair_american_price": 60349
+    },
+    {
+      "nfc_team": "Washington Commanders",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Washington Commanders vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00005785,
+      "raw_product_american_price": 1728501,
+      "no_vig_fair_implied_probability": 0.0000428,
+      "no_vig_fair_american_price": 2336496
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Dallas Cowboys vs Buffalo Bills",
+      "raw_product_implied_probability": 0.00774293,
+      "raw_product_american_price": 12815,
+      "no_vig_fair_implied_probability": 0.00572817,
+      "no_vig_fair_american_price": 17358
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Dallas Cowboys vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00000488,
+      "raw_product_american_price": 20504004,
+      "no_vig_fair_implied_probability": 0.00000361,
+      "no_vig_fair_american_price": 27715312
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "New York Jets",
+      "matchup": "Dallas Cowboys vs New York Jets",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "New England Patriots",
+      "matchup": "Dallas Cowboys vs New England Patriots",
+      "raw_product_implied_probability": 0.00030111,
+      "raw_product_american_price": 332000,
+      "no_vig_fair_implied_probability": 0.00022276,
+      "no_vig_fair_american_price": 448809
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Dallas Cowboys vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.0047824,
+      "raw_product_american_price": 20810,
+      "no_vig_fair_implied_probability": 0.00353799,
+      "no_vig_fair_american_price": 28165
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Dallas Cowboys vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00034352,
+      "raw_product_american_price": 291000,
+      "no_vig_fair_implied_probability": 0.00025414,
+      "no_vig_fair_american_price": 393388
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Dallas Cowboys vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00017934,
+      "raw_product_american_price": 557500,
+      "no_vig_fair_implied_probability": 0.00013267,
+      "no_vig_fair_american_price": 753623
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Dallas Cowboys vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00067751,
+      "raw_product_american_price": 147500,
+      "no_vig_fair_implied_probability": 0.00050122,
+      "no_vig_fair_american_price": 199415
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Dallas Cowboys vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Dallas Cowboys vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.0058072,
+      "raw_product_american_price": 17120,
+      "no_vig_fair_implied_probability": 0.00429613,
+      "no_vig_fair_american_price": 23177
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Houston Texans",
+      "matchup": "Dallas Cowboys vs Houston Texans",
+      "raw_product_implied_probability": 0.00078678,
+      "raw_product_american_price": 127000,
+      "no_vig_fair_implied_probability": 0.00058206,
+      "no_vig_fair_american_price": 171705
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Dallas Cowboys vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Denver Broncos",
+      "matchup": "Dallas Cowboys vs Denver Broncos",
+      "raw_product_implied_probability": 0.00286944,
+      "raw_product_american_price": 34750,
+      "no_vig_fair_implied_probability": 0.00212279,
+      "no_vig_fair_american_price": 47008
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Dallas Cowboys vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Dallas Cowboys vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00469043,
+      "raw_product_american_price": 21220,
+      "no_vig_fair_implied_probability": 0.00346995,
+      "no_vig_fair_american_price": 28719
+    },
+    {
+      "nfc_team": "Dallas Cowboys",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Dallas Cowboys vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00012134,
+      "raw_product_american_price": 824001,
+      "no_vig_fair_implied_probability": 0.00008977,
+      "no_vig_fair_american_price": 1113858
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Philadelphia Eagles vs Buffalo Bills",
+      "raw_product_implied_probability": 0.00079167,
+      "raw_product_american_price": 126215,
+      "no_vig_fair_implied_probability": 0.00058567,
+      "no_vig_fair_american_price": 170644
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Philadelphia Eagles vs Miami Dolphins",
+      "raw_product_implied_probability": 5e-7,
+      "raw_product_american_price": 200539653,
+      "no_vig_fair_implied_probability": 3.7e-7,
+      "no_vig_fair_american_price": 271070694
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "New York Jets",
+      "matchup": "Philadelphia Eagles vs New York Jets",
+      "raw_product_implied_probability": 0.00000125,
+      "raw_product_american_price": 80239878,
+      "no_vig_fair_implied_probability": 9.2e-7,
+      "no_vig_fair_american_price": 108463531
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "New England Patriots",
+      "matchup": "Philadelphia Eagles vs New England Patriots",
+      "raw_product_implied_probability": 0.00003079,
+      "raw_product_american_price": 3247994,
+      "no_vig_fair_implied_probability": 0.00002278,
+      "no_vig_fair_american_price": 4390459
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Philadelphia Eagles vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.00048897,
+      "raw_product_american_price": 204410,
+      "no_vig_fair_implied_probability": 0.00036174,
+      "no_vig_fair_american_price": 276343
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Philadelphia Eagles vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00003512,
+      "raw_product_american_price": 2846994,
+      "no_vig_fair_implied_probability": 0.00002598,
+      "no_vig_fair_american_price": 3848415
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Philadelphia Eagles vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00001834,
+      "raw_product_american_price": 5453491,
+      "no_vig_fair_implied_probability": 0.00001357,
+      "no_vig_fair_american_price": 7371696
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Philadelphia Eagles vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00006927,
+      "raw_product_american_price": 1443497,
+      "no_vig_fair_implied_probability": 0.00005125,
+      "no_vig_fair_american_price": 1951259
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Philadelphia Eagles vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00000125,
+      "raw_product_american_price": 80239878,
+      "no_vig_fair_implied_probability": 9.2e-7,
+      "no_vig_fair_american_price": 108463531
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Philadelphia Eagles vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.00059375,
+      "raw_product_american_price": 168320,
+      "no_vig_fair_implied_probability": 0.00043925,
+      "no_vig_fair_american_price": 227559
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Houston Texans",
+      "matchup": "Philadelphia Eagles vs Houston Texans",
+      "raw_product_implied_probability": 0.00008044,
+      "raw_product_american_price": 1242998,
+      "no_vig_fair_implied_probability": 0.00005951,
+      "no_vig_fair_american_price": 1680237
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Philadelphia Eagles vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00000125,
+      "raw_product_american_price": 80239878,
+      "no_vig_fair_implied_probability": 9.2e-7,
+      "no_vig_fair_american_price": 108463531
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Denver Broncos",
+      "matchup": "Philadelphia Eagles vs Denver Broncos",
+      "raw_product_implied_probability": 0.00029338,
+      "raw_product_american_price": 340749,
+      "no_vig_fair_implied_probability": 0.00021704,
+      "no_vig_fair_american_price": 460638
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Philadelphia Eagles vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00000125,
+      "raw_product_american_price": 80239878,
+      "no_vig_fair_implied_probability": 9.2e-7,
+      "no_vig_fair_american_price": 108463531
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Philadelphia Eagles vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00047957,
+      "raw_product_american_price": 208420,
+      "no_vig_fair_implied_probability": 0.00035478,
+      "no_vig_fair_american_price": 281763
+    },
+    {
+      "nfc_team": "Philadelphia Eagles",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Philadelphia Eagles vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00001241,
+      "raw_product_american_price": 8059993,
+      "no_vig_fair_implied_probability": 0.00000918,
+      "no_vig_fair_american_price": 10894977
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Buffalo Bills",
+      "matchup": "New York Giants vs Buffalo Bills",
+      "raw_product_implied_probability": 0.01024065,
+      "raw_product_american_price": 9665,
+      "no_vig_fair_implied_probability": 0.00757597,
+      "no_vig_fair_american_price": 13100
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Miami Dolphins",
+      "matchup": "New York Giants vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00000645,
+      "raw_product_american_price": 15503003,
+      "no_vig_fair_implied_probability": 0.00000477,
+      "no_vig_fair_american_price": 20955464
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "New York Jets",
+      "matchup": "New York Giants vs New York Jets",
+      "raw_product_implied_probability": 0.00001612,
+      "raw_product_american_price": 6203002,
+      "no_vig_fair_implied_probability": 0.00001193,
+      "no_vig_fair_american_price": 8384855
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "New England Patriots",
+      "matchup": "New York Giants vs New England Patriots",
+      "raw_product_implied_probability": 0.00039825,
+      "raw_product_american_price": 251000,
+      "no_vig_fair_implied_probability": 0.00029462,
+      "no_vig_fair_american_price": 339319
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "New York Giants vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.00632511,
+      "raw_product_american_price": 15710,
+      "no_vig_fair_implied_probability": 0.00467927,
+      "no_vig_fair_american_price": 21271
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Cleveland Browns",
+      "matchup": "New York Giants vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00045434,
+      "raw_product_american_price": 220000,
+      "no_vig_fair_implied_probability": 0.00033612,
+      "no_vig_fair_american_price": 297416
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "New York Giants vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00023719,
+      "raw_product_american_price": 421500,
+      "no_vig_fair_implied_probability": 0.00017547,
+      "no_vig_fair_american_price": 569789
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "New York Giants vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00089606,
+      "raw_product_american_price": 111500,
+      "no_vig_fair_implied_probability": 0.0006629,
+      "no_vig_fair_american_price": 150753
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "New York Giants vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00001612,
+      "raw_product_american_price": 6203002,
+      "no_vig_fair_implied_probability": 0.00001193,
+      "no_vig_fair_american_price": 8384855
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "New York Giants vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.00768049,
+      "raw_product_american_price": 12920,
+      "no_vig_fair_implied_probability": 0.00568198,
+      "no_vig_fair_american_price": 17500
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Houston Texans",
+      "matchup": "New York Giants vs Houston Texans",
+      "raw_product_implied_probability": 0.00104058,
+      "raw_product_american_price": 96000,
+      "no_vig_fair_implied_probability": 0.00076982,
+      "no_vig_fair_american_price": 129801
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Tennessee Titans",
+      "matchup": "New York Giants vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00001612,
+      "raw_product_american_price": 6203002,
+      "no_vig_fair_implied_probability": 0.00001193,
+      "no_vig_fair_american_price": 8384855
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Denver Broncos",
+      "matchup": "New York Giants vs Denver Broncos",
+      "raw_product_implied_probability": 0.00379507,
+      "raw_product_american_price": 26250,
+      "no_vig_fair_implied_probability": 0.00280756,
+      "no_vig_fair_american_price": 35518
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "New York Giants vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00001612,
+      "raw_product_american_price": 6203002,
+      "no_vig_fair_implied_probability": 0.00001193,
+      "no_vig_fair_american_price": 8384855
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "New York Giants vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00620347,
+      "raw_product_american_price": 16020,
+      "no_vig_fair_implied_probability": 0.00458929,
+      "no_vig_fair_american_price": 21690
+    },
+    {
+      "nfc_team": "New York Giants",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "New York Giants vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00016049,
+      "raw_product_american_price": 623001,
+      "no_vig_fair_implied_probability": 0.00011873,
+      "no_vig_fair_american_price": 842161
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Chicago Bears vs Buffalo Bills",
+      "raw_product_implied_probability": 0.06754475,
+      "raw_product_american_price": 1380,
+      "no_vig_fair_implied_probability": 0.04996916,
+      "no_vig_fair_american_price": 1901
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Chicago Bears vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00004254,
+      "raw_product_american_price": 2350370,
+      "no_vig_fair_implied_probability": 0.00003147,
+      "no_vig_fair_american_price": 3177033
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "New York Jets",
+      "matchup": "Chicago Bears vs New York Jets",
+      "raw_product_implied_probability": 0.00010633,
+      "raw_product_american_price": 940370,
+      "no_vig_fair_implied_probability": 0.00007866,
+      "no_vig_fair_american_price": 1271167
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "New England Patriots",
+      "matchup": "Chicago Bears vs New England Patriots",
+      "raw_product_implied_probability": 0.00262674,
+      "raw_product_american_price": 37970,
+      "no_vig_fair_implied_probability": 0.00194324,
+      "no_vig_fair_american_price": 51360
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Chicago Bears vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.04171882,
+      "raw_product_american_price": 2297,
+      "no_vig_fair_implied_probability": 0.0308633,
+      "no_vig_fair_american_price": 3140
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Chicago Bears vs Cleveland Browns",
+      "raw_product_implied_probability": 0.0029967,
+      "raw_product_american_price": 33270,
+      "no_vig_fair_implied_probability": 0.00221694,
+      "no_vig_fair_american_price": 45007
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Chicago Bears vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00156446,
+      "raw_product_american_price": 63820,
+      "no_vig_fair_implied_probability": 0.00115737,
+      "no_vig_fair_american_price": 86302
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Chicago Bears vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00591017,
+      "raw_product_american_price": 16820,
+      "no_vig_fair_implied_probability": 0.0043723,
+      "no_vig_fair_american_price": 22771
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Chicago Bears vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00010633,
+      "raw_product_american_price": 940370,
+      "no_vig_fair_implied_probability": 0.00007866,
+      "no_vig_fair_american_price": 1271167
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Chicago Bears vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.05065856,
+      "raw_product_american_price": 1874,
+      "no_vig_fair_implied_probability": 0.03747687,
+      "no_vig_fair_american_price": 2568
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Houston Texans",
+      "matchup": "Chicago Bears vs Houston Texans",
+      "raw_product_implied_probability": 0.00686342,
+      "raw_product_american_price": 14470,
+      "no_vig_fair_implied_probability": 0.00507751,
+      "no_vig_fair_american_price": 19595
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Chicago Bears vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00010633,
+      "raw_product_american_price": 940370,
+      "no_vig_fair_implied_probability": 0.00007866,
+      "no_vig_fair_american_price": 1271167
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Denver Broncos",
+      "matchup": "Chicago Bears vs Denver Broncos",
+      "raw_product_implied_probability": 0.02503129,
+      "raw_product_american_price": 3895,
+      "no_vig_fair_implied_probability": 0.01851798,
+      "no_vig_fair_american_price": 5300
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Chicago Bears vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00010633,
+      "raw_product_american_price": 940370,
+      "no_vig_fair_implied_probability": 0.00007866,
+      "no_vig_fair_american_price": 1271167
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Chicago Bears vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.04091653,
+      "raw_product_american_price": 2344,
+      "no_vig_fair_implied_probability": 0.03026978,
+      "no_vig_fair_american_price": 3204
+    },
+    {
+      "nfc_team": "Chicago Bears",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Chicago Bears vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00105854,
+      "raw_product_american_price": 94370,
+      "no_vig_fair_implied_probability": 0.0007831,
+      "no_vig_fair_american_price": 127598
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Detroit Lions vs Buffalo Bills",
+      "raw_product_implied_probability": 0.03341688,
+      "raw_product_american_price": 2892,
+      "no_vig_fair_implied_probability": 0.02472158,
+      "no_vig_fair_american_price": 3945
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Detroit Lions vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00002105,
+      "raw_product_american_price": 4750850,
+      "no_vig_fair_implied_probability": 0.00001557,
+      "no_vig_fair_american_price": 6421765
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "New York Jets",
+      "matchup": "Detroit Lions vs New York Jets",
+      "raw_product_implied_probability": 0.00005261,
+      "raw_product_american_price": 1900850,
+      "no_vig_fair_implied_probability": 0.00003892,
+      "no_vig_fair_american_price": 2569483
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "New England Patriots",
+      "matchup": "Detroit Lions vs New England Patriots",
+      "raw_product_implied_probability": 0.00129955,
+      "raw_product_american_price": 76850,
+      "no_vig_fair_implied_probability": 0.00096139,
+      "no_vig_fair_american_price": 103916
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Detroit Lions vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.02063984,
+      "raw_product_american_price": 4745,
+      "no_vig_fair_implied_probability": 0.01526921,
+      "no_vig_fair_american_price": 6449
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Detroit Lions vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00148258,
+      "raw_product_american_price": 67350,
+      "no_vig_fair_implied_probability": 0.0010968,
+      "no_vig_fair_american_price": 91074
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Detroit Lions vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00077399,
+      "raw_product_american_price": 129100,
+      "no_vig_fair_implied_probability": 0.0005726,
+      "no_vig_fair_american_price": 174543
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Detroit Lions vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00292398,
+      "raw_product_american_price": 34100,
+      "no_vig_fair_implied_probability": 0.00216314,
+      "no_vig_fair_american_price": 46129
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Detroit Lions vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00005261,
+      "raw_product_american_price": 1900850,
+      "no_vig_fair_implied_probability": 0.00003892,
+      "no_vig_fair_american_price": 2569483
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Detroit Lions vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.02506266,
+      "raw_product_american_price": 3890,
+      "no_vig_fair_implied_probability": 0.01854119,
+      "no_vig_fair_american_price": 5293
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Houston Texans",
+      "matchup": "Detroit Lions vs Houston Texans",
+      "raw_product_implied_probability": 0.00339559,
+      "raw_product_american_price": 29350,
+      "no_vig_fair_implied_probability": 0.00251203,
+      "no_vig_fair_american_price": 39708
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Detroit Lions vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00005261,
+      "raw_product_american_price": 1900850,
+      "no_vig_fair_implied_probability": 0.00003892,
+      "no_vig_fair_american_price": 2569483
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Denver Broncos",
+      "matchup": "Detroit Lions vs Denver Broncos",
+      "raw_product_implied_probability": 0.0123839,
+      "raw_product_american_price": 7975,
+      "no_vig_fair_implied_probability": 0.00916153,
+      "no_vig_fair_american_price": 10815
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Detroit Lions vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00005261,
+      "raw_product_american_price": 1900850,
+      "no_vig_fair_implied_probability": 0.00003892,
+      "no_vig_fair_american_price": 2569483
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Detroit Lions vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.02024292,
+      "raw_product_american_price": 4840,
+      "no_vig_fair_implied_probability": 0.01497557,
+      "no_vig_fair_american_price": 6578
+    },
+    {
+      "nfc_team": "Detroit Lions",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Detroit Lions vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.0005237,
+      "raw_product_american_price": 190850,
+      "no_vig_fair_implied_probability": 0.00038743,
+      "no_vig_fair_american_price": 258012
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Green Bay Packers vs Buffalo Bills",
+      "raw_product_implied_probability": 0.01867414,
+      "raw_product_american_price": 5255,
+      "no_vig_fair_implied_probability": 0.013815,
+      "no_vig_fair_american_price": 7139
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Green Bay Packers vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00001176,
+      "raw_product_american_price": 8501600,
+      "no_vig_fair_implied_probability": 0.0000087,
+      "no_vig_fair_american_price": 11491660
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "New York Jets",
+      "matchup": "Green Bay Packers vs New York Jets",
+      "raw_product_implied_probability": 0.0000294,
+      "raw_product_american_price": 3401601,
+      "no_vig_fair_implied_probability": 0.00002175,
+      "no_vig_fair_american_price": 4598101
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "New England Patriots",
+      "matchup": "Green Bay Packers vs New England Patriots",
+      "raw_product_implied_probability": 0.00072622,
+      "raw_product_american_price": 137600,
+      "no_vig_fair_implied_probability": 0.00053725,
+      "no_vig_fair_american_price": 186033
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Green Bay Packers vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.01153403,
+      "raw_product_american_price": 8570,
+      "no_vig_fair_implied_probability": 0.0085328,
+      "no_vig_fair_american_price": 11619
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Green Bay Packers vs Cleveland Browns",
+      "raw_product_implied_probability": 0.0008285,
+      "raw_product_american_price": 120600,
+      "no_vig_fair_implied_probability": 0.00061292,
+      "no_vig_fair_american_price": 163054
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Green Bay Packers vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00043253,
+      "raw_product_american_price": 231100,
+      "no_vig_fair_implied_probability": 0.00031998,
+      "no_vig_fair_american_price": 312419
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Green Bay Packers vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00163399,
+      "raw_product_american_price": 61100,
+      "no_vig_fair_implied_probability": 0.00120881,
+      "no_vig_fair_american_price": 82626
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Green Bay Packers vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.0000294,
+      "raw_product_american_price": 3401601,
+      "no_vig_fair_implied_probability": 0.00002175,
+      "no_vig_fair_american_price": 4598101
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Green Bay Packers vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.0140056,
+      "raw_product_american_price": 7040,
+      "no_vig_fair_implied_probability": 0.01036125,
+      "no_vig_fair_american_price": 9551
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Houston Texans",
+      "matchup": "Green Bay Packers vs Houston Texans",
+      "raw_product_implied_probability": 0.00189753,
+      "raw_product_american_price": 52600,
+      "no_vig_fair_implied_probability": 0.00140378,
+      "no_vig_fair_american_price": 71136
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Green Bay Packers vs Tennessee Titans",
+      "raw_product_implied_probability": 0.0000294,
+      "raw_product_american_price": 3401601,
+      "no_vig_fair_implied_probability": 0.00002175,
+      "no_vig_fair_american_price": 4598101
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Denver Broncos",
+      "matchup": "Green Bay Packers vs Denver Broncos",
+      "raw_product_implied_probability": 0.00692042,
+      "raw_product_american_price": 14350,
+      "no_vig_fair_implied_probability": 0.00511968,
+      "no_vig_fair_american_price": 19432
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Green Bay Packers vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.0000294,
+      "raw_product_american_price": 3401601,
+      "no_vig_fair_implied_probability": 0.00002175,
+      "no_vig_fair_american_price": 4598101
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Green Bay Packers vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.01131222,
+      "raw_product_american_price": 8740,
+      "no_vig_fair_implied_probability": 0.0083687,
+      "no_vig_fair_american_price": 11849
+    },
+    {
+      "nfc_team": "Green Bay Packers",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Green Bay Packers vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00029265,
+      "raw_product_american_price": 341600,
+      "no_vig_fair_implied_probability": 0.0002165,
+      "no_vig_fair_american_price": 461785
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Minnesota Vikings vs Buffalo Bills",
+      "raw_product_implied_probability": 0.04232804,
+      "raw_product_american_price": 2263,
+      "no_vig_fair_implied_probability": 0.031314,
+      "no_vig_fair_american_price": 3093
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Minnesota Vikings vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00002666,
+      "raw_product_american_price": 3750650,
+      "no_vig_fair_implied_probability": 0.00001972,
+      "no_vig_fair_american_price": 5069794
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "New York Jets",
+      "matchup": "Minnesota Vikings vs New York Jets",
+      "raw_product_implied_probability": 0.00006663,
+      "raw_product_american_price": 1500650,
+      "no_vig_fair_implied_probability": 0.00004929,
+      "no_vig_fair_american_price": 2028518
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "New England Patriots",
+      "matchup": "Minnesota Vikings vs New England Patriots",
+      "raw_product_implied_probability": 0.00164609,
+      "raw_product_american_price": 60650,
+      "no_vig_fair_implied_probability": 0.00121777,
+      "no_vig_fair_american_price": 82018
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Minnesota Vikings vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.02614379,
+      "raw_product_american_price": 3725,
+      "no_vig_fair_implied_probability": 0.019341,
+      "no_vig_fair_american_price": 5070
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Minnesota Vikings vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00187793,
+      "raw_product_american_price": 53150,
+      "no_vig_fair_implied_probability": 0.00138928,
+      "no_vig_fair_american_price": 71880
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Minnesota Vikings vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00098039,
+      "raw_product_american_price": 101900,
+      "no_vig_fair_implied_probability": 0.00072529,
+      "no_vig_fair_american_price": 137776
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Minnesota Vikings vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.0037037,
+      "raw_product_american_price": 26900,
+      "no_vig_fair_implied_probability": 0.00273998,
+      "no_vig_fair_american_price": 36397
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Minnesota Vikings vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00006663,
+      "raw_product_american_price": 1500650,
+      "no_vig_fair_implied_probability": 0.00004929,
+      "no_vig_fair_american_price": 2028518
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Minnesota Vikings vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.03174603,
+      "raw_product_american_price": 3050,
+      "no_vig_fair_implied_probability": 0.0234855,
+      "no_vig_fair_american_price": 4158
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Houston Texans",
+      "matchup": "Minnesota Vikings vs Houston Texans",
+      "raw_product_implied_probability": 0.00430107,
+      "raw_product_american_price": 23150,
+      "no_vig_fair_implied_probability": 0.00318191,
+      "no_vig_fair_american_price": 31328
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Minnesota Vikings vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00006663,
+      "raw_product_american_price": 1500650,
+      "no_vig_fair_implied_probability": 0.00004929,
+      "no_vig_fair_american_price": 2028518
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Denver Broncos",
+      "matchup": "Minnesota Vikings vs Denver Broncos",
+      "raw_product_implied_probability": 0.01568627,
+      "raw_product_american_price": 6275,
+      "no_vig_fair_implied_probability": 0.0116046,
+      "no_vig_fair_american_price": 8517
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Minnesota Vikings vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00006663,
+      "raw_product_american_price": 1500650,
+      "no_vig_fair_implied_probability": 0.00004929,
+      "no_vig_fair_american_price": 2028518
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Minnesota Vikings vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.02564102,
+      "raw_product_american_price": 3800,
+      "no_vig_fair_implied_probability": 0.01896906,
+      "no_vig_fair_american_price": 5172
+    },
+    {
+      "nfc_team": "Minnesota Vikings",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Minnesota Vikings vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00066335,
+      "raw_product_american_price": 150650,
+      "no_vig_fair_implied_probability": 0.00049074,
+      "no_vig_fair_american_price": 203673
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Tampa Bay Buccaneers vs Buffalo Bills",
+      "raw_product_implied_probability": 0.00774293,
+      "raw_product_american_price": 12815,
+      "no_vig_fair_implied_probability": 0.00572817,
+      "no_vig_fair_american_price": 17358
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Tampa Bay Buccaneers vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00000488,
+      "raw_product_american_price": 20504004,
+      "no_vig_fair_implied_probability": 0.00000361,
+      "no_vig_fair_american_price": 27715312
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "New York Jets",
+      "matchup": "Tampa Bay Buccaneers vs New York Jets",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "New England Patriots",
+      "matchup": "Tampa Bay Buccaneers vs New England Patriots",
+      "raw_product_implied_probability": 0.00030111,
+      "raw_product_american_price": 332000,
+      "no_vig_fair_implied_probability": 0.00022276,
+      "no_vig_fair_american_price": 448809
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Tampa Bay Buccaneers vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.0047824,
+      "raw_product_american_price": 20810,
+      "no_vig_fair_implied_probability": 0.00353799,
+      "no_vig_fair_american_price": 28165
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Tampa Bay Buccaneers vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00034352,
+      "raw_product_american_price": 291000,
+      "no_vig_fair_implied_probability": 0.00025414,
+      "no_vig_fair_american_price": 393388
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Tampa Bay Buccaneers vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00017934,
+      "raw_product_american_price": 557500,
+      "no_vig_fair_implied_probability": 0.00013267,
+      "no_vig_fair_american_price": 753623
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Tampa Bay Buccaneers vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00067751,
+      "raw_product_american_price": 147500,
+      "no_vig_fair_implied_probability": 0.00050122,
+      "no_vig_fair_american_price": 199415
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Tampa Bay Buccaneers vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Tampa Bay Buccaneers vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.0058072,
+      "raw_product_american_price": 17120,
+      "no_vig_fair_implied_probability": 0.00429613,
+      "no_vig_fair_american_price": 23177
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Houston Texans",
+      "matchup": "Tampa Bay Buccaneers vs Houston Texans",
+      "raw_product_implied_probability": 0.00078678,
+      "raw_product_american_price": 127000,
+      "no_vig_fair_implied_probability": 0.00058206,
+      "no_vig_fair_american_price": 171705
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Tampa Bay Buccaneers vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Denver Broncos",
+      "matchup": "Tampa Bay Buccaneers vs Denver Broncos",
+      "raw_product_implied_probability": 0.00286944,
+      "raw_product_american_price": 34750,
+      "no_vig_fair_implied_probability": 0.00212279,
+      "no_vig_fair_american_price": 47008
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00001219,
+      "raw_product_american_price": 8204003,
+      "no_vig_fair_implied_probability": 0.00000902,
+      "no_vig_fair_american_price": 11089676
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Tampa Bay Buccaneers vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00469043,
+      "raw_product_american_price": 21220,
+      "no_vig_fair_implied_probability": 0.00346995,
+      "no_vig_fair_american_price": 28719
+    },
+    {
+      "nfc_team": "Tampa Bay Buccaneers",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Tampa Bay Buccaneers vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00012134,
+      "raw_product_american_price": 824001,
+      "no_vig_fair_implied_probability": 0.00008977,
+      "no_vig_fair_american_price": 1113858
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Atlanta Falcons vs Buffalo Bills",
+      "raw_product_implied_probability": 0.00391926,
+      "raw_product_american_price": 25415,
+      "no_vig_fair_implied_probability": 0.00289944,
+      "no_vig_fair_american_price": 34389
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Atlanta Falcons vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00000247,
+      "raw_product_american_price": 40507998,
+      "no_vig_fair_implied_probability": 0.00000183,
+      "no_vig_fair_american_price": 54754763
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "New York Jets",
+      "matchup": "Atlanta Falcons vs New York Jets",
+      "raw_product_implied_probability": 0.00000617,
+      "raw_product_american_price": 16208003,
+      "no_vig_fair_implied_probability": 0.00000456,
+      "no_vig_fair_american_price": 21908978
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "New England Patriots",
+      "matchup": "Atlanta Falcons vs New England Patriots",
+      "raw_product_implied_probability": 0.00015242,
+      "raw_product_american_price": 656000,
+      "no_vig_fair_implied_probability": 0.00011276,
+      "no_vig_fair_american_price": 886770
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Atlanta Falcons vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.00242072,
+      "raw_product_american_price": 41210,
+      "no_vig_fair_implied_probability": 0.00179083,
+      "no_vig_fair_american_price": 55740
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Atlanta Falcons vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00017388,
+      "raw_product_american_price": 575000,
+      "no_vig_fair_implied_probability": 0.00012864,
+      "no_vig_fair_american_price": 777280
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Atlanta Falcons vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00009078,
+      "raw_product_american_price": 1101500,
+      "no_vig_fair_implied_probability": 0.00006716,
+      "no_vig_fair_american_price": 1488964
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Atlanta Falcons vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00034294,
+      "raw_product_american_price": 291500,
+      "no_vig_fair_implied_probability": 0.0002537,
+      "no_vig_fair_american_price": 394064
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Atlanta Falcons vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00000617,
+      "raw_product_american_price": 16208003,
+      "no_vig_fair_implied_probability": 0.00000456,
+      "no_vig_fair_american_price": 21908978
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Atlanta Falcons vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.00293945,
+      "raw_product_american_price": 33920,
+      "no_vig_fair_implied_probability": 0.00217458,
+      "no_vig_fair_american_price": 45886
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Houston Texans",
+      "matchup": "Atlanta Falcons vs Houston Texans",
+      "raw_product_implied_probability": 0.00039825,
+      "raw_product_american_price": 251000,
+      "no_vig_fair_implied_probability": 0.00029462,
+      "no_vig_fair_american_price": 339319
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Atlanta Falcons vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00000617,
+      "raw_product_american_price": 16208003,
+      "no_vig_fair_implied_probability": 0.00000456,
+      "no_vig_fair_american_price": 21908978
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Denver Broncos",
+      "matchup": "Atlanta Falcons vs Denver Broncos",
+      "raw_product_implied_probability": 0.00145243,
+      "raw_product_american_price": 68750,
+      "no_vig_fair_implied_probability": 0.0010745,
+      "no_vig_fair_american_price": 92967
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Atlanta Falcons vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00000617,
+      "raw_product_american_price": 16208003,
+      "no_vig_fair_implied_probability": 0.00000456,
+      "no_vig_fair_american_price": 21908978
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Atlanta Falcons vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00237417,
+      "raw_product_american_price": 42020,
+      "no_vig_fair_implied_probability": 0.00175639,
+      "no_vig_fair_american_price": 56835
+    },
+    {
+      "nfc_team": "Atlanta Falcons",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Atlanta Falcons vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00006142,
+      "raw_product_american_price": 1628001,
+      "no_vig_fair_implied_probability": 0.00004544,
+      "no_vig_fair_american_price": 2200648
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Carolina Panthers vs Buffalo Bills",
+      "raw_product_implied_probability": 0.00566893,
+      "raw_product_american_price": 17540,
+      "no_vig_fair_implied_probability": 0.00419384,
+      "no_vig_fair_american_price": 23744
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Carolina Panthers vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00000357,
+      "raw_product_american_price": 28005506,
+      "no_vig_fair_implied_probability": 0.00000264,
+      "no_vig_fair_american_price": 37855103
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "New York Jets",
+      "matchup": "Carolina Panthers vs New York Jets",
+      "raw_product_implied_probability": 0.00000892,
+      "raw_product_american_price": 11205505,
+      "no_vig_fair_implied_probability": 0.0000066,
+      "no_vig_fair_american_price": 15146913
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "New England Patriots",
+      "matchup": "Carolina Panthers vs New England Patriots",
+      "raw_product_implied_probability": 0.00022046,
+      "raw_product_american_price": 453500,
+      "no_vig_fair_implied_probability": 0.00016309,
+      "no_vig_fair_american_price": 613044
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Carolina Panthers vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.0035014,
+      "raw_product_american_price": 28460,
+      "no_vig_fair_implied_probability": 0.00259031,
+      "no_vig_fair_american_price": 38505
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Carolina Panthers vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00025151,
+      "raw_product_american_price": 397500,
+      "no_vig_fair_implied_probability": 0.00018606,
+      "no_vig_fair_american_price": 537347
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Carolina Panthers vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.0001313,
+      "raw_product_american_price": 761500,
+      "no_vig_fair_implied_probability": 0.00009714,
+      "no_vig_fair_american_price": 1029376
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Carolina Panthers vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00049603,
+      "raw_product_american_price": 201500,
+      "no_vig_fair_implied_probability": 0.00036696,
+      "no_vig_fair_american_price": 272409
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Carolina Panthers vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00000892,
+      "raw_product_american_price": 11205505,
+      "no_vig_fair_implied_probability": 0.0000066,
+      "no_vig_fair_american_price": 15146913
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Carolina Panthers vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.0042517,
+      "raw_product_american_price": 23420,
+      "no_vig_fair_implied_probability": 0.00314538,
+      "no_vig_fair_american_price": 31693
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Houston Texans",
+      "matchup": "Carolina Panthers vs Houston Texans",
+      "raw_product_implied_probability": 0.00057604,
+      "raw_product_american_price": 173500,
+      "no_vig_fair_implied_probability": 0.00042615,
+      "no_vig_fair_american_price": 234560
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Carolina Panthers vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00000892,
+      "raw_product_american_price": 11205505,
+      "no_vig_fair_implied_probability": 0.0000066,
+      "no_vig_fair_american_price": 15146913
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Denver Broncos",
+      "matchup": "Carolina Panthers vs Denver Broncos",
+      "raw_product_implied_probability": 0.00210084,
+      "raw_product_american_price": 47500,
+      "no_vig_fair_implied_probability": 0.00155419,
+      "no_vig_fair_american_price": 64242
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Carolina Panthers vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00000892,
+      "raw_product_american_price": 11205505,
+      "no_vig_fair_implied_probability": 0.0000066,
+      "no_vig_fair_american_price": 15146913
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Carolina Panthers vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00343407,
+      "raw_product_american_price": 29020,
+      "no_vig_fair_implied_probability": 0.0025405,
+      "no_vig_fair_american_price": 39262
+    },
+    {
+      "nfc_team": "Carolina Panthers",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Carolina Panthers vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00008884,
+      "raw_product_american_price": 1125501,
+      "no_vig_fair_implied_probability": 0.00006572,
+      "no_vig_fair_american_price": 1521404
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Buffalo Bills",
+      "matchup": "New Orleans Saints vs Buffalo Bills",
+      "raw_product_implied_probability": 0.0015794,
+      "raw_product_american_price": 63215,
+      "no_vig_fair_implied_probability": 0.00116843,
+      "no_vig_fair_american_price": 85485
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Miami Dolphins",
+      "matchup": "New Orleans Saints vs Miami Dolphins",
+      "raw_product_implied_probability": 9.9e-7,
+      "raw_product_american_price": 100520092,
+      "no_vig_fair_implied_probability": 7.4e-7,
+      "no_vig_fair_american_price": 135872951
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "New York Jets",
+      "matchup": "New Orleans Saints vs New York Jets",
+      "raw_product_implied_probability": 0.00000249,
+      "raw_product_american_price": 40220045,
+      "no_vig_fair_implied_probability": 0.00000184,
+      "no_vig_fair_american_price": 54366821
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "New England Patriots",
+      "matchup": "New Orleans Saints vs New England Patriots",
+      "raw_product_implied_probability": 0.00006142,
+      "raw_product_american_price": 1628001,
+      "no_vig_fair_implied_probability": 0.00004544,
+      "no_vig_fair_american_price": 2200648
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "New Orleans Saints vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.00097551,
+      "raw_product_american_price": 102410,
+      "no_vig_fair_implied_probability": 0.00072168,
+      "no_vig_fair_american_price": 138466
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Cleveland Browns",
+      "matchup": "New Orleans Saints vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00007007,
+      "raw_product_american_price": 1427001,
+      "no_vig_fair_implied_probability": 0.00005184,
+      "no_vig_fair_american_price": 1928951
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "New Orleans Saints vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00003658,
+      "raw_product_american_price": 2733503,
+      "no_vig_fair_implied_probability": 0.00002706,
+      "no_vig_fair_american_price": 3694980
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "New Orleans Saints vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.0001382,
+      "raw_product_american_price": 723501,
+      "no_vig_fair_implied_probability": 0.00010224,
+      "no_vig_fair_american_price": 978010
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "New Orleans Saints vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00000249,
+      "raw_product_american_price": 40220045,
+      "no_vig_fair_implied_probability": 0.00000184,
+      "no_vig_fair_american_price": 54366821
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "New Orleans Saints vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.00118455,
+      "raw_product_american_price": 84320,
+      "no_vig_fair_implied_probability": 0.00087633,
+      "no_vig_fair_american_price": 114013
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Houston Texans",
+      "matchup": "New Orleans Saints vs Houston Texans",
+      "raw_product_implied_probability": 0.00016049,
+      "raw_product_american_price": 623001,
+      "no_vig_fair_implied_probability": 0.00011873,
+      "no_vig_fair_american_price": 842162
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Tennessee Titans",
+      "matchup": "New Orleans Saints vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00000249,
+      "raw_product_american_price": 40220045,
+      "no_vig_fair_implied_probability": 0.00000184,
+      "no_vig_fair_american_price": 54366821
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Denver Broncos",
+      "matchup": "New Orleans Saints vs Denver Broncos",
+      "raw_product_implied_probability": 0.00058531,
+      "raw_product_american_price": 170750,
+      "no_vig_fair_implied_probability": 0.00043301,
+      "no_vig_fair_american_price": 230843
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "New Orleans Saints vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00000249,
+      "raw_product_american_price": 40220045,
+      "no_vig_fair_implied_probability": 0.00000184,
+      "no_vig_fair_american_price": 54366821
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "New Orleans Saints vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.00095675,
+      "raw_product_american_price": 104420,
+      "no_vig_fair_implied_probability": 0.0007078,
+      "no_vig_fair_american_price": 141183
+    },
+    {
+      "nfc_team": "New Orleans Saints",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "New Orleans Saints vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00002475,
+      "raw_product_american_price": 4040007,
+      "no_vig_fair_implied_probability": 0.00001831,
+      "no_vig_fair_american_price": 5461010
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Buffalo Bills",
+      "matchup": "San Francisco 49ers vs Buffalo Bills",
+      "raw_product_implied_probability": 0.09920635,
+      "raw_product_american_price": 908,
+      "no_vig_fair_implied_probability": 0.0733922,
+      "no_vig_fair_american_price": 1263
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Miami Dolphins",
+      "matchup": "San Francisco 49ers vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00006249,
+      "raw_product_american_price": 1600220,
+      "no_vig_fair_implied_probability": 0.00004623,
+      "no_vig_fair_american_price": 2163055
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "New York Jets",
+      "matchup": "San Francisco 49ers vs New York Jets",
+      "raw_product_implied_probability": 0.00015617,
+      "raw_product_american_price": 640220,
+      "no_vig_fair_implied_probability": 0.00011553,
+      "no_vig_fair_american_price": 865444
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "New England Patriots",
+      "matchup": "San Francisco 49ers vs New England Patriots",
+      "raw_product_implied_probability": 0.00385802,
+      "raw_product_american_price": 25820,
+      "no_vig_fair_implied_probability": 0.00285414,
+      "no_vig_fair_american_price": 34937
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "San Francisco 49ers vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.06127451,
+      "raw_product_american_price": 1532,
+      "no_vig_fair_implied_probability": 0.04533048,
+      "no_vig_fair_american_price": 2106
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Cleveland Browns",
+      "matchup": "San Francisco 49ers vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00440141,
+      "raw_product_american_price": 22620,
+      "no_vig_fair_implied_probability": 0.00325613,
+      "no_vig_fair_american_price": 30611
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "San Francisco 49ers vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00229779,
+      "raw_product_american_price": 43420,
+      "no_vig_fair_implied_probability": 0.00169989,
+      "no_vig_fair_american_price": 58727
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "San Francisco 49ers vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00868056,
+      "raw_product_american_price": 11420,
+      "no_vig_fair_implied_probability": 0.00642182,
+      "no_vig_fair_american_price": 15472
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "San Francisco 49ers vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00015617,
+      "raw_product_american_price": 640220,
+      "no_vig_fair_implied_probability": 0.00011553,
+      "no_vig_fair_american_price": 865444
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "San Francisco 49ers vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.07440476,
+      "raw_product_american_price": 1244,
+      "no_vig_fair_implied_probability": 0.05504415,
+      "no_vig_fair_american_price": 1717
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Houston Texans",
+      "matchup": "San Francisco 49ers vs Houston Texans",
+      "raw_product_implied_probability": 0.01008064,
+      "raw_product_american_price": 9820,
+      "no_vig_fair_implied_probability": 0.00745759,
+      "no_vig_fair_american_price": 13309
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Tennessee Titans",
+      "matchup": "San Francisco 49ers vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00015617,
+      "raw_product_american_price": 640220,
+      "no_vig_fair_implied_probability": 0.00011553,
+      "no_vig_fair_american_price": 865444
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Denver Broncos",
+      "matchup": "San Francisco 49ers vs Denver Broncos",
+      "raw_product_implied_probability": 0.03676471,
+      "raw_product_american_price": 2620,
+      "no_vig_fair_implied_probability": 0.02719829,
+      "no_vig_fair_american_price": 3577
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "San Francisco 49ers vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00015617,
+      "raw_product_american_price": 640220,
+      "no_vig_fair_implied_probability": 0.00011553,
+      "no_vig_fair_american_price": 865444
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "San Francisco 49ers vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.06009615,
+      "raw_product_american_price": 1564,
+      "no_vig_fair_implied_probability": 0.04445874,
+      "no_vig_fair_american_price": 2149
+    },
+    {
+      "nfc_team": "San Francisco 49ers",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "San Francisco 49ers vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00155473,
+      "raw_product_american_price": 64220,
+      "no_vig_fair_implied_probability": 0.00115018,
+      "no_vig_fair_american_price": 86843
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Arizona Cardinals vs Buffalo Bills",
+      "raw_product_implied_probability": 0.00105469,
+      "raw_product_american_price": 94715,
+      "no_vig_fair_implied_probability": 0.00078025,
+      "no_vig_fair_american_price": 128064
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Arizona Cardinals vs Miami Dolphins",
+      "raw_product_implied_probability": 6.6e-7,
+      "raw_product_american_price": 150529967,
+      "no_vig_fair_implied_probability": 4.9e-7,
+      "no_vig_fair_american_price": 203471384
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "New York Jets",
+      "matchup": "Arizona Cardinals vs New York Jets",
+      "raw_product_implied_probability": 0.00000166,
+      "raw_product_american_price": 60229999,
+      "no_vig_fair_implied_probability": 0.00000123,
+      "no_vig_fair_american_price": 81415001
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "New England Patriots",
+      "matchup": "Arizona Cardinals vs New England Patriots",
+      "raw_product_implied_probability": 0.00004102,
+      "raw_product_american_price": 2437999,
+      "no_vig_fair_implied_probability": 0.00003034,
+      "no_vig_fair_american_price": 3295546
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Arizona Cardinals vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.00065142,
+      "raw_product_american_price": 153410,
+      "no_vig_fair_implied_probability": 0.00048192,
+      "no_vig_fair_american_price": 207404
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Arizona Cardinals vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00004679,
+      "raw_product_american_price": 2136999,
+      "no_vig_fair_implied_probability": 0.00003462,
+      "no_vig_fair_american_price": 2888677
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Arizona Cardinals vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00002443,
+      "raw_product_american_price": 4093500,
+      "no_vig_fair_implied_probability": 0.00001807,
+      "no_vig_fair_american_price": 5533326
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Arizona Cardinals vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00009229,
+      "raw_product_american_price": 1083500,
+      "no_vig_fair_implied_probability": 0.00006827,
+      "no_vig_fair_american_price": 1464632
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Arizona Cardinals vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00000166,
+      "raw_product_american_price": 60229999,
+      "no_vig_fair_implied_probability": 0.00000123,
+      "no_vig_fair_american_price": 81415001
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Arizona Cardinals vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.00079101,
+      "raw_product_american_price": 126320,
+      "no_vig_fair_implied_probability": 0.00058519,
+      "no_vig_fair_american_price": 170785
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Houston Texans",
+      "matchup": "Arizona Cardinals vs Houston Texans",
+      "raw_product_implied_probability": 0.00010717,
+      "raw_product_american_price": 933000,
+      "no_vig_fair_implied_probability": 0.00007928,
+      "no_vig_fair_american_price": 1261197
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Arizona Cardinals vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00000166,
+      "raw_product_american_price": 60229999,
+      "no_vig_fair_implied_probability": 0.00000123,
+      "no_vig_fair_american_price": 81415001
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Denver Broncos",
+      "matchup": "Arizona Cardinals vs Denver Broncos",
+      "raw_product_implied_probability": 0.00039085,
+      "raw_product_american_price": 255750,
+      "no_vig_fair_implied_probability": 0.00028915,
+      "no_vig_fair_american_price": 345739
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Arizona Cardinals vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00000166,
+      "raw_product_american_price": 60229999,
+      "no_vig_fair_implied_probability": 0.00000123,
+      "no_vig_fair_american_price": 81415001
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Arizona Cardinals vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.0006389,
+      "raw_product_american_price": 156420,
+      "no_vig_fair_implied_probability": 0.00047265,
+      "no_vig_fair_american_price": 211472
+    },
+    {
+      "nfc_team": "Arizona Cardinals",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Arizona Cardinals vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00001653,
+      "raw_product_american_price": 6050004,
+      "no_vig_fair_implied_probability": 0.00001223,
+      "no_vig_fair_american_price": 8177976
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Los Angeles Rams vs Buffalo Bills",
+      "raw_product_implied_probability": 0.03527337,
+      "raw_product_american_price": 2735,
+      "no_vig_fair_implied_probability": 0.026095,
+      "no_vig_fair_american_price": 3732
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Los Angeles Rams vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00002222,
+      "raw_product_american_price": 4500800,
+      "no_vig_fair_implied_probability": 0.00001644,
+      "no_vig_fair_american_price": 6083772
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "New York Jets",
+      "matchup": "Los Angeles Rams vs New York Jets",
+      "raw_product_implied_probability": 0.00005553,
+      "raw_product_american_price": 1800800,
+      "no_vig_fair_implied_probability": 0.00004108,
+      "no_vig_fair_american_price": 2434242
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "New England Patriots",
+      "matchup": "Los Angeles Rams vs New England Patriots",
+      "raw_product_implied_probability": 0.00137174,
+      "raw_product_american_price": 72800,
+      "no_vig_fair_implied_probability": 0.00101481,
+      "no_vig_fair_american_price": 98441
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Los Angeles Rams vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.02178649,
+      "raw_product_american_price": 4490,
+      "no_vig_fair_implied_probability": 0.0161175,
+      "no_vig_fair_american_price": 6104
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Los Angeles Rams vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00156495,
+      "raw_product_american_price": 63800,
+      "no_vig_fair_implied_probability": 0.00115774,
+      "no_vig_fair_american_price": 86275
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Los Angeles Rams vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00081699,
+      "raw_product_american_price": 122300,
+      "no_vig_fair_implied_probability": 0.00060441,
+      "no_vig_fair_american_price": 165351
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Los Angeles Rams vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.00308642,
+      "raw_product_american_price": 32300,
+      "no_vig_fair_implied_probability": 0.00228331,
+      "no_vig_fair_american_price": 43696
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Los Angeles Rams vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.00005553,
+      "raw_product_american_price": 1800800,
+      "no_vig_fair_implied_probability": 0.00004108,
+      "no_vig_fair_american_price": 2434242
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Los Angeles Rams vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.02645503,
+      "raw_product_american_price": 3680,
+      "no_vig_fair_implied_probability": 0.01957125,
+      "no_vig_fair_american_price": 5010
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Houston Texans",
+      "matchup": "Los Angeles Rams vs Houston Texans",
+      "raw_product_implied_probability": 0.00358423,
+      "raw_product_american_price": 27800,
+      "no_vig_fair_implied_probability": 0.00265159,
+      "no_vig_fair_american_price": 37613
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Los Angeles Rams vs Tennessee Titans",
+      "raw_product_implied_probability": 0.00005553,
+      "raw_product_american_price": 1800800,
+      "no_vig_fair_implied_probability": 0.00004108,
+      "no_vig_fair_american_price": 2434242
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Denver Broncos",
+      "matchup": "Los Angeles Rams vs Denver Broncos",
+      "raw_product_implied_probability": 0.0130719,
+      "raw_product_american_price": 7550,
+      "no_vig_fair_implied_probability": 0.0096705,
+      "no_vig_fair_american_price": 10241
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Los Angeles Rams vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.00005553,
+      "raw_product_american_price": 1800800,
+      "no_vig_fair_implied_probability": 0.00004108,
+      "no_vig_fair_american_price": 2434242
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Los Angeles Rams vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.02136752,
+      "raw_product_american_price": 4580,
+      "no_vig_fair_implied_probability": 0.01580755,
+      "no_vig_fair_american_price": 6226
+    },
+    {
+      "nfc_team": "Los Angeles Rams",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Los Angeles Rams vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00055279,
+      "raw_product_american_price": 180800,
+      "no_vig_fair_implied_probability": 0.00040895,
+      "no_vig_fair_american_price": 244427
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Buffalo Bills",
+      "matchup": "Seattle Seahawks vs Buffalo Bills",
+      "raw_product_implied_probability": 0.03023432,
+      "raw_product_american_price": 3207,
+      "no_vig_fair_implied_probability": 0.02236715,
+      "no_vig_fair_american_price": 4371
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Miami Dolphins",
+      "matchup": "Seattle Seahawks vs Miami Dolphins",
+      "raw_product_implied_probability": 0.00001904,
+      "raw_product_american_price": 5250950,
+      "no_vig_fair_implied_probability": 0.00001409,
+      "no_vig_fair_american_price": 7097751
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "New York Jets",
+      "matchup": "Seattle Seahawks vs New York Jets",
+      "raw_product_implied_probability": 0.0000476,
+      "raw_product_american_price": 2100950,
+      "no_vig_fair_implied_probability": 0.00003521,
+      "no_vig_fair_american_price": 2839965
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "New England Patriots",
+      "matchup": "Seattle Seahawks vs New England Patriots",
+      "raw_product_implied_probability": 0.00117578,
+      "raw_product_american_price": 84950,
+      "no_vig_fair_implied_probability": 0.00086983,
+      "no_vig_fair_american_price": 114865
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Cincinnati Bengals",
+      "matchup": "Seattle Seahawks vs Cincinnati Bengals",
+      "raw_product_implied_probability": 0.01867414,
+      "raw_product_american_price": 5255,
+      "no_vig_fair_implied_probability": 0.013815,
+      "no_vig_fair_american_price": 7139
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Cleveland Browns",
+      "matchup": "Seattle Seahawks vs Cleveland Browns",
+      "raw_product_implied_probability": 0.00134138,
+      "raw_product_american_price": 74450,
+      "no_vig_fair_implied_probability": 0.00099235,
+      "no_vig_fair_american_price": 100671
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Baltimore Ravens",
+      "matchup": "Seattle Seahawks vs Baltimore Ravens",
+      "raw_product_implied_probability": 0.00070028,
+      "raw_product_american_price": 142700,
+      "no_vig_fair_implied_probability": 0.00051806,
+      "no_vig_fair_american_price": 192927
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Pittsburgh Steelers",
+      "matchup": "Seattle Seahawks vs Pittsburgh Steelers",
+      "raw_product_implied_probability": 0.0026455,
+      "raw_product_american_price": 37700,
+      "no_vig_fair_implied_probability": 0.00195713,
+      "no_vig_fair_american_price": 50995
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Indianapolis Colts",
+      "matchup": "Seattle Seahawks vs Indianapolis Colts",
+      "raw_product_implied_probability": 0.0000476,
+      "raw_product_american_price": 2100950,
+      "no_vig_fair_implied_probability": 0.00003521,
+      "no_vig_fair_american_price": 2839965
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Jacksonville Jaguars",
+      "matchup": "Seattle Seahawks vs Jacksonville Jaguars",
+      "raw_product_implied_probability": 0.02267574,
+      "raw_product_american_price": 4310,
+      "no_vig_fair_implied_probability": 0.01677536,
+      "no_vig_fair_american_price": 5861
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Houston Texans",
+      "matchup": "Seattle Seahawks vs Houston Texans",
+      "raw_product_implied_probability": 0.0030722,
+      "raw_product_american_price": 32450,
+      "no_vig_fair_implied_probability": 0.00227279,
+      "no_vig_fair_american_price": 43899
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Tennessee Titans",
+      "matchup": "Seattle Seahawks vs Tennessee Titans",
+      "raw_product_implied_probability": 0.0000476,
+      "raw_product_american_price": 2100950,
+      "no_vig_fair_implied_probability": 0.00003521,
+      "no_vig_fair_american_price": 2839965
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Denver Broncos",
+      "matchup": "Seattle Seahawks vs Denver Broncos",
+      "raw_product_implied_probability": 0.01120448,
+      "raw_product_american_price": 8825,
+      "no_vig_fair_implied_probability": 0.008289,
+      "no_vig_fair_american_price": 11964
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Los Angeles Chargers",
+      "matchup": "Seattle Seahawks vs Los Angeles Chargers",
+      "raw_product_implied_probability": 0.0000476,
+      "raw_product_american_price": 2100950,
+      "no_vig_fair_implied_probability": 0.00003521,
+      "no_vig_fair_american_price": 2839965
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Kansas City Chiefs",
+      "matchup": "Seattle Seahawks vs Kansas City Chiefs",
+      "raw_product_implied_probability": 0.01831502,
+      "raw_product_american_price": 5360,
+      "no_vig_fair_implied_probability": 0.01354933,
+      "no_vig_fair_american_price": 7280
+    },
+    {
+      "nfc_team": "Seattle Seahawks",
+      "afc_team": "Las Vegas Raiders",
+      "matchup": "Seattle Seahawks vs Las Vegas Raiders",
+      "raw_product_implied_probability": 0.00047382,
+      "raw_product_american_price": 210950,
+      "no_vig_fair_implied_probability": 0.00035053,
+      "no_vig_fair_american_price": 285182
+    }
+  ]
+}

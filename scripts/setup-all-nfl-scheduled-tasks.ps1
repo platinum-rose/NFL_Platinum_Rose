@@ -118,6 +118,14 @@ $TasksConfig = @(
         LimitMin    = 30
     },
     @{
+        Name        = "NFL_Dashboard_Toolbox_Orphans"
+        Script      = "toolbox-orphans.cmd"
+        Description = "toolbox --cadence orphans (Fri + Sat 21:30): orphaned legs (pending legs on busted tickets) -> reports/bets/2026-wNN-orphan-legs.md. Log: logs\toolbox-orphans.log"
+        Type        = "Weekly"
+        WeeklyAt    = @(@("Friday", "21:30"), @("Saturday", "21:30"))
+        LimitMin    = 10
+    },
+    @{
         Name        = "NFL_Dashboard_Toolbox_Saturday"
         Script      = "toolbox-saturday.cmd"
         Description = "toolbox --cadence saturday (see scripts/windows/register-toolbox-cadence-tasks.ps1). Log: logs\toolbox-saturday.log"

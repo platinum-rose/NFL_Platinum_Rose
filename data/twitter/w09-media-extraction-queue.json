@@ -1,0 +1,157 @@
+{
+ "schema": "twitter_media_queue_v1",
+ "season": 2026,
+ "week": 9,
+ "built_at": "2026-11-08T02:29:47.190Z",
+ "sources": [
+  "data/research-intel/twitter-video-queue.json (bookmarks agent)",
+  "data/research-intel/grok-thread-prompt-latest.md (thread scanner)",
+  "data/vault-seed/manual/grok-week09-threads/grok-twitter-picks-2026-11-07.csv"
+ ],
+ "note": "Built Sat 11/07 evening from the bookmark video queue (items since Mon 11/02) and the Saturday Grok thread packet. Every Sunday-slate item is done.",
+ "counts": {
+  "video:done": 3,
+  "linked_youtube:done": 1,
+  "image_or_chart:done": 4,
+  "thread_text:done": 3
+ },
+ "items": [
+  {
+   "kind": "video",
+   "author": "lockandcash",
+   "tweet_url": "https://x.com/lockandcash/status/2117296920997634288",
+   "tweet_created_at": "Mon Nov 02 16:44:58 +0000 2026",
+   "duration_s": 70,
+   "context": "‼️Bears vs Seahawks\n\nA banger on Monday Night Football👇 https://t.co/QYwtFYu4KA",
+   "note_path": "data/vault-seed/manual/twitter-video-2117296920997634288.md",
+   "relevance": "moot (W8 MNF CHI@SEA, already played)",
+   "status": "done",
+   "method": "Antigravity video pass",
+   "processed_at": "2026-11-03T00:57:20.797579+00:00",
+   "picks_count": 0,
+   "result": "W8 MNF preview; no Week 9 picks"
+  },
+  {
+   "kind": "video",
+   "author": "VSiNLive",
+   "tweet_url": "https://x.com/VSiNLive/status/2117387616706314244",
+   "tweet_created_at": "Mon Nov 02 22:45:21 +0000 2026",
+   "duration_s": 206,
+   "context": "Earlier today on #PropPoints,\n\n@Fantasy_Guru &amp; @TomBrolley break down a Luther Burden III prop that could be worth putting on your betting card in tonight's",
+   "note_path": "data/vault-seed/manual/twitter-video-2117387616706314244.md",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Antigravity video pass",
+   "processed_at": "2026-11-03T00:57:20.797579+00:00",
+   "picks_count": 1,
+   "result": "Luther Burden III over 50.5 receiving yards (TB@CHI), loaded via load-external-intel-picks.mjs"
+  },
+  {
+   "kind": "linked_youtube",
+   "author": "SharpFootball",
+   "tweet_url": "https://x.com/SharpFootball/status/2117385076467990540",
+   "tweet_created_at": "Mon Nov 02 22:35:15 +0000 2026",
+   "duration_s": null,
+   "context": "Week 8 Takeaways\n\n📺: https://t.co/fdqpAggsKS\n\n- Cowboys epic collapse &amp; puzzling decision making\n- Detroit's 2nd half run game adjustments vs Flores\n- deep",
+   "note_path": "data/vault-seed/manual/twitter-video-2117385076467990540.md",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Antigravity YouTube pass",
+   "processed_at": "2026-11-03T00:57:20.797579+00:00",
+   "picks_count": 1,
+   "result": "AJ Barner over 29.5 receiving yards (ARI@SEA)"
+  },
+  {
+   "kind": "video",
+   "author": "lockandcash",
+   "tweet_url": "https://x.com/lockandcash/status/2117711684538118632",
+   "tweet_created_at": "Tue Nov 03 20:13:05 +0000 2026",
+   "duration_s": 65,
+   "context": "NFL Week 9 - Three spots that caught my attention 👀 https://t.co/Zc42vigcrl",
+   "note_path": null,
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Grok thread extraction (reads the tweet video + linked podcast) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 7,
+   "result": "Grok: 7 leans (WAS +5.5, HOU -4.5, DEN -2.5, NYJ/KC o46.5, LV/SF o51.5, NE -2.5, BUF -3); bookmark queue entry still says pending"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "salbets_",
+   "tweet_url": "https://x.com/salbets_/status/2117979949340479574",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Grok thread extraction (thread + image) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 5,
+   "result": "Grok: $1,380 Underdog parlay: 5 legs"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "GBERGFF",
+   "tweet_url": "https://x.com/GBERGFF/status/2117780518771277865",
+   "relevance": "moot (TNF final)",
+   "status": "done",
+   "method": "Grok thread extraction (thread + images) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 0,
+   "result": "Grok: 3 JAX@BAL props, game already played (TNF), dropped"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "RotoWireNFL",
+   "tweet_url": "https://x.com/RotoWireNFL/status/2117434548048773177",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Grok thread extraction (tweet + image) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 0,
+   "result": "Grok: Injury/news roundup; no picks"
+  },
+  {
+   "kind": "thread_text",
+   "author": "CoversJLo",
+   "tweet_url": "https://x.com/CoversJLo/status/2117314535422091606",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Grok thread extraction (thread) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 3,
+   "result": "Grok: 3 situational fades: MIA +7, SEA -11.5, NO -2.5 (sides corrected after a follow-up)"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "Fantasy4Casts",
+   "tweet_url": "https://x.com/Fantasy4Casts/status/2117789265866166386",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Grok thread extraction (tweet + image) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 0,
+   "result": "Grok: Weather map; no picks (weather file built separately)"
+  },
+  {
+   "kind": "thread_text",
+   "author": "johnewing",
+   "tweet_url": "https://x.com/johnewing/status/2117783894070317421",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Grok thread extraction (tweet) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 0,
+   "result": "Grok: Big-favorite ATS trend note (10-24-3); no recommendation"
+  },
+  {
+   "kind": "thread_text",
+   "author": "walterfootball",
+   "tweet_url": "https://x.com/walterfootball/status/2117702321073438886",
+   "relevance": "sunday_slate",
+   "status": "done",
+   "method": "Grok thread extraction (tweet) -> CSV -> load-external-intel-picks.mjs",
+   "processed_at": "2026-11-07T18:40:00-08:00",
+   "picks_count": 0,
+   "result": "Grok: Projected records article; no bets"
+  }
+ ]
+}

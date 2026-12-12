@@ -5,8 +5,8 @@ source_system: yahoo-draft-results
 source_type: fantasy-draft
 canonical_status: generated
 title: "CC Bowl XV CHAMPIONS LEAGUE draft 2023"
-created: "2026-10-29T13:00:48.540Z"
-modified: "2026-10-29T13:00:48.540Z"
+created: "2026-12-10T14:03:20.252Z"
+modified: "2026-12-10T14:03:20.252Z"
 season: 2023
 type: "fantasy-draft"
 league: "CC Bowl XV CHAMPIONS LEAGUE"

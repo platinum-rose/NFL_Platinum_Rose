@@ -1,4 +1,4 @@
-# Week 13 post-mortem run (20261208-1552)
+# Week 13 post-mortem run (20261208-1000)
 
 - Page: `reports/bets/season-recap/week13-post-mortem.html`
 - Scorecard: `work/w13/scorecard_w13.md`

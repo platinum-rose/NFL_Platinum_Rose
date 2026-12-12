@@ -1,0 +1,23 @@
+W8 Tuesday cadence outputs + TB manual depth chart + W7 recommendation ledger
+
+Tuesday cadence (Andy ran `toolbox.mjs --cadence tuesday` Tue 10/27 07:18 PT):
+- public/schedule.json (Week 8 opening lines)
+- player usage history week 7, usage trends, week-usage-locks
+- projected starters snapshot 2026-10-27 (json + md, latest)
+
+TB was the only team flagged "estimated_from_local_starter_language".
+Added data/projected-starters/2026/manual/tb-depth-chart-2026-10-27.json
+(33 rows, Ourlads 10/26 cross-checked against the ESPN roster 10/26 and
+nflverse W6-7 usage) and rebuilt projected starters: teams needing a manual
+depth chart 1 -> 0. Egbuka, Goedeke and Winfield were marked Out for W7 and
+are flagged for review.
+
+Roster-audit misses web-checked: Najee Harris released by NYG 10/20 (FA);
+Russell Wilson retired; Justin Fields is on KC (present in ESPN rosters).
+
+Recommendation ledger mirror: Week 7 section D38-D47 (S1/S3 graded by hand
+from the MNF box score: both lost). Same file written to the claude.ai
+project doc, which had stopped at Week 4.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Xzkg9YwHeBBuVs2iMJYaNA

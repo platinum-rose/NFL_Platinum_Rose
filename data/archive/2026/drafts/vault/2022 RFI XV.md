@@ -5,8 +5,8 @@ source_system: yahoo-draft-results
 source_type: fantasy-draft
 canonical_status: generated
 title: "RFI XV draft 2022"
-created: "2026-10-29T13:00:48.644Z"
-modified: "2026-10-29T13:00:48.644Z"
+created: "2026-12-10T14:03:20.862Z"
+modified: "2026-12-10T14:03:20.862Z"
 season: 2022
 type: "fantasy-draft"
 league: "RFI XV"

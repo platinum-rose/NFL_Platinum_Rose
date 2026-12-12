@@ -1,4 +1,4 @@
-# Week 13 game recaps: AUTO DRAFT from w13gamesum.json by scripts/gen_cfg.py (20261208-1553). Edit "wrong"/"experts"/"grade" by hand.
+# Week 13 game recaps: AUTO DRAFT from w13gamesum.json by scripts/gen_cfg.py (20261208-1000). Edit "wrong"/"experts"/"grade" by hand.
 R={'KC@LAR': {'kick': 'Thu TNF',
             'ai': 'Byron Young 0.5+ sacks, Colby Parkinson U2.5 rec, KC +1, KC +2.5, KC -1.5, KC @ LAR Under 42.5, Kenneth Walker III 14.5+ carries, Kenneth '
                   'Walker III 14.5+ rec_yds, LAR defense 1.5+ sacks, Matthew Stafford 0.5+ int_thrown, Matthew Stafford U20.5 completions, Matthew Stafford '

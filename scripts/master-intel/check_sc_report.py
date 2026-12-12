@@ -153,7 +153,9 @@ def main():
     for w in warns: print('  warn:', w)
     if fails:
         print(f'SuperContest format gate: FAIL ({len(fails)}) — do not send this report')
-        for f in fails: print('  ✗', f)
+        # Windows consoles using cp1252 cannot encode the cross glyph; keep
+        # the failure detail visible instead of crashing the QA command.
+        for f in fails: print('  [FAIL]', f)
         sys.exit(1)
     print(f'SuperContest format gate: PASS (Week {a.week}; locked layout, spread-only, Pitch/Pushback on every AI pick and alternate)')
 

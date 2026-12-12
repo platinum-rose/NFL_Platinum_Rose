@@ -1,20 +1,609 @@
 {
  "summary": {
+  "1": {
+   "games": 16,
+   "legs": {
+    "legs": 136,
+    "no_box_line": 3,
+    "fuzzy": 2,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 859,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 3
+   }
+  },
+  "2": {
+   "games": 16,
+   "legs": {
+    "legs": 212,
+    "no_box_line": 2,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 900,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 3
+   }
+  },
+  "3": {
+   "games": 16,
+   "legs": {
+    "legs": 206,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 880,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 0
+   }
+  },
+  "4": {
+   "games": 16,
+   "legs": {
+    "legs": 171,
+    "no_box_line": 4,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 873,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 1
+   }
+  },
+  "5": {
+   "games": 15,
+   "legs": {
+    "legs": 213,
+    "no_box_line": 1,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 847,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 1
+   }
+  },
   "6": {
    "games": 14,
    "legs": {
     "legs": 180,
-    "one_grader": 31,
-    "no_box_line": 1
+    "one_grader": 1,
+    "no_box_line": 2,
+    "stored_stale": 0
    },
-   "nflverse": {}
+   "nflverse": {
+    "compared": 745,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 1
+   }
+  },
+  "7": {
+   "games": 14,
+   "legs": {
+    "legs": 230,
+    "ungradable": 4,
+    "one_grader": 4,
+    "fuzzy": 1,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 766,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 2
+   }
+  },
+  "8": {
+   "games": 14,
+   "legs": {
+    "legs": 253,
+    "one_grader": 12,
+    "no_box_line": 1,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 722,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 3
+   }
+  },
+  "9": {
+   "games": 15,
+   "legs": {
+    "legs": 124,
+    "ungradable": 5,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 832,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 4
+   }
+  },
+  "10": {
+   "games": 14,
+   "legs": {
+    "legs": 237,
+    "fuzzy": 4,
+    "ungradable": 4,
+    "no_box_line": 2,
+    "one_grader": 2,
+    "ledger_wrong": 1,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 798,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 1
+   }
+  },
+  "11": {
+   "games": 13,
+   "legs": {
+    "legs": 180,
+    "ungradable": 1,
+    "one_grader": 3,
+    "fuzzy": 1,
+    "disagree": 1,
+    "no_box_line": 1,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 743,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 1
+   }
+  },
+  "12": {
+   "games": 16,
+   "legs": {
+    "legs": 438,
+    "one_grader": 3,
+    "ungradable": 11,
+    "no_box_line": 2,
+    "ledger_pending_in_settled": 4,
+    "ledger_wrong": 4,
+    "fuzzy": 1,
+    "disagree": 3,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 864,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 2
+   }
+  },
+  "13": {
+   "games": 14,
+   "legs": {
+    "legs": 260,
+    "one_grader": 1,
+    "stored_stale": 0
+   },
+   "nflverse": {
+    "compared": 767,
+    "mismatches": 0,
+    "unmatched_players_with_offense": 1
+   }
   }
  },
  "counts": {
-  "INFO": 9,
-  "WARN": 32
+  "INFO": 92,
+  "WARN": 60,
+  "ERROR": 37
  },
  "findings": [
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 1,
+   "msg": "ATL@PIT: look-alike names ['Bijan Robinson', 'Brian Robinson Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872658",
+   "names": [
+    "Bijan Robinson",
+    "Brian Robinson Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 1,
+   "msg": "ATL@PIT: look-alike names ['A.J. Terrell Jr.', 'Avieon Terrell'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872658",
+   "names": [
+    "A.J. Terrell Jr.",
+    "Avieon Terrell"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 1,
+   "msg": "CHI@CAR: look-alike names ['T.J. Edwards', 'TeRah Edwards'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872661",
+   "names": [
+    "T.J. Edwards",
+    "TeRah Edwards"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 1,
+   "msg": "CHI@CAR: look-alike names ['Jaycee Horn', 'Jimmy Horn Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872661",
+   "names": [
+    "Jaycee Horn",
+    "Jimmy Horn Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 1,
+   "msg": "ARI@LAC: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872926",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 1,
+   "msg": "MIA@LV: look-alike names ['Malik Washington', 'Mike Washington Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872928",
+   "names": [
+    "Malik Washington",
+    "Mike Washington Jr."
+   ]
+  },
+  {
+   "sev": "WARN",
+   "area": "D",
+   "week": 1,
+   "msg": "Supabase game_results has 15 rows vs 16 raw games"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 1,
+   "msg": "leg player has no box line (graded LOST): 'De'Zhaun Stribling' (SF @ LAR, bet_1789078788963_beo_tier2_parlay)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 1,
+   "msg": "leg player has no box line (graded LOST): 'Myles Garrett' (SF @ LAR, bet_1789080171509_beo_tier3_moonshot)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 1,
+   "msg": "leg player has no box line (graded LOST): 'De'Zhaun Stribling' (SF @ LAR, bet_1789085490285_dkp_stribling_td)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 1,
+   "msg": "leg player matched by last name + initial only: 'Cameron Skattebo' -> box 'Cam Skattebo' (bet_20260913_dkp_6pick_combo_snf)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 1,
+   "msg": "leg player matched by last name + initial only: 'Cameron Skattebo' -> box 'Cam Skattebo' (bet_20260913_dkp_4pick_combo_snf)"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 2,
+   "msg": "CAR@ATL: look-alike names ['Bijan Robinson', 'Brian Robinson Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872933",
+   "names": [
+    "Bijan Robinson",
+    "Brian Robinson Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 2,
+   "msg": "CAR@ATL: look-alike names ['A.J. Terrell Jr.', 'Avieon Terrell'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872933",
+   "names": [
+    "A.J. Terrell Jr.",
+    "Avieon Terrell"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 2,
+   "msg": "PHI@TEN: look-alike names ['Jake Elliott', 'Jordan Elliott'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872939",
+   "names": [
+    "Jake Elliott",
+    "Jordan Elliott"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 2,
+   "msg": "SEA@ARI: look-alike names ['Jeremiyah Love', 'Julian Love'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872943",
+   "names": [
+    "Jeremiyah Love",
+    "Julian Love"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 2,
+   "msg": "SEA@ARI: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872943",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 2,
+   "msg": "PIT@NE: look-alike names ['DaQuan Jones', \"Dre'Mont Jones\"] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872946",
+   "names": [
+    "DaQuan Jones",
+    "Dre'Mont Jones"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 2,
+   "msg": "leg player has no box line (graded LOST): 'Mike Gesicki' (CIN @ HOU, 20260920_997920156_beo_morning_props)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 2,
+   "msg": "leg player has no box line (graded LOST): 'Tyler Higbee' (NYG @ LAR, 60921_mnf_nyglar_7leg_stafford_under)"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 3,
+   "msg": "ATL@GB: look-alike names ['Bijan Robinson', 'Brian Robinson Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872948",
+   "names": [
+    "Bijan Robinson",
+    "Brian Robinson Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 3,
+   "msg": "HOU@IND: look-alike names ['Tim Smith', 'Tremon Smith'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872951",
+   "names": [
+    "Tim Smith",
+    "Tremon Smith"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 3,
+   "msg": "NE@JAX: look-alike names ['Mike Brown', 'Montaric Brown'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872957",
+   "names": [
+    "Mike Brown",
+    "Montaric Brown"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 3,
+   "msg": "NE@JAX: look-alike names ['Brian Thomas Jr.', 'Bryan Thomas Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872957",
+   "names": [
+    "Brian Thomas Jr.",
+    "Bryan Thomas Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 3,
+   "msg": "ARI@SF: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872958",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 3,
+   "msg": "superseded copy reports\\bets\\season-recap\\work\\container\\cum\\w3legs.json differs from the canonical season-recap table in 45 legs (34 vs 40 tickets); use season-recap/w3legs.json"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 3,
+   "msg": "superseded copy reports\\bets\\season-recap\\work\\container\\w3\\w3legs.json differs from the canonical season-recap table in 45 legs (34 vs 40 tickets); use season-recap/w3legs.json"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 3,
+   "msg": "superseded copy reports\\bets\\season-recap\\work\\device-scratch\\w3legs.json differs from the canonical season-recap table in 41 legs (34 vs 40 tickets); use season-recap/w3legs.json"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 3,
+   "msg": "superseded copy reports\\bets\\week3-recap\\w3legs.json differs from the canonical season-recap table in 45 legs (34 vs 40 tickets); use season-recap/w3legs.json"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 4,
+   "msg": "ARI@NYG: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872966",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 4,
+   "msg": "GB@TB: look-alike names ['Kaleb Johnson', 'Kameron Johnson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872968",
+   "names": [
+    "Kaleb Johnson",
+    "Kameron Johnson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 4,
+   "msg": "JAX@CIN: look-alike names ['Jonathan Allen', 'Josh Hines-Allen'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872969",
+   "names": [
+    "Jonathan Allen",
+    "Josh Hines-Allen"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 4,
+   "msg": "NYJ@CHI: look-alike names [\"D'Marco Jackson\", 'Darrell Jackson Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872972",
+   "names": [
+    "D'Marco Jackson",
+    "Darrell Jackson Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 4,
+   "msg": "DET@CAR: look-alike names ['David Moore', 'Derrick Moore'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872978",
+   "names": [
+    "David Moore",
+    "Derrick Moore"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 4,
+   "msg": "ATL@NO: look-alike names ['Bijan Robinson', 'Brian Robinson Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872979",
+   "names": [
+    "Bijan Robinson",
+    "Brian Robinson Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 4,
+   "msg": "leg player has no box line (graded LOST): 'Mason Graham' (PIT @ CLE, bet_20261001_betonline_1001388000)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 4,
+   "msg": "leg player has no box line (graded LOST): 'Justin Jefferson' (MIA @ MIN, online_1002306303_hybrid_prop_parlay)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 4,
+   "msg": "leg player has no box line (graded LOST): 'Noah Fant' (ATL @ NO, bet_20261005_kalshi_mnf_3td_combo)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 4,
+   "msg": "leg player has no box line (graded LOST): 'Za'Darius Smith' (ATL @ NO, bet_20261005_betonline_1002759127)"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 5,
+   "msg": "PHI@JAX: look-alike names ['Jarrian Jones', 'Jonathan Jones'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872981",
+   "names": [
+    "Jarrian Jones",
+    "Jonathan Jones"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 5,
+   "msg": "LV@NE: look-alike names ['DaQuan Jones', \"Dre'Mont Jones\"] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872986",
+   "names": [
+    "DaQuan Jones",
+    "Dre'Mont Jones"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 5,
+   "msg": "CHI@GB: look-alike names ['Tory Taylor', 'Tyrod Taylor'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872990",
+   "names": [
+    "Tory Taylor",
+    "Tyrod Taylor"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 5,
+   "msg": "DET@ARI: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872991",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 5,
+   "msg": "BAL@ATL: look-alike names ['Bijan Robinson', 'Brian Robinson Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401872993",
+   "names": [
+    "Bijan Robinson",
+    "Brian Robinson Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 5,
+   "msg": "leg player has no box line (graded LOST): 'Konata Mumpfield' (BUF @ LAR, t_20261012_dkp_8pick_combo_mnf_promo)"
+  },
   {
    "sev": "INFO",
    "area": "R",
@@ -96,49 +685,7 @@
    "sev": "WARN",
    "area": "L",
    "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261015_dkp_5pick_combo_sea_den | Emanuel Wilson 17+ Rushing Attempts"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261015_dkp_7pick_combo_sea_den | Emanuel Wilson 17+ Rushing Attempts"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
    "msg": "one grader cannot grade (lib: team not resolved): 0261018_bkr_740418415_6team_flex_sgp | Over 52 (SGP with LV +5)"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 20261018_bkr_740418657_3leg_first_td | Rhamondre Stevenson first TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 20261018_bkr_740418657_3leg_first_td | Jaylen Warren first TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 20261018_bkr_740418657_3leg_first_td | Javonte Williams first TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 18_bkr_740419086_8team_prop_stack_7d | Juwan Johnson Over 39.5 receiving yards"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 18_bkr_740419086_8team_prop_stack_7d | Jaylen Warren Over 28.5 receiving yards"
   },
   {
    "sev": "INFO",
@@ -147,154 +694,989 @@
    "msg": "leg player has no box line (graded LOST): 'Tyler Warren' (TEN @ IND, 18_bkr_740419086_8team_prop_stack_7d)"
   },
   {
-   "sev": "WARN",
+   "sev": "INFO",
    "area": "L",
    "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 18_bkr_740419086_8team_prop_stack_7d | Kyren Williams Over 19.5 receiving yards"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 18_bkr_740419086_8team_prop_stack_7d | Patrick Mahomes Over 1.5 passing TDs"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 18_bkr_740419086_8team_prop_stack_7d | Brock Purdy 19+ rushing yards (alt ladder)"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Chuba Hubbard anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Derrick Henry anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Tyler Warren anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Kyren Williams anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Trey McBride anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Josh Allen anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Kenneth Walker III anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_beo_w6_atd8_td_stack | Jordan Love 2+ passing TDs"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): r_740444569_7team_chi_atl_over_props | Omarion Hampton 33+ rushing yards (alt ladder)"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): r_740444569_7team_chi_atl_over_props | Chris Godwin Over 26.5 receiving yards"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): r_740444569_7team_chi_atl_over_props | Kirk Cousins Over 1.5 passing TDs"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): r_740444569_7team_chi_atl_over_props | Trey McBride anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): r_740444569_7team_chi_atl_over_props | Christian Watson anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): r_740444569_7team_chi_atl_over_props | Juwan Johnson anytime TD"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bkr_740456086_6team_flex_sgp_rebuild | Patrick Mahomes Over 1.5 passing TDs"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bkr_740456086_6team_flex_sgp_rebuild | Brock Purdy 19+ rushing yards"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bkr_740456086_6team_flex_sgp_rebuild | Trey McBride Over 64.5 receiving yards"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): 18_beo_1006732445_7leg_td_sack_stack | Jordan Love Over 1.5 passing TDs"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): bet_20261018_dkp_5pick_combo_dal_gb | 280+ Dak Prescott Passing Yards"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "one grader cannot grade (lib: unsupported market other): eo_1007037537_sgp6_primetime_insured | Brock Purdy 225+ Passing yds"
-  },
-  {
-   "sev": "WARN",
-   "area": "L",
-   "week": 6,
-   "msg": "w6legs.json missing (no post-mortem leg table for this week)"
+   "msg": "leg player has no box line (graded LOST): 'Tyler Warren' (TEN @ IND, bet_20261018_beo_w6_atd8_td_stack)"
   },
   {
    "sev": "INFO",
-   "area": "X",
-   "week": 6,
-   "msg": "no nflverse rows for this week in the snapshot yet (Tuesday toolbox loads them); cross-check skipped"
+   "area": "R",
+   "week": 7,
+   "msg": "CLE@TEN: look-alike names ['James Williams Sr.', 'Joshua Williams'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873013",
+   "names": [
+    "James Williams Sr.",
+    "Joshua Williams"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 7,
+   "msg": "SF@ATL: look-alike names ['Bijan Robinson', 'Brian Robinson Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873017",
+   "names": [
+    "Bijan Robinson",
+    "Brian Robinson Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 7,
+   "msg": "DEN@ARI: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873019",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 7,
+   "msg": "KC@SEA: look-alike names ['R Mason Thomas', 'Rodney Thomas II'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873022",
+   "names": [
+    "R Mason Thomas",
+    "Rodney Thomas II"
+   ]
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 7,
+   "msg": "ungradable leg (both graders): 9_bkr_740512242_6team_flex_sgp_xweek | Washington Commanders +7.5 (SGP with Under 52) | no box score"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 7,
+   "msg": "ungradable leg (both graders): 9_bkr_740512242_6team_flex_sgp_xweek | Under 52 (SGP with WAS +7.5) | no box score"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 7,
+   "msg": "one grader cannot grade (lib: unsupported market other): 9_bkr_740512242_6team_flex_sgp_xweek | Over 50.5 (SGP with Chicago Bears)"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 7,
+   "msg": "ungradable leg (both graders): _20261019_bkr_740506458_3team_teaser | San Francisco 49ers -1 (teased from -7) | no box score"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 7,
+   "msg": "leg player matched by last name + initial only: 'Andres Borregales' -> box 'Andy Borregales' (_beo_1007918593_sgp5_propshop_ne_chi)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 7,
+   "msg": "one grader cannot grade (lib: unsupported market other): 08729493_week_7_beo_6leg_prop_parlay | NYJ Total Touchdowns - UNDER 2.5"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 7,
+   "msg": "recap grader has no stat key for market 'longest_reception': bet_20261025_beo_1008729493_week_7_beo_6leg_prop_parlay | Longest Reception - DK Metcalf - Over 22.5"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 7,
+   "msg": "ungradable leg (both graders): 08729493_week_7_beo_6leg_prop_parlay | Longest Reception - DK Metcalf - Over 22.5 | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 7,
+   "msg": "one grader cannot grade (lib: team not resolved): 61025_bkr_740822735_5team_sgp_parlay | Under 57 (SGP with GB +4.5)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 7,
+   "msg": "one grader cannot grade (lib: unsupported market other): 61025_bkr_740822735_5team_sgp_parlay | Over 41 (SGP with SEA ML)"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 8,
+   "msg": "ARI@DAL: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873024",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 8,
+   "msg": "ARI@DAL: look-alike names [\"Kei'Trel Clark\", 'Kenny Clark'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873024",
+   "names": [
+    "Kei'Trel Clark",
+    "Kenny Clark"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 8,
+   "msg": "ARI@DAL: look-alike names ['Javonte Williams', 'Jayden Williams'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873024",
+   "names": [
+    "Javonte Williams",
+    "Jayden Williams"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 8,
+   "msg": "BAL@BUF: look-alike names ['Lamar Jackson', 'Landon Jackson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873026",
+   "names": [
+    "Lamar Jackson",
+    "Landon Jackson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 8,
+   "msg": "IND@JAX: look-alike names ['Brian Thomas Jr.', 'Bryan Thomas Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873028",
+   "names": [
+    "Brian Thomas Jr.",
+    "Bryan Thomas Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 8,
+   "msg": "IND@JAX: look-alike names ['Jarrian Jones', 'Jaylon Jones'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873028",
+   "names": [
+    "Jarrian Jones",
+    "Jaylon Jones"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 8,
+   "msg": "NE@MIA: look-alike names ['DaQuan Jones', \"Dre'Mont Jones\"] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873034",
+   "names": [
+    "DaQuan Jones",
+    "Dre'Mont Jones"
+   ]
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t1_5leg | Over 174.5 Joe Burrow Passing Yards"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t1_5leg | Over 174.5 Drake Maye Passing Yards"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t1_5leg | Yes Javonte Williams To Score a Touchdown"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t1_5leg | Over 1.5 Josh Downs Receptions"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t1_5leg | Over 24.5 Garrett Wilson Receiving Yards"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t2_4leg | Yes Jahmyr Gibbs To Score a Touchdown"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t2_4leg | Over 59.5 Puka Nacua Receiving Yards"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t2_4leg | Over 24.5 Chris Godwin Jr. Receiving Yards"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: no box score): bet_20261031_fdp_bonus2_t2_4leg | Over 1.5 Travis Kelce Receptions"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: unsupported market other): t_20261031_6leg_2471_alejandro_split | PIT Total Touchdowns - Under 2.5"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: unsupported market other): t_20261031_6leg_2471_alejandro_split | DET Total Field Goals - Over 1.5"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 8,
+   "msg": "leg player has no box line (graded LOST): 'Sam Roush' (CHI @ SEA, 02_beo_1011524199_mnf_first_td_roush)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 8,
+   "msg": "one grader cannot grade (lib: unsupported market other): e_1011560847_chi_sea_2h_over_freebet | Chicago Bears/Seattle Seahawks Over 23.5 2nd Half"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 9,
+   "msg": "JAX@BAL: look-alike names ['Jarrian Jones', 'Jaylon Jones'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873037",
+   "names": [
+    "Jarrian Jones",
+    "Jaylon Jones"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 9,
+   "msg": "ARI@SEA: look-alike names ['Mack Wilson Sr.', 'Michael Wilson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873048",
+   "names": [
+    "Mack Wilson Sr.",
+    "Michael Wilson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 9,
+   "msg": "GB@NE: look-alike names ['DaQuan Jones', \"Dre'Mont Jones\"] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873049",
+   "names": [
+    "DaQuan Jones",
+    "Dre'Mont Jones"
+   ]
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 9,
+   "msg": "recap grader has no stat key for market 'open_spot': bet_20261108_bkr_w09_sc_5team_open1 | Open spot (plan: live ARI +12.5 @ SEA if available)"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 9,
+   "msg": "ungradable leg (both graders): bet_20261108_bkr_w09_sc_5team_open1 | Open spot (plan: live ARI +12.5 @ SEA if available) | no box score"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 9,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261109_pick6_4pick_mnf_kincaid_stack_andy_solo | Dalton Kincaid MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 9,
+   "msg": "ungradable leg (both graders): k6_4pick_mnf_kincaid_stack_andy_solo | Dalton Kincaid MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 9,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261109_pick6_4pick_mnf_cook_td_stack_andy_solo | James Cook MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 9,
+   "msg": "ungradable leg (both graders): k6_4pick_mnf_cook_td_stack_andy_solo | James Cook MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 9,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261109_pick6_3pick_mnf_td_longshot_stack_andy_solo | Keon Coleman MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 9,
+   "msg": "ungradable leg (both graders): pick_mnf_td_longshot_stack_andy_solo | Keon Coleman MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 9,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261109_pick6_3pick_mnf_td_longshot_stack_andy_solo | Jordan Mason MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 9,
+   "msg": "ungradable leg (both graders): pick_mnf_td_longshot_stack_andy_solo | Jordan Mason MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 10,
+   "msg": "NE@DET: look-alike names ['A.J. Brown', 'Amon-Ra St. Brown'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873053",
+   "names": [
+    "A.J. Brown",
+    "Amon-Ra St. Brown"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 10,
+   "msg": "NE@DET: look-alike names ['DaQuan Jones', \"Dre'Mont Jones\"] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873053",
+   "names": [
+    "DaQuan Jones",
+    "Dre'Mont Jones"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 10,
+   "msg": "CAR@NO: look-alike names ['Travis Etienne Jr.', 'Trevor Etienne'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873055",
+   "names": [
+    "Travis Etienne Jr.",
+    "Trevor Etienne"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 10,
+   "msg": "CAR@NO: look-alike names ['Barion Brown', 'Bobby Brown III'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873055",
+   "names": [
+    "Barion Brown",
+    "Bobby Brown III"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 10,
+   "msg": "MIN@GB: look-alike names ['Elijah Williams', 'Evan Williams'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873060",
+   "names": [
+    "Elijah Williams",
+    "Evan Williams"
+   ]
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "leg player matched by last name + initial only: 'Cameron Skattebo' -> box 'Cam Skattebo' (_skattebo_white_td_tackles_andy_solo)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "leg player matched by last name + initial only: 'Cameron Skattebo' -> box 'Cam Skattebo' (_skattebo_white_td_tackles_andy_solo)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "recap grader has no stat key for market 'first_half_total': bet_20261112_betonline_1014711408_tnf_6leg_prop_parlay | Washington Commanders/New York Giants Under 23.5 1st Half"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 10,
+   "msg": "ungradable leg (both graders): line_1014711408_tnf_6leg_prop_parlay | Washington Commanders/New York Giants Under 23.5 1st Half | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "leg player matched by last name + initial only: 'Cameron Skattebo' -> box 'Cam Skattebo' (_lottery_likely_okonkwo_td_andy_solo)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "leg player matched by last name + initial only: 'Cameron Skattebo' -> box 'Cam Skattebo' (ck_tnf_rain_run_lb_tackles_andy_solo)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 10,
+   "msg": "leg player has no box line (graded LOST): 'Omar Cooper Jr.' (BUF @ NYJ, endoza_rice_olave_judkins_dak_cooper)"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 10,
+   "msg": "ungradable leg (both graders): 6_legacy_ncaa_open_spot_pitcin_o45_5 | Nebraska ML (live) vs Vanderbilt | no box score"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 10,
+   "msg": "ungradable leg (both graders): 6_legacy_ncaa_open_spot_pitcin_o45_5 | High Point +12 vs Arkansas | no box score"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 10,
+   "msg": "ungradable leg (both graders): 6_legacy_ncaa_open_spot_pitcin_o45_5 | Kansas +4 vs St. John's | no box score"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 10,
+   "msg": "leg player has no box line (graded LOST): 'KeAndre Lambert-Smith' (LAC @ BAL, rtsmith2_brissett_int_flowers5_boost)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "one grader cannot grade (lib: unsupported market other): 947214_mnf_live_2h_sgp_u215_lac_p3_5 | LAC/BAL Under 21.5 2nd Half"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "recap grader has no stat key for market 'second_half_spread': bet_20261116_bkr_741947214_mnf_live_2h_sgp_u215_lac_p3_5 | Los Angeles Chargers +3.5 2nd Half"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 10,
+   "msg": "one grader cannot grade (recap): 947214_mnf_live_2h_sgp_u215_lac_p3_5 | Los Angeles Chargers +3.5 2nd Half"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 10,
+   "msg": "ledger leg LOST but box says WON: 947214_mnf_live_2h_sgp_u215_lac_p3_5 | Los Angeles Chargers +3.5 2nd Half"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 10,
+   "msg": "ticket marked loss but every leg won/pushed: bet_20261116_bkr_741947214_mnf_live_2h_sgp_u215_lac_p3_5"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "IND@HOU: look-alike names ['Tim Smith', 'Tremon Smith'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873066",
+   "names": [
+    "Tim Smith",
+    "Tremon Smith"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "JAX@NYG: look-alike names ['Brian Thomas Jr.', 'Bryan Thomas Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873069",
+   "names": [
+    "Brian Thomas Jr.",
+    "Bryan Thomas Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "MIA@BUF: look-alike names ['Keon Coleman', 'Kevin Coleman Jr.'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873070",
+   "names": [
+    "Keon Coleman",
+    "Kevin Coleman Jr."
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "MIA@BUF: look-alike names ['Kaytron Allen', 'Kyle Allen'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873070",
+   "names": [
+    "Kaytron Allen",
+    "Kyle Allen"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "NO@CHI: look-alike names ['Jaylon Johnson', 'Juwan Johnson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873071",
+   "names": [
+    "Jaylon Johnson",
+    "Juwan Johnson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "TEN@DAL: look-alike names ['Javonte Williams', 'Joshua Williams'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873073",
+   "names": [
+    "Javonte Williams",
+    "Joshua Williams"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "NYJ@LAC: look-alike names ['Genesis Smith', 'Geno Smith'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873074",
+   "names": [
+    "Genesis Smith",
+    "Geno Smith"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "NYJ@LAC: look-alike names ['Demario Davis', 'Derius Davis'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873074",
+   "names": [
+    "Demario Davis",
+    "Derius Davis"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "NYJ@LAC: look-alike names ['Darrell Jackson Jr.', 'Donte Jackson'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873074",
+   "names": [
+    "Darrell Jackson Jr.",
+    "Donte Jackson"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 11,
+   "msg": "CIN@WSH: look-alike names [\"Jer'Zhan Newton\", 'Josh Newton'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873078",
+   "names": [
+    "Jer'Zhan Newton",
+    "Josh Newton"
+   ]
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 11,
+   "msg": "ungradable leg (both graders): lac_hou_chi_det_sf_den_cin_andy_solo | Los Angeles Chargers ML | no box score"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 11,
+   "msg": "recap grader has no stat key for market 'alternate_spread': bet_20261122_dkp_5pick_spreads_mia165_jax65_sf25_ten85_tb75_boost | SF 49ers -2.5 (Alternate Spread)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 11,
+   "msg": "one grader cannot grade (recap): s_mia165_jax65_sf25_ten85_tb75_boost | SF 49ers -2.5 (Alternate Spread)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 11,
+   "msg": "recap grader has no stat key for market 'alternate_spread': bet_20261122_dkp_5pick_spreads_mia165_jax65_sf25_ten85_tb75_boost | TEN Titans +8.5 (Alternate Spread)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 11,
+   "msg": "one grader cannot grade (recap): s_mia165_jax65_sf25_ten85_tb75_boost | TEN Titans +8.5 (Alternate Spread)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 11,
+   "msg": "recap grader has no stat key for market 'alternate_spread': bet_20261122_dkp_5pick_spreads_mia165_jax65_sf25_ten85_tb75_boost | TB Buccaneers +7.5 (Alternate Spread)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 11,
+   "msg": "one grader cannot grade (recap): s_mia165_jax65_sf25_ten85_tb75_boost | TB Buccaneers +7.5 (Alternate Spread)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 11,
+   "msg": "leg player matched by last name + initial only: 'Cameron Ward' -> box 'Cam Ward' (_atd_tuten_atd_coleman60_sf_ml_boost)"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 11,
+   "msg": "graders disagree: n_atd_coleman60_herbert_int_hall_atd | Nik Bonitto 0.5+ Total Sacks | recap WON vs lib LOST (0.5)"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 11,
+   "msg": "leg player has no box line (graded LOST): 'Dre Greenlaw' (MIN @ SF, 95_greenlaw8_jefferson_atd_deebo_atd)"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 12,
+   "msg": "NO@CIN: look-alike names ['Chase Young', 'Colbie Young'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873087",
+   "names": [
+    "Chase Young",
+    "Colbie Young"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 12,
+   "msg": "NE@LAC: look-alike names ['DaQuan Jones', \"Dre'Mont Jones\"] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873093",
+   "names": [
+    "DaQuan Jones",
+    "Dre'Mont Jones"
+   ]
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "one grader cannot grade (lib: no box score): _lamb7_mahomes2td_cin_ml_stafford2td | Ja'Marr Chase Anytime TD Scorer"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): _lamb7_mahomes2td_cin_ml_stafford2td | CIN Bengals To Win | no box score"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 12,
+   "msg": "leg player has no box line (graded LOST): 'Ryan Flournoy' (PHI @ DAL, goff2td_milton_int_allen_td_kelce_td)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'pass_rush_td': bet_20261126_beo_1019185837_5leg_sgp_kcbuf_cook_td_shakir3_rice_td_allen3passrushtd_downs4 | Josh Allen (BUF) 3+ Thrown + Rushing TDs"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): kir3_rice_td_allen3passrushtd_downs4 | Josh Allen (BUF) 3+ Thrown + Rushing TDs | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261126_pick6_8pick_kcbuf_allen_td_bolton9ta_cook_td_ejohnson_td_kelce4rec_mahomes2ptd_moore40_rice46 | Josh Allen MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): kelce4rec_mahomes2ptd_moore40_rice46 | Josh Allen MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261126_pick6_8pick_kcbuf_allen_td_bolton9ta_cook_td_ejohnson_td_kelce4rec_mahomes2ptd_moore40_rice46 | James Cook MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): kelce4rec_mahomes2ptd_moore40_rice46 | James Cook MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261126_pick6_8pick_kcbuf_allen_td_bolton9ta_cook_td_ejohnson_td_kelce4rec_mahomes2ptd_moore40_rice46 | Emmett Johnson MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): kelce4rec_mahomes2ptd_moore40_rice46 | Emmett Johnson MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'second_half_spread': bet_20261126_bkr_742425314_2leg_sgp_live_kcbuf_2h_buf05_2h_o205 | Buffalo Bills +0.5 2nd Half"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "one grader cannot grade (recap): 2leg_sgp_live_kcbuf_2h_buf05_2h_o205 | Buffalo Bills +0.5 2nd Half"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ledger leg LOST but box says WON: 2leg_sgp_live_kcbuf_2h_buf05_2h_o205 | Buffalo Bills +0.5 2nd Half"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "one grader cannot grade (lib: unsupported market other): 2leg_sgp_live_kcbuf_2h_buf05_2h_o205 | Kansas City Chiefs/Buffalo Bills Over 20.5 2nd Half"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261127_pick6_4pick_denpit_warren_td_coleman54_bernard14_dowdle_td | Jaylen Warren YES Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): ren_td_coleman54_bernard14_dowdle_td | Jaylen Warren YES Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261127_pick6_4pick_denpit_warren_td_coleman54_bernard14_dowdle_td | Rico Dowdle YES Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): ren_td_coleman54_bernard14_dowdle_td | Rico Dowdle YES Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "leg player matched by last name + initial only: 'Cameron Skattebo' -> box 'Cam Skattebo' (bo_atd_ward1int_ward2ptd_cousins2ptd)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261129_pick6_7pick_darnold2ptd_jeanty_td_macjones_int_kittle_td_cmc_td_deebo85rush_awilliams25rec | Ashton Jeanty MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): td_cmc_td_deebo85rush_awilliams25rec | Ashton Jeanty MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261129_pick6_7pick_darnold2ptd_jeanty_td_macjones_int_kittle_td_cmc_td_deebo85rush_awilliams25rec | George Kittle MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): td_cmc_td_deebo85rush_awilliams25rec | George Kittle MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'rush_rec_td': bet_20261129_pick6_7pick_darnold2ptd_jeanty_td_macjones_int_kittle_td_cmc_td_deebo85rush_awilliams25rec | Christian McCaffrey MORE 0.5 Rush + Rec TD"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): td_cmc_td_deebo85rush_awilliams25rec | Christian McCaffrey MORE 0.5 Rush + Rec TD | unsupported market other"
+  },
+  {
+   "sev": "INFO",
+   "area": "L",
+   "week": 12,
+   "msg": "leg player has no box line (graded LOST): 'Zonovan Knight' (WAS @ ARI, darnold_int_cmc_td_dju_int_jeanty_td)"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ledger leg WON but box says LOST: darnold_int_cmc_td_dju_int_jeanty_td | Zonovan Knight Under 8.5 Rushing Attempts"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "graders disagree: _20261129_kalshi_jeanty_1td_no_hedge | Ashton Jeanty 1+ Touchdowns: NO | recap LOST vs lib WON (0)"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ledger leg WON but box says LOST: _20261129_kalshi_jeanty_1td_no_hedge | Ashton Jeanty 1+ Touchdowns: NO"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ticket marked win but a leg lost: bet_20261129_kalshi_jeanty_1td_no_hedge"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "graders disagree: 61129_polymarket_jeanty_1td_no_hedge | Ashton Jeanty 1+ Touchdowns: NO | recap LOST vs lib WON (0)"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ledger leg WON but box says LOST: 61129_polymarket_jeanty_1td_no_hedge | Ashton Jeanty 1+ Touchdowns: NO"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ticket marked win but a leg lost: bet_20261129_polymarket_jeanty_1td_no_hedge"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "graders disagree: nf_koonce_sack_judkins_td_watson2ptd | Malcolm Koonce 0.5+ Total Sacks | recap WON vs lib LOST (0.5)"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "recap grader has no stat key for market 'pass_rush_td': bet_20261130_beo_1020361156_4leg_sgp_alejandro_cartb_young_int_baker2passrushtd_phillips_sack_tremble3rec | Baker Mayfield (TB) 2+ Thrown + Rushing TDs"
+  },
+  {
+   "sev": "ERROR",
+   "area": "L",
+   "week": 12,
+   "msg": "ungradable leg (both graders): passrushtd_phillips_sack_tremble3rec | Baker Mayfield (TB) 2+ Thrown + Rushing TDs | unsupported market other"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 12,
+   "msg": "4 legs still PENDING inside settled tickets (ticket results stand; leg statuses are stale)"
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 13,
+   "msg": "DET@ATL: look-alike names ['A.J. Terrell Jr.', 'Avieon Terrell'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873098",
+   "names": [
+    "A.J. Terrell Jr.",
+    "Avieon Terrell"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 13,
+   "msg": "JAX@CHI: look-alike names ['CJ Williams', 'Caleb Williams'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873100",
+   "names": [
+    "CJ Williams",
+    "Caleb Williams"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 13,
+   "msg": "BUF@NE: look-alike names ['DaQuan Jones', \"Dre'Mont Jones\"] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873105",
+   "names": [
+    "DaQuan Jones",
+    "Dre'Mont Jones"
+   ]
+  },
+  {
+   "sev": "INFO",
+   "area": "R",
+   "week": 13,
+   "msg": "CAR@MIN: look-alike names ['Jacob Thomas', 'Jakobe Thomas'] (same last name + initial); fuzzy name matching can mix them",
+   "event": "401873106",
+   "names": [
+    "Jacob Thomas",
+    "Jakobe Thomas"
+   ]
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 13,
+   "msg": "recap grader has no stat key for market 'rush_rec_yds': bet_20261206_dkp_6pick_afternoon_solo | Tyler Allgeier 60+ Rushing + Receiving Yards"
+  },
+  {
+   "sev": "WARN",
+   "area": "L",
+   "week": 13,
+   "msg": "one grader cannot grade (recap): et_20261206_dkp_6pick_afternoon_solo | Tyler Allgeier 60+ Rushing + Receiving Yards"
   }
  ]
 }

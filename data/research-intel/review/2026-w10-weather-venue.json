@@ -1,0 +1,98 @@
+{
+ "schema": "week_weather_venue_review_v1",
+ "season": 2026,
+ "week": 10,
+ "captured_at": "2026-11-14T23:52:05Z",
+ "provider": "Open-Meteo forecast API (read through Claude in Chrome; VM and Windows python both blocked)",
+ "status": "research_context_only_not_picks",
+ "caveats": [
+  "Forecast, not observed conditions; refresh Sunday morning.",
+  "Hour at kickoff (UTC).",
+  "Domes/covered omitted: ATL (Mercedes-Benz, retractable), IND (Lucas Oil, retractable), NO (Superdome), LV (Allegiant), ARI (State Farm, retractable), DAL (AT&T, retractable). WAS@NYG already played.",
+  "No game crosses a materiality threshold; windiest is BUF@NYJ (17 km/h, gusts 28) and HOU@CLE (20, gusts 26)."
+ ],
+ "materiality_thresholds": "review_required if wind>=25 km/h or gusts>=40 km/h or precip prob>=40% or precip>=1 mm or temp<=0 C",
+ "rows": [
+  {
+   "game": "NE@DET",
+   "venue_team": "DET",
+   "kickoff_hour_utc": "2026-11-15T14",
+   "temp_c": 6,
+   "precip_prob_pct": 3,
+   "precip_mm": 0,
+   "wind_kmh": 2.5,
+   "gust_kmh": 5.8,
+   "materiality": "none",
+   "note": "Munich, Allianz Arena (open-air pitch, covered stands); neutral site"
+  },
+  {
+   "game": "BUF@NYJ",
+   "venue_team": "NYJ",
+   "kickoff_hour_utc": "2026-11-15T18",
+   "temp_c": 7.6,
+   "precip_prob_pct": 1,
+   "precip_mm": 0,
+   "wind_kmh": 17.3,
+   "gust_kmh": 28.4,
+   "materiality": "none"
+  },
+  {
+   "game": "JAX@TEN",
+   "venue_team": "TEN",
+   "kickoff_hour_utc": "2026-11-15T18",
+   "temp_c": 11.3,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 9.7,
+   "gust_kmh": 13,
+   "materiality": "none"
+  },
+  {
+   "game": "HOU@CLE",
+   "venue_team": "CLE",
+   "kickoff_hour_utc": "2026-11-15T18",
+   "temp_c": 6.9,
+   "precip_prob_pct": 3,
+   "precip_mm": 0,
+   "wind_kmh": 20.1,
+   "gust_kmh": 25.9,
+   "materiality": "none",
+   "note": "Lakefront"
+  },
+  {
+   "game": "MIN@GB",
+   "venue_team": "GB",
+   "kickoff_hour_utc": "2026-11-15T18",
+   "temp_c": 5.6,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 4.4,
+   "gust_kmh": 8.6,
+   "materiality": "none"
+  },
+  {
+   "game": "PIT@CIN",
+   "venue_team": "CIN",
+   "kickoff_hour_utc": "2026-11-16T01",
+   "temp_c": 6.4,
+   "precip_prob_pct": 1,
+   "precip_mm": 0,
+   "wind_kmh": 5.5,
+   "gust_kmh": 14.4,
+   "materiality": "none",
+   "note": "SNF"
+  },
+  {
+   "game": "LAC@BAL",
+   "venue_team": "BAL",
+   "kickoff_hour_utc": "2026-11-17T01",
+   "temp_c": 8.6,
+   "precip_prob_pct": 0,
+   "precip_mm": 0,
+   "wind_kmh": 6.6,
+   "gust_kmh": 17.3,
+   "materiality": "none",
+   "note": "MNF; forecast ~58h out"
+  }
+ ]
+}

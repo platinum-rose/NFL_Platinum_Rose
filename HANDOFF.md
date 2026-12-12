@@ -1,50 +1,142 @@
 # NFL_Dashboard — Current Handoff
+> Auto-generated at session end. Reconcile live Git before trusting prose.
 
-## Pick up here — November 24, 2026 14:00 PT: W12 pools + island prep (Claude Team 1 -> Claude Team 2, H2C2)
+**Date:** 2026-12-05T07:10:21.707Z
+**Branch:** claude/w5-prop-cards-2026-10-11
 
-**PICK UP HERE:** read `CLAUDE.md` "Lean Session Rules" (top), `STATE.md`, then [`handoffs/2026-11-24-1400-claude-h2c2-team2-briefing-w12-pools-prep.md`](handoffs/2026-11-24-1400-claude-h2c2-team2-briefing-w12-pools-prep.md). Snapshot: `reports/handoff-snapshots/2026-11-24-h2c2-w12-pools-prep/`. Branch claude/w5-prop-cards-2026-10-11. First deadline: GB@LAR pool picks before Wed 5:00 PM PT. Entries below are superseded, kept for history.
+## Uncommitted Changes
 
-## Pick up here — November 21, 2026 · Week 11 Intel finalization (Codex → Claude)
+### Modified
+- HANDOFF.md
+- STATE.md
+- agents/dev/ANTIGRAVITY_W13_PASS2_PODCAST_SWEEP.md
+- agents/dev/WEEKLY_SYNTHESIS_SESSION_PROMPT.md
+- data/alpha/alpha-packet-2026.json
+- data/archive/2026/drafts/2022-414.l.32749-CC_Bowl_XV_CHAMPIONS_LEAGUE.json
+- data/archive/2026/drafts/2022-414.l.42951-2022_-_The_League.json
+- data/archive/2026/drafts/2022-414.l.643376-RFI_XV.json
+- data/archive/2026/drafts/2022-414.l.666541-The_Honey_Badgers.json
+- data/archive/2026/drafts/2022-414.l.680077-Rose_Bowl_XVIII.json
+- data/archive/2026/drafts/2023-423.l.154782-2023_-_The_League.json
+- data/archive/2026/drafts/2023-423.l.193090-The_Honey_Badgers.json
+- data/archive/2026/drafts/2023-423.l.467142-RFI_XVI.json
+- data/archive/2026/drafts/2023-423.l.47725-CC_Bowl_XV_CHAMPIONS_LEAGUE.json
+- data/archive/2026/drafts/2023-423.l.6512-Rose_Bowl_XVIII.json
+- data/archive/2026/drafts/2024-449.l.213356-Rose_Bowl_XVIII.json
+- data/archive/2026/drafts/2024-449.l.213390-2024_-_The_League.json
+- data/archive/2026/drafts/2024-449.l.319353-The_Honey_Badgers.json
+- data/archive/2026/drafts/2024-449.l.644492-CC_Bowl_XV_CHAMPIONS_LEAGUE.json
+- data/archive/2026/drafts/2024-449.l.770548-RFI_XVII.json
+- data/archive/2026/drafts/2025-461.l.202201-Rose_Bowl_XIX.json
+- data/archive/2026/drafts/2025-461.l.202207-CC_Bowl_XV_CHAMPIONS_LEAGUE.json
+- data/archive/2026/drafts/2025-461.l.219429-The_Honey_Badgers.json
+- data/archive/2026/drafts/2025-461.l.31798-2025_-_The_League.json
+- data/archive/2026/drafts/2025-461.l.508354-RFI_XVIII.json
+- data/archive/2026/drafts/2026-470.l.117200-2026_-_The_League.csv
+- data/archive/2026/drafts/2026-470.l.117200-2026_-_The_League.json
+- data/archive/2026/drafts/2026-470.l.351555-The_Honey_Badgers.csv
+- data/archive/2026/drafts/2026-470.l.351555-The_Honey_Badgers.json
+- data/archive/2026/drafts/2026-470.l.735815-Rose_Bowl_XIX.csv
+- data/archive/2026/drafts/2026-470.l.735815-Rose_Bowl_XIX.json
+- data/archive/2026/drafts/2026-470.l.735870-CC_Bowl_XV_CHAMPIONS_LEAGUE.csv
+- data/archive/2026/drafts/2026-470.l.735870-CC_Bowl_XV_CHAMPIONS_LEAGUE.json
+- data/archive/2026/drafts/2026-470.l.772245-RFI_XIX.csv
+- data/archive/2026/drafts/2026-470.l.772245-RFI_XIX.json
+- data/archive/2026/drafts/drafts-2026.csv
+- data/archive/2026/drafts/vault/2022 2022 - The League.md
+- data/archive/2026/drafts/vault/2022 CC Bowl XV CHAMPIONS LEAGUE.md
+- data/archive/2026/drafts/vault/2022 RFI XV.md
+- data/archive/2026/drafts/vault/2022 Rose Bowl XVIII.md
+- data/archive/2026/drafts/vault/2022 The Honey Badgers.md
+- data/archive/2026/drafts/vault/2023 2023 - The League.md
+- data/archive/2026/drafts/vault/2023 CC Bowl XV CHAMPIONS LEAGUE.md
+- data/archive/2026/drafts/vault/2023 RFI XVI.md
+- data/archive/2026/drafts/vault/2023 Rose Bowl XVIII.md
+- data/archive/2026/drafts/vault/2023 The Honey Badgers.md
+- data/archive/2026/drafts/vault/2024 2024 - The League.md
+- data/archive/2026/drafts/vault/2024 CC Bowl XV CHAMPIONS LEAGUE.md
+- data/archive/2026/drafts/vault/2024 RFI XVII.md
+- data/archive/2026/drafts/vault/2024 Rose Bowl XVIII.md
+- data/archive/2026/drafts/vault/2024 The Honey Badgers.md
+- data/archive/2026/drafts/vault/2025 2025 -  The League.md
+- data/archive/2026/drafts/vault/2025 CC Bowl XV CHAMPIONS LEAGUE.md
+- data/archive/2026/drafts/vault/2025 RFI XVIII.md
+- data/archive/2026/drafts/vault/2025 Rose Bowl XIX.md
+- data/archive/2026/drafts/vault/2025 The Honey Badgers.md
+- data/archive/2026/drafts/vault/2026 2026 -  The League.md
+- data/archive/2026/drafts/vault/2026 CC Bowl XV CHAMPIONS LEAGUE.md
+- data/archive/2026/drafts/vault/2026 RFI XIX.md
+- data/archive/2026/drafts/vault/2026 Rose Bowl XIX.md
+- _...and 155 more; run git status -sb for the full live list_
 
-Reconcile live Git in `E:/dev/projects/NFL_Dashboard`, then read
-[`handoffs/2026-11-21-week11-intel-finalization-START-HERE.md`](handoffs/2026-11-21-week11-intel-finalization-START-HERE.md).
-The Saturday research HTML is ready for review. The official Saturday gate was RED at the last check, so finalization starts with the evidence refresh and matchup deltas.
+### Staged
+- CLAUDE.md
+- STATE.md
+- agents/dev/ANTIGRAVITY_W13_PASS2_PODCAST_SWEEP.md
+- agents/dev/GAME_SYNTHESIS_SESSION_PROMPT.md
+- agents/podcast-ingest.js
+- data/futures-imports/andy-portfolio-ledger-2026.json
+- data/futures-imports/betonline-2026-12-01.json
+- data/futures-imports/kalshi/kxnflmatchup-27sb-2026-12-03-0800.json
+- data/futures-imports/open-parlays-2026.json
+- data/official-picks/ai-proposals/2026-w13.json
+- data/official-picks/legacy-open-spot-parlays.json
+- data/official-picks/paper-wagers-2026.json
+- data/official-picks/user-placed-wagers-2026.json
+- data/pickem/leans-2026-w13.json
+- data/pickem/odds/odds-2026-w13-bkr-1202-2054.json
+- data/pickem/picks-2026-w13.json
+- data/pickem/plan-2026-w13.json
+- data/supercontest/week-13-lines.json
+- data/tweet-drops/processed/2026-12-03/x-bookmarks-2026-12-03-1235.json
+- docs/NFL_WEEKLY_CARD_PROCESS.md
+- docs/tracked-wagers/live-tracker-sunday.html
+- handoffs/2026-12-03-1320-claude-h2c2-team2-briefing-w13-tnf-sc-sunday.md
+- public/live-tracker-mobile.html
+- public/live-tracker-sunday.html
+- reports/bets/2026-w12-futures-review.md
+- reports/bets/2026-w13-tnf-card.md
+- reports/bets/futures-matrix-w12-2026-12-02.json
+- reports/bets/futures_matrix_w12.py
+- reports/bets/season-recap/rules/rules-2026.json
+- reports/bets/season-recap/scripts/rules.py
+- reports/engineering/podcast-ingest-investigation-2026-12-03.md
+- reports/futures/endgame-2026/STATE-futures.md
+- reports/futures/endgame-2026/beo-pending-2026-12-03.json
+- reports/futures/endgame-2026/beo-pending-paste-raw-2026-12-03.txt
+- reports/futures/endgame-2026/m2/PLAYOFF-ODDS.md
+- reports/futures/endgame-2026/m2/README.md
+- reports/futures/endgame-2026/m2/W14-HEDGE-FLAG.md
+- reports/futures/endgame-2026/m2/game-probs.json
+- reports/futures/endgame-2026/m2/games-2026.json
+- reports/futures/endgame-2026/m2/playoff-odds-2026-12-03.json
+- reports/futures/endgame-2026/m2/raw/espn-fpi-2026-12-03.json
+- reports/futures/endgame-2026/m2/raw/kalshi-markets.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w01.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w02.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w03.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w04.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w05.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w06.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w07.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w08.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w09.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w10.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w11.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w12.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w13.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w14.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w15.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w16.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w17.json
+- reports/futures/endgame-2026/m2/raw/scoreboard-w18.json
+- _...and 33 more; run git status -sb for the full live list_
 
-## Pick up here — November 19, 2026 16:30 PT: Week 11 TNF placed / pools, futures, bankroll (Team 1 -> Team 2)
+## In Progress
+_No In Progress tasks._
 
-Read `CLAUDE.md` and `docs/OPERATIONS_MAP.md`, then `handoffs/2026-11-19-1630-week11-tnf-placed-pools-futures-bankroll-START-HERE.md`.
-Branch: claude/w5-prop-cards-2026-10-11. TNF: 3 tickets placed and logged; settle after the game. Open: BKR ledger fixes (Andy's OK), Circa futures prices, W11 fair lines + Sunday card. `data/bankroll/` is private and gitignored.
+## Last Session Summary
+- **Duration:** short
 
-## Pick up here — November 16, 2026 20:40 PT: Week 10 MNF final / Week 11 open
-
-Read `handoffs/2026-11-16-2040-claude-w10-mnf-final-settle-next-START-HERE.md` first.
-Branch: claude/w5-prop-cards-2026-10-11. First task: settle the 7 MNF tickets (LAC 23, BAL 20 final),
-then report the final W10 P/L. Live Tracker is built for Week 11. Older entries below.
-
-## Pick up here — November 2, 2026: Monday / Week 8
-
-Read only handoffs/2026-11-02-week8-monday-resume.md after reconciling live Git
-in E:/dev/projects/NFL_Dashboard. Reuse this checkout and its private inputs.
-Branch: claude/w5-prop-cards-2026-10-11. Pre-closeout HEAD: da68caa; the commit
-containing this handoff is the new checkpoint.
-
-Monday cadence completed as a dry-run settlement preview per Andy's log.
-SNF is final; CHI@SEA was pending. Saved reconciliation files are older than
-that log, and the local ledger already contains settlement updates. Reconcile
-read-only; do not attribute ledger writes to the preview or blindly replay them.
-
-Completed: compact tracker titles/tooltips, combined-yard grading, live completion
-aliases and explicit inclusive sack thresholds. Current focused checks: 38/38
-across nine files; production build PASS. Last full suite was historically
-2094/2114 with 20 unresolved failures; not rerun in this closeout.
-
-Next: read-only Monday readiness review, then establish the next task with Andy.
-Before MNF candidates, load the synthesis prompt and slot 9, run preflight with
---no-fetch, refresh required evidence and pass a scoped strict roster gate.
-Stop on required stale evidence, roster failure, or a started/final target game.
-
-The repo is public. Private ledgers, generated personal trackers, reconciliation
-details, raw sources, backups and unrelated dirty work stay local and unpushed.
-No clean/reset/stash or broad staging. No wagers, accounts, paid calls, Supabase
-writes, settlement apply, tracker rebuild, publication or push without current
-per-action approval. Closeout push approval is not standing authorization.
+---
+_Resume by reading CLAUDE.md → this file → TASK_BOARD.md_

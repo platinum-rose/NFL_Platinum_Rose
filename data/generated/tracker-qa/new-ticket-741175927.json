@@ -1,0 +1,191 @@
+{
+  "id": "bet_20261101_bkr_741175927_flex_sgp_alejandro_split",
+  "ticket_number": "741175927",
+  "book_ticket_number": "741175927",
+  "placed_at": null,
+  "date": "2026-11-01",
+  "recorded_at": "2026-11-01T21:12:39.429Z",
+  "season": 2026,
+  "week": 8,
+  "game": "Week 8 Sunday afternoon / SNF Flex SGP",
+  "game_title": "Week 8 Alejandro split Flex SGP #741175927: Walker 68+ rush / Coleman 11+ carries (SGP +135); Higbee ATD; Maye 2+ pass TD; Daniels ATD",
+  "book": "Bookmaker",
+  "ticket_type": "Flex SGP 1 Parlay (5 Teams)",
+  "receipt_ticket_type": "Flex SGP 1 parlay of 5 Teams",
+  "underlying_leg_count": 5,
+  "priced_component_count": 4,
+  "category": "Prop Parlay",
+  "funding_type": "cash",
+  "is_promo_credit": false,
+  "cash_risk_usd": 10,
+  "stake_usd": 10,
+  "units": 1,
+  "odds_american": "+3386",
+  "odds_decimal": 34.856,
+  "odds_source": "Aggregate American odds rounded from accepted $10 risk and $338.56 win; four quoted component prices independently reproduce the accepted win to the cent",
+  "potential_profit_usd": 338.56,
+  "potential_payout_usd": 348.56,
+  "status": "PENDING",
+  "result": null,
+  "is_split": true,
+  "split_partner": "Alejandro",
+  "split_designation": "Alejandro split",
+  "split_count": 2,
+  "split_type": "equal_two_way",
+  "external_url": "https://be.bookmaker.eu/#ticket_741175927",
+  "priced_components": [
+    {
+      "type": "sgp",
+      "game": "KC @ DEN",
+      "leg_nums": [
+        1,
+        2
+      ],
+      "price": "+135"
+    },
+    {
+      "type": "single",
+      "leg_nums": [
+        3
+      ],
+      "price": "+174"
+    },
+    {
+      "type": "single",
+      "leg_nums": [
+        4
+      ],
+      "price": "-132"
+    },
+    {
+      "type": "single",
+      "leg_nums": [
+        5
+      ],
+      "price": "+208"
+    }
+  ],
+  "price_verification": {
+    "status": "MATCH",
+    "component_decimal_product": 34.856453333333334,
+    "calculated_win_usd": 338.56,
+    "accepted_win_usd": 338.56
+  },
+  "needs_confirmation": [
+    "Acceptance timestamp not supplied",
+    "funding_type assumed cash"
+  ],
+  "progress_notes": "Official Bookmaker ticket #741175927 supplied by Andy November 1, 2026 as an Alejandro split. Accepted risk $10.00; Win $338.56 means potential profit, for total return $348.56. Equal shares: $5 contribution and $174.28 potential return each. Receipt label 5 Teams counts the five underlying player selections; the Walker 68+ rush and Coleman 11+ carries legs form one two-leg SGP at +135, plus three individually priced components. The four prices (+135,+174,-132,+208) reproduce the accepted Win to the cent; no omitted selection or standalone SGP leg prices inferred. All player teams checked against the roster. Exact thresholds retained as over 67.5 rushing yards, over 10.5 carries, over 0.5 TD, over 1.5 passing TD and over 0.5 TD. Local ledger and tracker refresh authorized by ongoing official-ticket intake; no wager/account action, Supabase write, push or publication.",
+  "receipt_text": "Flex SGP 1 parlay of 5 Teams. Risk $10.00. Win $338.56. Ticket #741175927. SGP 2 leg Same Game Parlay +135: Kenneth Walker III 68+ Rushing Yards; Jonah Coleman 11+ Carries (Chiefs vs Broncos). Tyler Higbee +174 Player To Score 1+ Touchdown (Chargers vs Rams). Drake Maye 2+ -132 Passing Touchdowns (Patriots vs Dolphins). Jayden Daniels +208 Player To Score 1+ Touchdown (Eagles vs Commanders). Parlay accepted. Andy confirms official Alejandro split.",
+  "legs": [
+    {
+      "leg_num": 1,
+      "game": "KC @ DEN",
+      "game_id": "nfl_2026_2_w08_KC_at_DEN",
+      "player": "Kenneth Walker III",
+      "team": "KC",
+      "opponent": "DEN",
+      "market": "rushing_yards",
+      "selection": "Kenneth Walker III 68+ Rushing Yards",
+      "line": 67.5,
+      "threshold": 68,
+      "price": null,
+      "price_source": "Part of a two-leg SGP priced +135; individual leg price not supplied",
+      "direction": "over",
+      "game_start": "11/01/2026 @ 01:25 PM",
+      "kickoff_utc": "2026-11-01T21:25:00.000Z",
+      "status": "PENDING",
+      "key": "leg_741175927_1",
+      "target_stat": "rushing_yards",
+      "source": "Bookmaker",
+      "sgp_pair": "sgp_741175927_kc_den",
+      "sgp_price": "+135"
+    },
+    {
+      "leg_num": 2,
+      "game": "KC @ DEN",
+      "game_id": "nfl_2026_2_w08_KC_at_DEN",
+      "player": "Jonah Coleman",
+      "team": "DEN",
+      "opponent": "KC",
+      "market": "carries",
+      "selection": "Jonah Coleman 11+ Carries",
+      "line": 10.5,
+      "threshold": 11,
+      "price": null,
+      "price_source": "Part of a two-leg SGP priced +135; individual leg price not supplied",
+      "direction": "over",
+      "game_start": "11/01/2026 @ 01:25 PM",
+      "kickoff_utc": "2026-11-01T21:25:00.000Z",
+      "status": "PENDING",
+      "key": "leg_741175927_2",
+      "target_stat": "carries",
+      "source": "Bookmaker",
+      "sgp_pair": "sgp_741175927_kc_den",
+      "sgp_price": "+135"
+    },
+    {
+      "leg_num": 3,
+      "game": "LAC @ LAR",
+      "game_id": "nfl_2026_2_w08_LAC_at_LAR",
+      "player": "Tyler Higbee",
+      "team": "LAR",
+      "opponent": "LAC",
+      "market": "anytime_touchdown",
+      "selection": "Tyler Higbee Anytime TD Scorer",
+      "line": 0.5,
+      "threshold": 1,
+      "price": "+174",
+      "price_source": "Bookmaker accepted ticket",
+      "direction": "over",
+      "game_start": "11/01/2026 @ 01:05 PM",
+      "kickoff_utc": "2026-11-01T21:05:00.000Z",
+      "status": "PENDING",
+      "key": "leg_741175927_3",
+      "target_stat": "touchdowns",
+      "source": "Bookmaker"
+    },
+    {
+      "leg_num": 4,
+      "game": "NE @ MIA",
+      "game_id": "nfl_2026_2_w08_NE_at_MIA",
+      "player": "Drake Maye",
+      "team": "NE",
+      "opponent": "MIA",
+      "market": "passing_tds",
+      "selection": "Drake Maye 2+ Passing Touchdowns",
+      "line": 1.5,
+      "threshold": 2,
+      "price": "-132",
+      "price_source": "Bookmaker accepted ticket",
+      "direction": "over",
+      "game_start": "11/01/2026 @ 01:25 PM",
+      "kickoff_utc": "2026-11-01T21:25:00.000Z",
+      "status": "PENDING",
+      "key": "leg_741175927_4",
+      "target_stat": "passing_touchdowns",
+      "source": "Bookmaker"
+    },
+    {
+      "leg_num": 5,
+      "game": "PHI @ WAS",
+      "game_id": "nfl_2026_2_w08_PHI_at_WAS",
+      "player": "Jayden Daniels",
+      "team": "WAS",
+      "opponent": "PHI",
+      "market": "anytime_touchdown",
+      "selection": "Jayden Daniels Anytime TD Scorer",
+      "line": 0.5,
+      "threshold": 1,
+      "price": "+208",
+      "price_source": "Bookmaker accepted ticket",
+      "direction": "over",
+      "game_start": "11/01/2026 @ 05:20 PM",
+      "kickoff_utc": "2026-11-02T01:20:00.000Z",
+      "status": "PENDING",
+      "key": "leg_741175927_5",
+      "target_stat": "touchdowns",
+      "source": "Bookmaker"
+    }
+  ]
+}

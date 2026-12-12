@@ -1,0 +1,194 @@
+{
+ "game": "CAR@NO",
+ "pass": "sides",
+ "generated_at": "2026-11-14T04:50:00Z",
+ "packet_built_at": "2026-11-14T04:38:22.485942+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "CAR +2",
+   "line": 2.0,
+   "price": -107,
+   "book": "BKR",
+   "captured_at": "2026-11-14T03:36:41.388Z",
+   "tier": "B",
+   "fair_line": "NO -0.5",
+   "edge_pts": 1.5,
+   "playable_to": "CAR +2 -112; PASS at +1.5; upgrade at +2.5/+3",
+   "model_prob": 0.527,
+   "supercontest_candidate": true,
+   "straight_up_winner": "CAR",
+   "pool_confidence": 4,
+   "parlay_leg_ok": "yes - best as 6-pt teaser leg CAR +8 (crosses 3 and 7); straight leg adds only ~2pt edge",
+   "standalone_preferred": false,
+   "reasons": [
+    "Model baseline fair NO +0.8 / edge 2.8 to CAR (fair-lines-w10.json 04:42Z)",
+    "Market-blended + Friday injuries fair NO -0.5 (NO OUT C McCoy, RT Fuaga, DL C. Miller)",
+    "Sharp action reported on Panthers +2.5 (Fawkes 11/13); ML money 76% vs 54% bets on CAR",
+    "Canales/Young 16-5 ATS off SU loss, 8-0 ATS vs NFC South off SU loss; NO 0-4 ATS at home, 1-7 1H ATS",
+    "Experts on CAR: Makinen (VSiN), Even Money/Fezzik, BettingPros, PFF"
+   ],
+   "counter_case": "3.5-pt flip toward NO from AN open (CAR -1.5) against ~70% CAR tickets; CAR loses MLB Okereke and CB Jackson (D), Lee (Q); Young 6-20 SU on road; Cohen (VSiN) Saints ML, PFT NO 27-20."
+  },
+  {
+   "market": "spread",
+   "selection": "CAR +2.5 (SuperContest line)",
+   "line": 2.5,
+   "price": null,
+   "book": "SuperContest",
+   "captured_at": "2026-11-12T19:22:35+00:00",
+   "tier": "B",
+   "fair_line": "NO -0.5",
+   "edge_pts": 2.0,
+   "playable_to": "contest line locked",
+   "model_prob": 0.552,
+   "supercontest_candidate": true,
+   "straight_up_winner": "CAR",
+   "pool_confidence": 4,
+   "parlay_leg_ok": "n/a",
+   "standalone_preferred": false,
+   "reasons": [
+    "Contest line 0.5 better than BKR and equal to the reported sharp buy number"
+   ],
+   "counter_case": "Same as BKR spread."
+  },
+  {
+   "market": "total",
+   "selection": "PASS (lean Over 48.5)",
+   "line": 48.5,
+   "price": -113,
+   "book": "BKR",
+   "captured_at": "2026-11-14T03:36:41.388Z",
+   "tier": "PASS",
+   "fair_line": 49.0,
+   "edge_pts": 0.5,
+   "playable_to": "Over only at 47.5 or lower; Under only at 50+",
+   "model_prob": 0.515,
+   "supercontest_candidate": false,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "no",
+   "standalone_preferred": false,
+   "reasons": [
+    "Over 51.5% sim below 53.1% breakeven at -113",
+    "Over: Shepardson (Sharp) O48.5, Shawn Smith 27-16 Over, dome, two bottom-12 defenses",
+    "Under: BettingPros hosts, Young road under 4-0/16-10, NO OL missing C+RT"
+   ],
+   "counter_case": "Either side has a real case; signals cancel."
+  },
+  {
+   "market": "moneyline",
+   "selection": "CAR ML",
+   "line": null,
+   "price": 117,
+   "book": "BKR",
+   "captured_at": "2026-11-14T03:36:41.388Z",
+   "tier": "C",
+   "fair_line": "pick'em (CAR ~-101)",
+   "edge_pts": null,
+   "playable_to": "+108 or better",
+   "model_prob": 0.503,
+   "supercontest_candidate": false,
+   "straight_up_winner": "CAR",
+   "pool_confidence": 4,
+   "parlay_leg_ok": "yes as small-price ML leg, but variance high",
+   "standalone_preferred": false,
+   "reasons": [
+    "Sim CAR win 50.3% (no tie) vs 46.1% breakeven",
+    "ML money 76% vs bets 54% on CAR (22-pt gap, sharp flag)"
+   ],
+   "counter_case": "Line flipped 3.5 toward NO; if market correct CAR win ~46%."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -1.5,
+  "margin_adj_sc": -2.0,
+  "total_adj": 0.5,
+  "reasons": [
+   "Start from model fair CAR -0.8, blend 60% toward market NO -2 (informed reverse move) = NO -1.0",
+   "Friday injuries net: NO OL C McCoy + RT Fuaga OUT (-0.5 NO) vs CAR Okereke OUT, CB Jackson D, Lee Q (+0.25 NO) -> fair NO -0.5",
+   "Total: model 49.8, Over/Under expert signals cancel, ref trend Over -> fair 49.0"
+  ]
+ },
+ "sim_runs": [
+  {
+   "home_line": -2,
+   "total": 48.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "away_cover": 0.488,
+   "home_cover": 0.488,
+   "push": 0.024,
+   "over": 0.5,
+   "away_win_excl_tie": 0.463
+  },
+  {
+   "home_line": -2,
+   "total": 48.5,
+   "margin_adj": -1.5,
+   "total_adj": 0.5,
+   "away_cover": 0.527,
+   "away_cover_excl_push": 0.54,
+   "home_cover": 0.449,
+   "push": 0.024,
+   "over": 0.515,
+   "away_win_excl_tie": 0.503
+  },
+  {
+   "home_line": -2.5,
+   "total": 48.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "away_cover": 0.5,
+   "home_cover": 0.5,
+   "push": 0
+  },
+  {
+   "home_line": -2.5,
+   "total": 48.5,
+   "margin_adj": -2.0,
+   "total_adj": 0.5,
+   "away_cover": 0.552,
+   "home_cover": 0.448,
+   "push": 0,
+   "over": 0.515,
+   "away_win_excl_tie": 0.504
+  }
+ ],
+ "sources": [
+  "scratch/w10-game-synthesis-queue-sides.json (CAR@NO packet, built 2026-11-14T04:38Z)",
+  "reports/intel/w10-model/fair-lines-w10.json (2026-11-14T04:42:51Z)",
+  "reports/intel/w10-model/bkr-lines-2026-11-13.json",
+  "data/generated/props/bookmaker-live-2026-11-13-panthers-at-saints.json (2026-11-14T03:36:41Z)",
+  "data/odds/actionnetwork-openers-2026-w10.json (via packet.market.an_opener)",
+  "data/supercontest/week-10-lines.json",
+  "reports/intel/w10-qb-news-check-2026-11-13.md",
+  "data/twitter/twitter-video-picks-2026-w10.json (Lock & Cash)",
+  "data/expert-tracking/excluded-experts-2026.json",
+  "data/generated/team-dossiers/2026-w10/CAR.md",
+  "data/generated/team-dossiers/2026-w10/NO.md",
+  "https://www.neworleanssaints.com/team/injury-report/week/reg-10 (official W10 2026 final report, fetched 2026-11-14T04:45Z)"
+ ],
+ "ambiguities": [
+  "Jaycee Horn status not on official report (cited missing by Jeremiah/Brooks)",
+  "an_primer total_open 42 conflicts with AN openers 48.0 (used 48.0)",
+  "Driver of 3.5-pt line flip unsourced",
+  "secondary_matchups coverage note carries stale staff/roster names (ignored)",
+  "Availability feed garbled row 'Fant Donaldson'"
+ ],
+ "delta_checklist": [
+  "BKR CAR +1.5 -> spread PASS; +2.5/+3 -> upgrade toward A-",
+  "Inactives ~8:30 AM PT Sun: Jackson AND Lee out -> fair -0.3; Horn confirmed out too -> spread to C",
+  "Emerson (NO CB) inactive -> small CAR boost; T. Etienne activation -> no change",
+  "Total <=47.5 -> Over C; >=50 -> Under C",
+  "CAR ML below +108 -> pass ML"
+ ],
+ "gate_notes": [
+  "missing_inputs empty; weather source missing but dome -> moot",
+  "roster_vet PASS (0.9h); dossier roster_gate failed -> names only from availability/official report",
+  "qb_operator_notes empty; QBs from Andy-confirmed w10-qb-news-check (Young vs Shough)",
+  "FTN stale_1wk (through W8)",
+  "Friday designations from official neworleanssaints.com W10 report via one web search",
+  "Stray empty dir scratch/carno-sim created by mistake; delete not permitted"
+ ]
+}

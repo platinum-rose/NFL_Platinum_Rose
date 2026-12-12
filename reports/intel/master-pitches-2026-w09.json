@@ -1,0 +1,164 @@
+{
+ "schema": "master_pitches_v1",
+ "season": 2026,
+ "week": 9,
+ "built_at": "2026-11-07T14:15:00-08:00",
+ "note": "Saturday analytics-first build at Bookmaker Saturday prices; CIN@ATL Under dropped (55.5% < 56% bar).",
+ "picks": {
+  "TB@CHI|Side": {
+   "game": "TB@CHI",
+   "pick": "TB +6 (-110, BKR)",
+   "pitch": [
+    {
+     "text": "The model line is CHI -0.8 and the fair line CHI -3.4 against Bookmaker -6: a 2.6-point edge, the largest on the slate. The calibrated simulator gives Tampa Bay 57.2% to cover.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Tampa Bay's defense ranks #1 by FTN DVOA and #4 against the run; Chicago's offense is #10. Mayfield returns after a stretch with no functional passing game (zero completions in Week 8), worth a +1 point adjustment.",
+     "ref": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The public is on Chicago: 68% of spread tickets and 76% of money, and the line moved from the -6 opener to -6.5.",
+     "ref": [
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Tampa Bay's pass protection ranks #31 by pressure rate and left tackle Wirfs (toe) missed Thursday's practice; Chicago's pressure rate is #8.",
+     "ref": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Remove the Mayfield adjustment and the edge drops to about two points; power ratings alone (SRS) favor Chicago by 3.3 before home field.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "CLE@NO|Side": {
+   "game": "CLE@NO",
+   "pick": "CLE +3 (+103, BKR)",
+   "pitch": [
+    {
+     "text": "Fair NO -1.1 against Bookmaker -3 (+103 on Cleveland): Cleveland covers 55.4% excluding pushes.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "New Orleans' defense ranks #31 by DVOA (16.1%) and its run defense #32; its offense is #28. The DVOA and yards-per-play components both favor Cleveland, which more than offsets a one-point downgrade for Shedeur Sanders starting.",
+     "ref": [
+      1,
+      3,
+      4
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "The market disagrees: the line opened NO -2.5 and touched -3.5 while 64% of tickets backed Cleveland, a classic sharp signal on New Orleans; it is back to -3 Saturday, and a 3-point Saints win pushes.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "A first start for Sanders in 2026 carries variance the model only prices as one point.",
+     "ref": [
+      4
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "NYJ@KC|Total": {
+   "game": "NYJ@KC",
+   "pick": "Under 48 (-107, BKR)",
+   "pitch": [
+    {
+     "text": "The scoring baseline is 45.7 against 48; the simulator gives the Under 57.2%. The total opened 46 and rose on 62% Over tickets.",
+     "ref": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The Jets play without Garrett Wilson, removing their top receiver.",
+     "ref": [
+      4
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Kansas City's offense ranks #4 by DVOA and can cover the total largely alone; the totals baseline (points for/against) is cruder than the side model.",
+     "ref": [
+      1,
+      3
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  },
+  "NYG@PHI|Total": {
+   "game": "NYG@PHI",
+   "pick": "Over 38.5 (-109, BKR)",
+   "pitch": [
+    {
+     "text": "Baseline 41.0 against 38.5; the Over simulates at 57.4% after the Joe Milton III adjustment. Both defenses rank in the bottom half by DVOA (#21 NYG, #23 PHI).",
+     "ref": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "The total fell from the 40 opener even though 75% of tickets are on the Over, leaving a lower number to clear.",
+     "ref": [
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Philadelphia's offense ranks #31 and now starts Joe Milton III, its fourth quarterback of the season (McKee was benched Wednesday); DeVonta Smith is OUT. A turnover-prone debut can stall scoring as easily as it creates short fields.",
+     "ref": [
+      3,
+      4
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/w09-model/fair-lines-w09.json (analytics-first fair lines + calibrated simulator, Fri 11/06)",
+    "2": "reports/engineering/week9-an-browser-pull-2026-11-06/raw.json (Action Network splits + openers, Fri ~6:40 PM PT)",
+    "3": "data/research-intel/source-evidence/2026-11-05-ftn-stats-iq (FTN Stats IQ, through Week 8)",
+    "4": "scratch/w09-qb-confirmations-1106.md (Friday QB/injury confirmations)"
+   }
+  }
+ }
+}

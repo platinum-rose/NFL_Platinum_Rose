@@ -1,0 +1,92 @@
+{
+  "game": "LAC@BAL",
+  "pass": "sides-SAT-RERUN-claude",
+  "generated_at": "2026-11-15T04:22Z",
+  "packet_built_at": "2026-11-15T03:01Z",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "BAL -4",
+      "line": -4,
+      "price": -111,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": -5.5,
+      "edge_pts": 1.5,
+      "playable_to": null,
+      "model_prob": 0.541,
+      "supercontest_candidate": false,
+      "straight_up_winner": "BAL",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Sim BAL cover 54.1% vs 52.6%; BAL money 66% on 33% bets (sharp side); Erickson/Bogman BAL -4; LAC Njoku/McConkey Q"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "total",
+      "selection": "PASS (lean Under 38.5)",
+      "line": 38.5,
+      "price": -108,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": 38,
+      "edge_pts": 0.5,
+      "playable_to": null,
+      "model_prob": 0.515,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Sim under 51.5%"
+      ],
+      "counter_case": []
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 1.5,
+    "total_adj": -0.5,
+    "reasons": [
+      "Friday adjustments carried; no Saturday delta justified a change"
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "SAT fresh BKR line",
+      "inputs": {
+        "margin_adj": 1.5,
+        "total_adj": -0.5
+      }
+    }
+  ],
+  "sources": [
+    "bookmaker-live-2026-11-14-week10.json (7:01 PM PT)",
+    "betonline-live-2026-11-15-week10.json (DOM + Props Builder, 936 builder rows)",
+    "kalshi-props-2026-11-14-week10.json (reference only)",
+    "draftkings-predictions-feed-2026-11-14-week10.json (reference only)",
+    "w10-pull.json (AN splits Sat)",
+    "w10-expert-verified.json",
+    "youtube-extracted-picks-2026-w10.json",
+    "player-availability/latest.json"
+  ],
+  "ambiguities": [],
+  "delta_checklist": [
+    "lines",
+    "prices",
+    "splits",
+    "experts",
+    "injuries",
+    "weather"
+  ],
+  "gate_notes": [
+    "No tickets/stakes; no ledger edits"
+  ]
+}

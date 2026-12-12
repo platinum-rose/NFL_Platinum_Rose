@@ -1,0 +1,115 @@
+{
+  "game": "PIT@CIN",
+  "pass": "sides-SAT-RERUN-claude",
+  "generated_at": "2026-11-15T04:22Z",
+  "packet_built_at": "2026-11-15T03:01Z",
+  "recommendations": [
+    {
+      "market": "total",
+      "selection": "Under 48.5",
+      "line": 48.5,
+      "price": -102,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": 47.4,
+      "edge_pts": 1.1,
+      "playable_to": null,
+      "model_prob": 0.533,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Sim under 53.3% vs 50.5%; counter: Cohen Over 49"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "spread",
+      "selection": "PASS (lean PIT +3.5)",
+      "line": 3.5,
+      "price": -111,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": -2.9,
+      "edge_pts": 0.6,
+      "playable_to": null,
+      "model_prob": 0.524,
+      "supercontest_candidate": false,
+      "straight_up_winner": "CIN",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "PIT +3.5 is the heaviest expert side of the slate (Erickson, Youmans best bets, Kravitz, Reynolds teaser) but sim 52.4% vs 52.6% breakeven"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "spread",
+      "selection": "SuperContest PIT +3.5",
+      "line": 3.5,
+      "price": null,
+      "book": "SC",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": -2.9,
+      "edge_pts": 0.6,
+      "playable_to": null,
+      "model_prob": 0.524,
+      "supercontest_candidate": true,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "No juice in SC"
+      ],
+      "counter_case": []
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -0.9,
+    "total_adj": -1.1,
+    "reasons": [
+      "Friday adjustments carried; no Saturday delta justified a change"
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "SAT fresh BKR line",
+      "inputs": {
+        "margin_adj": -0.9,
+        "total_adj": -1.1
+      }
+    }
+  ],
+  "sources": [
+    "bookmaker-live-2026-11-14-week10.json (7:01 PM PT)",
+    "betonline-live-2026-11-15-week10.json (DOM + Props Builder, 936 builder rows)",
+    "kalshi-props-2026-11-14-week10.json (reference only)",
+    "draftkings-predictions-feed-2026-11-14-week10.json (reference only)",
+    "w10-pull.json (AN splits Sat)",
+    "w10-expert-verified.json",
+    "youtube-extracted-picks-2026-w10.json",
+    "player-availability/latest.json"
+  ],
+  "ambiguities": [],
+  "delta_checklist": [
+    "lines",
+    "prices",
+    "splits",
+    "experts",
+    "injuries",
+    "weather"
+  ],
+  "gate_notes": [
+    "No tickets/stakes; no ledger edits"
+  ]
+}

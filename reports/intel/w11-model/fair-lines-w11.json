@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "week": 11,
+    "generated_at": "2026-11-20T18:51:34.650299-08:00",
+    "method": "Week 10 SRS/DVOA/net yards-per-play weights on Week 11 inputs, half-shrunk to Bookmaker.",
+    "weights": [
+      0.4,
+      0.4,
+      0.2
+    ],
+    "ftn": "data/research-intel/source-evidence\\2026-11-20-ftn-stats-iq",
+    "team_weeks": "data/archive/2026/season/team-weeks.csv",
+    "reference": "reports\\intel\\w10-model\\fair_lines_w10.py",
+    "bkr": "data/generated/props/bookmaker-live-2026-11-19-week11.json",
+    "personnel": "Zero baseline adjustments; adverse scenario is sensitivity only."
+  },
+  "games": [
+    {
+      "game": "MIA@BUF",
+      "market_home_line": -16.0,
+      "market_total": 44.5,
+      "model_home_line": -15.63342529934926,
+      "fair_home_line": -15.816712649674631,
+      "home_edge_pts": -0.1832873503253687,
+      "fair_total": 46.08333333333333,
+      "components": {
+        "srs": 14.7473795084988,
+        "dvoa_pts": 15.205119569146566,
+        "net_ypp_pts": 10.762128341455572,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "NO@CHI",
+      "market_home_line": -11.5,
+      "market_total": 48.0,
+      "model_home_line": -10.720712403162786,
+      "fair_home_line": -11.110356201581393,
+      "home_edge_pts": -0.3896437984186072,
+      "fair_total": 47.97222222222222,
+      "components": {
+        "srs": 10.678807837440575,
+        "dvoa_pts": 10.91487836291434,
+        "net_ypp_pts": 2.9161896151040922,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "TEN@DAL",
+      "market_home_line": -8.0,
+      "market_total": 55.0,
+      "model_home_line": -7.69775660794444,
+      "fair_home_line": -7.84887830397222,
+      "home_edge_pts": -0.15112169602778014,
+      "fair_total": 52.977777777777774,
+      "components": {
+        "srs": 7.6083398409814205,
+        "dvoa_pts": 6.750820721571296,
+        "net_ypp_pts": 2.2704619146167624,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "TB@DET",
+      "market_home_line": -6.0,
+      "market_total": 45.5,
+      "model_home_line": -3.2303289726665727,
+      "fair_home_line": -4.615164486333287,
+      "home_edge_pts": -1.3848355136667134,
+      "fair_total": 45.97222222222222,
+      "components": {
+        "srs": 1.7187504251559815,
+        "dvoa_pts": -0.3785506946675486,
+        "net_ypp_pts": 5.971245402355998,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "ARI@KC",
+      "market_home_line": -16.0,
+      "market_total": 41.0,
+      "model_home_line": -16.350926664384062,
+      "fair_home_line": -16.17546333219203,
+      "home_edge_pts": 0.17546333219203092,
+      "fair_total": 43.24166666666667,
+      "components": {
+        "srs": 15.287965590297487,
+        "dvoa_pts": 13.37545787825341,
+        "net_ypp_pts": 16.92778638481851,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "PIT@PHI",
+      "market_home_line": 5.0,
+      "market_total": 38.0,
+      "model_home_line": 7.408505064168242,
+      "fair_home_line": 6.204252532084121,
+      "home_edge_pts": -1.204252532084121,
+      "fair_total": 39.80555555555556,
+      "components": {
+        "srs": -10.960855955295456,
+        "dvoa_pts": -8.706665977353635,
+        "net_ypp_pts": -5.207481455543024,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "BAL@CAR",
+      "market_home_line": -2.5,
+      "market_total": 43.5,
+      "model_home_line": -3.340822347693897,
+      "fair_home_line": -2.9204111738469485,
+      "home_edge_pts": 0.4204111738469485,
+      "fair_total": 46.08888888888889,
+      "components": {
+        "srs": 3.906962376593313,
+        "dvoa_pts": -0.2839130210006621,
+        "net_ypp_pts": 1.9580130272841823,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "NYJ@LAC",
+      "market_home_line": -3.0,
+      "market_total": 42.0,
+      "model_home_line": 3.307037884457709,
+      "fair_home_line": 0.15351894222885454,
+      "home_edge_pts": -3.1535189422288545,
+      "fair_total": 42.83888888888889,
+      "components": {
+        "srs": -4.3405441683101005,
+        "dvoa_pts": -4.858067248233551,
+        "net_ypp_pts": -5.637966589201243,
+        "hfa": 1.5
+      },
+      "status": "Friday provisional straight-pick proposal",
+      "cases": [
+        {
+          "label": "baseline",
+          "raw_margin_shift_toward_lac": 0,
+          "edge_pts": 3.1535189422288545,
+          "margin_adj": -3,
+          "raw_cover_excluding_push": 0.5848753807050106,
+          "shrunk_cover_excluding_push": 0.5368670321235289
+        },
+        {
+          "label": "adverse sensitivity",
+          "raw_margin_shift_toward_lac": 2,
+          "edge_pts": 2.1535189422288545,
+          "margin_adj": -2.1535189422288545,
+          "raw_cover_excluding_push": 0.5612243545937059,
+          "shrunk_cover_excluding_push": 0.5250415190678767
+        }
+      ],
+      "captured_at": "2026-11-19T21:02:27.541Z",
+      "price": -103,
+      "market_no_vig": 0.48885868354204737,
+      "break_even": 0.5073891625615764
+    },
+    {
+      "game": "LV@DEN",
+      "market_home_line": -10.0,
+      "market_total": 40.0,
+      "model_home_line": -7.719911288917053,
+      "fair_home_line": -8.859955644458527,
+      "home_edge_pts": -1.1400443555414732,
+      "fair_total": 44.166666666666664,
+      "components": {
+        "srs": 6.150406520850347,
+        "dvoa_pts": 7.444830328461803,
+        "net_ypp_pts": 3.9090827459609616,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "JAX@NYG",
+      "market_home_line": 6.0,
+      "market_total": 46.5,
+      "model_home_line": 9.951038583102848,
+      "fair_home_line": 7.975519291551424,
+      "home_edge_pts": -1.9755192915514241,
+      "fair_total": 45.80555555555556,
+      "components": {
+        "srs": -13.513301402765663,
+        "dvoa_pts": -13.690916790476368,
+        "net_ypp_pts": -2.84675652903018,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "MIN@SF",
+      "market_home_line": -3.0,
+      "market_total": 46.5,
+      "model_home_line": -7.0142762322543835,
+      "fair_home_line": -5.007138116127192,
+      "home_edge_pts": 2.0071381161271917,
+      "fair_total": 44.888888888888886,
+      "components": {
+        "srs": 0.526875156139659,
+        "dvoa_pts": 11.766617425916325,
+        "net_ypp_pts": 10.48439599715995,
+        "hfa": 0
+      },
+      "status": "baseline only"
+    },
+    {
+      "game": "CIN@WAS",
+      "market_home_line": 6.0,
+      "market_total": 54.0,
+      "model_home_line": 10.24287047827385,
+      "fair_home_line": 8.121435239136925,
+      "home_edge_pts": -2.1214352391369253,
+      "fair_total": 51.72222222222223,
+      "components": {
+        "srs": -13.898404481365443,
+        "dvoa_pts": -12.681448271362902,
+        "net_ypp_pts": -5.554646885912558,
+        "hfa": 1.5
+      },
+      "status": "baseline only"
+    }
+  ]
+}

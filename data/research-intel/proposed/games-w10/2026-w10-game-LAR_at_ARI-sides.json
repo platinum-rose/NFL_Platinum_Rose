@@ -1,0 +1,92 @@
+{
+  "game": "LAR@ARI",
+  "pass": "sides-SAT-RERUN-claude",
+  "generated_at": "2026-11-15T04:22Z",
+  "packet_built_at": "2026-11-15T03:01Z",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "PASS (lean ARI +9.5)",
+      "line": 9.5,
+      "price": -113,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": 8.5,
+      "edge_pts": 1,
+      "playable_to": null,
+      "model_prob": 0.529,
+      "supercontest_candidate": false,
+      "straight_up_winner": "LAR",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "No line move; ARI price -113"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "total",
+      "selection": "PASS (lean Under 39)",
+      "line": 39,
+      "price": -105,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": 38.5,
+      "edge_pts": 0.5,
+      "playable_to": null,
+      "model_prob": 0.516,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "7 expert Unders but sim only 51.6%"
+      ],
+      "counter_case": []
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 1,
+    "total_adj": -0.5,
+    "reasons": [
+      "Friday adjustments carried; no Saturday delta justified a change"
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "SAT fresh BKR line",
+      "inputs": {
+        "margin_adj": 1,
+        "total_adj": -0.5
+      }
+    }
+  ],
+  "sources": [
+    "bookmaker-live-2026-11-14-week10.json (7:01 PM PT)",
+    "betonline-live-2026-11-15-week10.json (DOM + Props Builder, 936 builder rows)",
+    "kalshi-props-2026-11-14-week10.json (reference only)",
+    "draftkings-predictions-feed-2026-11-14-week10.json (reference only)",
+    "w10-pull.json (AN splits Sat)",
+    "w10-expert-verified.json",
+    "youtube-extracted-picks-2026-w10.json",
+    "player-availability/latest.json"
+  ],
+  "ambiguities": [],
+  "delta_checklist": [
+    "lines",
+    "prices",
+    "splits",
+    "experts",
+    "injuries",
+    "weather"
+  ],
+  "gate_notes": [
+    "No tickets/stakes; no ledger edits"
+  ]
+}

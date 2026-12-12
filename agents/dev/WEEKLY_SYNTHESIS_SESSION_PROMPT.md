@@ -83,6 +83,14 @@ If the ROSTER VET row is STALE, that is a STOP A item with no "go ahead anyway" 
 
 **BKR naming / source boundary:** historical `data/odds/BKR_current_lines_*` files are legacy opening snapshots and are eligible only as per-game opening-line fallbacks for movement tracking. New opening snapshots should use `BKR_Opening_lines_*`. Never use either text prefix as the current market for a weekly synthesis; use a current-week structured Bookmaker capture or an explicitly supplied current board instead.
 
+### OddsRelay preflight (evaluation only)
+
+Keep the current Sunday and weekly preflight, strict roster vet, STOP A for stale required inputs, and existing Bookmaker and BetOnline source requirements. If OddsRelay evidence is available, record it as supplemental. Use the existing refresh path when a required source is missing or stale. An OddsRelay row can satisfy a required gate only after Andy explicitly promotes that specific use on the evidence in the validation report.
+
+- **November 20, 2026 baseline (Pacific time).** The isolated U.S. Raw request saved as `oddsrelay-nfl-props-20261121T022237Z.json` returned 28,755 raw selections across 12 NFL games from nine sources and used 80 trial tokens. It covered passing, rushing and receiving yards, receptions, and touchdowns. DraftKings Sportsbook was present. BetOnline and DraftKings Predictions returned zero props in this snapshot. This establishes availability for the observed sources and markets at capture time. Coverage, normalization, and repeatability remain under evaluation.
+- **Scoped trial pulls.** Read `ODDSRELAY_KEY` from the local environment and keep the value out of prompts, logs and reports. Get and record the token-cost quote for each exact request scope before consuming trial tokens. Quote again if the scope changes. The trial expires December 4, 2026 at 5:57 p.m. Pacific.
+- **Promotion evidence.** The validation report must document repeated pre-kickoff captures in the windows where the proposed gate is used, with coverage and missing markets broken down by provider, market and period. Compare a sample against contemporaneous direct sportsbook captures for the same provider, event, player, period, side, exact line and price. Verify normalization, duplicate handling, and rejection of stale, missing-timestamp, and mismatched rows. Include source-to-capture delays, repeatability and quoted versus actual token cost. A promotion decision must name the supported providers, market types and gates being approved.
+
 ## 5. Phase 2a — What the record says (read once, ~2k tokens)
 
 Season through Week 2: **−$587.76 on $799.56**. 5 of 61 tickets paid. Unique legs 142-154-1 (48%) against ~55% needed at the prices paid.
@@ -129,8 +137,11 @@ For each source: pull **only** what's listed, and write a one-line digest entry 
 | k | SuperContest | This week's lines + locked-card format | `data/supercontest/live-market-comparison.json` (games[]) |
 | l | Prop boards (FRI+) | Parsed boards | `python3 scripts/props/beo.py docs/Player_Prop_Odds_Weekly/Week<N> data/generated/props/beo.json`, then query `beo.json`. **Pull boards fresh on game day**; Week 2's were 8.5 h stale |
 | m | Team context (optional) | Only if a side read hinges on it | `data/generated/team-profiles/*2026*.json`. **Do not use `public/weekly_stats.json`: it is 2025 data.** |
+| n | OddsRelay (optional, evaluation only) | Traceable market quotes for comparison | Use the saved raw evidence and §4. Include provider, game and player identity, market and period, side, exact line and price, source quote timestamp, capture timestamp, and a raw evidence locator. Apply the existing freshness limit to the source quote timestamp. A newer capture cannot refresh an older source quote. |
 
 Key traps: nflverse codes the Rams `LA` (roster map `LAR`); odds tables use `WSH` (elsewhere `WAS`). Supabase `game_odds_snapshots` has stale preseason rows labeled with this week, so always filter by kickoff window (Q2 does).
+
+Identify DraftKings Sportsbook separately from DraftKings Predictions. Keep prediction-market rows reference-only under existing policy. A single-market quote establishes only the quoted line and price at its source time. Require separate evidence for a parlay-builder price, a placeable offer, or an accepted ticket.
 
 ## 7. Phase 3 — Build the card
 
@@ -169,6 +180,8 @@ Use `scripts/props/availability.mjs`. A player is only "spoken for" if he has a 
 - **FREE**: no pending leg on a live ticket.
 
 Leg states come from the tracker export or Andy's mid-day reconcile. The VM can't reach ESPN; use Firecrawl on the ESPN summary API (`maxAge: 0`) for spot checks.
+
+Before using a player quote in a Sunday or Monday window, verify kickoff and the player's roster and game-day status. Check source quote freshness again for the relevant window. Apply the existing preflight and STOP A rules even when an OddsRelay capture is available.
 
 ### 7.5 Self-check before presenting (run it; don't eyeball)
 

@@ -1,0 +1,135 @@
+{
+  "episode_slug": "youtube-bTUlcxhVFx8",
+  "show": "YouTube Discovery",
+  "date": "manual",
+  "priority": "manual",
+  "mode": "live-youtube",
+  "model": "gemini-3.5-flash",
+  "input_source": "youtube_video_url",
+  "reprocess_required": false,
+  "reprocess_reason": null,
+  "quality_flags": [],
+  "run": {
+    "run_id": "youtube_gemini_4c4413f23cfd",
+    "mode": "live-youtube",
+    "model": "gemini-3.5-flash",
+    "input_source": "youtube_video_url",
+    "youtube_url": "https://www.youtube.com/watch?v=bTUlcxhVFx8",
+    "latency_ms": 30120,
+    "estimated_cost_usd": 0.004332,
+    "input_tokens": 36931,
+    "output_tokens": 1598,
+    "raw_model_response": "{\n  \"transcript_summary\": \"Doug Kezirian and Stuckey analyze the Week 8 Sunday Night Football matchup between the Philadelphia Eagles and Washington Commanders. Doug makes an official pick on the Washington Commanders spread (-5.5), citing Philadelphia's five-game losing streak and injury concerns.\",\n  \"coverage_check\": {\n    \"video_duration_seconds\": 381,\n    \"last_analyzed_timestamp\": 381,\n    \"reached_end_of_video\": true\n  },\n  \"speaker_segments\": [\n    {\n      \"start\": 0.0,\n      \"end\": 22.0,\n      \"speaker\": \"Stuckey\",\n      \"text\": \"Let's get into our favorite bets of Week 8. Doug, you're going for your first favorite bet of Week 8. Who do you like?\"\n    },\n    {\n      \"start\": 22.0,\n      \"end\": 148.0,\n      \"speaker\": \"Doug Kezirian\",\n      \"text\": \"Anytime you can bet on Dan Quinn as a favorite... I think Washington is the side here. Philly... it's a lost season. As long as Daniels plays, I think there's enough offense here to cover this number.\"\n    },\n    {\n      \"start\": 148.0,\n      \"end\": 293.0,\n      \"speaker\": \"Stuckey\",\n      \"text\": \"Eagles probably have a walk-through today. I want no part of Philly for the foreseeable future. This team does nothing well right now.\"\n    },\n    {\n      \"start\": 293.0,\n      \"end\": 310.0,\n      \"speaker\": \"Doug Kezirian\",\n      \"text\": \"Their defense is supposed to be good, but it's not. Eagles have been terrible in second half lines—they're the only team in the NFL not to cover a second half line.\"\n    },\n    {\n      \"start\": 310.0,\n      \"end\": 318.0,\n      \"speaker\": \"Stuckey\",\n      \"text\": \"Play calling is bad as well. Evan, you got any notes on this?\"\n    },\n    {\n      \"start\": 318.0,\n      \"end\": 351.0,\n      \"speaker\": \"Evan\",\n      \"text\": \"The 0-7 second half is definitely something to look at with Philly. Also Sirianni is 1-10 straight up as a dog of 3 or more.\"\n    },\n    {\n      \"start\": 351.0,\n      \"end\": 360.0,\n      \"speaker\": \"Stuckey\",\n      \"text\": \"So Doug is rolling with Washington -5.5 at home on Sunday Night Football.\"\n    },\n    {\n      \"start\": 360.0,\n      \"end\": 381.0,\n      \"speaker\": \"unknown_1\",\n      \"text\": \"Action Network podcast disclaimer and closing information.\"\n    }\n  ],\n  \"extracted_picks\": [\n    {\n      \"team\": \"WAS\",\n      \"player\": null,\n      \"market\": \"spread\",\n      \"side\": \"WAS\",\n      \"line\": -5.5,\n      \"price\": null,\n      \"week\": 8,\n      \"speaker\": \"Doug Kezirian\",\n      \"source_timestamp\": 27,\n      \"rationale\": \"Philly is on a 5-game losing streak and facing internal issues/injuries; Washington has enough offensive firepower with Jayden Daniels to cover.\"\n    }\n  ],\n  \"analysis_notes\": [\n    {\n      \"note_type\": \"team_evaluation\",\n      \"teams\": [\n        \"PHI\"\n      ],\n      \"players\": [],\n      \"topic\": \"Eagles overall collapse\",\n      \"summary\": \"Stuckey and Doug detail Philadelphia's five-game losing streak, locker room issues, offensive line struggles, and QB position troubles.\",\n      \"speaker\": \"Stuckey\",\n      \"source_timestamp\": 188,\n      \"quote\": \"I want absolutely no part of Philly for the foreseeable future.\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"market_sentiment\",\n      \"teams\": [\n        \"PHI\"\n      ],\n      \"players\": [],\n      \"topic\": \"Eagles 2nd half ATS record\",\n      \"summary\": \"Doug highlights that Philadelphia is 0-7 ATS in second halves, being the only NFL team without a second-half cover.\",\n      \"speaker\": \"Doug Kezirian\",\n      \"source_timestamp\": 300,\n      \"quote\": \"Eagles have been terrible in second half lines; they're the only team in the NFL not to cover a second half line.\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"coaching_or_scheme\",\n      \"teams\": [\n        \"PHI\"\n      ],\n      \"players\": [],\n      \"topic\": \"Nick Sirianni record as an underdog\",\n      \"summary\": \"Evan points out that Nick Sirianni is 1-10 straight up when listed as an underdog of 3 or more points.\",\n      \"speaker\": \"Evan\",\n      \"source_timestamp\": 339,\n      \"quote\": \"Sirianni 1 and 10 straight up as a dog of 3 or more.\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"matchup_analysis\",\n      \"teams\": [\n        \"WAS\"\n      ],\n      \"players\": [],\n      \"topic\": \"Commanders run defense strength\",\n      \"summary\": \"Stuckey notes that Washington's run defense has been stout all season, filling gaps and limiting ground attacks effectively.\",\n      \"speaker\": \"Stuckey\",\n      \"source_timestamp\": 319,\n      \"quote\": \"Washington's run defense has actually been pretty stingy this year.\",\n      \"confidence\": \"stated\"\n    }\n  ],\n  \"quote_timestamps\": [\n    {\n      \"topic\": \"Washington spread pick\",\n      \"timestamp\": 27,\n      \"speaker\": \"Doug Kezirian\",\n      \"quote\": \"I think Washington is the side here.\"\n    },\n    {\n      \"topic\": \"Eagles second half ATS record\",\n      \"timestamp\": 300,\n      \"speaker\": \"Doug Kezirian\",\n      \"quote\": \"They're the only team in the NFL not to cover a second half line.\"\n    }\n  ],\n  \"uncertainty_flags\": [\n    {\n      \"timestamp\": 27,\n      \"field\": \"price\",\n      \"reason\": \"Vig/price was not stated for Washington -5.5 spread.\"\n    }\n  ]\n}",
+    "extracted_picks": [
+      {
+        "team": "WAS",
+        "player": null,
+        "market": "spread",
+        "side": "WAS",
+        "line": -5.5,
+        "price": null,
+        "week": 8,
+        "speaker": "Doug Kezirian",
+        "source_timestamp": 27,
+        "rationale": "Philly is on a 5-game losing streak and facing internal issues/injuries; Washington has enough offensive firepower with Jayden Daniels to cover."
+      }
+    ],
+    "analysis_notes": [
+      {
+        "note_type": "team_evaluation",
+        "teams": [
+          "PHI"
+        ],
+        "players": [],
+        "topic": "Eagles overall collapse",
+        "summary": "Stuckey and Doug detail Philadelphia's five-game losing streak, locker room issues, offensive line struggles, and QB position troubles.",
+        "speaker": "Stuckey",
+        "source_timestamp": 188,
+        "quote": "I want absolutely no part of Philly for the foreseeable future.",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "market_sentiment",
+        "teams": [
+          "PHI"
+        ],
+        "players": [],
+        "topic": "Eagles 2nd half ATS record",
+        "summary": "Doug highlights that Philadelphia is 0-7 ATS in second halves, being the only NFL team without a second-half cover.",
+        "speaker": "Doug Kezirian",
+        "source_timestamp": 300,
+        "quote": "Eagles have been terrible in second half lines; they're the only team in the NFL not to cover a second half line.",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "coaching_or_scheme",
+        "teams": [
+          "PHI"
+        ],
+        "players": [],
+        "topic": "Nick Sirianni record as an underdog",
+        "summary": "Evan points out that Nick Sirianni is 1-10 straight up when listed as an underdog of 3 or more points.",
+        "speaker": "Evan",
+        "source_timestamp": 339,
+        "quote": "Sirianni 1 and 10 straight up as a dog of 3 or more.",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "matchup_analysis",
+        "teams": [
+          "WAS"
+        ],
+        "players": [],
+        "topic": "Commanders run defense strength",
+        "summary": "Stuckey notes that Washington's run defense has been stout all season, filling gaps and limiting ground attacks effectively.",
+        "speaker": "Stuckey",
+        "source_timestamp": 319,
+        "quote": "Washington's run defense has actually been pretty stingy this year.",
+        "confidence": "stated"
+      }
+    ],
+    "quote_timestamps": [
+      {
+        "topic": "Washington spread pick",
+        "timestamp": 27,
+        "speaker": "Doug Kezirian",
+        "quote": "I think Washington is the side here."
+      },
+      {
+        "topic": "Eagles second half ATS record",
+        "timestamp": 300,
+        "speaker": "Doug Kezirian",
+        "quote": "They're the only team in the NFL not to cover a second half line."
+      }
+    ],
+    "coverage_assessment": {
+      "last_covered_timestamp": 381,
+      "self_reported_reached_end": true,
+      "duration_used_for_check": 381,
+      "segment_start_seconds": null,
+      "segment_end_seconds": null,
+      "suspected_incomplete": false,
+      "reason": null,
+      "coverage_ratio": 1
+    }
+  },
+  "scoring": {
+    "score_status": "not_scored",
+    "score_reason": "No explicit extracted_picks ground truth exists for this baseline episode.",
+    "total_ground_truth": 0,
+    "total_shadow_extracted": 1,
+    "full_exact_matches": 0,
+    "precision_pct": "not scored",
+    "recall_pct": "not scored",
+    "f1_score_pct": "not scored",
+    "dimension_accuracy": {
+      "team": null,
+      "market": null,
+      "side": null,
+      "line": null,
+      "price": null,
+      "speaker": null,
+      "source_timestamp": null
+    }
+  }
+}

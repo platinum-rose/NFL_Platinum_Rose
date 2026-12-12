@@ -1,0 +1,228 @@
+{
+  "game": "NYJ@LAC",
+  "pass_type": "sides",
+  "generated_at": "2026-11-20T16:47:53.733144-08:00",
+  "packet_built_at": "2026-11-20T15:08:03.908205+00:00",
+  "status": "friday_provisional",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "NYJ +3",
+      "line": 3,
+      "price": -103,
+      "book": "Bookmaker",
+      "captured_at": "2026-11-19T21:02:27.541Z",
+      "tier": "PLAY",
+      "basis": "model",
+      "fair_line": -0.15351894222885454,
+      "edge_pts": 3.1535189422288545,
+      "edge_prob": null,
+      "playable_to": "Friday research only. Recheck starting quarterbacks, receivers and price before use. Keep +3 at -103 or better as the review threshold. Drop to a lean at +2.5, a shorter price, or material adverse lineup news.",
+      "model_prob_raw": 0.5848753807050106,
+      "model_prob": 0.5368670321235289,
+      "supercontest_candidate": false,
+      "straight_up_winner": "LAC",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "execution_eligible": false,
+      "reasons": [
+        "The Week 11 fair-line screen puts the home spread at +0.15, a 3.15-point Jets edge at +3. The simulator gives NYJ 58.5% to cover excluding pushes, or 53.7% after shrinking toward the no-vig market.",
+        "The Action Network opener showed Chargers -3.5. Friday BetOnline, DraftKings and FanDuel all showed -3, corroborating the half-point move toward the Jets. Bookmaker's saved NYJ +3 row was -103."
+      ],
+      "counter_case": "Geno Smith had no Friday injury designation, and the Jets split quarterback attempts in Week 10. Omar Cooper Jr. was ruled out and the Chargers' receiver availability can affect the margin. A 2-point adverse shift in the unshrunk model margin leaves a 2.15-point Jets edge.",
+      "evaluation_as_of": "2026-11-20T18:51:34.650299-08:00"
+    },
+    {
+      "market": "total",
+      "selection": "Under 42",
+      "line": 42,
+      "price": -108,
+      "book": "Bookmaker",
+      "captured_at": "2026-11-19T21:02:27.541Z",
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "New York +3 is the captured lean given the Chargers' difficulty building margin and New York's ability to shorten possessions. The locked +3.5 improves by half a point relative to both Friday books and covers a three-point loss. The Under 42 is a modest lean tied to the rushing efficiency and potential receiver absences. It would be less attractive at the 40.5 opener."
+      ],
+      "counter_case": "A healthy Los Angeles receiving group can turn the Jets' pass-defense numbers into a larger margin. If the Jets turn pass plays into negative plays or short fields, the Under can fail even with modest yards. There was no approved full-game named pick in the queue. The primer's long-run Jets post-Buffalo trend is too broad to resolve this matchup."
+    },
+    {
+      "market": "moneyline",
+      "selection": "LAC",
+      "line": null,
+      "price": null,
+      "book": null,
+      "captured_at": null,
+      "tier": "PASS",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "LAC",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "Straight-up preference only. No value assessment or quoted ticket."
+      ],
+      "counter_case": "A healthy Los Angeles receiving group can turn the Jets' pass-defense numbers into a larger margin. If the Jets turn pass plays into negative plays or short fields, the Under can fail even with modest yards. There was no approved full-game named pick in the queue. The primer's long-run Jets post-Buffalo trend is too broad to resolve this matchup."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": null,
+    "total_adj": null,
+    "reasons": [
+      "Independent fair line unavailable. Score reference is market-implied."
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "baseline",
+      "raw_margin_shift_toward_lac": 0,
+      "edge_pts": 3.1535189422288545,
+      "margin_adj": -3,
+      "raw_cover_excluding_push": 0.5848753807050106,
+      "shrunk_cover_excluding_push": 0.5368670321235289
+    },
+    {
+      "label": "adverse sensitivity",
+      "raw_margin_shift_toward_lac": 2,
+      "edge_pts": 2.1535189422288545,
+      "margin_adj": -2.1535189422288545,
+      "raw_cover_excluding_push": 0.5612243545937059,
+      "shrunk_cover_excluding_push": 0.5250415190678767
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json",
+      "evidence_date": "2026-11-20T23:00:11.532Z"
+    },
+    {
+      "path": "data/generated/master-intel/w11-pull.json",
+      "evidence_date": "2026-11-20T05:44:24.062Z"
+    },
+    {
+      "path": "data/intel/extracted/2026-w11-primer-intel.json",
+      "evidence_date": "2026-11-20T05:34:18.920Z"
+    },
+    {
+      "path": "data/player-availability/latest.json",
+      "evidence_date": "2026-11-20 local availability snapshot, individual reports dated in text"
+    },
+    {
+      "path": "data/projected-starters/2026/latest.json",
+      "evidence_date": "2026-11-20 projected snapshot"
+    },
+    {
+      "path": "data/generated/player-usage-trends-2026.json",
+      "evidence_date": "2026-11-17T18:00:27.353Z"
+    },
+    {
+      "path": "data/nfl-rosters/espn-full-rosters-latest.json",
+      "evidence_date": "2026-11-20T05:35:06.971167+00:00"
+    },
+    {
+      "path": "data/generated/master-intel/w11-roster-vet.json",
+      "evidence_date": "2026-11-20T05:35:06.971167+00:00"
+    },
+    {
+      "path": "data/secondary-matchups/secondary-matchup-vulnerability-2026-w11.json",
+      "evidence_date": "2026-11-20T05:36:01.786770+00:00"
+    },
+    {
+      "path": "data/generated/props/bookmaker-live-2026-11-19-week11.json",
+      "evidence_date": "2026-11-19T21:01:11.138Z"
+    },
+    {
+      "path": "data/generated/props/draftkings-predictions-feed-2026-11-19-week11.json",
+      "evidence_date": "2026-11-19T21:12:27.168Z"
+    },
+    {
+      "path": "data/supercontest/week-11-lines.json",
+      "evidence_date": "2026-11-20T01:49:33.703Z"
+    },
+    {
+      "path": "data/supercontest/live-market-comparison.json",
+      "evidence_date": "2026-11-20T22:00:00.000Z"
+    },
+    {
+      "path": "data/prediction-markets/cross-market-coherence-latest.json",
+      "evidence_date": "2026-11-20T23:01:14.824Z"
+    },
+    {
+      "path": "data/odds/actionnetwork-openers-2026-w11.json",
+      "evidence_date": "2026-11-15 opening cutoff"
+    },
+    {
+      "path": "data/vault-seed/manual/grok-week11-threads/grok-twitter-picks-2026-11-20.csv",
+      "evidence_date": "2026-11-20 extraction, original 2026-11-18"
+    },
+    {
+      "path": "data/intel/articles/2026-w11/bookmark-text-intelligence-digest.md",
+      "evidence_date": "2026-11-20"
+    },
+    {
+      "path": "data/podcasts/youtube-extracted-picks-2026-w11.json",
+      "evidence_date": "2026-11-18 local extraction"
+    },
+    {
+      "path": "reports/intel/gates/w11-final-gate-friday.json",
+      "evidence_date": "2026-11-20T16:38:33.317275-08:00"
+    },
+    {
+      "path": "data/generated/props/bookmaker-live-2026-11-19-jets-at-chargers.json",
+      "evidence_date": "2026-11-19T21:02:27.541Z"
+    },
+    {
+      "path": "data/generated/team-dossiers/2026-w11/NYJ.json",
+      "evidence_date": "through Week 10"
+    },
+    {
+      "path": "data/generated/team-dossiers/2026-w11/LAC.json",
+      "evidence_date": "through Week 10"
+    },
+    {
+      "path": "reports/intel/w11-model/fair-lines-w11.json",
+      "evidence_date": "2026-11-20T18:51:34.650299-08:00"
+    },
+    {
+      "path": "data/generated/props/betonline-live-2026-11-20-week11.pregate.raw.txt",
+      "evidence_date": "2026-11-20T21:11:08.824Z"
+    }
+  ],
+  "ambiguities": [
+    "The Jets' QB split and Chargers' receiver availability affect both pace and the passing markets."
+  ],
+  "delta_checklist": [
+    "Sun Nov 22, 1:05 pm PT kickoff. Recheck inactives at about Sun Nov 22, 11:35 am PT.",
+    "Verify status and intended role. Check exact market row and capture age."
+  ],
+  "gate_notes": [
+    "Action Network splits were captured November 17 at 6:45 p.m. PT and are stale. Context only.",
+    "No fresh BetOnline player-prop board. Use only row-verified Bookmaker evidence. DraftKings Predictions prices are contract references before fees.",
+    "The Week 11 weather and venue feed is absent. Venue labels, where supported, do not establish conditions.",
+    "Usage trends end with Week 10. The running-back measure is carries plus half a target. Game-by-game QB and receiver counts reflect attempts and targets.",
+    "Two media-intake items remain pending, one image/chart and one linked article.",
+    "Late injury and QB checks are deferred. The Friday provisional override covers only manual QB and news confirmations."
+  ],
+  "pass": "sides"
+}

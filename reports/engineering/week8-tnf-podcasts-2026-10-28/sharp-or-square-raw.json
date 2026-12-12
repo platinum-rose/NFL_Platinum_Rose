@@ -1,0 +1,157 @@
+{
+  "model": "gemini-3.5-flash",
+  "mode": "youtube_video_url",
+  "youtube_url": "https://www.youtube.com/watch?v=NG-2BbFS3nU",
+  "latency_ms": 28877,
+  "estimated_cost_usd": 0.007042,
+  "input_tokens": 64608,
+  "output_tokens": 1454,
+  "raw_model_response": "{\n  \"transcript_summary\": \"Chad Millman and Simon Hunter analyze key Week 8 NFL matchups on 'Sharp or Square', highlighting betting angles for the Carolina Panthers vs. Green Bay Packers and Minnesota Vikings vs. Detroit Lions. Chad selects Carolina +3.5 as his 'Chad's Choice', while Simon picks Minnesota +3.5 as his 'Simon Says' play.\",\n  \"coverage_check\": {\n    \"video_duration_seconds\": 685,\n    \"last_analyzed_timestamp\": 685,\n    \"reached_end_of_video\": true\n  },\n  \"speaker_segments\": [\n    {\n      \"start\": 0.0,\n      \"end\": 79.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Chad Millman introduces Thursday Night Football between the Carolina Panthers and Green Bay Packers, selecting Panthers +3.5 as 'Chad's Choice'.\"\n    },\n    {\n      \"start\": 79.0,\n      \"end\": 201.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Simon Hunter agrees with taking Carolina +3.5, discussing Green Bay's discipline issues, bad penalties, and secondary vulnerability.\"\n    },\n    {\n      \"start\": 201.0,\n      \"end\": 271.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Chad Millman reflects on market movement for the Panthers-Packers line and the physical toll of Green Bay's recent game against Detroit.\"\n    },\n    {\n      \"start\": 271.0,\n      \"end\": 314.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Chad Millman introduces the Minnesota Vikings vs. Detroit Lions matchup and asks Simon Hunter for his pick.\"\n    },\n    {\n      \"start\": 314.0,\n      \"end\": 486.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Simon Hunter declares Minnesota +3.5 as 'Simon Says', breaking down Jared Goff's weakness against Brian Flores' blitz-heavy defense.\"\n    },\n    {\n      \"start\": 486.0,\n      \"end\": 612.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Chad Millman shares his agreement with Minnesota +3.5, pointing out misperceptions from recent box scores and game scripts.\"\n    },\n    {\n      \"start\": 612.0,\n      \"end\": 685.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Simon Hunter wraps up his analysis on the Vikings, emphasizing the value of securing the key +3.5 hook over Detroit.\"\n    }\n  ],\n  \"extracted_picks\": [\n    {\n      \"team\": \"CAR\",\n      \"player\": null,\n      \"market\": \"spread\",\n      \"side\": \"CAR\",\n      \"line\": 3.5,\n      \"price\": null,\n      \"week\": 8,\n      \"speaker\": \"Chad Millman\",\n      \"source_timestamp\": 20,\n      \"rationale\": \"Panthers coming off a blowout loss fit a strong historical bounce-back system (57% ATS since 2003). Green Bay's offensive line is depleted and vulnerable.\"\n    },\n    {\n      \"team\": \"MIN\",\n      \"player\": null,\n      \"market\": \"spread\",\n      \"side\": \"MIN\",\n      \"line\": 3.5,\n      \"price\": null,\n      \"week\": 8,\n      \"speaker\": \"Simon Hunter\",\n      \"source_timestamp\": 282,\n      \"rationale\": \"Divisional road underdog value with a key +3.5 hook. Brian Flores' defense blitzes heavily, which directly exploits Jared Goff's primary weakness under pressure.\"\n    }\n  ],\n  \"analysis_notes\": [\n    {\n      \"note_type\": \"market_sentiment\",\n      \"teams\": [\"CAR\"],\n      \"players\": [],\n      \"topic\": \"Underdogs off a blowout loss trend\",\n      \"summary\": \"Underdogs coming off a blowout loss are hitting at 57% against the spread since 2003 and are 7-2 ATS this season.\",\n      \"speaker\": \"Chad Millman\",\n      \"source_timestamp\": 64,\n      \"quote\": \"dogs off a blowout 57% against the spread since 2003, 7 and 2 this season\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"coaching_or_scheme\",\n      \"teams\": [\"MIN\", \"DET\"],\n      \"players\": [\"Jared Goff\"],\n      \"topic\": \"Brian Flores' blitz scheme against Jared Goff\",\n      \"summary\": \"Jared Goff's main weakness is pressure up the middle and blitzing, which aligns perfectly with Brian Flores' aggressive blitz system.\",\n      \"speaker\": \"Simon Hunter\",\n      \"source_timestamp\": 392,\n      \"quote\": \"He cannot play against the blitz... that's literally all the Vikings do.\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"team_evaluation\",\n      \"teams\": [\"GB\"],\n      \"players\": [],\n      \"topic\": \"Packers offensive line and discipline issues\",\n      \"summary\": \"Packers offensive line is struggling badly and the team is committing too many costly, undisciplined penalties.\",\n      \"speaker\": \"Chad Millman\",\n      \"source_timestamp\": 61,\n      \"quote\": \"the Packers O-line is truly in shambles\",\n      \"confidence\": \"stated\"\n    }\n  ],\n  \"quote_timestamps\": [\n    {\n      \"topic\": \"Chad's Choice Panthers +3.5\",\n      \"timestamp\": 20,\n      \"speaker\": \"Chad Millman\",\n      \"quote\": \"CHAD'S CHOICE: PANTHERS +3.5\"\n    },\n    {\n      \"topic\": \"Simon Says Vikings +3.5\",\n      \"timestamp\": 282,\n      \"speaker\": \"Simon Hunter\",\n      \"quote\": \"Simon Says give me Minnesota Vikings\"\n    }\n  ],\n  \"uncertainty_flags\": []\n}",
+  "parsed_json": {
+    "transcript_summary": "Chad Millman and Simon Hunter analyze key Week 8 NFL matchups on 'Sharp or Square', highlighting betting angles for the Carolina Panthers vs. Green Bay Packers and Minnesota Vikings vs. Detroit Lions. Chad selects Carolina +3.5 as his 'Chad's Choice', while Simon picks Minnesota +3.5 as his 'Simon Says' play.",
+    "coverage_check": {
+      "video_duration_seconds": 685,
+      "last_analyzed_timestamp": 685,
+      "reached_end_of_video": true
+    },
+    "speaker_segments": [
+      {
+        "start": 0.0,
+        "end": 79.0,
+        "speaker": "Chad Millman",
+        "text": "Chad Millman introduces Thursday Night Football between the Carolina Panthers and Green Bay Packers, selecting Panthers +3.5 as 'Chad's Choice'."
+      },
+      {
+        "start": 79.0,
+        "end": 201.0,
+        "speaker": "Simon Hunter",
+        "text": "Simon Hunter agrees with taking Carolina +3.5, discussing Green Bay's discipline issues, bad penalties, and secondary vulnerability."
+      },
+      {
+        "start": 201.0,
+        "end": 271.0,
+        "speaker": "Chad Millman",
+        "text": "Chad Millman reflects on market movement for the Panthers-Packers line and the physical toll of Green Bay's recent game against Detroit."
+      },
+      {
+        "start": 271.0,
+        "end": 314.0,
+        "speaker": "Chad Millman",
+        "text": "Chad Millman introduces the Minnesota Vikings vs. Detroit Lions matchup and asks Simon Hunter for his pick."
+      },
+      {
+        "start": 314.0,
+        "end": 486.0,
+        "speaker": "Simon Hunter",
+        "text": "Simon Hunter declares Minnesota +3.5 as 'Simon Says', breaking down Jared Goff's weakness against Brian Flores' blitz-heavy defense."
+      },
+      {
+        "start": 486.0,
+        "end": 612.0,
+        "speaker": "Chad Millman",
+        "text": "Chad Millman shares his agreement with Minnesota +3.5, pointing out misperceptions from recent box scores and game scripts."
+      },
+      {
+        "start": 612.0,
+        "end": 685.0,
+        "speaker": "Simon Hunter",
+        "text": "Simon Hunter wraps up his analysis on the Vikings, emphasizing the value of securing the key +3.5 hook over Detroit."
+      }
+    ],
+    "extracted_picks": [
+      {
+        "team": "CAR",
+        "player": null,
+        "market": "spread",
+        "side": "CAR",
+        "line": 3.5,
+        "price": null,
+        "week": 8,
+        "speaker": "Chad Millman",
+        "source_timestamp": 20,
+        "rationale": "Panthers coming off a blowout loss fit a strong historical bounce-back system (57% ATS since 2003). Green Bay's offensive line is depleted and vulnerable."
+      },
+      {
+        "team": "MIN",
+        "player": null,
+        "market": "spread",
+        "side": "MIN",
+        "line": 3.5,
+        "price": null,
+        "week": 8,
+        "speaker": "Simon Hunter",
+        "source_timestamp": 282,
+        "rationale": "Divisional road underdog value with a key +3.5 hook. Brian Flores' defense blitzes heavily, which directly exploits Jared Goff's primary weakness under pressure."
+      }
+    ],
+    "analysis_notes": [
+      {
+        "note_type": "market_sentiment",
+        "teams": [
+          "CAR"
+        ],
+        "players": [],
+        "topic": "Underdogs off a blowout loss trend",
+        "summary": "Underdogs coming off a blowout loss are hitting at 57% against the spread since 2003 and are 7-2 ATS this season.",
+        "speaker": "Chad Millman",
+        "source_timestamp": 64,
+        "quote": "dogs off a blowout 57% against the spread since 2003, 7 and 2 this season",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "coaching_or_scheme",
+        "teams": [
+          "MIN",
+          "DET"
+        ],
+        "players": [
+          "Jared Goff"
+        ],
+        "topic": "Brian Flores' blitz scheme against Jared Goff",
+        "summary": "Jared Goff's main weakness is pressure up the middle and blitzing, which aligns perfectly with Brian Flores' aggressive blitz system.",
+        "speaker": "Simon Hunter",
+        "source_timestamp": 392,
+        "quote": "He cannot play against the blitz... that's literally all the Vikings do.",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "team_evaluation",
+        "teams": [
+          "GB"
+        ],
+        "players": [],
+        "topic": "Packers offensive line and discipline issues",
+        "summary": "Packers offensive line is struggling badly and the team is committing too many costly, undisciplined penalties.",
+        "speaker": "Chad Millman",
+        "source_timestamp": 61,
+        "quote": "the Packers O-line is truly in shambles",
+        "confidence": "stated"
+      }
+    ],
+    "quote_timestamps": [
+      {
+        "topic": "Chad's Choice Panthers +3.5",
+        "timestamp": 20,
+        "speaker": "Chad Millman",
+        "quote": "CHAD'S CHOICE: PANTHERS +3.5"
+      },
+      {
+        "topic": "Simon Says Vikings +3.5",
+        "timestamp": 282,
+        "speaker": "Simon Hunter",
+        "quote": "Simon Says give me Minnesota Vikings"
+      }
+    ],
+    "uncertainty_flags": []
+  },
+  "coverage_assessment": {
+    "last_covered_timestamp": 685.0,
+    "self_reported_reached_end": true,
+    "duration_used_for_check": 685,
+    "segment_start_seconds": null,
+    "segment_end_seconds": null,
+    "suspected_incomplete": false,
+    "reason": null,
+    "coverage_ratio": 1.0
+  }
+}

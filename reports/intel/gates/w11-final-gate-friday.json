@@ -1,0 +1,411 @@
+{
+ "schema": "final_gate_check_v1",
+ "season": 2026,
+ "week": 11,
+ "stage": "friday",
+ "run_at": "2026-11-20T18:56:12.452245-08:00",
+ "verdict": "PROVISIONAL",
+ "games_remaining": 12,
+ "bkr_capture_date": "2026-11-19",
+ "expert_coverage": {
+  "found": {
+   "Warren Sharp": [
+    "pull:Sharp Football"
+   ],
+   "Sean Koerner": [
+    "pull:Action Network"
+   ],
+   "Stuckey": [
+    "pull:Action Network"
+   ],
+   "Brandon Anderson": [
+    "pull:Action Network"
+   ],
+   "Evan Abrams": [
+    "2026-w11-primer-intel.json"
+   ],
+   "Chad Millman": [
+    "youtube"
+   ],
+   "Simon Hunter": [
+    "youtube"
+   ],
+   "Matt Perrault": [
+    "youtube"
+   ],
+   "Andrew Erickson": [
+    "pull:BettingPros"
+   ],
+   "Mike Maher": [
+    "pull:BettingPros"
+   ],
+   "Steve Fezzik": [
+    "pull:expert",
+    "youtube"
+   ],
+   "Even Money (hosts)": [
+    "pull:expert",
+    "youtube"
+   ],
+   "Ross Tucker": [
+    "pull:expert",
+    "youtube"
+   ],
+   "Pat Fitzmaurice": [
+    "youtube"
+   ],
+   "Adam Burke": [
+    "pull:VSiN"
+   ],
+   "Sal Vetri": [
+    "grok"
+   ]
+  },
+  "missing": [
+   "Doug Kezirian",
+   "Collin Wilson",
+   "Jason Radowitz",
+   "Sharp or Square (hosts)",
+   "Rich Hribar",
+   "Ben Solak",
+   "Scott Bogman",
+   "Kendra Middleton",
+   "Chris Welsh",
+   "Seth Woolcock",
+   "Brandon Kravitz",
+   "Joe Madden",
+   "Daniel Jeremiah & Bucky Brooks",
+   "John Ewing",
+   "Ed Feng",
+   "Cody Brown",
+   "Joe Holka",
+   "Lock & Cash",
+   "The Prop Dealer",
+   "The Prop Guru",
+   "Marc Gartenberg"
+  ]
+ },
+ "provisional_open": [
+  "news_flags_resolved",
+  "qb_status_confirmed"
+ ],
+ "required_failures": 0,
+ "warnings": 12,
+ "checks": [
+  {
+   "id": "A1",
+   "group": "Analysis layer",
+   "title": "Week slate confirmed",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "13 games, 12 still to play; operator_confirmed=True",
+   "fix": ""
+  },
+  {
+   "id": "A2",
+   "group": "Analysis layer",
+   "title": "Team dossiers",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/generated/team-dossiers/2026-w11: 35 team files",
+   "fix": ""
+  },
+  {
+   "id": "A3",
+   "group": "Analysis layer",
+   "title": "Roster gate (ESPN 2026, strict)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "status=PASS, roster age 21.4h, blocking=0",
+   "fix": ""
+  },
+  {
+   "id": "L1",
+   "group": "Lines & markets",
+   "title": "Bookmaker capture (SGP props + game lines)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/generated/props\\bookmaker-live-2026-11-19-week11.json \u2014 29.9h old (limit 30h); games=13 (need 12)",
+   "fix": ""
+  },
+  {
+   "id": "L2",
+   "group": "Lines & markets",
+   "title": "BKR game-lines file for the synthesis queue",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/generated/props/bookmaker-gamelines-2026-11-19-week11.raw.txt",
+   "fix": ""
+  },
+  {
+   "id": "L3",
+   "group": "Lines & markets",
+   "title": "Action Network openers (line-move baseline)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/odds/actionnetwork-openers-2026-w11.json",
+   "fix": ""
+  },
+  {
+   "id": "L4",
+   "group": "Lines & markets",
+   "title": "Master Intel pull (signals, expert picks, articles, splits)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/generated/master-intel/w11-pull.json \u2014 21.2h old (limit 30h); pulled_at=2026-11-20T05:44:24.062Z, signals=114, expert=16",
+   "fix": ""
+  },
+  {
+   "id": "L5",
+   "group": "Lines & markets",
+   "title": "Betting splits (Action Network, context only)",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "13 games, newest capture 2026-11-18T02:45:11.518+00:00 (72.2h; limit 30h)",
+   "fix": "Re-pull AN splits (Claude in Chrome, api v2 scoreboard bookIds=15) into the pull json."
+  },
+  {
+   "id": "L6",
+   "group": "Lines & markets",
+   "title": "BetOnline player props (prop stacks, props pass)",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "none; rows=0; age=Noneh",
+   "fix": "npm run props:bol:cron (BEO posts Sunday props ~Sat afternoon)."
+  },
+  {
+   "id": "L7",
+   "group": "Lines & markets",
+   "title": "DraftKings Predictions props",
+   "level": "ADVISORY",
+   "status": "PASS",
+   "detail": "data/generated/props\\draftkings-predictions-feed-2026-11-19-week11.json",
+   "fix": "npm run props:dkp:launch (log in) \u2192 npm run props:dkp:cron \u2192 npm run props:dkp:defense"
+  },
+  {
+   "id": "L8",
+   "group": "Lines & markets",
+   "title": "Prediction markets + coherence",
+   "level": "ADVISORY",
+   "status": "PASS",
+   "detail": "data/prediction-markets/cross-market-coherence-latest.json \u2014 3.9h old (limit 36h)",
+   "fix": ""
+  },
+  {
+   "id": "L9",
+   "group": "Lines & markets",
+   "title": "SuperContest contest lines",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/supercontest/week-11-lines.json",
+   "fix": ""
+  },
+  {
+   "id": "I1",
+   "group": "Rosters & injuries",
+   "title": "Player availability / injury report",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/player-availability/latest.json \u2014 3.4h old (limit 24h)",
+   "fix": ""
+  },
+  {
+   "id": "I2",
+   "group": "Rosters & injuries",
+   "title": "Projected starters",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/projected-starters/2026\\projected-starters-2026-11-20.json \u2014 3.9h old (limit 30h)",
+   "fix": ""
+  },
+  {
+   "id": "I3",
+   "group": "Rosters & injuries",
+   "title": "Weather / venue",
+   "level": "ADVISORY",
+   "status": "FAIL",
+   "detail": "missing: data/research-intel/review/2026-w11-weather-venue.json",
+   "fix": "Refresh forecasts (built-in browser workaround)."
+  },
+  {
+   "id": "Q1",
+   "group": "Analytics",
+   "title": "Team power ratings / SRS (fair lines)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/generated/team-profiles/team-power-ratings-2026.json \u2014 80.8h old (limit 192h)",
+   "fix": ""
+  },
+  {
+   "id": "Q2",
+   "group": "Analytics",
+   "title": "Secondary matchup vulnerability",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/secondary-matchups/secondary-matchup-vulnerability-2026-w11.json",
+   "fix": ""
+  },
+  {
+   "id": "Q3",
+   "group": "Analytics",
+   "title": "FTN Stats IQ weekly context",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (4h)",
+   "fix": "FTN refresh (weekly only)."
+  },
+  {
+   "id": "Q4",
+   "group": "Analytics",
+   "title": "Fair-line model + simulator inputs",
+   "level": "ADVISORY",
+   "status": "PASS",
+   "detail": "reports/intel/w11-model/fair-lines-w11.json",
+   "fix": "Re-run fair_lines.py on current lines (stage run does this)."
+  },
+  {
+   "id": "E1",
+   "group": "Expert & media intel",
+   "title": "YouTube / podcast picks (Gemini, cleaned)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "data/podcasts/youtube-extracted-picks-2026-w11.json: 38 picks",
+   "fix": ""
+  },
+  {
+   "id": "E2",
+   "group": "Expert & media intel",
+   "title": "Grok X-thread extraction (every week)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "1 CSV in data/vault-seed/manual/grok-week11-threads (latest grok-twitter-picks-2026-11-20.csv)",
+   "fix": ""
+  },
+  {
+   "id": "E3",
+   "group": "Expert & media intel",
+   "title": "BettingPros article intel",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "reports/intel/bettingpros-articles-2026-w11.md",
+   "fix": "Read the week's BettingPros NFL articles (Claude in Chrome)."
+  },
+  {
+   "id": "E4",
+   "group": "Expert & media intel",
+   "title": "Per-expert narrative summaries",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "reports/intel/expert-narratives-2026-w11.md",
+   "fix": "Written during the stage run (step 6)."
+  },
+  {
+   "id": "E5",
+   "group": "Expert & media intel",
+   "title": "Article feed health",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "Gemini API: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n; Gemini Audio Diarization: Gemini file upload (start) failed: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+   "fix": "Cover failed feeds by browser pulls."
+  },
+  {
+   "id": "E6",
+   "group": "Expert & media intel",
+   "title": "Podcast intel (audio transcripts + promoted picks)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "transcripts processed=3; promoted episodes=0, picks=0; YouTube picks file=yes",
+   "fix": ""
+  },
+  {
+   "id": "E7",
+   "group": "Expert & media intel",
+   "title": "Article intel (VSiN, ESPN, Action Network, BettingPros, PFT, Walter...)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "114 article signals; sources={'ESPN NFL': 23, 'BettingPros': 9, 'Sharp Football': 1, 'VSiN': 37, 'Action Network': 28, 'Pro Football Talk': 13, 'Walter Football': 3}; newest 2026-11-20T01:33:13.774927+00:00 (25.4h)",
+   "fix": ""
+  },
+  {
+   "id": "E8",
+   "group": "Expert & media intel",
+   "title": "Twitter/X bookmark intel (text)",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "local reviewed digest: data/intel/articles/2026-w11/bookmark-text-intelligence-digest.md (15.7h)",
+   "fix": ""
+  },
+  {
+   "id": "E9",
+   "group": "Expert & media intel",
+   "title": "Twitter media queue (videos / images / threads) processed",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "data/twitter/w11-media-extraction-queue.json: 2 Sunday-slate items still pending ({'image_or_chart': 1, 'linked_article': 1})",
+   "fix": "Process each item (video transcription, Grok threads, image capture) or mark it skipped with a reason."
+  },
+  {
+   "id": "E10",
+   "group": "Expert & media intel",
+   "title": "Preferred-expert final cards (coverage)",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "roster status=confirmed; 16/37 experts with a Week 11 card found; missing: Doug Kezirian, Collin Wilson, Jason Radowitz, Sharp or Square (hosts), Rich Hribar, Ben Solak, Scott Bogman, Kendra Middleton, Chris Welsh, Seth Woolcock, Brandon Kravitz, Joe Madden, Daniel Jeremiah & Bucky Brooks, John Ewing, Ed Feng, Cody Brown, Joe Holka, Lock & Cash, The Prop Dealer, The Prop Guru, Marc Gartenberg",
+   "fix": "Find each missing expert's card (article / podcast / YouTube / X) and ingest it, or list them under \"experts_no_card\": {\"names\": [...], \"note\": ...} in the gate-manual file after checking."
+  },
+  {
+   "id": "S1",
+   "group": "Synthesis queues",
+   "title": "Sides synthesis queue",
+   "level": "REQUIRED",
+   "status": "PASS",
+   "detail": "scratch/w11-game-synthesis-queue-sides.json: 12 packets; missing=none",
+   "fix": ""
+  },
+  {
+   "id": "S2",
+   "group": "Synthesis queues",
+   "title": "Props synthesis queue",
+   "level": "ADVISORY",
+   "status": "PASS",
+   "detail": "scratch/w11-game-synthesis-queue-props.json: 12 packets; missing={\"MIA@BUF\": [\"bookmaker player-prop board thin/missing (48 rows)\", \"betonline player-prop board thin/missing (0 rows)\"], \"NO@CHI\": [\"betonline player-prop board thin/missing (0 rows)\"], \"TEN@DAL\": [\"bookmaker player-prop board thin/missing (48 rows)\", \"betonline player-prop board thin/missing (0 row",
+   "fix": ""
+  },
+  {
+   "id": "M-news_flags_resolved",
+   "group": "Manual confirmations",
+   "title": "news flags resolved",
+   "level": "REQUIRED",
+   "status": "WARN",
+   "detail": "Trades, QB changes, pulled markets and late news checked. RotoWire/Rotoworld are acceptable when current and source-attributed; record the sources and reflect material changes in packets/narratives. \u2014 Friday provisional release authorized; must recheck before kickoff.",
+   "fix": "Recheck the named issue against current sources before Sunday kickoff."
+  },
+  {
+   "id": "M-qb_status_confirmed",
+   "group": "Manual confirmations",
+   "title": "qb status confirmed",
+   "level": "REQUIRED",
+   "status": "WARN",
+   "detail": "Every starting QB checked against team/league reports or current, source-attributed RotoWire/Rotoworld. Do not clear on projection, rumor, conflicting reports or \"trending\" language; record sources. \u2014 Friday provisional release authorized; must recheck before kickoff.",
+   "fix": "Recheck the named issue against current sources before Sunday kickoff."
+  },
+  {
+   "id": "M-final_injury_reports_checked",
+   "group": "Manual confirmations",
+   "title": "final injury reports checked",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "Friday's official designations (Out/Doubtful/Questionable) checked for every game",
+   "fix": "Set \"done\": true (+ \"by\", \"at\") in data/generated/master-intel/w11-gate-manual.json when confirmed."
+  },
+  {
+   "id": "M-supercontest_report_reviewed",
+   "group": "Manual confirmations",
+   "title": "supercontest report reviewed",
+   "level": "ADVISORY",
+   "status": "WARN",
+   "detail": "Andy has the Friday SC Intel report (the official five is NOT a prerequisite for either report)",
+   "fix": "Set \"done\": true (+ \"by\", \"at\") in data/generated/master-intel/w11-gate-manual.json when confirmed."
+  }
+ ]
+}

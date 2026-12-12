@@ -1,0 +1,109 @@
+{
+  "game": "MIA@IND",
+  "pass": "props-SAT-RERUN-claude",
+  "generated_at": "2026-11-15T04:22Z",
+  "packet_built_at": "2026-11-15T03:01Z",
+  "recommendations": [
+    {
+      "market": "player_prop",
+      "selection": "Jonathan Taylor carries Over 15.5",
+      "line": 15.5,
+      "price": -110,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": 0.52,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: DOWNGRADE (B -> C)",
+        "DKP 52% vs 52.4% breakeven; BEO -123"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "PASS Jonathan Taylor rushing yards Over 69.5",
+      "line": 69.5,
+      "price": -109,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": 0.495,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: DROP (was C)",
+        "Kalshi 49% / DKP 50% < breakeven"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "player_prop",
+      "selection": "Greg Dulcich receptions Under 3.5",
+      "line": 3.5,
+      "price": -115,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": null,
+      "model_prob": 0.563,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": true,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: NEW",
+        "Refs DKP 59% / Kalshi 53.5% (avg 56.3%) vs 53.5% breakeven"
+      ],
+      "counter_case": []
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -1.0,
+    "total_adj": 1.5,
+    "reasons": [
+      "Friday adjustments carried; no Saturday delta justified a change"
+    ]
+  },
+  "sim_runs": [],
+  "sources": [
+    "bookmaker-live-2026-11-14-week10.json (7:01 PM PT)",
+    "betonline-live-2026-11-15-week10.json (DOM + Props Builder, 936 builder rows)",
+    "kalshi-props-2026-11-14-week10.json (reference only)",
+    "draftkings-predictions-feed-2026-11-14-week10.json (reference only)",
+    "w10-pull.json (AN splits Sat)",
+    "w10-expert-verified.json",
+    "youtube-extracted-picks-2026-w10.json",
+    "player-availability/latest.json"
+  ],
+  "ambiguities": [
+    "Excluded Q/D/O per Andy 2026-11-14"
+  ],
+  "delta_checklist": [
+    "lines",
+    "prices",
+    "splits",
+    "experts",
+    "injuries",
+    "weather"
+  ],
+  "gate_notes": [
+    "No tickets/stakes; no ledger edits"
+  ]
+}

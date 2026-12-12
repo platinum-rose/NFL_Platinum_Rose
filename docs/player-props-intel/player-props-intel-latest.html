@@ -204,23 +204,23 @@
   <!-- Metrics Header -->
   <div class="stats-grid">
     <div class="stat-card">
-      <div class="stat-val">16</div>
+      <div class="stat-val">10</div>
       <div class="stat-label">Total Player Props</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val" style="color: #34d399;">13</div>
+      <div class="stat-val" style="color: #34d399;">7</div>
       <div class="stat-label">Tier 1 Recommended Bets</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val" style="color: #60a5fa;">5</div>
+      <div class="stat-val" style="color: #60a5fa;">0</div>
       <div class="stat-label">Touchdown Scorers</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val" style="color: #f59e0b;">1</div>
+      <div class="stat-val" style="color: #f59e0b;">3</div>
       <div class="stat-label">Curated Parlay Cards</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val">1</div>
+      <div class="stat-val">6</div>
       <div class="stat-label">Matchups Covered</div>
     </div>
   </div>
@@ -229,7 +229,12 @@
   <div class="toolbar">
     <div class="filter-group">
       <button class="btn-filter active" onclick="filterGame('all', this)">All Games</button>
-      <button class="btn-filter" onclick="filterGame('MIN @ NE', this)">MIN @ NE</button>
+      <button class="btn-filter" onclick="filterGame('ATL @ CLE', this)">ATL @ CLE</button>
+      <button class="btn-filter" onclick="filterGame('IND @ PHI', this)">IND @ PHI</button>
+      <button class="btn-filter" onclick="filterGame('LAC @ LV', this)">LAC @ LV</button>
+      <button class="btn-filter" onclick="filterGame('TEN @ DET', this)">TEN @ DET</button>
+      <button class="btn-filter" onclick="filterGame('KC @ CIN', this)">KC @ CIN</button>
+      <button class="btn-filter" onclick="filterGame('BUF @ GB', this)">BUF @ GB</button>
     </div>
     <div class="filter-group">
       <button class="btn-filter active" onclick="filterCategory('all', this)">All Categories</button>
@@ -244,37 +249,95 @@
   <h2>🎯 Pre-Engineered Same Game Parlay (SGP) Cards</h2>
   <div class="parlay-grid">
     
-      <div class="parlay-card" data-game="MIN @ NE">
+      <div class="parlay-card" data-game="LAC @ LV">
         <div>
           <div class="parlay-header">
             <div>
-              <div class="parlay-title">MIN/NE Prop Stack SGP (MIN @ NE)</div>
-              <div class="parlay-meta">MIN @ NE &bull; DraftKings / FanDuel</div>
+              <div class="parlay-title">LAC/LV Prop Stack SGP (LAC @ LV)</div>
+              <div class="parlay-meta">LAC @ LV &bull; DraftKings / FanDuel</div>
             </div>
-            <div class="parlay-odds-badge">+895</div>
+            <div class="parlay-odds-badge">+606</div>
           </div>
           <ul class="parlay-legs">
             
               <li class="parlay-leg">
-                <span class="parlay-leg-name">Tommy DeVito: Over 26.5 Pass Attempts</span>
+                <span class="parlay-leg-name">Omarion Hampton: Over 70.5 Rushing Yards</span>
                 <span class="parlay-leg-odds">-114</span>
               </li>
             
               <li class="parlay-leg">
-                <span class="parlay-leg-name">Eli Raridon: Over 18.5 Receiving Yards</span>
-                <span class="parlay-leg-odds">-112</span>
+                <span class="parlay-leg-name">Brock Bowers: Over 70+ Receiving Yards</span>
+                <span class="parlay-leg-odds">+105</span>
               </li>
             
               <li class="parlay-leg">
-                <span class="parlay-leg-name">Jordan Mason: Anytime Touchdown Scorer</span>
-                <span class="parlay-leg-odds">+180</span>
+                <span class="parlay-leg-name">Justin Herbert: Over 28.5 Pass Attempts</span>
+                <span class="parlay-leg-odds">-120</span>
               </li>
             
           </ul>
-          <div class="parlay-rationale">Combines 3 real props extracted this week from Action Network Staff (Action Network), Richard Janvrin (BettingPros) for MIN @ NE.</div>
+          <div class="parlay-rationale">Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Adam Burke (VSiN) for LAC @ LV.</div>
         </div>
-        <button class="btn-load-parlay" onclick="loadPrebuiltParlay('parlay__MIN_at_NE__min/ne_stack')">
-          ⚡ Load Legs into Parlay Slip (+895)
+        <button class="btn-load-parlay" onclick="loadPrebuiltParlay('parlay__LAC_at_LV__lac/lv_stack')">
+          ⚡ Load Legs into Parlay Slip (+606)
+        </button>
+      </div>
+    
+      <div class="parlay-card" data-game="KC @ CIN">
+        <div>
+          <div class="parlay-header">
+            <div>
+              <div class="parlay-title">KC Prop Stack SGP (KC @ CIN)</div>
+              <div class="parlay-meta">KC @ CIN &bull; DraftKings / FanDuel</div>
+            </div>
+            <div class="parlay-odds-badge">+356</div>
+          </div>
+          <ul class="parlay-legs">
+            
+              <li class="parlay-leg">
+                <span class="parlay-leg-name">Josh Downs: Over 60+ Receiving Yards</span>
+                <span class="parlay-leg-odds">+142</span>
+              </li>
+            
+              <li class="parlay-leg">
+                <span class="parlay-leg-name">Josh Downs: Over 48.5 Receiving Yards</span>
+                <span class="parlay-leg-odds">-113</span>
+              </li>
+            
+          </ul>
+          <div class="parlay-rationale">Combines 2 real props extracted this week from Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Josh Shepardson (Sharp Football) for KC @ CIN.</div>
+        </div>
+        <button class="btn-load-parlay" onclick="loadPrebuiltParlay('parlay__KC_at_CIN__kc_stack')">
+          ⚡ Load Legs into Parlay Slip (+356)
+        </button>
+      </div>
+    
+      <div class="parlay-card" data-game="BUF @ GB">
+        <div>
+          <div class="parlay-header">
+            <div>
+              <div class="parlay-title">GB Prop Stack SGP (BUF @ GB)</div>
+              <div class="parlay-meta">BUF @ GB &bull; DraftKings / FanDuel</div>
+            </div>
+            <div class="parlay-odds-badge">+307</div>
+          </div>
+          <ul class="parlay-legs">
+            
+              <li class="parlay-leg">
+                <span class="parlay-leg-name">Matthew Golden: Over 70.5 Receiving Yards</span>
+                <span class="parlay-leg-odds">-114</span>
+              </li>
+            
+              <li class="parlay-leg">
+                <span class="parlay-leg-name">Savion Williams: Over 15+ Receiving Yards</span>
+                <span class="parlay-leg-odds">+117</span>
+              </li>
+            
+          </ul>
+          <div class="parlay-rationale">Combines 2 real props extracted this week from Zachary Cohen (VSiN), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) for BUF @ GB.</div>
+        </div>
+        <button class="btn-load-parlay" onclick="loadPrebuiltParlay('parlay__BUF_at_GB__gb_stack')">
+          ⚡ Load Legs into Parlay Slip (+307)
         </button>
       </div>
     
@@ -304,454 +367,193 @@
       </thead>
       <tbody>
         
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="passing" id="row-prop__16290__tommy_devito__pass_attempts">
+          <tr class="prop-row" data-game="ATL @ CLE" data-cat="rushing" id="row-prop__16400__bijan_robinson__rushing_yards">
             <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16290__tommy_devito__pass_attempts" onchange="toggleProp('prop__16290__tommy_devito__pass_attempts')">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16400__bijan_robinson__rushing_yards" onchange="toggleProp('prop__16400__bijan_robinson__rushing_yards')">
             </td>
             <td>
-              <div class="cell-player">Tommy DeVito</div>
+              <div class="cell-player">Bijan Robinson</div>
             </td>
             <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
+              <span style="font-weight: 600;">ATL</span>
+              <div style="font-size: 11px; color: #94a3b8;">ATL @ CLE</div>
             </td>
-            <td>Pass Attempts</td>
-            <td><span class="cell-line">26.5 OVER</span></td>
-            <td><span class="cell-odds">-114</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Action Network Staff (Action Network)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Passing Volume Anchor
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                8:15 p.m. Eli Raridon Over 18.5 Receiving Yards (-112) 8:15 p.m.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="receiving" id="row-prop__16290__eli_raridon__receiving_yards">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16290__eli_raridon__receiving_yards" onchange="toggleProp('prop__16290__eli_raridon__receiving_yards')">
-            </td>
-            <td>
-              <div class="cell-player">Eli Raridon</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Receiving Yards</td>
-            <td><span class="cell-line">18.5 OVER</span></td>
-            <td><span class="cell-odds">-112</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Action Network Staff (Action Network)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Pass-Catching Piece
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                8:15 p.m. Hunter Henry Anytime Touchdown Scorer (+475) 8:15 p.m.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="touchdown" id="row-prop__16290__hunter_henry__anytime_td">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16290__hunter_henry__anytime_td" onchange="toggleProp('prop__16290__hunter_henry__anytime_td')">
-            </td>
-            <td>
-              <div class="cell-player">Hunter Henry</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Anytime Touchdown Scorer</td>
-            <td><span class="cell-line">Yes ANYTIME</span></td>
-            <td><span class="cell-odds">+475</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier2">Tier 2</span></td>
-            <td>
-              <div style="font-weight: 600;">Action Network Staff (Action Network)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                End-Zone Target
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                8:15 p.m. Justin Jefferson Anytime Touchdown Scorer (+144) Specific betting recommendations come from the sportsbook offering preferred odds as of writing.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="touchdown" id="row-prop__16290__justin_jefferson__anytime_td">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16290__justin_jefferson__anytime_td" onchange="toggleProp('prop__16290__justin_jefferson__anytime_td')">
-            </td>
-            <td>
-              <div class="cell-player">Justin Jefferson</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">MIN</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Anytime Touchdown Scorer</td>
-            <td><span class="cell-line">Yes ANYTIME</span></td>
-            <td><span class="cell-odds">+144</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier2">Tier 2</span></td>
-            <td>
-              <div style="font-weight: 600;">Action Network Staff (Action Network)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                End-Zone Target
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our NFL Odds page , which automatically surfaces the best lines for every game.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="passing" id="row-prop__16261__tommy_devito__passing_yards">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16261__tommy_devito__passing_yards" onchange="toggleProp('prop__16261__tommy_devito__passing_yards')">
-            </td>
-            <td>
-              <div class="cell-player">Tommy DeVito</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Passing Yards</td>
-            <td><span class="cell-line">176.5 OVER</span></td>
+            <td>Rushing Yards</td>
+            <td><span class="cell-line">87.5 UNDER</span></td>
             <td><span class="cell-odds">-113</span></td>
             <td>DraftKings/FanDuel (per source article)</td>
             <td><span class="badge-tier1">Tier 1</span></td>
             <td>
-              <div style="font-weight: 600;">Frank Ammirante (Action Network)</div>
+              <div style="font-weight: 600;">Adam Burke (VSiN)</div>
             </td>
             <td style="max-width: 320px;">
               <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Passing Volume Anchor
+                Ground Game Piece
               </div>
               <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                Eli Raridon Over 18.5 Receiving Yards (-116) Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings .
+                This play may seem counterintuitive for two reasons. One, Cleveland is a rain and wind game location.
               </div>
             </td>
           </tr>
         
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="receiving" id="row-prop__16261__eli_raridon__receiving_yards">
+          <tr class="prop-row" data-game="IND @ PHI" data-cat="receiving" id="row-prop__16400__tyler_warren__receptions">
             <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16261__eli_raridon__receiving_yards" onchange="toggleProp('prop__16261__eli_raridon__receiving_yards')">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16400__tyler_warren__receptions" onchange="toggleProp('prop__16400__tyler_warren__receptions')">
             </td>
             <td>
-              <div class="cell-player">Eli Raridon</div>
+              <div class="cell-player">Tyler Warren</div>
             </td>
             <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Receiving Yards</td>
-            <td><span class="cell-line">18.5 OVER</span></td>
-            <td><span class="cell-odds">-116</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Frank Ammirante (Action Network)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Pass-Catching Piece
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings .
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="passing" id="row-prop__16192__tommy_devito__pass_attempts">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16192__tommy_devito__pass_attempts" onchange="toggleProp('prop__16192__tommy_devito__pass_attempts')">
-            </td>
-            <td>
-              <div class="cell-player">Tommy DeVito</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Pass Attempts</td>
-            <td><span class="cell-line">29 UNDER</span></td>
-            <td><span class="cell-odds">-118</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Steve Krebs (BettingPros)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Passing Volume Anchor
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                , Eli Raridon longest reception 13+ yards (-104), Eli Raridon 20+ receiving yards (-118) and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="receiving" id="row-prop__16192__eli_raridon__receiving_yards">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16192__eli_raridon__receiving_yards" onchange="toggleProp('prop__16192__eli_raridon__receiving_yards')">
-            </td>
-            <td>
-              <div class="cell-player">Eli Raridon</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Receiving Yards</td>
-            <td><span class="cell-line">20+ OVER</span></td>
-            <td><span class="cell-odds">-118</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Steve Krebs (BettingPros)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Pass-Catching Piece
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="receiving" id="row-prop__16192__aaron_jones_sr___receptions">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16192__aaron_jones_sr___receptions" onchange="toggleProp('prop__16192__aaron_jones_sr___receptions')">
-            </td>
-            <td>
-              <div class="cell-player">Aaron Jones Sr.</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">MIN</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
+              <span style="font-weight: 600;">IND</span>
+              <div style="font-size: 11px; color: #94a3b8;">IND @ PHI</div>
             </td>
             <td>Receptions</td>
-            <td><span class="cell-line">2+ OVER</span></td>
-            <td><span class="cell-odds">-148</span></td>
+            <td><span class="cell-line">4.5 OVER</span></td>
+            <td><span class="cell-odds">+109</span></td>
+            <td>DraftKings/FanDuel (per source article)</td>
+            <td><span class="badge-tier1">Tier 1</span></td>
+            <td>
+              <div style="font-weight: 600;">Adam Burke (VSiN)</div>
+            </td>
+            <td style="max-width: 320px;">
+              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
+                Pass-Catching Piece
+              </div>
+              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
+                A modest plus price here, as QB Anthony Richardson was just 14-of-25 in his first start of the season last week against the Giants. It should be noted, though, that Warren had six grabs on nine targets in that one.
+              </div>
+            </td>
+          </tr>
+        
+          <tr class="prop-row" data-game="LAC @ LV" data-cat="passing" id="row-prop__16400__justin_herbert__pass_attempts">
+            <td class="checkbox-cell">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16400__justin_herbert__pass_attempts" onchange="toggleProp('prop__16400__justin_herbert__pass_attempts')">
+            </td>
+            <td>
+              <div class="cell-player">Justin Herbert</div>
+            </td>
+            <td>
+              <span style="font-weight: 600;">LAC</span>
+              <div style="font-size: 11px; color: #94a3b8;">LAC @ LV</div>
+            </td>
+            <td>Pass Attempts</td>
+            <td><span class="cell-line">28.5 OVER</span></td>
+            <td><span class="cell-odds">-120</span></td>
             <td>DraftKings/FanDuel (per source article)</td>
             <td><span class="badge-tier2">Tier 2</span></td>
             <td>
-              <div style="font-weight: 600;">Steve Krebs (BettingPros)</div>
+              <div style="font-weight: 600;">Adam Burke (VSiN)</div>
+            </td>
+            <td style="max-width: 320px;">
+              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
+                Passing Volume Anchor
+              </div>
+              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
+                Interim OC Shane Day has voiced a desire to get Justin Herbert back to being himself. To me, that means reintroducing volume into his game.
+              </div>
+            </td>
+          </tr>
+        
+          <tr class="prop-row" data-game="TEN @ DET" data-cat="receiving" id="row-prop__16402__jameson_williams__receiving_yards">
+            <td class="checkbox-cell">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16402__jameson_williams__receiving_yards" onchange="toggleProp('prop__16402__jameson_williams__receiving_yards')">
+            </td>
+            <td>
+              <div class="cell-player">Jameson Williams</div>
+            </td>
+            <td>
+              <span style="font-weight: 600;">DET</span>
+              <div style="font-size: 11px; color: #94a3b8;">TEN @ DET</div>
+            </td>
+            <td>Receiving Yards</td>
+            <td><span class="cell-line">60.5 OVER</span></td>
+            <td><span class="cell-odds">-120</span></td>
+            <td>DraftKings/FanDuel (per source article)</td>
+            <td><span class="badge-tier1">Tier 1</span></td>
+            <td>
+              <div style="font-weight: 600;">Josh Shepardson (Sharp Football)</div>
             </td>
             <td style="max-width: 320px;">
               <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
                 Pass-Catching Piece
               </div>
               <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                , all at FanDuel Sportsbook. The Minnesota Vikings visit the New England Patriots to open Week 14 at 8:15 p.m.
+                Omarion Hampton Over 70.5 Rushing Yards (-114) Sharp Betting Tools: NFL Props: Lines &amp; Odds NFL Spreads, Totals, &amp; Moneylines NFL Weather Forecast &amp; Potential Impact NFL Implied Team Totals NFL Week 14 Best Prop Bet: Josh Downs Over 48.5 Receiving Yards (-113) It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursda
               </div>
             </td>
           </tr>
         
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="touchdown" id="row-prop__16178__jordan_mason__anytime_td">
+          <tr class="prop-row" data-game="LAC @ LV" data-cat="rushing" id="row-prop__16402__omarion_hampton__rushing_yards">
             <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16178__jordan_mason__anytime_td" onchange="toggleProp('prop__16178__jordan_mason__anytime_td')">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16402__omarion_hampton__rushing_yards" onchange="toggleProp('prop__16402__omarion_hampton__rushing_yards')">
             </td>
             <td>
-              <div class="cell-player">Jordan Mason</div>
+              <div class="cell-player">Omarion Hampton</div>
             </td>
             <td>
-              <span style="font-weight: 600;">MIN</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
+              <span style="font-weight: 600;">LAC</span>
+              <div style="font-size: 11px; color: #94a3b8;">LAC @ LV</div>
             </td>
-            <td>Anytime Touchdown Scorer</td>
-            <td><span class="cell-line">Yes ANYTIME</span></td>
-            <td><span class="cell-odds">+180</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Richard Janvrin (BettingPros)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                End-Zone Target
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                , Aaron Jones 10+ Receiving Yards (-118) and T.J. Hockenson Over 44.5 Receiving Yards (-109) at +850 odds on DraftKings Sportsbook.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="receiving" id="row-prop__16178__t_j_hockenson__receiving_yards">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16178__t_j_hockenson__receiving_yards" onchange="toggleProp('prop__16178__t_j_hockenson__receiving_yards')">
-            </td>
-            <td>
-              <div class="cell-player">T.J. Hockenson</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">MIN</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Receiving Yards</td>
-            <td><span class="cell-line">44.5 OVER</span></td>
-            <td><span class="cell-odds">-109</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Richard Janvrin (BettingPros)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Pass-Catching Piece
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                at +850 odds on DraftKings Sportsbook. The Patriots have allowed a rushing touchdown to opposing running backs in five of their last six games and have also allowed 10+ receiving yards to running backs in each of their last four.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="touchdown" id="row-prop__16179__rhamondre_stevenson__first_td">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16179__rhamondre_stevenson__first_td" onchange="toggleProp('prop__16179__rhamondre_stevenson__first_td')">
-            </td>
-            <td>
-              <div class="cell-player">Rhamondre Stevenson</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>First Touchdown Scorer</td>
-            <td><span class="cell-line">Yes ANYTIME</span></td>
-            <td><span class="cell-odds">+550</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Mike Spector (BettingPros)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                End-Zone Target
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                Patriots head coach Mike Vrabel may have tipped his hand on how much he plans to lean on workhorse back Rhamondre Stevenson down the stretch, especially with Tommy DeVito under center. In New England's biggest game of the season to date against its division leader, Stevenson played 85% of the team's offensive snaps, his highest rate since the season opener.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="touchdown" id="row-prop__16179__justin_jefferson__anytime_td">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16179__justin_jefferson__anytime_td" onchange="toggleProp('prop__16179__justin_jefferson__anytime_td')">
-            </td>
-            <td>
-              <div class="cell-player">Justin Jefferson</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">MIN</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Anytime Touchdown Scorer</td>
-            <td><span class="cell-line">Yes ANYTIME</span></td>
-            <td><span class="cell-odds">+150</span></td>
-            <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
-            <td>
-              <div style="font-weight: 600;">Mike Spector (BettingPros)</div>
-            </td>
-            <td style="max-width: 320px;">
-              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                End-Zone Target
-              </div>
-              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                Justin Jefferson is coming off a 13/219/1 game against the Panthers. It was his second career game with 200+ receiving yards.
-              </div>
-            </td>
-          </tr>
-        
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="receiving" id="row-prop__16156__justin_jefferson__receiving_yards">
-            <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16156__justin_jefferson__receiving_yards" onchange="toggleProp('prop__16156__justin_jefferson__receiving_yards')">
-            </td>
-            <td>
-              <div class="cell-player">Justin Jefferson</div>
-            </td>
-            <td>
-              <span style="font-weight: 600;">MIN</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
-            </td>
-            <td>Receiving Yards</td>
-            <td><span class="cell-line">81.5 OVER</span></td>
+            <td>Rushing Yards</td>
+            <td><span class="cell-line">70.5 OVER</span></td>
             <td><span class="cell-odds">-114</span></td>
             <td>DraftKings/FanDuel (per source article)</td>
             <td><span class="badge-tier1">Tier 1</span></td>
             <td>
-              <div style="font-weight: 600;">Sam Farley (Action Network)</div>
+              <div style="font-weight: 600;">Josh Shepardson (Sharp Football)</div>
             </td>
             <td style="max-width: 320px;">
               <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Pass-Catching Piece
+                Ground Game Piece
               </div>
               <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                I'm doubling down on Jefferson and taking the 27-year-old to go over 81.5 receiving yards. He’s covered this number in two of four games with Cousins, while averaging 113.3 yards per game over that span.
+                Sharp Betting Tools: NFL Props: Lines &amp; Odds NFL Spreads, Totals, &amp; Moneylines NFL Weather Forecast &amp; Potential Impact NFL Implied Team Totals NFL Week 14 Best Prop Bet: Josh Downs Over 48.5 Receiving Yards (-113) It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the F
               </div>
             </td>
           </tr>
         
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="receiving" id="row-prop__16156__eli_raridon__receiving_yards">
+          <tr class="prop-row" data-game="KC @ CIN" data-cat="receiving" id="row-prop__16402__josh_downs__receiving_yards">
             <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16156__eli_raridon__receiving_yards" onchange="toggleProp('prop__16156__eli_raridon__receiving_yards')">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16402__josh_downs__receiving_yards" onchange="toggleProp('prop__16402__josh_downs__receiving_yards')">
             </td>
             <td>
-              <div class="cell-player">Eli Raridon</div>
+              <div class="cell-player">Josh Downs</div>
             </td>
             <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
+              <span style="font-weight: 600;">KC</span>
+              <div style="font-size: 11px; color: #94a3b8;">KC @ CIN</div>
             </td>
             <td>Receiving Yards</td>
-            <td><span class="cell-line">21.5 OVER</span></td>
-            <td><span class="cell-odds">-115</span></td>
+            <td><span class="cell-line">48.5 OVER</span></td>
+            <td><span class="cell-odds">-113</span></td>
             <td>DraftKings/FanDuel (per source article)</td>
-            <td><span class="badge-tier1">Tier 1</span></td>
+            <td><span class="badge-tier2">Tier 2</span></td>
             <td>
-              <div style="font-weight: 600;">Sam Farley (Action Network)</div>
+              <div style="font-weight: 600;">Josh Shepardson (Sharp Football)</div>
             </td>
             <td style="max-width: 320px;">
               <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
                 Pass-Catching Piece
               </div>
               <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                We haven’t seen Eli Raridon truly break out yet, but he’s been putting up excellent performances, and his role is growing gradually as the rookie slowly starts to eat Hunter Henry ’s lunch. Raridon has had five 50+ yard games this year, three more than Henry, and has racked up 188 yards over the past four games to Henry’s 128.
+                It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the Fantasy Points Data Suite, Downs had highs with the Chiefs of a 43.5% snap share, 44.4% route participation rate, 20.9% target share, 9 targets, 8 receptions, and 86 receiving yards in Week 13.
               </div>
             </td>
           </tr>
         
-          <tr class="prop-row" data-game="MIN @ NE" data-cat="passing" id="row-prop__16000__tommy_devito__passing_yards">
+          <tr class="prop-row" data-game="BUF @ GB" data-cat="receiving" id="row-prop__16401__matthew_golden__receiving_yards">
             <td class="checkbox-cell">
-              <input type="checkbox" class="prop-checkbox" id="chk-prop__16000__tommy_devito__passing_yards" onchange="toggleProp('prop__16000__tommy_devito__passing_yards')">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16401__matthew_golden__receiving_yards" onchange="toggleProp('prop__16401__matthew_golden__receiving_yards')">
             </td>
             <td>
-              <div class="cell-player">Tommy DeVito</div>
+              <div class="cell-player">Matthew Golden</div>
             </td>
             <td>
-              <span style="font-weight: 600;">NE</span>
-              <div style="font-size: 11px; color: #94a3b8;">MIN @ NE</div>
+              <span style="font-weight: 600;">GB</span>
+              <div style="font-size: 11px; color: #94a3b8;">BUF @ GB</div>
             </td>
-            <td>Passing Yards</td>
-            <td><span class="cell-line">179.5 OVER</span></td>
+            <td>Receiving Yards</td>
+            <td><span class="cell-line">70.5 OVER</span></td>
             <td><span class="cell-odds">-114</span></td>
             <td>DraftKings/FanDuel (per source article)</td>
             <td><span class="badge-tier1">Tier 1</span></td>
@@ -760,10 +562,97 @@
             </td>
             <td style="max-width: 320px;">
               <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
-                Passing Volume Anchor
+                Pass-Catching Piece
               </div>
               <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
-                The Vikings are the best defensive team in football, but I like the Over in this game, and I wouldn't mind a play on DeVito to go Over his passing yard total. Our OptaAI player prop projections have him finishing with 190.20 passing yards, a nice edge to the Over on a total of 179.5.
+                Our OptaAI player prop projections page has Golden finishing with 80.96 receiving yards against this underwhelming Bills secondary. Golden is a little banged up entering this game, but he comes in having just gone for 136 yards in a win over New Orleans.
+              </div>
+            </td>
+          </tr>
+        
+          <tr class="prop-row" data-game="LAC @ LV" data-cat="receiving" id="row-prop__16394__brock_bowers__receiving_yards">
+            <td class="checkbox-cell">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16394__brock_bowers__receiving_yards" onchange="toggleProp('prop__16394__brock_bowers__receiving_yards')">
+            </td>
+            <td>
+              <div class="cell-player">Brock Bowers</div>
+            </td>
+            <td>
+              <span style="font-weight: 600;">LV</span>
+              <div style="font-size: 11px; color: #94a3b8;">LAC @ LV</div>
+            </td>
+            <td>Receiving Yards</td>
+            <td><span class="cell-line">70+ OVER</span></td>
+            <td><span class="cell-odds">+105</span></td>
+            <td>DraftKings/FanDuel (per source article)</td>
+            <td><span class="badge-tier1">Tier 1</span></td>
+            <td>
+              <div style="font-weight: 600;">Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)</div>
+            </td>
+            <td style="max-width: 320px;">
+              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
+                Pass-Catching Piece
+              </div>
+              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
+                Been waiting all month to bet Bowers in the Fernando Mendoza starts. He's been laid up with an ankle injury for three weeks, but got healthy over the bye week and is expected to go against the Chargers.
+              </div>
+            </td>
+          </tr>
+        
+          <tr class="prop-row" data-game="KC @ CIN" data-cat="receiving" id="row-prop__16394__josh_downs__receiving_yards">
+            <td class="checkbox-cell">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16394__josh_downs__receiving_yards" onchange="toggleProp('prop__16394__josh_downs__receiving_yards')">
+            </td>
+            <td>
+              <div class="cell-player">Josh Downs</div>
+            </td>
+            <td>
+              <span style="font-weight: 600;">KC</span>
+              <div style="font-size: 11px; color: #94a3b8;">KC @ CIN</div>
+            </td>
+            <td>Receiving Yards</td>
+            <td><span class="cell-line">60+ OVER</span></td>
+            <td><span class="cell-odds">+142</span></td>
+            <td>DraftKings/FanDuel (per source article)</td>
+            <td><span class="badge-tier1">Tier 1</span></td>
+            <td>
+              <div style="font-weight: 600;">Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)</div>
+            </td>
+            <td style="max-width: 320px;">
+              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
+                Pass-Catching Piece
+              </div>
+              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
+                Downs' role has been steadily increasing in Kansas City. Over his four weeks as a Kansas City Chief, his route share has climbed from 21% to 33% to 36% to 46%.
+              </div>
+            </td>
+          </tr>
+        
+          <tr class="prop-row" data-game="BUF @ GB" data-cat="receiving" id="row-prop__16394__savion_williams__receiving_yards">
+            <td class="checkbox-cell">
+              <input type="checkbox" class="prop-checkbox" id="chk-prop__16394__savion_williams__receiving_yards" onchange="toggleProp('prop__16394__savion_williams__receiving_yards')">
+            </td>
+            <td>
+              <div class="cell-player">Savion Williams</div>
+            </td>
+            <td>
+              <span style="font-weight: 600;">GB</span>
+              <div style="font-size: 11px; color: #94a3b8;">BUF @ GB</div>
+            </td>
+            <td>Receiving Yards</td>
+            <td><span class="cell-line">15+ OVER</span></td>
+            <td><span class="cell-odds">+117</span></td>
+            <td>DraftKings/FanDuel (per source article)</td>
+            <td><span class="badge-tier2">Tier 2</span></td>
+            <td>
+              <div style="font-weight: 600;">Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)</div>
+            </td>
+            <td style="max-width: 320px;">
+              <div style="color: #60a5fa; font-weight: 600; font-size: 12px; margin-bottom: 2px;">
+                Pass-Catching Piece
+              </div>
+              <div style="font-size: 12px; color: #cbd5e1; line-height: 1.35;">
+                One of my favorite players to bet this season has been Williams, the Packers' undisputed-but-rarely-targeted WR3. Williams has run a route on 57% of the team's dropbacks since he was activated off IR.
               </div>
             </td>
           </tr>
@@ -796,8 +685,8 @@
 </div>
 
 <script>
-  const ALL_PROPS = [{"id":"prop__16290__tommy_devito__pass_attempts","player":"Tommy DeVito","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"pass_attempts","category_label":"Pass Attempts","stat_type":"passing","line":"26.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Action Network Staff (Action Network)","source_article_id":16290,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-picks-props-odds-predictions-for-thursday-night-football-dec-10","rationale":"8:15 p.m. Eli Raridon Over 18.5 Receiving Yards (-112) 8:15 p.m.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Passing Volume Anchor","synergy_tags":["pass_attempts","NE_offense"],"positive_correlations":["Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer","Tommy DeVito Passing Yards"]}},{"id":"prop__16290__eli_raridon__receiving_yards","player":"Eli Raridon","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"18.5","side":"over","price":"-112","book":"DraftKings/FanDuel (per source article)","analyst":"Action Network Staff (Action Network)","source_article_id":16290,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-picks-props-odds-predictions-for-thursday-night-football-dec-10","rationale":"8:15 p.m. Hunter Henry Anytime Touchdown Scorer (+475) 8:15 p.m.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Hunter Henry Anytime Touchdown Scorer","Tommy DeVito Passing Yards"]}},{"id":"prop__16290__hunter_henry__anytime_td","player":"Hunter Henry","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"anytime_td","category_label":"Anytime Touchdown Scorer","stat_type":"touchdown","line":"Yes","side":"anytime","price":"+475","book":"DraftKings/FanDuel (per source article)","analyst":"Action Network Staff (Action Network)","source_article_id":16290,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-picks-props-odds-predictions-for-thursday-night-football-dec-10","rationale":"8:15 p.m. Justin Jefferson Anytime Touchdown Scorer (+144) Specific betting recommendations come from the sportsbook offering preferred odds as of writing.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"End-Zone Target","synergy_tags":["anytime_td","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Eli Raridon Receiving Yards","Tommy DeVito Passing Yards"]}},{"id":"prop__16290__justin_jefferson__anytime_td","player":"Justin Jefferson","team":"MIN","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"anytime_td","category_label":"Anytime Touchdown Scorer","stat_type":"touchdown","line":"Yes","side":"anytime","price":"+144","book":"DraftKings/FanDuel (per source article)","analyst":"Action Network Staff (Action Network)","source_article_id":16290,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-picks-props-odds-predictions-for-thursday-night-football-dec-10","rationale":"Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our NFL Odds page , which automatically surfaces the best lines for every game.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"End-Zone Target","synergy_tags":["anytime_td","MIN_offense"],"positive_correlations":["Aaron Jones Sr. Receptions","Jordan Mason Anytime Touchdown Scorer","T.J. Hockenson Receiving Yards"]}},{"id":"prop__16261__tommy_devito__passing_yards","player":"Tommy DeVito","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"passing_yards","category_label":"Passing Yards","stat_type":"passing","line":"176.5","side":"over","price":"-113","book":"DraftKings/FanDuel (per source article)","analyst":"Frank Ammirante (Action Network)","source_article_id":16261,"source_url":"https://www.actionnetwork.com/nfl/patriots-vs-vikings-odds-picks-parlay-for-thursday-night-football","rationale":"Eli Raridon Over 18.5 Receiving Yards (-116) Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings .","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Passing Volume Anchor","synergy_tags":["passing_yards","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer"]}},{"id":"prop__16261__eli_raridon__receiving_yards","player":"Eli Raridon","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"18.5","side":"over","price":"-116","book":"DraftKings/FanDuel (per source article)","analyst":"Frank Ammirante (Action Network)","source_article_id":16261,"source_url":"https://www.actionnetwork.com/nfl/patriots-vs-vikings-odds-picks-parlay-for-thursday-night-football","rationale":"Parlay Odds: +700 ( DraftKings ) Odds/lines via DraftKings are subject to change* Patriots vs Vikings Odds Thursday, Dec 10 8:15 p.m. ET Amazon Prime Video Vikings Odds Spread Total Moneyline -4.5 -114 40.5 -105o / -114u -246 Patriots Odds Spread Total Moneyline +4.5 -106 40.5 -105o / -114u +203 Odds via DraftKings .","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer"]}},{"id":"prop__16192__tommy_devito__pass_attempts","player":"Tommy DeVito","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"pass_attempts","category_label":"Pass Attempts","stat_type":"passing","line":"29","side":"under","price":"-118","book":"DraftKings/FanDuel (per source article)","analyst":"Steve Krebs (BettingPros)","source_article_id":16192,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/","rationale":", Eli Raridon longest reception 13+ yards (-104), Eli Raridon 20+ receiving yards (-118) and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Passing Volume Anchor","synergy_tags":["pass_attempts","NE_offense"],"positive_correlations":["Hunter Henry Anytime Touchdown Scorer","Rhamondre Stevenson First Touchdown Scorer"]}},{"id":"prop__16192__eli_raridon__receiving_yards","player":"Eli Raridon","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"20+","side":"over","price":"-118","book":"DraftKings/FanDuel (per source article)","analyst":"Steve Krebs (BettingPros)","source_article_id":16192,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/","rationale":"and Aaron Jones Sr. 2+ receptions (-148), all at FanDuel Sportsbook.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer"]}},{"id":"prop__16192__aaron_jones_sr___receptions","player":"Aaron Jones Sr.","team":"MIN","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receptions","category_label":"Receptions","stat_type":"receiving","line":"2+","side":"over","price":"-148","book":"DraftKings/FanDuel (per source article)","analyst":"Steve Krebs (BettingPros)","source_article_id":16192,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/","rationale":", all at FanDuel Sportsbook. The Minnesota Vikings visit the New England Patriots to open Week 14 at 8:15 p.m.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receptions","MIN_offense"],"positive_correlations":["Justin Jefferson Anytime Touchdown Scorer","Jordan Mason Anytime Touchdown Scorer","T.J. Hockenson Receiving Yards"]}},{"id":"prop__16178__jordan_mason__anytime_td","player":"Jordan Mason","team":"MIN","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"anytime_td","category_label":"Anytime Touchdown Scorer","stat_type":"touchdown","line":"Yes","side":"anytime","price":"+180","book":"DraftKings/FanDuel (per source article)","analyst":"Richard Janvrin (BettingPros)","source_article_id":16178,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-vikings-vs-patriots-2026-week-14/","rationale":", Aaron Jones 10+ Receiving Yards (-118) and T.J. Hockenson Over 44.5 Receiving Yards (-109) at +850 odds on DraftKings Sportsbook.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"End-Zone Target","synergy_tags":["anytime_td","MIN_offense"],"positive_correlations":["Justin Jefferson Anytime Touchdown Scorer","Aaron Jones Sr. Receptions","T.J. Hockenson Receiving Yards"]}},{"id":"prop__16178__t_j_hockenson__receiving_yards","player":"T.J. Hockenson","team":"MIN","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"44.5","side":"over","price":"-109","book":"DraftKings/FanDuel (per source article)","analyst":"Richard Janvrin (BettingPros)","source_article_id":16178,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-vikings-vs-patriots-2026-week-14/","rationale":"at +850 odds on DraftKings Sportsbook. The Patriots have allowed a rushing touchdown to opposing running backs in five of their last six games and have also allowed 10+ receiving yards to running backs in each of their last four.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","MIN_offense"],"positive_correlations":["Justin Jefferson Anytime Touchdown Scorer","Aaron Jones Sr. Receptions","Jordan Mason Anytime Touchdown Scorer"]}},{"id":"prop__16179__rhamondre_stevenson__first_td","player":"Rhamondre Stevenson","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"first_td","category_label":"First Touchdown Scorer","stat_type":"touchdown","line":"Yes","side":"anytime","price":"+550","book":"DraftKings/FanDuel (per source article)","analyst":"Mike Spector (BettingPros)","source_article_id":16179,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorers-picks-vikings-vs-patriots-week-14-2026/","rationale":"Patriots head coach Mike Vrabel may have tipped his hand on how much he plans to lean on workhorse back Rhamondre Stevenson down the stretch, especially with Tommy DeVito under center. In New England's biggest game of the season to date against its division leader, Stevenson played 85% of the team's offensive snaps, his highest rate since the season opener.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"End-Zone Target","synergy_tags":["first_td","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer"]}},{"id":"prop__16179__justin_jefferson__anytime_td","player":"Justin Jefferson","team":"MIN","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"anytime_td","category_label":"Anytime Touchdown Scorer","stat_type":"touchdown","line":"Yes","side":"anytime","price":"+150","book":"DraftKings/FanDuel (per source article)","analyst":"Mike Spector (BettingPros)","source_article_id":16179,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorers-picks-vikings-vs-patriots-week-14-2026/","rationale":"Justin Jefferson is coming off a 13/219/1 game against the Panthers. It was his second career game with 200+ receiving yards.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"End-Zone Target","synergy_tags":["anytime_td","MIN_offense"],"positive_correlations":["Justin Jefferson Anytime Touchdown Scorer","Aaron Jones Sr. Receptions","Jordan Mason Anytime Touchdown Scorer"]}},{"id":"prop__16156__justin_jefferson__receiving_yards","player":"Justin Jefferson","team":"MIN","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"81.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Sam Farley (Action Network)","source_article_id":16156,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-player-props-for-aaron-jones-justin-jefferson-eli-raridon","rationale":"I'm doubling down on Jefferson and taking the 27-year-old to go over 81.5 receiving yards. He’s covered this number in two of four games with Cousins, while averaging 113.3 yards per game over that span.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","MIN_offense"],"positive_correlations":["Justin Jefferson Anytime Touchdown Scorer","Aaron Jones Sr. Receptions","Jordan Mason Anytime Touchdown Scorer"]}},{"id":"prop__16156__eli_raridon__receiving_yards","player":"Eli Raridon","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"21.5","side":"over","price":"-115","book":"DraftKings/FanDuel (per source article)","analyst":"Sam Farley (Action Network)","source_article_id":16156,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-player-props-for-aaron-jones-justin-jefferson-eli-raridon","rationale":"We haven’t seen Eli Raridon truly break out yet, but he’s been putting up excellent performances, and his role is growing gradually as the rookie slowly starts to eat Hunter Henry ’s lunch. Raridon has had five 50+ yard games this year, three more than Henry, and has racked up 188 yards over the past four games to Henry’s 128.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer"]}},{"id":"prop__16000__tommy_devito__passing_yards","player":"Tommy DeVito","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"passing_yards","category_label":"Passing Yards","stat_type":"passing","line":"179.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Zachary Cohen (VSiN)","source_article_id":16000,"source_url":"https://vsin.com/nfl/vikings-vs-patriots-predictions-week-14-thursday-night-football-odds-picks-and-player-props/","rationale":"The Vikings are the best defensive team in football, but I like the Over in this game, and I wouldn't mind a play on DeVito to go Over his passing yard total. Our OptaAI player prop projections have him finishing with 190.20 passing yards, a nice edge to the Over on a total of 179.5.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Passing Volume Anchor","synergy_tags":["passing_yards","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer"]}}];
-  const PREBUILT_CARDS = [{"id":"parlay__MIN_at_NE__min/ne_stack","title":"MIN/NE Prop Stack SGP (MIN @ NE)","game":"MIN @ NE","game_slate":"Thursday Night Football","type":"same_game_parlay","book":"DraftKings / FanDuel","leg_count":3,"legs":[{"id":"prop__16290__tommy_devito__pass_attempts","player":"Tommy DeVito","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"pass_attempts","category_label":"Pass Attempts","stat_type":"passing","line":"26.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Action Network Staff (Action Network)","source_article_id":16290,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-picks-props-odds-predictions-for-thursday-night-football-dec-10","rationale":"8:15 p.m. Eli Raridon Over 18.5 Receiving Yards (-112) 8:15 p.m.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Passing Volume Anchor","synergy_tags":["pass_attempts","NE_offense"],"positive_correlations":["Eli Raridon Receiving Yards","Hunter Henry Anytime Touchdown Scorer","Tommy DeVito Passing Yards"]},"selection":"Over 26.5 Pass Attempts"},{"id":"prop__16290__eli_raridon__receiving_yards","player":"Eli Raridon","team":"NE","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"18.5","side":"over","price":"-112","book":"DraftKings/FanDuel (per source article)","analyst":"Action Network Staff (Action Network)","source_article_id":16290,"source_url":"https://www.actionnetwork.com/nfl/vikings-vs-patriots-picks-props-odds-predictions-for-thursday-night-football-dec-10","rationale":"8:15 p.m. Hunter Henry Anytime Touchdown Scorer (+475) 8:15 p.m.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","NE_offense"],"positive_correlations":["Tommy DeVito Pass Attempts","Hunter Henry Anytime Touchdown Scorer","Tommy DeVito Passing Yards"]},"selection":"Over 18.5 Receiving Yards"},{"id":"prop__16178__jordan_mason__anytime_td","player":"Jordan Mason","team":"MIN","game":"MIN @ NE","game_slate":"Thursday Night Football","category":"anytime_td","category_label":"Anytime Touchdown Scorer","stat_type":"touchdown","line":"Yes","side":"anytime","price":"+180","book":"DraftKings/FanDuel (per source article)","analyst":"Richard Janvrin (BettingPros)","source_article_id":16178,"source_url":"https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-vikings-vs-patriots-2026-week-14/","rationale":", Aaron Jones 10+ Receiving Yards (-118) and T.J. Hockenson Over 44.5 Receiving Yards (-109) at +850 odds on DraftKings Sportsbook.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"End-Zone Target","synergy_tags":["anytime_td","MIN_offense"],"positive_correlations":["Justin Jefferson Anytime Touchdown Scorer","Aaron Jones Sr. Receptions","T.J. Hockenson Receiving Yards"]},"selection":"Anytime Touchdown Scorer"}],"estimated_odds":"+895","payout_multiplier":"9.95x","payout_on_10":"$99.49","payout_on_25":"$248.72","correlation_rating":"Cross-Team Game Stack","synergy_rationale":"Combines 3 real props extracted this week from Action Network Staff (Action Network), Richard Janvrin (BettingPros) for MIN @ NE."}];
+  const ALL_PROPS = [{"id":"prop__16400__bijan_robinson__rushing_yards","player":"Bijan Robinson","team":"ATL","game":"ATL @ CLE","game_slate":"Sunday Early Window","category":"rushing_yards","category_label":"Rushing Yards","stat_type":"rushing","line":"87.5","side":"under","price":"-113","book":"DraftKings/FanDuel (per source article)","analyst":"Adam Burke (VSiN)","source_article_id":16400,"source_url":"https://vsin.com/nfl/nfl-player-prop-bets-for-week-14-from-adam-burke/","rationale":"This play may seem counterintuitive for two reasons. One, Cleveland is a rain and wind game location.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Ground Game Piece","synergy_tags":["rushing_yards","ATL_offense"],"positive_correlations":[]}},{"id":"prop__16400__tyler_warren__receptions","player":"Tyler Warren","team":"IND","game":"IND @ PHI","game_slate":"Sunday Early Window","category":"receptions","category_label":"Receptions","stat_type":"receiving","line":"4.5","side":"over","price":"+109","book":"DraftKings/FanDuel (per source article)","analyst":"Adam Burke (VSiN)","source_article_id":16400,"source_url":"https://vsin.com/nfl/nfl-player-prop-bets-for-week-14-from-adam-burke/","rationale":"A modest plus price here, as QB Anthony Richardson was just 14-of-25 in his first start of the season last week against the Giants. It should be noted, though, that Warren had six grabs on nine targets in that one.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receptions","IND_offense"],"positive_correlations":[]}},{"id":"prop__16400__justin_herbert__pass_attempts","player":"Justin Herbert","team":"LAC","game":"LAC @ LV","game_slate":"Sunday Late Window","category":"pass_attempts","category_label":"Pass Attempts","stat_type":"passing","line":"28.5","side":"over","price":"-120","book":"DraftKings/FanDuel (per source article)","analyst":"Adam Burke (VSiN)","source_article_id":16400,"source_url":"https://vsin.com/nfl/nfl-player-prop-bets-for-week-14-from-adam-burke/","rationale":"Interim OC Shane Day has voiced a desire to get Justin Herbert back to being himself. To me, that means reintroducing volume into his game.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"Passing Volume Anchor","synergy_tags":["pass_attempts","LAC_offense"],"positive_correlations":["Omarion Hampton Rushing Yards"]}},{"id":"prop__16402__jameson_williams__receiving_yards","player":"Jameson Williams","team":"DET","game":"TEN @ DET","game_slate":"Sunday Early Window","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"60.5","side":"over","price":"-120","book":"DraftKings/FanDuel (per source article)","analyst":"Josh Shepardson (Sharp Football)","source_article_id":16402,"source_url":"https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-14-2026/","rationale":"Omarion Hampton Over 70.5 Rushing Yards (-114) Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 14 Best Prop Bet: Josh Downs Over 48.5 Receiving Yards (-113) It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursda","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","DET_offense"],"positive_correlations":[]}},{"id":"prop__16402__omarion_hampton__rushing_yards","player":"Omarion Hampton","team":"LAC","game":"LAC @ LV","game_slate":"Sunday Late Window","category":"rushing_yards","category_label":"Rushing Yards","stat_type":"rushing","line":"70.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Josh Shepardson (Sharp Football)","source_article_id":16402,"source_url":"https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-14-2026/","rationale":"Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 14 Best Prop Bet: Josh Downs Over 48.5 Receiving Yards (-113) It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the F","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Ground Game Piece","synergy_tags":["rushing_yards","LAC_offense"],"positive_correlations":["Justin Herbert Pass Attempts"]}},{"id":"prop__16402__josh_downs__receiving_yards","player":"Josh Downs","team":"KC","game":"KC @ CIN","game_slate":"Sunday Early Window","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"48.5","side":"over","price":"-113","book":"DraftKings/FanDuel (per source article)","analyst":"Josh Shepardson (Sharp Football)","source_article_id":16402,"source_url":"https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-14-2026/","rationale":"It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the Fantasy Points Data Suite, Downs had highs with the Chiefs of a 43.5% snap share, 44.4% route participation rate, 20.9% target share, 9 targets, 8 receptions, and 86 receiving yards in Week 13.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","KC_offense"],"positive_correlations":["Josh Downs Receiving Yards"]}},{"id":"prop__16401__matthew_golden__receiving_yards","player":"Matthew Golden","team":"GB","game":"BUF @ GB","game_slate":"Sunday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"70.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Zachary Cohen (VSiN)","source_article_id":16401,"source_url":"https://vsin.com/nfl/bills-vs-packers-predictions-week-14-sunday-night-football-odds-picks-and-player-props/","rationale":"Our OptaAI player prop projections page has Golden finishing with 80.96 receiving yards against this underwhelming Bills secondary. Golden is a little banged up entering this game, but he comes in having just gone for 136 yards in a win over New Orleans.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","GB_offense"],"positive_correlations":["Savion Williams Receiving Yards"]}},{"id":"prop__16394__brock_bowers__receiving_yards","player":"Brock Bowers","team":"LV","game":"LAC @ LV","game_slate":"Sunday Late Window","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"70+","side":"over","price":"+105","book":"DraftKings/FanDuel (per source article)","analyst":"Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)","source_article_id":16394,"source_url":"https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games","rationale":"Been waiting all month to bet Bowers in the Fernando Mendoza starts. He's been laid up with an ankle injury for three weeks, but got healthy over the bye week and is expected to go against the Chargers.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","LV_offense"],"positive_correlations":[]}},{"id":"prop__16394__josh_downs__receiving_yards","player":"Josh Downs","team":"KC","game":"KC @ CIN","game_slate":"Sunday Early Window","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"60+","side":"over","price":"+142","book":"DraftKings/FanDuel (per source article)","analyst":"Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)","source_article_id":16394,"source_url":"https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games","rationale":"Downs' role has been steadily increasing in Kansas City. Over his four weeks as a Kansas City Chief, his route share has climbed from 21% to 33% to 36% to 46%.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","KC_offense"],"positive_correlations":["Josh Downs Receiving Yards"]}},{"id":"prop__16394__savion_williams__receiving_yards","player":"Savion Williams","team":"GB","game":"BUF @ GB","game_slate":"Sunday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"15+","side":"over","price":"+117","book":"DraftKings/FanDuel (per source article)","analyst":"Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)","source_article_id":16394,"source_url":"https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games","rationale":"One of my favorite players to bet this season has been Williams, the Packers' undisputed-but-rarely-targeted WR3. Williams has run a route on 57% of the team's dropbacks since he was activated off IR.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","GB_offense"],"positive_correlations":["Matthew Golden Receiving Yards"]}}];
+  const PREBUILT_CARDS = [{"id":"parlay__LAC_at_LV__lac/lv_stack","title":"LAC/LV Prop Stack SGP (LAC @ LV)","game":"LAC @ LV","game_slate":"Sunday Late Window","type":"same_game_parlay","book":"DraftKings / FanDuel","leg_count":3,"legs":[{"id":"prop__16402__omarion_hampton__rushing_yards","player":"Omarion Hampton","team":"LAC","game":"LAC @ LV","game_slate":"Sunday Late Window","category":"rushing_yards","category_label":"Rushing Yards","stat_type":"rushing","line":"70.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Josh Shepardson (Sharp Football)","source_article_id":16402,"source_url":"https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-14-2026/","rationale":"Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 14 Best Prop Bet: Josh Downs Over 48.5 Receiving Yards (-113) It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the F","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Ground Game Piece","synergy_tags":["rushing_yards","LAC_offense"],"positive_correlations":["Justin Herbert Pass Attempts"]},"selection":"Over 70.5 Rushing Yards"},{"id":"prop__16394__brock_bowers__receiving_yards","player":"Brock Bowers","team":"LV","game":"LAC @ LV","game_slate":"Sunday Late Window","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"70+","side":"over","price":"+105","book":"DraftKings/FanDuel (per source article)","analyst":"Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)","source_article_id":16394,"source_url":"https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games","rationale":"Been waiting all month to bet Bowers in the Fernando Mendoza starts. He's been laid up with an ankle injury for three weeks, but got healthy over the bye week and is expected to go against the Chargers.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","LV_offense"],"positive_correlations":[]},"selection":"Over 70+ Receiving Yards"},{"id":"prop__16400__justin_herbert__pass_attempts","player":"Justin Herbert","team":"LAC","game":"LAC @ LV","game_slate":"Sunday Late Window","category":"pass_attempts","category_label":"Pass Attempts","stat_type":"passing","line":"28.5","side":"over","price":"-120","book":"DraftKings/FanDuel (per source article)","analyst":"Adam Burke (VSiN)","source_article_id":16400,"source_url":"https://vsin.com/nfl/nfl-player-prop-bets-for-week-14-from-adam-burke/","rationale":"Interim OC Shane Day has voiced a desire to get Justin Herbert back to being himself. To me, that means reintroducing volume into his game.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"Passing Volume Anchor","synergy_tags":["pass_attempts","LAC_offense"],"positive_correlations":["Omarion Hampton Rushing Yards"]},"selection":"Over 28.5 Pass Attempts"}],"estimated_odds":"+606","payout_multiplier":"7.05x","payout_on_10":"$70.55","payout_on_25":"$176.38","correlation_rating":"Cross-Team Game Stack","synergy_rationale":"Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Adam Burke (VSiN) for LAC @ LV."},{"id":"parlay__KC_at_CIN__kc_stack","title":"KC Prop Stack SGP (KC @ CIN)","game":"KC @ CIN","game_slate":"Sunday Early Window","type":"same_game_parlay","book":"DraftKings / FanDuel","leg_count":2,"legs":[{"id":"prop__16394__josh_downs__receiving_yards","player":"Josh Downs","team":"KC","game":"KC @ CIN","game_slate":"Sunday Early Window","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"60+","side":"over","price":"+142","book":"DraftKings/FanDuel (per source article)","analyst":"Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)","source_article_id":16394,"source_url":"https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games","rationale":"Downs' role has been steadily increasing in Kansas City. Over his four weeks as a Kansas City Chief, his route share has climbed from 21% to 33% to 36% to 46%.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","KC_offense"],"positive_correlations":["Josh Downs Receiving Yards"]},"selection":"Over 60+ Receiving Yards"},{"id":"prop__16402__josh_downs__receiving_yards","player":"Josh Downs","team":"KC","game":"KC @ CIN","game_slate":"Sunday Early Window","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"48.5","side":"over","price":"-113","book":"DraftKings/FanDuel (per source article)","analyst":"Josh Shepardson (Sharp Football)","source_article_id":16402,"source_url":"https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-14-2026/","rationale":"It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the Fantasy Points Data Suite, Downs had highs with the Chiefs of a 43.5% snap share, 44.4% route participation rate, 20.9% target share, 9 targets, 8 receptions, and 86 receiving yards in Week 13.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","KC_offense"],"positive_correlations":["Josh Downs Receiving Yards"]},"selection":"Over 48.5 Receiving Yards"}],"estimated_odds":"+356","payout_multiplier":"4.56x","payout_on_10":"$45.62","payout_on_25":"$114.05","correlation_rating":"Same-Team Stack","synergy_rationale":"Combines 2 real props extracted this week from Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Josh Shepardson (Sharp Football) for KC @ CIN."},{"id":"parlay__BUF_at_GB__gb_stack","title":"GB Prop Stack SGP (BUF @ GB)","game":"BUF @ GB","game_slate":"Sunday Night Football","type":"same_game_parlay","book":"DraftKings / FanDuel","leg_count":2,"legs":[{"id":"prop__16401__matthew_golden__receiving_yards","player":"Matthew Golden","team":"GB","game":"BUF @ GB","game_slate":"Sunday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"70.5","side":"over","price":"-114","book":"DraftKings/FanDuel (per source article)","analyst":"Zachary Cohen (VSiN)","source_article_id":16401,"source_url":"https://vsin.com/nfl/bills-vs-packers-predictions-week-14-sunday-night-football-odds-picks-and-player-props/","rationale":"Our OptaAI player prop projections page has Golden finishing with 80.96 receiving yards against this underwhelming Bills secondary. Golden is a little banged up entering this game, but he comes in having just gone for 136 yards in a win over New Orleans.","week":14,"tier":1,"tier_label":"Tier 1: Featured Pick","weight":1,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","GB_offense"],"positive_correlations":["Savion Williams Receiving Yards"]},"selection":"Over 70.5 Receiving Yards"},{"id":"prop__16394__savion_williams__receiving_yards","player":"Savion Williams","team":"GB","game":"BUF @ GB","game_slate":"Sunday Night Football","category":"receiving_yards","category_label":"Receiving Yards","stat_type":"receiving","line":"15+","side":"over","price":"+117","book":"DraftKings/FanDuel (per source article)","analyst":"Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)","source_article_id":16394,"source_url":"https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games","rationale":"One of my favorite players to bet this season has been Williams, the Packers' undisputed-but-rarely-targeted WR3. Williams has run a route on 57% of the team's dropbacks since he was activated off IR.","week":14,"tier":2,"tier_label":"Tier 2: Secondary Pick","weight":0.7,"parlay_utility":{"role":"Pass-Catching Piece","synergy_tags":["receiving_yards","GB_offense"],"positive_correlations":["Matthew Golden Receiving Yards"]},"selection":"Over 15+ Receiving Yards"}],"estimated_odds":"+307","payout_multiplier":"4.07x","payout_on_10":"$40.74","payout_on_25":"$101.85","correlation_rating":"Same-Team Stack","synergy_rationale":"Combines 2 real props extracted this week from Zachary Cohen (VSiN), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) for BUF @ GB."}];
   const PROPS_BY_ID = new Map(ALL_PROPS.map(p => [p.id, p]));
 
   let selectedPropIds = new Set();

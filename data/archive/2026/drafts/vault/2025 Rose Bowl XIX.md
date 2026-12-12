@@ -5,8 +5,8 @@ source_system: yahoo-draft-results
 source_type: fantasy-draft
 canonical_status: generated
 title: "Rose Bowl XIX draft 2025"
-created: "2026-10-29T13:00:48.351Z"
-modified: "2026-10-29T13:00:48.351Z"
+created: "2026-12-10T14:03:19.169Z"
+modified: "2026-12-10T14:03:19.169Z"
 season: 2025
 type: "fantasy-draft"
 league: "Rose Bowl XIX"

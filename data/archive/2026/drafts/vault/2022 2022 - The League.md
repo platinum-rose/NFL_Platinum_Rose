@@ -5,8 +5,8 @@ source_system: yahoo-draft-results
 source_type: fantasy-draft
 canonical_status: generated
 title: "2022 - The League draft 2022"
-created: "2026-10-29T13:00:48.576Z"
-modified: "2026-10-29T13:00:48.576Z"
+created: "2026-12-10T14:03:20.454Z"
+modified: "2026-12-10T14:03:20.454Z"
 season: 2022
 type: "fantasy-draft"
 league: "2022 - The League"

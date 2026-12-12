@@ -1,0 +1,115 @@
+{
+  "game": "MIN@GB",
+  "pass": "sides-SAT-RERUN-claude",
+  "generated_at": "2026-11-15T04:22Z",
+  "packet_built_at": "2026-11-15T03:01Z",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "PASS (lean GB -3 +103)",
+      "line": -3,
+      "price": 103,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": -3.25,
+      "edge_pts": 0.25,
+      "playable_to": null,
+      "model_prob": 0.521,
+      "supercontest_candidate": false,
+      "straight_up_winner": "GB",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Line moved MIN +2.5 -> +3 (-119); fair GB -3.25, edge 0.25 pts; sim GB cover 52.1% ex-push"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "total",
+      "selection": "PASS (lean Under 42)",
+      "line": 42,
+      "price": -108,
+      "book": "BKR",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "PASS",
+      "fair_line": 41.5,
+      "edge_pts": 0.5,
+      "playable_to": null,
+      "model_prob": 0.516,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "Sim under 51.6%; Youmans Under 42.5 Sat-new; no move"
+      ],
+      "counter_case": []
+    },
+    {
+      "market": "spread",
+      "selection": "SuperContest MIN +3.5",
+      "line": 3.5,
+      "price": null,
+      "book": "SC",
+      "captured_at": "2026-11-15T03:01Z",
+      "tier": "C",
+      "fair_line": -3.25,
+      "edge_pts": 0.25,
+      "playable_to": null,
+      "model_prob": 0.507,
+      "supercontest_candidate": true,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "SAT delta: KEEP",
+        "SC line still 3.5 hook value vs -3 market"
+      ],
+      "counter_case": []
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 0.75,
+    "total_adj": -0.5,
+    "reasons": [
+      "Friday adjustments carried; no Saturday delta justified a change"
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "SAT fresh BKR line",
+      "inputs": {
+        "margin_adj": 0.75,
+        "total_adj": -0.5
+      }
+    }
+  ],
+  "sources": [
+    "bookmaker-live-2026-11-14-week10.json (7:01 PM PT)",
+    "betonline-live-2026-11-15-week10.json (DOM + Props Builder, 936 builder rows)",
+    "kalshi-props-2026-11-14-week10.json (reference only)",
+    "draftkings-predictions-feed-2026-11-14-week10.json (reference only)",
+    "w10-pull.json (AN splits Sat)",
+    "w10-expert-verified.json",
+    "youtube-extracted-picks-2026-w10.json",
+    "player-availability/latest.json"
+  ],
+  "ambiguities": [],
+  "delta_checklist": [
+    "lines",
+    "prices",
+    "splits",
+    "experts",
+    "injuries",
+    "weather"
+  ],
+  "gate_notes": [
+    "No tickets/stakes; no ledger edits"
+  ]
+}

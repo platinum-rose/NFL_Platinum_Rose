@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "strategy_id": "large-spread-game-state-usage",
+  "status": "pilot",
+  "season": 2026,
+  "purpose": "Track game-state usage hypotheses separately from wagers and recommendations.",
+  "anchor_case": {
+    "week": 11,
+    "game": "Indianapolis Colts at Houston Texans",
+    "event_id": "401873066",
+    "final_score": "HOU 26, IND 3",
+    "observations": {
+      "houston_first_half": { "rushes": 13, "dropbacks": 19 },
+      "houston_second_half": { "rushes": 24, "dropbacks": 10 },
+      "indianapolis_first_half": { "rushes": 11, "dropbacks": 20 },
+      "indianapolis_second_half": { "rushes": 6, "dropbacks": 13 },
+      "houston_rb1": {
+        "player": "David Montgomery",
+        "total_carries": 26,
+        "carries_after_favorite_led_by_14": 15
+      },
+      "houston_rb2": {
+        "player": "Demercado",
+        "total_carries": 5,
+        "carries_after_favorite_led_by_14": 4
+      }
+    },
+    "source": "ESPN final box score and play-by-play"
+  },
+  "thresholds": {
+    "candidate_pregame_spread_at_least": 9.5,
+    "primary_closeout_lead": 14,
+    "rb2_withdrawal_gate_lead": 21
+  },
+  "week_11_candidates": [
+    {
+      "game": "Arizona Cardinals at Kansas City Chiefs",
+      "favorite": "Kansas City Chiefs",
+      "market_snapshot": { "spread": -16, "total": 41, "status": "historical snapshot; non-executable" },
+      "pregame_status": "awaiting fresh Sunday market, availability, starter, and roster validation",
+      "outcome": null
+    },
+    {
+      "game": "Miami Dolphins at Buffalo Bills",
+      "favorite": "Buffalo Bills",
+      "market_snapshot": { "spread": -16, "total": 44.5, "status": "historical snapshot; non-executable" },
+      "pregame_status": "awaiting fresh Sunday market, availability, starter, and roster validation",
+      "outcome": null
+    },
+    {
+      "game": "New Orleans Saints at Chicago Bears",
+      "favorite": "Chicago Bears",
+      "market_snapshot": { "spread": -11.5, "total": 48, "status": "historical snapshot; non-executable" },
+      "pregame_status": "awaiting fresh Sunday market, availability, starter, and roster validation",
+      "outcome": null
+    },
+    {
+      "game": "Las Vegas Raiders at Denver Broncos",
+      "favorite": "Denver Broncos",
+      "market_snapshot": { "spread": -10, "total": 40, "status": "historical snapshot; non-executable" },
+      "pregame_status": "awaiting fresh Sunday market, availability, starter, and roster validation",
+      "outcome": null
+    }
+  ],
+  "required_postgame_fields": [
+    "first_favorite_lead_14",
+    "first_favorite_lead_21",
+    "first_half_rushes_and_dropbacks_by_team",
+    "second_half_rushes_and_dropbacks_by_team",
+    "rb1_carries_before_and_after_lead_14",
+    "rb2_carries_before_and_after_lead_14",
+    "favorite_qb_attempts_and_passing_tds_by_half",
+    "underdog_post_threshold_drives_sacks_turnovers_rushes_passes_and_field_goal_attempts",
+    "final_score_and_availability_notes"
+  ],
+  "evaluation_note": "Assess after the designated Week 11 games are final. This tracker neither recommends nor records wagers."
+}

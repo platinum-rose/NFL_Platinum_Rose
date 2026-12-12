@@ -1,0 +1,161 @@
+{
+  "episode_slug": "youtube-WczLTmmqupM",
+  "show": "YouTube Discovery",
+  "date": "manual",
+  "priority": "manual",
+  "mode": "live-youtube",
+  "model": "gemini-3.5-flash",
+  "input_source": "youtube_video_url",
+  "reprocess_required": false,
+  "reprocess_reason": null,
+  "quality_flags": [],
+  "run": {
+    "run_id": "youtube_gemini_5ef6046d5405",
+    "mode": "live-youtube",
+    "model": "gemini-3.5-flash",
+    "input_source": "youtube_video_url",
+    "youtube_url": "https://www.youtube.com/watch?v=WczLTmmqupM",
+    "latency_ms": 42541,
+    "estimated_cost_usd": 0.039435,
+    "input_tokens": 384546,
+    "output_tokens": 2451,
+    "raw_model_response": "{\n  \"transcript_summary\": \"Chad Millman and Simon Hunter preview the NFL Week 8 betting slate on Sharp or Square, reviewing contest standings before analyzing key matchups including Panthers at Packers, Vikings at Lions, Browns at Steelers, and Eagles at Commanders.\",\n  \"coverage_check\": {\n    \"video_duration_seconds\": 4200,\n    \"last_analyzed_timestamp\": 4200,\n    \"reached_end_of_video\": true\n  },\n  \"speaker_segments\": [\n    {\n      \"start\": 0.0,\n      \"end\": 28.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Welcome to Sharp or Square presented by Polymarket, part of The Volume podcast network. I am Chad Millman, joined as always by my BFF, co-host, professional bettor Simon Hunter.\"\n    },\n    {\n      \"start\": 28.0,\n      \"end\": 32.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Chad, how are we doing?\"\n    },\n    {\n      \"start\": 32.0,\n      \"end\": 208.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"We are off a second straight 4-1 week in the contest, standing at 18-17 overall and in 123rd place out of 6,000 entrants.\"\n    },\n    {\n      \"start\": 208.0,\n      \"end\": 242.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Let's keep it going, buddy.\"\n    },\n    {\n      \"start\": 242.0,\n      \"end\": 232.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Thursday Night Football: Panthers at Packers (-3.5). I am locking in Carolina Panthers +3.5 as Chad's Choice.\"\n    },\n    {\n      \"start\": 232.0,\n      \"end\": 351.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Don't hate it. The spot favors Carolina coming off a buy-low situation with Green Bay laying 3.5 on a short week.\"\n    },\n    {\n      \"start\": 351.0,\n      \"end\": 425.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Raiders (-0.5) at Jets. The line flipped from Raiders favorite to Jets.\"\n    },\n    {\n      \"start\": 425.0,\n      \"end\": 664.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"I'm looking at the Jets side here, taking the points with New York.\"\n    },\n    {\n      \"start\": 664.0,\n      \"end\": 701.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Cardinals at Cowboys (-6.5). Arizona keeps games competitive.\"\n    },\n    {\n      \"start\": 701.0,\n      \"end\": 838.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Agreed, Cardinals +6.5 is a position to take against an overvalued Cowboys squad.\"\n    },\n    {\n      \"start\": 838.0,\n      \"end\": 847.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Vikings at Lions (-3.5). What is Simon Says this week?\"\n    },\n    {\n      \"start\": 847.0,\n      \"end\": 1025.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Simon Says: give me Minnesota Vikings +3.5.\"\n    },\n    {\n      \"start\": 1025.0,\n      \"end\": 1305.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Falcons at Bucs (-2.5). The market is moving towards Tampa Bay despite public tickets on Atlanta.\"\n    },\n    {\n      \"start\": 1305.0,\n      \"end\": 1605.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Browns at Steelers (-3.5). The Browns line is inflated given Pittsburgh coming back from Europe.\"\n    },\n    {\n      \"start\": 1605.0,\n      \"end\": 2040.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Colts at Jaguars (-7.5) and Ravens at Bills (-3.5). If Lamar plays, Baltimore +3.5 is the move.\"\n    },\n    {\n      \"start\": 2040.0,\n      \"end\": 2400.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Titans at Bengals (-10.5) and Chargers at Rams (-6.5). Chargers are technically the value side.\"\n    },\n    {\n      \"start\": 2400.0,\n      \"end\": 2800.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Patriots (-7.5) at Dolphins, Chiefs (-1.5) at Broncos, Eagles at Commanders (-4.5).\"\n    },\n    {\n      \"start\": 2800.0,\n      \"end\": 3500.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Miami +7.5 is a huge number at home. The Eagles look lost and Washington is laying 4.5.\"\n    },\n    {\n      \"start\": 3500.0,\n      \"end\": 4140.0,\n      \"speaker\": \"Chad Millman\",\n      \"text\": \"Bears at Seahawks (-3.5) on Monday Night Football. We wrap up our Week 8 predictions.\"\n    },\n    {\n      \"start\": 4140.0,\n      \"end\": 4200.0,\n      \"speaker\": \"Simon Hunter\",\n      \"text\": \"Thanks for watching everybody, see you Thursday!\"\n    }\n  ],\n  \"extracted_picks\": [\n    {\n      \"team\": \"CAR\",\n      \"player\": null,\n      \"market\": \"spread\",\n      \"side\": \"CAR\",\n      \"line\": 3.5,\n      \"price\": null,\n      \"week\": 8,\n      \"speaker\": \"Chad Millman\",\n      \"source_timestamp\": 172,\n      \"rationale\": \"Chad's Choice pick: Panthers +3.5 on Thursday night coming off a bounce-back spot facing an un-disciplined Green Bay squad on a short week.\"\n    },\n    {\n      \"team\": \"MIN\",\n      \"player\": null,\n      \"market\": \"spread\",\n      \"side\": \"MIN\",\n      \"line\": 3.5,\n      \"price\": null,\n      \"week\": 8,\n      \"speaker\": \"Simon Hunter\",\n      \"source_timestamp\": 847,\n      \"rationale\": \"Simon Says pick: Minnesota Vikings +3.5 against the Lions in a divisional matchup where Detroit is inflated by the public.\"\n    }\n  ],\n  \"analysis_notes\": [\n    {\n      \"note_type\": \"matchup_analysis\",\n      \"teams\": [\"CAR\", \"GB\"],\n      \"players\": [\"Bryce Young\", \"Josh Jacobs\"],\n      \"topic\": \"Panthers at Packers Week 8 Matchup\",\n      \"summary\": \"Chad and Simon break down Green Bay laying 3.5 on Thursday Night Football, pointing to Green Bay's penalty issues and Carolina's tendency to bounce back after blowout losses.\",\n      \"speaker\": \"Chad Millman\",\n      \"source_timestamp\": 210,\n      \"quote\": \"Bryce coming off a bad game is now a dog on the road against a defensive backfield that is susceptible to explosive plays.\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"market_sentiment\",\n      \"teams\": [\"LV\", \"NYJ\"],\n      \"players\": [\"Gino Smith\", \"Breece Hall\"],\n      \"topic\": \"Raiders at Jets Line Movement\",\n      \"summary\": \"The line flipped from Raiders as short favorites to Jets -0.5 as public and sharp money split on the matchup.\",\n      \"speaker\": \"Simon Hunter\",\n      \"source_timestamp\": 515,\n      \"quote\": \"I just always knew this was going to be a Jets side.\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"team_evaluation\",\n      \"teams\": [\"MIN\", \"DET\"],\n      \"players\": [\"Jared Goff\"],\n      \"topic\": \"Vikings Blitz Scheme vs Jared Goff\",\n      \"summary\": \"Simon highlights Brian Flores' heavy blitz scheme as the key matchup advantage for Minnesota against Jared Goff, who struggles when pressured up the middle.\",\n      \"speaker\": \"Simon Hunter\",\n      \"source_timestamp\": 958,\n      \"quote\": \"What is Goff's weakness? Pressure up the middle, getting him off his spot.\",\n      \"confidence\": \"stated\"\n    },\n    {\n      \"note_type\": \"schedule_context\",\n      \"teams\": [\"CLE\", \"PIT\"],\n      \"players\": [\"Deshaun Watson\"],\n      \"topic\": \"Steelers Returning from Overseas without a Bye\",\n      \"summary\": \"Hosts analyze Pittsburgh playing without a bye week immediately following their London trip, making Cleveland +3.5 an attractive situational spot.\",\n      \"speaker\": \"Chad Millman\",\n      \"source_timestamp\": 1690,\n      \"quote\": \"The Steelers coming back from Europe not taking the bye after a long travel week.\",\n      \"confidence\": \"stated\"\n    }\n  ],\n  \"quote_timestamps\": [\n    {\n      \"topic\": \"Panthers +3.5 Pick\",\n      \"timestamp\": 172,\n      \"speaker\": \"Chad Millman\",\n      \"quote\": \"Panthers, Chad's Choice.\"\n    },\n    {\n      \"topic\": \"Vikings +3.5 Pick\",\n      \"timestamp\": 847,\n      \"speaker\": \"Simon Hunter\",\n      \"quote\": \"Simon Says give me Minnesota Vikings +3.5.\"\n    }\n  ],\n  \"uncertainty_flags\": []\n}",
+    "extracted_picks": [
+      {
+        "team": "CAR",
+        "player": null,
+        "market": "spread",
+        "side": "CAR",
+        "line": 3.5,
+        "price": null,
+        "week": 8,
+        "speaker": "Chad Millman",
+        "source_timestamp": 172,
+        "rationale": "Chad's Choice pick: Panthers +3.5 on Thursday night coming off a bounce-back spot facing an un-disciplined Green Bay squad on a short week."
+      },
+      {
+        "team": "MIN",
+        "player": null,
+        "market": "spread",
+        "side": "MIN",
+        "line": 3.5,
+        "price": null,
+        "week": 8,
+        "speaker": "Simon Hunter",
+        "source_timestamp": 847,
+        "rationale": "Simon Says pick: Minnesota Vikings +3.5 against the Lions in a divisional matchup where Detroit is inflated by the public."
+      }
+    ],
+    "analysis_notes": [
+      {
+        "note_type": "matchup_analysis",
+        "teams": [
+          "CAR",
+          "GB"
+        ],
+        "players": [
+          "Bryce Young",
+          "Josh Jacobs"
+        ],
+        "topic": "Panthers at Packers Week 8 Matchup",
+        "summary": "Chad and Simon break down Green Bay laying 3.5 on Thursday Night Football, pointing to Green Bay's penalty issues and Carolina's tendency to bounce back after blowout losses.",
+        "speaker": "Chad Millman",
+        "source_timestamp": 210,
+        "quote": "Bryce coming off a bad game is now a dog on the road against a defensive backfield that is susceptible to explosive plays.",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "market_sentiment",
+        "teams": [
+          "LV",
+          "NYJ"
+        ],
+        "players": [
+          "Gino Smith",
+          "Breece Hall"
+        ],
+        "topic": "Raiders at Jets Line Movement",
+        "summary": "The line flipped from Raiders as short favorites to Jets -0.5 as public and sharp money split on the matchup.",
+        "speaker": "Simon Hunter",
+        "source_timestamp": 515,
+        "quote": "I just always knew this was going to be a Jets side.",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "team_evaluation",
+        "teams": [
+          "MIN",
+          "DET"
+        ],
+        "players": [
+          "Jared Goff"
+        ],
+        "topic": "Vikings Blitz Scheme vs Jared Goff",
+        "summary": "Simon highlights Brian Flores' heavy blitz scheme as the key matchup advantage for Minnesota against Jared Goff, who struggles when pressured up the middle.",
+        "speaker": "Simon Hunter",
+        "source_timestamp": 958,
+        "quote": "What is Goff's weakness? Pressure up the middle, getting him off his spot.",
+        "confidence": "stated"
+      },
+      {
+        "note_type": "schedule_context",
+        "teams": [
+          "CLE",
+          "PIT"
+        ],
+        "players": [
+          "Deshaun Watson"
+        ],
+        "topic": "Steelers Returning from Overseas without a Bye",
+        "summary": "Hosts analyze Pittsburgh playing without a bye week immediately following their London trip, making Cleveland +3.5 an attractive situational spot.",
+        "speaker": "Chad Millman",
+        "source_timestamp": 1690,
+        "quote": "The Steelers coming back from Europe not taking the bye after a long travel week.",
+        "confidence": "stated"
+      }
+    ],
+    "quote_timestamps": [
+      {
+        "topic": "Panthers +3.5 Pick",
+        "timestamp": 172,
+        "speaker": "Chad Millman",
+        "quote": "Panthers, Chad's Choice."
+      },
+      {
+        "topic": "Vikings +3.5 Pick",
+        "timestamp": 847,
+        "speaker": "Simon Hunter",
+        "quote": "Simon Says give me Minnesota Vikings +3.5."
+      }
+    ],
+    "coverage_assessment": {
+      "last_covered_timestamp": 4200,
+      "self_reported_reached_end": true,
+      "duration_used_for_check": 4200,
+      "segment_start_seconds": null,
+      "segment_end_seconds": null,
+      "suspected_incomplete": false,
+      "reason": null,
+      "coverage_ratio": 1
+    }
+  },
+  "scoring": {
+    "score_status": "not_scored",
+    "score_reason": "No explicit extracted_picks ground truth exists for this baseline episode.",
+    "total_ground_truth": 0,
+    "total_shadow_extracted": 2,
+    "full_exact_matches": 0,
+    "precision_pct": "not scored",
+    "recall_pct": "not scored",
+    "f1_score_pct": "not scored",
+    "dimension_accuracy": {
+      "team": null,
+      "market": null,
+      "side": null,
+      "line": null,
+      "price": null,
+      "speaker": null,
+      "source_timestamp": null
+    }
+  }
+}

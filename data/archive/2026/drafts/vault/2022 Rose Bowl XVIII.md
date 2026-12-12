@@ -5,8 +5,8 @@ source_system: yahoo-draft-results
 source_type: fantasy-draft
 canonical_status: generated
 title: "Rose Bowl XVIII draft 2022"
-created: "2026-10-29T13:00:48.612Z"
-modified: "2026-10-29T13:00:48.612Z"
+created: "2026-12-10T14:03:20.665Z"
+modified: "2026-12-10T14:03:20.665Z"
 season: 2022
 type: "fantasy-draft"
 league: "Rose Bowl XVIII"

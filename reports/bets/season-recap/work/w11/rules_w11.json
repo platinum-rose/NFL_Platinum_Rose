@@ -1,0 +1,444 @@
+{
+ "week": 11,
+ "checked": [
+  {
+   "id": "C3",
+   "text": "Prefer rushing-lane legs; receiving props at the lowest rung offered",
+   "check": "lane_pref",
+   "effective_week": 9,
+   "followed": false,
+   "violations": [
+    {
+     "id": "bet_20261119_betonline_1016875939_tnf_4leg_jones_int_td_hutch3_schultz30",
+     "num": "1016875939",
+     "title": "TNF BEO 4-leg prop parlay (Island Tier 1): Jones 1+ INT / Jones 1+ pass TD / Hutchinson 3+ rec / Schultz 30+ rec yds",
+     "why": "Xavier Hutchinson rec 3 (lowest seen 2.5)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261119_dkp_4pick_tnf_taylor60_hutch3_lassiter4_bullock3_boost",
+     "num": null,
+     "title": "TNF DK 4-pick (Island Tier 2, promo, +20% boost): Taylor 60+ rush / Hutchinson 3+ rec / Lassiter 4+ tkl / Bullock 3+ tkl",
+     "why": "Xavier Hutchinson rec 3 (lowest seen 2.5)",
+     "stake": 9.94,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_8pick_65491825_coleman20_colemanatd_mccarthyint_sanders2fg_cmcatd_tuten_reese8_chaseatd",
+     "num": "65491825",
+     "title": "DK 8-pick: Coleman 20+ rec yds / Coleman ATD / McCarthy 1+ INT / Sanders 2+ FG / McCaffrey ATD / Tuten ATD / Reese 8+ T+A / Ja'Marr Chase ATD",
+     "why": "Jonah Coleman rec_yds 20 (lowest seen 12)",
+     "stake": 19.99,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_8pick_snf_deebo20_kittle40_cmc4rec_reichard2fg_cousins_int_purdy2td_cmc_atd_jones2rec",
+     "num": null,
+     "title": "DK 8-pick SNF: Deebo 20+ rec yds / Kittle 40+ rec yds / McCaffrey 4+ rec / Reichard 2+ FG / Cousins 1+ INT / Purdy 2+ pass TD / McCaffrey ATD / Aaron Jones 2+ rec",
+     "why": "Deebo Samuel Sr. rec_yds 20 (lowest seen 16)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_dkp_6pick_mnf_daniels_int_brown4rec_knight8ta_higgins_atd_diggs_atd_styles9ta_boost20",
+     "num": null,
+     "title": "MNF DKP 6-pick combo 1.8% + 20% profit boost: Daniels 1+ INT / Brown 4+ rec / Knight 8+ T+A / Higgins ATD / Diggs ATD / Styles 9+ T+A",
+     "why": "Chase Brown rec 4 (lowest seen 3)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    }
+   ],
+   "violators": {
+    "tickets": 5,
+    "won": 0,
+    "staked": 59.93,
+    "returned": 0.0,
+    "net": -59.93
+   },
+   "compliant": {
+    "tickets": 28,
+    "won": 1,
+    "staked": 374.68,
+    "returned": 20.01,
+    "net": -354.67
+   },
+   "before_rule": {
+    "tickets": 21,
+    "won": 0,
+    "staked": 142.17,
+    "returned": 0.0,
+    "net": -142.17
+   },
+   "verdict": "broken on 5 cash ticket(s): 0 won, net -59.93 vs compliant net -354.67"
+  },
+  {
+   "id": "C4",
+   "text": "No totals or same-team prop stacks on a shaky-QB game until inactives are out",
+   "check": "shaky_qb",
+   "effective_week": 9,
+   "followed": true,
+   "violations": [],
+   "violators": {
+    "tickets": 0,
+    "won": 0,
+    "staked": 0,
+    "returned": 0,
+    "net": 0
+   },
+   "compliant": {
+    "tickets": 33,
+    "won": 1,
+    "staked": 434.61,
+    "returned": 20.01,
+    "net": -414.6
+   },
+   "before_rule": {
+    "tickets": 0,
+    "won": 0,
+    "staked": 0,
+    "returned": 0,
+    "net": 0
+   },
+   "verdict": "followed"
+  },
+  {
+   "id": "S1",
+   "text": "Cash tickets max 4 legs; 5-6 legs only on DraftKings Predictions; 7+ promo only. A round robin counts its combination size. Cash tickets and the Alejandro split are built from the core four (QB INT, passing TDs, receptions, tackles), 3-4 legs at +300 to +600; on 3-4 leg tickets take rushing-yard milestones one notch lower. Island cash only at +400 to +1500; Island Tiers 2-3 promo only.",
+   "check": "max_legs",
+   "effective_week": 11,
+   "followed": false,
+   "violations": [
+    {
+     "id": "bet_20261116_bkr_9team_open1_jax_lac_hou_chi_det_sf_den_cin_andy_solo",
+     "num": null,
+     "title": "BKR 9-team longshot parlay with 1 open spot: JAX -6 / LAC ML +201 / HOU -9.5 / CHI ML / DET ML / SF ML / DEN ML / CIN ML / OPEN",
+     "why": "8 legs (limit 4)",
+     "stake": 15.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261119_dkp_7pick_tnf_stroud290_collins_atd_7rec_pitre5ta_boutte20_shrader_fg_hou_ml_boost",
+     "num": null,
+     "title": "TNF DK 7-pick (Island Tier 3 moonshot, promo, +20% combo boost): Stroud 290+ / Collins ATD + 7+ rec / Pitre 5+ T+A / Boutte 20+ / Shrader 1+ FG / HOU ML",
+     "why": "7 legs (limit 6 on DKP)",
+     "stake": 9.98,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261119_bkr_7team_open1_ind125_was7_min4_jaxml_detml_chiml",
+     "num": null,
+     "title": "Bookmaker 7-Team Parlay (1 open spot): IND +12.5 / WAS +7 / MIN +4 / JAX ML / DET ML / CHI ML",
+     "why": "6 legs (limit 4)",
+     "stake": 15.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261119_dkp_8pick_tnf_taylor13_montgomerytd_jonesint_dell30_fairbairn2_taylortd_collins70_taylor52",
+     "num": null,
+     "title": "TNF DK 8-pick combo: Taylor 13+ carries / Montgomery ATD / Jones 1+ INT / Dell 30+ rec yds / Fairbairn 2+ FG / Taylor ATD / Collins 70+ rec yds / Taylor O52.5 rush yds",
+     "why": "8 legs (limit 6 on DKP)",
+     "stake": 9.99,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_8pick_atd_swift_pollard_warren_henry_tuten_irving_sf_jax_ml",
+     "num": null,
+     "title": "DK 8-pick: Swift / Pollard / Warren / Henry / Tuten / Irving ATD + SF ML + JAX ML",
+     "why": "8 legs (limit 6 on DKP)",
+     "stake": 9.99,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_7pick_swift_atd_irving70_ward230_emmett_atd_tuten_atd_coleman60_sf_ml_boost",
+     "num": null,
+     "title": "DK 7-pick (+10% boost): Swift ATD / Irving 70+ rush / Ward 230+ pass / Emmett Johnson ATD / Tuten ATD / Coleman 60+ rush / SF ML",
+     "why": "7 legs (limit 6 on DKP)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_bkr_5team_open1_mia165_ten8_jax6_sf3",
+     "num": null,
+     "title": "Bookmaker 5-Team Parlay (open spot filled): MIA +16.5 / TEN +8 / JAX -6 / SF -3 / TB +10 (live)",
+     "why": "5 legs (limit 4)",
+     "stake": 15.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_8pick_65491825_coleman20_colemanatd_mccarthyint_sanders2fg_cmcatd_tuten_reese8_chaseatd",
+     "num": "65491825",
+     "title": "DK 8-pick: Coleman 20+ rec yds / Coleman ATD / McCarthy 1+ INT / Sanders 2+ FG / McCaffrey ATD / Tuten ATD / Reese 8+ T+A / Ja'Marr Chase ATD",
+     "why": "8 legs (limit 6 on DKP)",
+     "stake": 19.99,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_beo_1017944382_8leg_deebo16_jefferson_td_pwash_td_bech2_likely_td_coleman12_reese8_nabers_u685",
+     "num": "1017944382-1",
+     "title": "BetOnline 8-leg prop parlay: Deebo 16+ rec yds / Jefferson TD / P. Washington TD / Bech 2+ rec / Likely TD / Coleman 12+ rec yds / Reese 8+ T+A / Nabers U68.5 rec yds",
+     "why": "8 legs (limit 4)",
+     "stake": 6.63,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_bkr_6team_det3_jax_ml_lv11_mia17_car_ml_arikc_u43",
+     "num": null,
+     "title": "Bookmaker 6-Team Parlay: DET -3 / JAX ML / LV +11 / MIA +17 (push) / CAR ML / ARI-KC U43",
+     "why": "6 legs (limit 4)",
+     "stake": 25.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_8pick_snf_deebo20_kittle40_cmc4rec_reichard2fg_cousins_int_purdy2td_cmc_atd_jones2rec",
+     "num": null,
+     "title": "DK 8-pick SNF: Deebo 20+ rec yds / Kittle 40+ rec yds / McCaffrey 4+ rec / Reichard 2+ FG / Cousins 1+ INT / Purdy 2+ pass TD / McCaffrey ATD / Aaron Jones 2+ rec",
+     "why": "8 legs (limit 6 on DKP)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_fdp_mnf_sgc5_cin_ml_daniels200_higgins5rec_brown3rec_burrow2td",
+     "num": null,
+     "title": "MNF FDP 5-leg Same Game Combo 5.05x (cash, FDP balance): CIN ML / Daniels 200+ pass yds / Higgins 5+ rec / Brown 3+ rec / Burrow 2+ pass TD",
+     "why": "5 legs (limit 4)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_dkp_8pick_mnf_perine_atd_okonkwo4_carter8ta_brown40ry_awilliams3_jcm30ry_luvu8ta_daniels_atd",
+     "num": null,
+     "title": "MNF DKP 8-pick combo 0.5%: Perine ATD / Okonkwo 4+ rec / Carter 8+ T+A / Brown 40+ rush yds / A. Williams 3+ rec / Croskey-Merritt 30+ rush yds / Luvu 8+ T+A / Daniels ATD",
+     "why": "8 legs (limit 6 on DKP)",
+     "stake": 8.5,
+     "returned": 0.0,
+     "result": "loss"
+    }
+   ],
+   "violators": {
+    "tickets": 13,
+    "won": 0,
+    "staked": 165.08,
+    "returned": 0.0,
+    "net": -165.08
+   },
+   "compliant": {
+    "tickets": 20,
+    "won": 1,
+    "staked": 269.53,
+    "returned": 20.01,
+    "net": -249.52
+   },
+   "before_rule": {
+    "tickets": 185,
+    "won": 3,
+    "staked": 1840.48,
+    "returned": 1888.9,
+    "net": 48.42
+   },
+   "verdict": "broken on 13 cash ticket(s): 0 won, net -165.08 vs compliant net -249.52"
+  },
+  {
+   "id": "S5",
+   "text": "At most 2 tickets per slate on one player (any stat) or one game total.",
+   "check": "player_cap",
+   "effective_week": 11,
+   "followed": false,
+   "violations": [
+    {
+     "id": "bet_20261119_fdp_tnf_nico_collins_atd_01a1f65650317f2da05c8ac32935e36a",
+     "num": null,
+     "title": "FanDuel Predicts: Nico Collins Anytime TD",
+     "why": "nico collins on ticket #3 of 3 (11/19/2026)",
+     "stake": 10.0,
+     "returned": 20.01,
+     "result": "win"
+    },
+    {
+     "id": "bet_20261122_dkp_7pick_swift_atd_irving70_ward230_emmett_atd_tuten_atd_coleman60_sf_ml_boost",
+     "num": null,
+     "title": "DK 7-pick (+10% boost): Swift ATD / Irving 70+ rush / Ward 230+ pass / Emmett Johnson ATD / Tuten ATD / Coleman 60+ rush / SF ML",
+     "why": "dandre swift on ticket #3 of 3 (11/22/2026)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_3pick_ftd_breece_hall_tuten_coleman",
+     "num": null,
+     "title": "DK 3-pick First TD: Breece Hall / Bhayshul Tuten / Jonah Coleman",
+     "why": "bhayshul tuten on ticket #4 of 4 (11/22/2026); jonah coleman on ticket #3 of 5 (11/22/2026)",
+     "stake": 5.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_8pick_65491825_coleman20_colemanatd_mccarthyint_sanders2fg_cmcatd_tuten_reese8_chaseatd",
+     "num": "65491825",
+     "title": "DK 8-pick: Coleman 20+ rec yds / Coleman ATD / McCarthy 1+ INT / Sanders 2+ FG / McCaffrey ATD / Tuten ATD / Reese 8+ T+A / Ja'Marr Chase ATD",
+     "why": "bhayshul tuten on ticket #3 of 4 (11/22/2026)",
+     "stake": 19.99,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_beo_1017944382_8leg_deebo16_jefferson_td_pwash_td_bech2_likely_td_coleman12_reese8_nabers_u685",
+     "num": "1017944382-1",
+     "title": "BetOnline 8-leg prop parlay: Deebo 16+ rec yds / Jefferson TD / P. Washington TD / Bech 2+ rec / Likely TD / Coleman 12+ rec yds / Reese 8+ T+A / Nabers U68.5 rec yds",
+     "why": "jonah coleman on ticket #4 of 5 (11/22/2026)",
+     "stake": 6.63,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_6pick_bonitto_sack_gay2fg_coleman_atd_coleman60_herbert_int_hall_atd",
+     "num": null,
+     "title": "DK 6-pick: Bonitto 0.5+ sacks / Gay 2+ FG / Coleman ATD / Coleman 60+ rush / Herbert 1+ INT / Breece Hall ATD",
+     "why": "jonah coleman on ticket #5 of 5 (11/22/2026)",
+     "stake": 9.98,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261122_dkp_8pick_snf_deebo20_kittle40_cmc4rec_reichard2fg_cousins_int_purdy2td_cmc_atd_jones2rec",
+     "num": null,
+     "title": "DK 8-pick SNF: Deebo 20+ rec yds / Kittle 40+ rec yds / McCaffrey 4+ rec / Reichard 2+ FG / Cousins 1+ INT / Purdy 2+ pass TD / McCaffrey ATD / Aaron Jones 2+ rec",
+     "why": "deebo samuel on ticket #3 of 3 (11/22/2026)",
+     "stake": 10.0,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_dkp_8pick_mnf_perine_atd_okonkwo4_carter8ta_brown40ry_awilliams3_jcm30ry_luvu8ta_daniels_atd",
+     "num": null,
+     "title": "MNF DKP 8-pick combo 0.5%: Perine ATD / Okonkwo 4+ rec / Carter 8+ T+A / Brown 40+ rush yds / A. Williams 3+ rec / Croskey-Merritt 30+ rush yds / Luvu 8+ T+A / Daniels ATD",
+     "why": "jayden daniels on ticket #3 of 4 (11/23/2026); chase brown on ticket #3 of 4 (11/23/2026)",
+     "stake": 8.5,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_dkp_3pick_mnf_higgins5rec_chase8rec_burrow3td",
+     "num": "66409419",
+     "title": "MNF DKP 3-pick combo 24%: Higgins 5+ rec / Chase 8+ rec / Burrow 3+ pass TD",
+     "why": "tee higgins on ticket #3 of 5 (11/23/2026)",
+     "stake": 9.99,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_dkp_5pick_mnf_stevens2fg_daniels200py_okonkwo4_higgins_atd_diggs_atd",
+     "num": "66418297",
+     "title": "MNF DKP 5-pick combo 4.6%: Stevens 2+ FG / Daniels 200+ pass yds / Okonkwo 4+ rec / Higgins ATD / Diggs ATD",
+     "why": "jayden daniels on ticket #4 of 4 (11/23/2026); tee higgins on ticket #4 of 5 (11/23/2026)",
+     "stake": 9.97,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_dkp_3pick_mnf_mcpherson2fg_brown40ry_jcm30ry",
+     "num": "66415938",
+     "title": "MNF DKP 3-pick combo 20%: McPherson 2+ FG / Chase Brown 40+ rush yds / Croskey-Merritt 30+ rush yds",
+     "why": "chase brown on ticket #4 of 4 (11/23/2026)",
+     "stake": 9.86,
+     "returned": 0.0,
+     "result": "loss"
+    },
+    {
+     "id": "bet_20261123_sgp3_mnf_cin_ml_higgins_atd_diggs_atd",
+     "num": null,
+     "title": "MNF 3-leg SGP +507: CIN ML / Higgins ATD / Diggs ATD",
+     "why": "tee higgins on ticket #5 of 5 (11/23/2026); stefon diggs on ticket #3 of 3 (11/23/2026)",
+     "stake": 30.0,
+     "returned": 0.0,
+     "result": "loss"
+    }
+   ],
+   "violators": {
+    "tickets": 12,
+    "won": 1,
+    "staked": 139.92,
+    "returned": 20.01,
+    "net": -119.91
+   },
+   "compliant": {
+    "tickets": 21,
+    "won": 0,
+    "staked": 294.69,
+    "returned": 0.0,
+    "net": -294.69
+   },
+   "before_rule": {
+    "tickets": 77,
+    "won": 4,
+    "staked": 863.35,
+    "returned": 998.7,
+    "net": 135.35
+   },
+   "verdict": "broken on 12 cash ticket(s): 1 won, net -119.91 vs compliant net -294.69"
+  },
+  {
+   "id": "S6",
+   "text": "Expert sides/MLs/teasers, best bets, Action Network, Ross Tucker, VSiN context only; expert totals flag only; splits/public fade never a reason.",
+   "check": "manual",
+   "effective_week": 11,
+   "followed": null,
+   "verdict": "check by hand: followed? helped?"
+  },
+  {
+   "id": "S14",
+   "text": "Spread PLAY needs a 2+ pt fair-line edge vs BKR (flat-stake straight bet); otherwise LEAN. Every game gets a side LEAN and a total LEAN every week; a LEAN is never a cash parlay leg.",
+   "check": "manual",
+   "effective_week": 11,
+   "followed": null,
+   "verdict": "check by hand: followed? helped?"
+  },
+  {
+   "id": "S20",
+   "text": "No A/B/C tiers: PLAY/LEAN/PASS with edge + basis on every line; props PLAY at 4+ pts over no-vig; probabilities shrunk halfway to the market. Props Unders first: an Over needs a named volume reason (core-four Overs exempt).",
+   "check": "manual",
+   "effective_week": 11,
+   "followed": null,
+   "verdict": "check by hand: followed? helped?"
+  },
+  {
+   "id": "S22",
+   "text": "Model fair total is not a reason. Under PLAY needs wind 15+ km/h or a named QB downgrade; Over PLAY needs a named non-model reason; otherwise LEAN.",
+   "check": "manual",
+   "effective_week": 11,
+   "followed": null,
+   "verdict": "check by hand: followed? helped?"
+  }
+ ],
+ "proposed_for_next_week": [
+  {
+   "id": "R11-2",
+   "text": "Island games: at most 6 real tickets per game, 2-3 legs each; Tier 1 carries no leg that needs the favourite to win or cover.",
+   "check": "max_legs",
+   "params": {},
+   "why": "W11 post-mortem (reports/bets/2026-w11-postmortem.md): Island SGP ladders 0/14 (-$158.06): TNF and MNF tiers all leaned one script.",
+   "status": "proposed",
+   "proposed_week": 11,
+   "effective_week": 13,
+   "note": "Filed outside the 3-per-week propose cap (W11 slots used by S-rules); week fields set by hand 2026-11-24. | W12 (Thanksgiving holiday week) one-off exception: Andy 2026-11-25 11:24 AM PT deferred enforcement to week 13; W12 tickets exempt."
+  }
+ ],
+ "cash_tickets": 33
+}

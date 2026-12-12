@@ -6,6 +6,8 @@ Built: Tue 2026-11-24 ~12:15 PM PT (Claude). Thanksgiving opener, Ford Field, Th
 
 **Line (conflicting, capture before use).** Fox Sports Thanksgiving board: DET −2.5, ML DET −126 / CHI +108, O/U 53.5. Cleatz early snapshot: DET −2.5 (−115) / CHI +2.5 (−105), 52.5, ML DET −142 / CHI +120. The spread agrees and the total is 1 pt apart. Take the live Bookmaker/BetOnline number before building. W11 lesson: model totals ran +4.1 high, so there's no over lean from the numbers alone (S22).
 
+**RE-PRICE (Claude Team 2, Tue 11-24 ~3:20 PM PT) — supersedes the line paragraph above.** Bookmaker 11-24: **CHI −2 at DET, ML CHI −134 / DET +114–119, total 55.5** (de-vig CHI 55.1%; CBS pool 51% CHI). The web lines above (DET −2.5, 52.5/53.5) are stale. Consequences: (a) **DET is now the dog** → the Gibbs "favourite" flag no longer applies; Gibbs ATD/yards are dog-script legs (run volume can still shrink if DET trails). (b) **CHI is the favourite** → Swift ATD and CHI run legs are now the favourite-dependent ones (keep out of Tier 1 if R11-2 is accepted). (c) Total 55.5 is the highest on the board, ~2–3 pts over the web number — yardage overs are partly priced in; re-check every prop price against the live total. Scratch model: CHI 55.2% = market (no side lean).
+
 ## Roster gate (strict) — PASS
 `npm run roster:vet -- --week 12 --date 2026-11-24 --fetch --strict --card <gate list>` → PASS, ESPN rosters 2026-11-24T03:01Z (2,569 players). **The first pass BLOCKED two memory names: DJ Moore (now BUF) and David Montgomery (now HOU).** Both were dropped and neither is used anywhere below. Gate caveat: plain-name rows only get team-checked (legs resolved = 0). Injury status below comes from `data/player-availability/latest.json` (latest event per player, thru 11/24).
 
@@ -62,12 +64,12 @@ Pre-card note: any Gibbs yardage leg needs a Gibbs ATD leg or a stated reason. S
 ## Prop leads (for the island stacks; Andy places, nothing logged)
 | Game | Leg | §3a basis | Flags |
 |---|---|---|---|
-| CHI@DET | Jahmyr Gibbs anytime TD | #5 RUN EDGE; #6 21 inside-5 carries, 13 TD | DET is the favourite → keep out of Tier 1 if R11-2 is accepted |
+| CHI@DET | Jahmyr Gibbs anytime TD | #5 RUN EDGE; #6 21 inside-5 carries, 13 TD | DET is now the DOG (re-price 11-24) → Tier 1 eligible; script risk if DET trails |
 | CHI@DET | Jahmyr Gibbs over rush yds | #5 DET 4.73 vs CHI allows 4.21 | script-dependent; pair with the ATD (#6) |
 | CHI@DET | Colston Loveland over rec yds | #2 FAVOURED (+13%); #1 DET middle 0.556; #4 DET 74 TE yds/g; DET LBs on IR | alignment: manual |
 | CHI@DET | Colston Loveland anytime TD | #4 LOOK (DET 1st in TE TDs allowed); Kmet IR | price-dependent |
 | CHI@DET | Luther Burden III over receptions / rec yds | 22 targets last 3; 3.28 YPRR vs two-high; DET middle soft | #2 neutral (+9%); alignment: manual |
-| CHI@DET | D'Andre Swift anytime TD | #6 goal-line lead (19 inside-5) | #5 neutral → price only |
+| CHI@DET | D'Andre Swift anytime TD | #6 goal-line lead (19 inside-5) | #5 neutral → price only; CHI now the favourite → keep out of Tier 1 under R11-2 |
 | CHI@DET | Sam LaPorta over rec yds | CHI blitzes 34.3%, LaPorta 0.62 EPA/target vs blitz | #4 fails (no TE leak) → tiebreaker only, no TE TD |
 | CHI@DET | Amon-Ra St. Brown over receptions | 2.71 YPRR vs man; CHI slot CB Gordon OUT | #2 neutral (+3%); alignment: manual |
 

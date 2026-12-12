@@ -332,6 +332,16 @@ async function runCadence(day) {
       await run('node', ['scripts/build-alpha-data-packet.js']);
       break;
 
+    case 'orphans': {
+      // 2026-11-29 (Andy): Friday and Saturday nights (Saturday covers holiday/late-season Saturday games). Pending legs on already-busted tickets (e.g. a holiday ticket's Sunday legs)
+      // are Andy's reads for the coming slate; surface them before the weekend card is built. Local read of the ledger only.
+      const oWeek = getNFLWeekInfo(new Date()).week;
+      const oOut = `reports/bets/2026-w${String(oWeek).padStart(2, '0')}-orphan-legs.md`;
+      console.log(`${c.cyan}1. Orphaned legs for Week ${oWeek} -> ${oOut}...${c.reset}`);
+      await run(repoPython(), ['scripts/analysis/orphan_legs.py', '--week', String(oWeek), '--out', oOut]);
+      break;
+    }
+
     case 'saturday':
       // 2026-11-17 (Andy, audit decision 10): refresh article review and props intel BEFORE the Saturday
       // synthesis queue (W10's used an 83-hour-old review). build-game-synthesis-queue.py now refuses
@@ -375,7 +385,7 @@ async function runCadence(day) {
       break;
 
     default:
-      console.log(`${c.red}Unknown cadence day: ${day}. Use: tuesday, wednesday, wednesday-pm, thursday, friday, saturday, sunday, monday, prediction-markets, postmortem, futures.${c.reset}`);
+      console.log(`${c.red}Unknown cadence day: ${day}. Use: tuesday, wednesday, wednesday-pm, thursday, friday, saturday, sunday, monday, prediction-markets, postmortem, futures, orphans.${c.reset}`);
   }
 
   return results.every(Boolean);
@@ -502,6 +512,7 @@ Usage:
   node scripts/toolbox.mjs --cadence sunday --no-launch   # build the tracker without opening a browser (scheduled runs)
   node scripts/toolbox.mjs --cadence postmortem [--week 9] [--force] [--no-page]   # weekly post-mortem (also step 8 of tuesday)
   node scripts/toolbox.mjs --cadence futures         # BetOnline futures snapshot (also step 9 of tuesday)
+  node scripts/toolbox.mjs --cadence orphans         # orphaned legs (pending legs on busted tickets); scheduled Fri + Sat 21:30
   node scripts/toolbox.mjs --generate-tracker       # Generates public/live-tracker-sunday.html
   node scripts/toolbox.mjs --launch-tracker         # Launches sunday tracker in browser
   node scripts/toolbox.mjs --reconcile [--dry-run]  # Grades wagers and reconciles split ledger

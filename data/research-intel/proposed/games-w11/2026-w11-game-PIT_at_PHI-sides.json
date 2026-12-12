@@ -1,0 +1,201 @@
+{
+  "game": "PIT@PHI",
+  "pass_type": "sides",
+  "generated_at": "2026-11-20T16:47:53.697525-08:00",
+  "packet_built_at": "2026-11-20T15:08:03.908205+00:00",
+  "status": "friday_provisional",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "PHI +5",
+      "line": 5,
+      "price": -113,
+      "book": "Bookmaker",
+      "captured_at": "2026-11-19T21:02:10.099Z",
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": true,
+      "straight_up_winner": "PIT",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "Philadelphia +5 is the captured Bookmaker lean. The contest +4.5 gives one point against Friday DraftKings +3.5 and matches FanDuel. It also gives back half a point to the saved Bookmaker number. Under 38 is a low-confidence lean since weak Philadelphia rushing supports fewer quality drives but short fields can make the scoring less dependent on drive efficiency."
+      ],
+      "counter_case": "If Pittsburgh's front forces punts and its offensive line holds up, the favorite can turn a low-scoring game into a clear cover. If Philadelphia hits scramble gains and the two defenses allow short-field points, the total can clear even with modest yardage. Matt Perrault discussed Philadelphia +4.5. Steve Fezzik and Ross Tucker discussed Under 38.5, a half point better for an Under than the Bookmaker capture."
+    },
+    {
+      "market": "total",
+      "selection": "Under 38",
+      "line": 38,
+      "price": -113,
+      "book": "Bookmaker",
+      "captured_at": "2026-11-19T21:02:10.099Z",
+      "tier": "LEAN",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "Philadelphia +5 is the captured Bookmaker lean. The contest +4.5 gives one point against Friday DraftKings +3.5 and matches FanDuel. It also gives back half a point to the saved Bookmaker number. Under 38 is a low-confidence lean since weak Philadelphia rushing supports fewer quality drives but short fields can make the scoring less dependent on drive efficiency."
+      ],
+      "counter_case": "If Pittsburgh's front forces punts and its offensive line holds up, the favorite can turn a low-scoring game into a clear cover. If Philadelphia hits scramble gains and the two defenses allow short-field points, the total can clear even with modest yardage. Matt Perrault discussed Philadelphia +4.5. Steve Fezzik and Ross Tucker discussed Under 38.5, a half point better for an Under than the Bookmaker capture."
+    },
+    {
+      "market": "moneyline",
+      "selection": "PIT",
+      "line": null,
+      "price": null,
+      "book": null,
+      "captured_at": null,
+      "tier": "PASS",
+      "basis": "matchup",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": null,
+      "model_prob_raw": null,
+      "model_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "PIT",
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "execution_eligible": false,
+      "reasons": [
+        "Straight-up preference only. No value assessment or quoted ticket."
+      ],
+      "counter_case": "If Pittsburgh's front forces punts and its offensive line holds up, the favorite can turn a low-scoring game into a clear cover. If Philadelphia hits scramble gains and the two defenses allow short-field points, the total can clear even with modest yardage. Matt Perrault discussed Philadelphia +4.5. Steve Fezzik and Ross Tucker discussed Under 38.5, a half point better for an Under than the Bookmaker capture."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": null,
+    "total_adj": null,
+    "reasons": [
+      "Independent fair line unavailable. Score reference is market-implied."
+    ]
+  },
+  "sim_runs": [],
+  "sources": [
+    {
+      "path": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json",
+      "evidence_date": "2026-11-20T23:00:11.532Z"
+    },
+    {
+      "path": "data/generated/master-intel/w11-pull.json",
+      "evidence_date": "2026-11-20T05:44:24.062Z"
+    },
+    {
+      "path": "data/intel/extracted/2026-w11-primer-intel.json",
+      "evidence_date": "2026-11-20T05:34:18.920Z"
+    },
+    {
+      "path": "data/player-availability/latest.json",
+      "evidence_date": "2026-11-20 local availability snapshot, individual reports dated in text"
+    },
+    {
+      "path": "data/projected-starters/2026/latest.json",
+      "evidence_date": "2026-11-20 projected snapshot"
+    },
+    {
+      "path": "data/generated/player-usage-trends-2026.json",
+      "evidence_date": "2026-11-17T18:00:27.353Z"
+    },
+    {
+      "path": "data/nfl-rosters/espn-full-rosters-latest.json",
+      "evidence_date": "2026-11-20T05:35:06.971167+00:00"
+    },
+    {
+      "path": "data/generated/master-intel/w11-roster-vet.json",
+      "evidence_date": "2026-11-20T05:35:06.971167+00:00"
+    },
+    {
+      "path": "data/secondary-matchups/secondary-matchup-vulnerability-2026-w11.json",
+      "evidence_date": "2026-11-20T05:36:01.786770+00:00"
+    },
+    {
+      "path": "data/generated/props/bookmaker-live-2026-11-19-week11.json",
+      "evidence_date": "2026-11-19T21:01:11.138Z"
+    },
+    {
+      "path": "data/generated/props/draftkings-predictions-feed-2026-11-19-week11.json",
+      "evidence_date": "2026-11-19T21:12:27.168Z"
+    },
+    {
+      "path": "data/supercontest/week-11-lines.json",
+      "evidence_date": "2026-11-20T01:49:33.703Z"
+    },
+    {
+      "path": "data/supercontest/live-market-comparison.json",
+      "evidence_date": "2026-11-20T22:00:00.000Z"
+    },
+    {
+      "path": "data/prediction-markets/cross-market-coherence-latest.json",
+      "evidence_date": "2026-11-20T23:01:14.824Z"
+    },
+    {
+      "path": "data/odds/actionnetwork-openers-2026-w11.json",
+      "evidence_date": "2026-11-15 opening cutoff"
+    },
+    {
+      "path": "data/vault-seed/manual/grok-week11-threads/grok-twitter-picks-2026-11-20.csv",
+      "evidence_date": "2026-11-20 extraction, original 2026-11-18"
+    },
+    {
+      "path": "data/intel/articles/2026-w11/bookmark-text-intelligence-digest.md",
+      "evidence_date": "2026-11-20"
+    },
+    {
+      "path": "data/podcasts/youtube-extracted-picks-2026-w11.json",
+      "evidence_date": "2026-11-18 local extraction"
+    },
+    {
+      "path": "reports/intel/gates/w11-final-gate-friday.json",
+      "evidence_date": "2026-11-20T16:38:33.317275-08:00"
+    },
+    {
+      "path": "data/generated/props/bookmaker-live-2026-11-19-steelers-at-eagles.json",
+      "evidence_date": "2026-11-19T21:02:10.099Z"
+    },
+    {
+      "path": "data/generated/team-dossiers/2026-w11/PIT.json",
+      "evidence_date": "through Week 10"
+    },
+    {
+      "path": "data/generated/team-dossiers/2026-w11/PHI.json",
+      "evidence_date": "through Week 10"
+    }
+  ],
+  "ambiguities": [
+    "Philadelphia's starter artifact lists two quarterbacks. The coach-attributed Milton report is the stronger working evidence."
+  ],
+  "delta_checklist": [
+    "Sun Nov 22, 10:00 am PT kickoff. Recheck inactives at about Sun Nov 22, 8:30 am PT.",
+    "Verify status and intended role. Check exact market row and capture age."
+  ],
+  "gate_notes": [
+    "Action Network splits were captured November 17 at 6:45 p.m. PT and are stale. Context only.",
+    "No fresh BetOnline player-prop board. Use only row-verified Bookmaker evidence. DraftKings Predictions prices are contract references before fees.",
+    "The Week 11 weather and venue feed is absent. Venue labels, where supported, do not establish conditions.",
+    "Usage trends end with Week 10. The running-back measure is carries plus half a target. Game-by-game QB and receiver counts reflect attempts and targets.",
+    "Two media-intake items remain pending, one image/chart and one linked article.",
+    "Late injury and QB checks are deferred. The Friday provisional override covers only manual QB and news confirmations."
+  ],
+  "pass": "sides"
+}
