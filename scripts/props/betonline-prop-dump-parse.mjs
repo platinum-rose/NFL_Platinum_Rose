@@ -29,16 +29,17 @@ const DEFAULT_STOP_LABELS = new Set([
 export const MARKET_PATTERNS = [
   // 2026-12-05 W13: BEO added 'Jacory Croskey-Merritt Fantasy Points Std ESPN PPR'; it failed the acceptance gate as 'unknown'.
   ['fantasy_points', /\bfantasy points\b/i],
-  ['rush_rec_yds', /\brushing\s*(?:\+|and)\s*receiving yards$/i],
-  ['pass_yds', /\bpassing yards$/i],
+  // 2026-12-12 W14: BEO typo 'Rushing + Receiving Yrads' (Emmett Johnson KC) failed the gate as 'unknown'; yards patterns accept 'Yrads'.
+  ['rush_rec_yds', /\brushing\s*(?:\+|and)\s*receiving y(?:ar|ra)ds$/i],
+  ['pass_yds', /\bpassing y(?:ar|ra)ds$/i],
   ['pass_cmp', /\bcompletions$/i],
   ['pass_td', /\bpassing touchdowns$/i],
   ['pass_int', /\b(?:interceptions?|iterceptions?|intercepions?) thrown$/i], // BetOnline typo 'Iterceptions' seen 2026-10-24
   ['pass_att', /\bpassing attempts$/i],
   ['longest_completion', /\blongest completion$/i],
-  ['rush_yds', /\brushing yards$/i],
+  ['rush_yds', /\brushing y(?:ar|ra)ds$/i],
   ['carries', /\b(rushing attempts|attempts)$/i],
-  ['rec_yds', /\breceiving yards$/i],
+  ['rec_yds', /\breceiving y(?:ar|ra)ds$/i],
   ['rec', /\breceptions$/i],
   ['targets', /\btargets$/i],
   ['longest_rush', /\blongest rush$/i],

@@ -3,11 +3,11 @@
     "schema": "secondary_matchup_vulnerability_snapshot_v1",
     "season": 2026,
     "week": 14,
-    "generated_at": "2026-12-11T04:54:14.466Z",
+    "generated_at": "2026-12-12T18:19:33.871Z",
     "game_count": 15,
     "matchup_count": 30,
-    "matchups_with_secondary_absences": 27,
-    "high_or_medium_vulnerabilities": 18,
+    "matchups_with_secondary_absences": 25,
+    "high_or_medium_vulnerabilities": 20,
     "recommendation_status": "manual_matchup_intel_only_not_picks",
     "manual_seed_coverage": {
       "required_team_count": 30,
@@ -79,7 +79,7 @@
       {
         "source": "Player availability snapshot",
         "status": "available",
-        "evidence": "1246 availability event(s) from data/player-availability/latest.json."
+        "evidence": "558 availability event(s) from data/player-availability/latest.json."
       },
       {
         "source": "Schedule spine",
@@ -123,7 +123,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -138,13 +138,12 @@
           "position": "CB",
           "event_type": "out",
           "availability_trend": "worsening",
-          "summary": "inactive",
-          "source": "ESPN injuries API",
+          "summary": "Channing Canada OUT",
+          "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "ESPN injuries API",
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-10T23:51:00.000Z",
+          "published_at": "2026-12-11T07:50:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -278,7 +277,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -296,10 +295,9 @@
           "summary": "Jakobe Thomas OUT",
           "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "FantasyPros injuries API",
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-10T23:50:02.000Z",
+          "published_at": "2026-12-11T07:50:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -309,18 +307,17 @@
           "needs_human_review": true
         },
         {
-          "player_name": "Isaiah Rodgers",
+          "player_name": "Isaiah Rodgers Sr.",
           "team": "MIN",
           "position": "CB",
           "event_type": "out",
           "availability_trend": "worsening",
-          "summary": "inactive",
-          "source": "ESPN injuries API",
+          "summary": "Isaiah Rodgers Sr. OUT",
+          "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "ESPN injuries API",
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-10T23:48:00.000Z",
+          "published_at": "2026-12-09T08:00:00.000Z",
           "role": "outside_cb1",
           "side": "boundary",
           "impact_tier": "starter",
@@ -497,7 +494,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -654,14 +651,14 @@
           "player_name": "L'Jarius Sneed",
           "team": "KC",
           "position": "CB",
-          "event_type": "ir",
+          "event_type": "out",
           "availability_trend": "worsening",
-          "summary": "The Chiefs designated Sneed (knee) for return from injured reserve Tuesday, Mike Garafolo of NFL Network reports.",
-          "source": "ESPN injuries API",
+          "summary": "L'Jarius Sneed OUT",
+          "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-09T00:22:00.000Z",
+          "published_at": "2026-12-11T08:00:00.000Z",
           "role": "outside_cb1",
           "side": "boundary",
           "impact_tier": "elite",
@@ -673,7 +670,7 @@
             "alpha_wr_boost",
             "boundary_wr_boost"
           ],
-          "severity_score": 4.05,
+          "severity_score": 3.6,
           "needs_human_review": true
         }
       ],
@@ -819,7 +816,7 @@
           "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         }
       ],
-      "severity_score": 4.05,
+      "severity_score": 3.6,
       "elite_absence_count": 1,
       "vulnerability_tier": "medium",
       "confidence": 0.95,
@@ -868,7 +865,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -1020,13 +1017,38 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
           "primary_receiver_archetypes_impacted": [],
           "weakness_tags": [],
           "severity_score": 1.35,
+          "needs_human_review": true
+        },
+        {
+          "player_name": "Billy Bowman Jr.",
+          "team": "ATL",
+          "position": "S",
+          "event_type": "out",
+          "availability_trend": "worsening",
+          "summary": "Billy Bowman Jr. OUT",
+          "source": "FantasyPros injuries API",
+          "corroborating_sources": [
+            "FantasyPros injuries API"
+          ],
+          "published_at": "2026-12-11T08:00:00.000Z",
+          "role": "slot_cb",
+          "side": "slot",
+          "impact_tier": "starter",
+          "primary_receiver_archetypes_impacted": [
+            "slot"
+          ],
+          "weakness_tags": [
+            "slot_wr_boost",
+            "inside_seam_boost"
+          ],
+          "severity_score": 1.8,
           "needs_human_review": true
         }
       ],
@@ -1096,10 +1118,10 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 1.35,
+      "severity_score": 3.15,
       "elite_absence_count": 0,
-      "vulnerability_tier": "watch",
-      "confidence": 0.7,
+      "vulnerability_tier": "medium",
+      "confidence": 0.8,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -1145,7 +1167,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -1165,7 +1187,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -1173,37 +1195,9 @@
           "weakness_tags": [],
           "severity_score": 1.35,
           "needs_human_review": true
-        },
-        {
-          "player_name": "Brian Branch",
-          "team": "DET",
-          "position": "S",
-          "event_type": "limited",
-          "availability_trend": "stable",
-          "summary": "Branch (shoulder) is officially active for Sunday's game against the Falcons.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-06T16:50:00.000Z",
-          "role": "hybrid_safety",
-          "side": "slot",
-          "impact_tier": "plus",
-          "primary_receiver_archetypes_impacted": [
-            "slot",
-            "te_middle"
-          ],
-          "weakness_tags": [
-            "slot_wr_boost",
-            "te_middle_boost",
-            "deep_pass_boost"
-          ],
-          "severity_score": 1.24,
-          "needs_human_review": true
         }
       ],
       "weakness_tags": [
-        "deep_pass_boost",
         "inside_seam_boost",
         "post_cross_boost",
         "slot_wr_boost",
@@ -1211,26 +1205,6 @@
         "underneath_volume_boost"
       ],
       "target_receivers": [
-        {
-          "player_name": "Calvin Ridley",
-          "team": "TEN",
-          "roles": [
-            "z_receiver",
-            "field_stretcher"
-          ],
-          "target_share_tier": "high",
-          "route_area_tags": [
-            "deep",
-            "boundary"
-          ],
-          "matched_weakness_tags": [
-            "deep_pass_boost",
-            "post_cross_boost"
-          ],
-          "opportunity_score": 2.4,
-          "notes": "TEN Speed Free Agent.",
-          "source_url": "https://www.ourlads.com/nfl-depth-charts/"
-        },
         {
           "player_name": "Elic Ayomanor",
           "team": "TEN",
@@ -1268,12 +1242,31 @@
           "opportunity_score": 1.6,
           "notes": "TEN TE1 per ESPN depth chart 2026-09-27; default role - verify.",
           "source_url": "https://www.espn.com/nfl/team/depth/"
+        },
+        {
+          "player_name": "Calvin Ridley",
+          "team": "TEN",
+          "roles": [
+            "z_receiver",
+            "field_stretcher"
+          ],
+          "target_share_tier": "high",
+          "route_area_tags": [
+            "deep",
+            "boundary"
+          ],
+          "matched_weakness_tags": [
+            "post_cross_boost"
+          ],
+          "opportunity_score": 1.2,
+          "notes": "TEN Speed Free Agent.",
+          "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         }
       ],
-      "severity_score": 3.94,
-      "elite_absence_count": 1,
+      "severity_score": 2.7,
+      "elite_absence_count": 0,
       "vulnerability_tier": "medium",
-      "confidence": 0.87,
+      "confidence": 0.79,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -1308,26 +1301,6 @@
       },
       "secondary_absences": [
         {
-          "player_name": "James Williams Sr.",
-          "team": "TEN",
-          "position": "S",
-          "event_type": "ir",
-          "availability_trend": "worsening",
-          "summary": "James Williams Sr. IR",
-          "source": "FantasyPros injuries API",
-          "corroborating_sources": [
-            "FantasyPros injuries API"
-          ],
-          "published_at": "2026-12-11T04:50:02.000Z",
-          "role": null,
-          "side": null,
-          "impact_tier": "unrated",
-          "primary_receiver_archetypes_impacted": [],
-          "weakness_tags": [],
-          "severity_score": 1.35,
-          "needs_human_review": true
-        },
-        {
           "player_name": "Kendell Brooks",
           "team": "TEN",
           "position": "S",
@@ -1338,7 +1311,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -1348,28 +1321,23 @@
           "needs_human_review": true
         },
         {
-          "player_name": "Cor'Dale Flott",
+          "player_name": "James Williams Sr.",
           "team": "TEN",
-          "position": "CB",
-          "event_type": "setback",
+          "position": "S",
+          "event_type": "ir",
           "availability_trend": "worsening",
-          "summary": "Flott (illness) did not participate at the Titans' practice Thursday, Turron Davenport of ESPN.com reports.",
-          "source": "ESPN injuries API",
+          "summary": "James Williams Sr. IR",
+          "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T00:30:00.000Z",
-          "role": "outside_cb2",
-          "side": "field",
-          "impact_tier": "starter",
-          "primary_receiver_archetypes_impacted": [
-            "z_receiver"
-          ],
-          "weakness_tags": [
-            "outside_wr_boost",
-            "boundary_wr_boost"
-          ],
-          "severity_score": 1.27,
+          "published_at": "2026-12-13T01:00:03.000Z",
+          "role": null,
+          "side": null,
+          "impact_tier": "unrated",
+          "primary_receiver_archetypes_impacted": [],
+          "weakness_tags": [],
+          "severity_score": 1.35,
           "needs_human_review": true
         }
       ],
@@ -1377,7 +1345,6 @@
         "boundary_wr_boost",
         "deep_pass_boost",
         "inside_seam_boost",
-        "outside_wr_boost",
         "post_cross_boost"
       ],
       "target_receivers": [
@@ -1397,10 +1364,9 @@
           ],
           "matched_weakness_tags": [
             "inside_seam_boost",
-            "outside_wr_boost",
             "boundary_wr_boost"
           ],
-          "opportunity_score": 4.5,
+          "opportunity_score": 3,
           "notes": "DET All-Pro Slot Alpha.",
           "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         },
@@ -1417,11 +1383,10 @@
             "boundary"
           ],
           "matched_weakness_tags": [
-            "outside_wr_boost",
             "deep_pass_boost",
             "post_cross_boost"
           ],
-          "opportunity_score": 3.6,
+          "opportunity_score": 2.4,
           "notes": "DET Deep Threat.",
           "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         },
@@ -1482,10 +1447,10 @@
           "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         }
       ],
-      "severity_score": 3.97,
+      "severity_score": 2.7,
       "elite_absence_count": 0,
       "vulnerability_tier": "medium",
-      "confidence": 0.94,
+      "confidence": 0.86,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -1529,10 +1494,9 @@
           "summary": "Chris Johnson IR",
           "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "FantasyPros injuries API",
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": "slot_cb",
           "side": "slot",
           "impact_tier": "starter",
@@ -1557,7 +1521,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -1593,24 +1557,6 @@
           ],
           "opportunity_score": 2.4,
           "notes": "CHI WR3 per ESPN depth chart 2026-09-27; default role - verify.",
-          "source_url": "https://www.espn.com/nfl/team/depth/"
-        },
-        {
-          "player_name": "Colston Loveland",
-          "team": "CHI",
-          "roles": [
-            "te_middle"
-          ],
-          "target_share_tier": "medium",
-          "route_area_tags": [
-            "middle"
-          ],
-          "matched_weakness_tags": [
-            "te_middle_boost",
-            "inside_seam_boost"
-          ],
-          "opportunity_score": 1.6,
-          "notes": "CHI TE1 per ESPN depth chart 2026-09-27; default role - verify.",
           "source_url": "https://www.espn.com/nfl/team/depth/"
         },
         {
@@ -1653,7 +1599,7 @@
       "severity_score": 3.38,
       "elite_absence_count": 0,
       "vulnerability_tier": "medium",
-      "confidence": 0.89,
+      "confidence": 0.85,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -1698,7 +1644,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -1711,21 +1657,20 @@
           "player_name": "Josh Blackwell",
           "team": "CHI",
           "position": "CB",
-          "event_type": "out",
+          "event_type": "ir",
           "availability_trend": "worsening",
-          "summary": "Head coach Ben Johnson said Wednesday that Blackwell (ankle) will not play against the Dolphins on Sunday, Kevin Fishbain of The Athletic reports.",
-          "source": "ESPN injuries API",
+          "summary": "Josh Blackwell IR",
+          "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "ESPN injuries API",
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-10T01:43:00.000Z",
+          "published_at": "2026-12-11T08:00:00.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
           "primary_receiver_archetypes_impacted": [],
           "weakness_tags": [],
-          "severity_score": 1.2,
+          "severity_score": 1.35,
           "needs_human_review": true
         }
       ],
@@ -1773,7 +1718,7 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 2.55,
+      "severity_score": 2.7,
       "elite_absence_count": 0,
       "vulnerability_tier": "medium",
       "confidence": 0.75,
@@ -2111,7 +2056,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -2131,7 +2076,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -2141,57 +2086,80 @@
           "needs_human_review": true
         },
         {
-          "player_name": "Marcus Epps",
-          "team": "PHI",
-          "position": "S",
-          "event_type": "limited",
-          "availability_trend": "stable",
-          "summary": "Epps (foot) was a limited participant at the Eagles' practice Thursday.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-11T01:16:00.000Z",
-          "role": "strong_safety",
-          "side": "middle",
-          "impact_tier": "starter",
-          "primary_receiver_archetypes_impacted": [
-            "te_middle"
-          ],
-          "weakness_tags": [
-            "te_middle_boost",
-            "slot_wr_boost"
-          ],
-          "severity_score": 0.83,
-          "needs_human_review": true
-        },
-        {
-          "player_name": "Quinyon Mitchell",
+          "player_name": "Jonathan Jones",
           "team": "PHI",
           "position": "CB",
-          "event_type": "limited",
-          "availability_trend": "stable",
-          "summary": "Mitchell (quadriceps) was a limited participant in Wednesday's estimated practice.",
-          "source": "ESPN injuries API",
+          "event_type": "out",
+          "availability_trend": "worsening",
+          "summary": "Jonathan Jones OUT",
+          "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-10T01:10:00.000Z",
-          "role": "outside_cb2",
-          "side": "field",
-          "impact_tier": "plus",
+          "published_at": "2026-12-11T08:00:00.000Z",
+          "role": "outside_cb1",
+          "side": "boundary",
+          "impact_tier": "starter",
           "primary_receiver_archetypes_impacted": [
-            "z_receiver"
+            "alpha_x"
           ],
           "weakness_tags": [
             "outside_wr_boost",
+            "boundary_wr_boost",
+            "alpha_wr_boost"
+          ],
+          "severity_score": 1.8,
+          "needs_human_review": true
+        },
+        {
+          "player_name": "Riq Woolen",
+          "team": "PHI",
+          "position": "CB",
+          "event_type": "out",
+          "availability_trend": "worsening",
+          "summary": "Riq Woolen OUT",
+          "source": "FantasyPros injuries API",
+          "corroborating_sources": [
+            "FantasyPros injuries API"
+          ],
+          "published_at": "2026-12-11T08:00:00.000Z",
+          "role": "outside_cb1",
+          "side": "boundary",
+          "impact_tier": "plus",
+          "primary_receiver_archetypes_impacted": [
+            "alpha_x"
+          ],
+          "weakness_tags": [
+            "outside_wr_boost",
+            "alpha_wr_boost",
             "boundary_wr_boost"
           ],
-          "severity_score": 1.24,
+          "severity_score": 2.7,
+          "needs_human_review": true
+        },
+        {
+          "player_name": "Kelee Ringo",
+          "team": "PHI",
+          "position": "CB",
+          "event_type": "out",
+          "availability_trend": "worsening",
+          "summary": "Kelee Ringo OUT",
+          "source": "FantasyPros injuries API",
+          "corroborating_sources": [
+            "FantasyPros injuries API"
+          ],
+          "published_at": "2026-12-11T08:00:00.000Z",
+          "role": null,
+          "side": null,
+          "impact_tier": "unrated",
+          "primary_receiver_archetypes_impacted": [],
+          "weakness_tags": [],
+          "severity_score": 1.2,
           "needs_human_review": true
         }
       ],
       "weakness_tags": [
+        "alpha_wr_boost",
         "boundary_wr_boost",
         "inside_seam_boost",
         "outside_wr_boost",
@@ -2298,9 +2266,9 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 4.77,
+      "severity_score": 8.4,
       "elite_absence_count": 1,
-      "vulnerability_tier": "medium",
+      "vulnerability_tier": "high",
       "confidence": 0.95,
       "use_cases": [
         "wr_props",
@@ -2334,28 +2302,7 @@
         "source_url": "https://www.ourlads.com/nfl-depth-charts/",
         "notes": "Gus Bradley classic Cover 3 / Quarters system funneling plays to Kenny Moore II."
       },
-      "secondary_absences": [
-        {
-          "player_name": "Cameron Mitchell",
-          "team": "IND",
-          "position": "CB",
-          "event_type": "ir",
-          "availability_trend": "worsening",
-          "summary": "Cameron Mitchell IR",
-          "source": "FantasyPros injuries API",
-          "corroborating_sources": [
-            "FantasyPros injuries API"
-          ],
-          "published_at": "2026-12-11T04:50:01.000Z",
-          "role": null,
-          "side": null,
-          "impact_tier": "unrated",
-          "primary_receiver_archetypes_impacted": [],
-          "weakness_tags": [],
-          "severity_score": 1.35,
-          "needs_human_review": true
-        }
-      ],
+      "secondary_absences": [],
       "weakness_tags": [
         "boundary_wr_boost",
         "deep_pass_boost",
@@ -2424,10 +2371,10 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 1.35,
+      "severity_score": 0,
       "elite_absence_count": 0,
-      "vulnerability_tier": "watch",
-      "confidence": 0.71,
+      "vulnerability_tier": "low",
+      "confidence": 0.63,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -2460,82 +2407,16 @@
         "source_url": "https://www.ourlads.com/nfl-depth-charts/",
         "notes": "Dan Quinn Cover 3 / Quarters zone structure featuring Mike Sainristil in nickel."
       },
-      "secondary_absences": [
-        {
-          "player_name": "Amik Robertson",
-          "team": "WAS",
-          "position": "CB",
-          "event_type": "limited",
-          "availability_trend": "stable",
-          "summary": "Robertson (ankle) was limited in Thursday's practice.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-11T01:18:00.000Z",
-          "role": "slot_cb",
-          "side": "slot",
-          "impact_tier": "starter",
-          "primary_receiver_archetypes_impacted": [
-            "slot"
-          ],
-          "weakness_tags": [
-            "slot_wr_boost",
-            "inside_seam_boost"
-          ],
-          "severity_score": 0.83,
-          "needs_human_review": true
-        }
-      ],
+      "secondary_absences": [],
       "weakness_tags": [
-        "inside_seam_boost",
         "slot_wr_boost",
         "underneath_volume_boost"
       ],
-      "target_receivers": [
-        {
-          "player_name": "Kayshon Boutte",
-          "team": "HOU",
-          "roles": [
-            "slot"
-          ],
-          "target_share_tier": "medium",
-          "route_area_tags": [
-            "middle",
-            "short"
-          ],
-          "matched_weakness_tags": [
-            "slot_wr_boost",
-            "inside_seam_boost",
-            "underneath_volume_boost"
-          ],
-          "opportunity_score": 2.4,
-          "notes": "HOU WR3 per ESPN depth chart 2026-09-27; default role - verify.",
-          "source_url": "https://www.espn.com/nfl/team/depth/"
-        },
-        {
-          "player_name": "Dalton Schultz",
-          "team": "HOU",
-          "roles": [
-            "te_middle"
-          ],
-          "target_share_tier": "medium",
-          "route_area_tags": [
-            "middle",
-            "underneath"
-          ],
-          "matched_weakness_tags": [
-            "inside_seam_boost"
-          ],
-          "opportunity_score": 0.8,
-          "notes": "HOU Reliable TE.",
-          "source_url": "https://www.ourlads.com/nfl-depth-charts/"
-        }
-      ],
-      "severity_score": 0.83,
+      "target_receivers": [],
+      "severity_score": 0,
       "elite_absence_count": 0,
-      "vulnerability_tier": "watch",
-      "confidence": 0.6,
+      "vulnerability_tier": "low",
+      "confidence": 0.47,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -2597,25 +2478,6 @@
           "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         },
         {
-          "player_name": "Antonio Williams",
-          "team": "WAS",
-          "roles": [
-            "slot"
-          ],
-          "target_share_tier": "medium",
-          "route_area_tags": [
-            "middle",
-            "short"
-          ],
-          "matched_weakness_tags": [
-            "slot_wr_boost",
-            "underneath_volume_boost"
-          ],
-          "opportunity_score": 1.6,
-          "notes": "WSH WR3 per ESPN depth chart 2026-09-27; default role - verify.",
-          "source_url": "https://www.espn.com/nfl/team/depth/"
-        },
-        {
           "player_name": "Treylon Burks",
           "team": "WAS",
           "roles": [
@@ -2655,7 +2517,7 @@
       "severity_score": 0,
       "elite_absence_count": 0,
       "vulnerability_tier": "low",
-      "confidence": 0.69,
+      "confidence": 0.65,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -2698,10 +2560,9 @@
           "summary": "Jaycee Horn IR",
           "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "FantasyPros injuries API",
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": "outside_cb1",
           "side": "boundary",
           "impact_tier": "elite",
@@ -2727,7 +2588,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": "outside_cb1",
           "side": "boundary",
           "impact_tier": "starter",
@@ -2883,7 +2744,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -2896,14 +2757,14 @@
           "player_name": "Martin Emerson Jr.",
           "team": "NO",
           "position": "CB",
-          "event_type": "setback",
+          "event_type": "out",
           "availability_trend": "worsening",
-          "summary": "Emerson (shin) did not participate at practice Thursday.",
-          "source": "ESPN injuries API",
+          "summary": "Martin Emerson Jr. OUT",
+          "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T00:55:00.000Z",
+          "published_at": "2026-12-11T08:00:00.000Z",
           "role": "outside_cb2",
           "side": "field",
           "impact_tier": "starter",
@@ -2914,7 +2775,7 @@
             "outside_wr_boost",
             "boundary_wr_boost"
           ],
-          "severity_score": 1.27,
+          "severity_score": 1.8,
           "needs_human_review": true
         }
       ],
@@ -3003,10 +2864,10 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 2.62,
+      "severity_score": 3.15,
       "elite_absence_count": 0,
       "vulnerability_tier": "medium",
-      "confidence": 0.83,
+      "confidence": 0.87,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -3052,27 +2913,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
-          "role": null,
-          "side": null,
-          "impact_tier": "unrated",
-          "primary_receiver_archetypes_impacted": [],
-          "weakness_tags": [],
-          "severity_score": 1.35,
-          "needs_human_review": true
-        },
-        {
-          "player_name": "Bilhal Kone",
-          "team": "BAL",
-          "position": "CB",
-          "event_type": "ir",
-          "availability_trend": "worsening",
-          "summary": "The Ravens designated Kone (quadriceps) to return from injured reserve Wednesday.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-10T01:52:00.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -3169,10 +3010,10 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 2.7,
+      "severity_score": 1.35,
       "elite_absence_count": 0,
-      "vulnerability_tier": "medium",
-      "confidence": 0.87,
+      "vulnerability_tier": "watch",
+      "confidence": 0.79,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -3218,7 +3059,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": "outside_cb2",
           "side": "field",
           "impact_tier": "starter",
@@ -3231,12 +3072,42 @@
           ],
           "severity_score": 2.03,
           "needs_human_review": true
+        },
+        {
+          "player_name": "Antoine Winfield Jr.",
+          "team": "TB",
+          "position": "S",
+          "event_type": "out",
+          "availability_trend": "worsening",
+          "summary": "Antoine Winfield Jr. OUT",
+          "source": "FantasyPros injuries API",
+          "corroborating_sources": [
+            "FantasyPros injuries API"
+          ],
+          "published_at": "2026-12-11T08:00:00.000Z",
+          "role": "free_safety",
+          "side": "middle",
+          "impact_tier": "elite",
+          "primary_receiver_archetypes_impacted": [
+            "field_stretcher",
+            "te_middle",
+            "slot"
+          ],
+          "weakness_tags": [
+            "deep_pass_boost",
+            "slot_wr_boost",
+            "post_cross_boost"
+          ],
+          "severity_score": 3.6,
+          "needs_human_review": true
         }
       ],
       "weakness_tags": [
         "boundary_wr_boost",
+        "deep_pass_boost",
         "hot_read_boost",
         "outside_wr_boost",
+        "post_cross_boost",
         "slot_wr_boost",
         "underneath_volume_boost"
       ],
@@ -3301,31 +3172,12 @@
           "opportunity_score": 1.6,
           "notes": "BAL WR3 per ESPN depth chart 2026-10-22; default role - verify.",
           "source_url": "https://www.espn.com/nfl/team/depth/"
-        },
-        {
-          "player_name": "Rashod Bateman",
-          "team": "BAL",
-          "roles": [
-            "z_receiver",
-            "field_stretcher"
-          ],
-          "target_share_tier": "medium",
-          "route_area_tags": [
-            "deep",
-            "boundary"
-          ],
-          "matched_weakness_tags": [
-            "outside_wr_boost"
-          ],
-          "opportunity_score": 0.8,
-          "notes": "BAL Outside WR.",
-          "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         }
       ],
-      "severity_score": 2.03,
-      "elite_absence_count": 0,
-      "vulnerability_tier": "watch",
-      "confidence": 0.81,
+      "severity_score": 5.63,
+      "elite_absence_count": 1,
+      "vulnerability_tier": "high",
+      "confidence": 0.95,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -3370,13 +3222,33 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
           "primary_receiver_archetypes_impacted": [],
           "weakness_tags": [],
           "severity_score": 1.35,
+          "needs_human_review": true
+        },
+        {
+          "player_name": "Darrell Luter Jr.",
+          "team": "LV",
+          "position": "CB",
+          "event_type": "out",
+          "availability_trend": "worsening",
+          "summary": "Darrell Luter Jr. OUT",
+          "source": "FantasyPros injuries API",
+          "corroborating_sources": [
+            "FantasyPros injuries API"
+          ],
+          "published_at": "2026-12-11T08:00:00.000Z",
+          "role": null,
+          "side": null,
+          "impact_tier": "unrated",
+          "primary_receiver_archetypes_impacted": [],
+          "weakness_tags": [],
+          "severity_score": 1.2,
           "needs_human_review": true
         }
       ],
@@ -3450,10 +3322,10 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 1.35,
+      "severity_score": 2.55,
       "elite_absence_count": 0,
-      "vulnerability_tier": "watch",
-      "confidence": 0.69,
+      "vulnerability_tier": "medium",
+      "confidence": 0.76,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -3499,7 +3371,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -3519,7 +3391,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": "hybrid_safety",
           "side": "middle",
           "impact_tier": "elite",
@@ -3546,7 +3418,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -3674,10 +3546,9 @@
           "summary": "Malik Mustapha IR",
           "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "FantasyPros injuries API",
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": "strong_safety",
           "side": "middle",
           "impact_tier": "starter",
@@ -3702,7 +3573,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -3858,7 +3729,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": "outside_cb2",
           "side": "field",
           "impact_tier": "plus",
@@ -4014,7 +3885,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -4034,13 +3905,33 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
           "primary_receiver_archetypes_impacted": [],
           "weakness_tags": [],
           "severity_score": 1.35,
+          "needs_human_review": true
+        },
+        {
+          "player_name": "Nehemiah Pritchett",
+          "team": "SEA",
+          "position": "CB",
+          "event_type": "out",
+          "availability_trend": "worsening",
+          "summary": "Nehemiah Pritchett OUT",
+          "source": "FantasyPros injuries API",
+          "corroborating_sources": [
+            "FantasyPros injuries API"
+          ],
+          "published_at": "2026-12-11T08:00:00.000Z",
+          "role": null,
+          "side": null,
+          "impact_tier": "unrated",
+          "primary_receiver_archetypes_impacted": [],
+          "weakness_tags": [],
+          "severity_score": 1.2,
           "needs_human_review": true
         }
       ],
@@ -4137,10 +4028,10 @@
           "source_url": "https://www.ourlads.com/nfl-depth-charts/"
         }
       ],
-      "severity_score": 2.7,
+      "severity_score": 3.9,
       "elite_absence_count": 0,
       "vulnerability_tier": "medium",
-      "confidence": 0.85,
+      "confidence": 0.92,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -4185,7 +4076,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -4205,7 +4096,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -4225,7 +4116,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": "slot_cb",
           "side": "slot",
           "impact_tier": "plus",
@@ -4250,53 +4141,13 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
           "primary_receiver_archetypes_impacted": [],
           "weakness_tags": [],
           "severity_score": 1.35,
-          "needs_human_review": true
-        },
-        {
-          "player_name": "Korie Black",
-          "team": "NYG",
-          "position": "CB",
-          "event_type": "ir",
-          "availability_trend": "worsening",
-          "summary": "Black (groin) has been ruled out for Sunday's game against the 49ers, Dan Salomone and Matt Citak of the Giants' official site report.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-06T02:41:00.000Z",
-          "role": null,
-          "side": null,
-          "impact_tier": "unrated",
-          "primary_receiver_archetypes_impacted": [],
-          "weakness_tags": [],
-          "severity_score": 1.35,
-          "needs_human_review": true
-        },
-        {
-          "player_name": "Elijah Campbell",
-          "team": "NYG",
-          "position": "S",
-          "event_type": "limited",
-          "availability_trend": "stable",
-          "summary": "Campbell (hamstring) does not carry an injury designation ahead of Sunday's game against the 49ers.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-05T02:26:00.000Z",
-          "role": null,
-          "side": null,
-          "impact_tier": "unrated",
-          "primary_receiver_archetypes_impacted": [],
-          "weakness_tags": [],
-          "severity_score": 0.55,
           "needs_human_review": true
         }
       ],
@@ -4388,7 +4239,7 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 8.99,
+      "severity_score": 7.09,
       "elite_absence_count": 1,
       "vulnerability_tier": "high",
       "confidence": 0.95,
@@ -4436,7 +4287,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -4565,7 +4416,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -4620,25 +4471,6 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         },
         {
-          "player_name": "Skyy Moore",
-          "team": "GB",
-          "roles": [
-            "slot"
-          ],
-          "target_share_tier": "medium",
-          "route_area_tags": [
-            "middle",
-            "short"
-          ],
-          "matched_weakness_tags": [
-            "slot_wr_boost",
-            "underneath_volume_boost"
-          ],
-          "opportunity_score": 1.6,
-          "notes": "GB WR3 per ESPN depth chart 2026-10-02; default role - verify.",
-          "source_url": "https://www.espn.com/nfl/team/depth/"
-        },
-        {
           "player_name": "Tucker Kraft",
           "team": "GB",
           "roles": [
@@ -4659,7 +4491,7 @@
       "severity_score": 1.35,
       "elite_absence_count": 0,
       "vulnerability_tier": "watch",
-      "confidence": 0.77,
+      "confidence": 0.73,
       "use_cases": [
         "wr_props",
         "qb_props",
@@ -4705,7 +4537,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:02.000Z",
+          "published_at": "2026-12-13T01:00:03.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -4725,7 +4557,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": "strong_safety",
           "side": "middle",
           "impact_tier": "starter",
@@ -4740,31 +4572,6 @@
           "needs_human_review": true
         },
         {
-          "player_name": "Antonio Johnson",
-          "team": "JAX",
-          "position": "S",
-          "event_type": "limited",
-          "availability_trend": "stable",
-          "summary": "Johnson (shoulder) was limited in Thursday's practice.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-11T01:21:00.000Z",
-          "role": "free_safety",
-          "side": "middle",
-          "impact_tier": "starter",
-          "primary_receiver_archetypes_impacted": [
-            "field_stretcher"
-          ],
-          "weakness_tags": [
-            "deep_pass_boost",
-            "post_cross_boost"
-          ],
-          "severity_score": 0.83,
-          "needs_human_review": true
-        },
-        {
           "player_name": "Travis Hunter (CB)",
           "team": "JAX",
           "position": "CB",
@@ -4775,7 +4582,7 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2025-04-03T12:00:00.000Z",
+          "published_at": "2025-04-03T19:00:00.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
@@ -4918,9 +4725,9 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 5.41,
+      "severity_score": 4.58,
       "elite_absence_count": 0,
-      "vulnerability_tier": "high",
+      "vulnerability_tier": "medium",
       "confidence": 0.95,
       "use_cases": [
         "wr_props",
@@ -4965,10 +4772,9 @@
           "summary": "DeShon Elliott IR",
           "source": "FantasyPros injuries API",
           "corroborating_sources": [
-            "FantasyPros injuries API",
-            "ESPN injuries API"
+            "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": "strong_safety",
           "side": "middle",
           "impact_tier": "starter",
@@ -4993,33 +4799,13 @@
           "corroborating_sources": [
             "FantasyPros injuries API"
           ],
-          "published_at": "2026-12-11T04:50:01.000Z",
+          "published_at": "2026-12-13T01:00:02.000Z",
           "role": null,
           "side": null,
           "impact_tier": "unrated",
           "primary_receiver_archetypes_impacted": [],
           "weakness_tags": [],
           "severity_score": 1.35,
-          "needs_human_review": true
-        },
-        {
-          "player_name": "Donte Kent",
-          "team": "PIT",
-          "position": "CB",
-          "event_type": "out",
-          "availability_trend": "worsening",
-          "summary": "Kent (knee) was a limited participant at the Steelers' practice Thursday.",
-          "source": "ESPN injuries API",
-          "corroborating_sources": [
-            "ESPN injuries API"
-          ],
-          "published_at": "2026-12-11T02:25:00.000Z",
-          "role": null,
-          "side": null,
-          "impact_tier": "unrated",
-          "primary_receiver_archetypes_impacted": [],
-          "weakness_tags": [],
-          "severity_score": 1.2,
           "needs_human_review": true
         }
       ],
@@ -5132,10 +4918,10 @@
           "source_url": "https://www.espn.com/nfl/team/depth/"
         }
       ],
-      "severity_score": 4.58,
+      "severity_score": 3.38,
       "elite_absence_count": 0,
       "vulnerability_tier": "medium",
-      "confidence": 0.95,
+      "confidence": 0.94,
       "use_cases": [
         "wr_props",
         "qb_props",

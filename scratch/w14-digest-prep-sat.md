@@ -1,0 +1,100 @@
+## Secondary matchups W14 (high/medium, Sunday+MNF)
+- IND vs PHI high sev=8.4 tags=alpha_wr_boost,boundary_wr_boost,inside_seam_boost,outside_w | Anthony Gould, Deion Burks, Laquon Treadwell
+- SEA vs NYG high sev=7.09 tags=alpha_wr_boost,hot_read_boost,inside_seam_boost,outside_wr_b | Cooper Kupp, Jaxon Smith-Njigba, Rashid Shaheed
+- LV vs LAC high sev=6.75 tags=deep_pass_boost,inside_seam_boost,post_cross_boost,slot_wr_b | Brock Bowers, Jack Bech, Jalen Nailor
+- NO vs CAR high sev=6.08 tags=alpha_wr_boost,boundary_wr_boost,deep_pass_boost,outside_wr_ | Chris Olave, Devaughn Vele, Bryce Lance
+- BAL vs TB high sev=5.63 tags=boundary_wr_boost,deep_pass_boost,hot_read_boost,outside_wr_ | Zay Flowers, Devontez Walker, Ja'Kobi Lane
+- PIT vs JAX medium sev=4.58 tags=alpha_wr_boost,boundary_wr_boost,deep_pass_boost,hot_read_bo | DK Metcalf, Michael Pittman Jr., Pat Freiermuth
+- NYG vs SEA medium sev=3.9 tags=boundary_wr_boost,deep_pass_boost,inside_seam_boost,post_cro | Malik Nabers, Darnell Mooney, Malachi Fields
+- CIN vs KC medium sev=3.6 tags=alpha_wr_boost,boundary_wr_boost,hot_read_boost,inside_seam_ | Ja'Marr Chase, Tee Higgins, Andrei Iosivas
+- CHI vs MIA medium sev=3.38 tags=inside_seam_boost,post_cross_boost,slot_wr_boost,te_middle_b | Kalif Raymond, Rome Odunze, Luther Burden III
+- LAR vs SF medium sev=3.38 tags=slot_wr_boost,te_middle_boost,underneath_volume_boost | CJ Daniels, Tutu Atwell, Xavier Smith
+- JAX vs PIT medium sev=3.38 tags=alpha_wr_boost,boundary_wr_boost,deep_pass_boost,hot_read_bo | Brian Thomas Jr., Parker Washington, Brenton Strange
+- CLE vs ATL medium sev=3.15 tags=inside_seam_boost,post_cross_boost,slot_wr_boost,te_middle_b | Jerry Jeudy, Harold Fannin Jr., KC Concepcion
+- CAR vs NO medium sev=3.15 tags=alpha_wr_boost,boundary_wr_boost,deep_pass_boost,outside_wr_ | Tetairoa McMillan, Jalen Coker, Brycen Tremayne
+- SF vs LAR medium sev=3.04 tags=boundary_wr_boost,outside_wr_boost,slot_wr_boost,underneath_ | Deebo Samuel, Mike Evans, Keenan Allen
+- TEN vs DET medium sev=2.7 tags=inside_seam_boost,post_cross_boost,slot_wr_boost,te_middle_b | Elic Ayomanor, Gunnar Helm, Calvin Ridley
+- DET vs TEN medium sev=2.7 tags=boundary_wr_boost,deep_pass_boost,inside_seam_boost,post_cro | Amon-Ra St. Brown, Jameson Williams, Sam LaPorta
+- MIA vs CHI medium sev=2.7 tags=slot_wr_boost,underneath_volume_boost | Chris Bell, Kevin Coleman Jr.
+- LAC vs LV medium sev=2.55 tags=boundary_wr_boost,deep_pass_boost,post_cross_boost,slot_wr_b | Ladd McConkey, Quentin Johnston, Tre' Harris
+
+## Staged YT/podcast picks (Antigravity $0, pending review) by pick text
+- Ryan Warmly: MIN@NE Under 39.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- BettingPros (both hosts): TB@BAL Under 43.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- BettingPros (both hosts): HOU -3.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Andrew Erickson: HOU@WAS Over 44.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- BettingPros (both hosts): ATL +4 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Andrew Erickson: DEN@NYJ Under 41.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- BettingPros (both hosts): DEN -3.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- BettingPros (both hosts): CHI -16.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Andrew Erickson: IND@PHI Over 42.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Ryan Warmly: PHI -3.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Andrew Erickson: CAR -6.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Ryan Warmly: NO@CAR Over 45.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Andrew Erickson: KC@CIN Over 46.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- BettingPros (both hosts): LV -3.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Ryan Warmly: LAC@LV Under 43.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Ryan Warmly: SF -4 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- BettingPros (both hosts): BUF@GB Over 49.5 (None) [BettingPros — NFL Week 14 Early Picks & ]
+- Sharp or Square (both hosts): NYJ +3 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Simon Hunter: HOU -2.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Sharp or Square (both hosts): JAX -6.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Simon Hunter: TEN +8.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Sharp or Square (both hosts): IND +3 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Chad Millman: CHI -16.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Simon Hunter: CIN +3 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Chad Millman: LV -3.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Simon Hunter: LAC +3.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Sharp or Square (both hosts): SF -3.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Sharp or Square (both hosts): LAR +6.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Chad Millman: NYG +7.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Simon Hunter: BUF -2.5 (None) [Sharp or Square — NFL WEEK 14 BETS: Viki]
+- Lock & Cash (speaker not attributable): NE +5.5 (None) [Lock & Cash Sports — NFL Week 14 Top Pic]
+- Lock & Cash (speaker not attributable): TB teaser leg (None) [Lock & Cash Sports — NFL Week 14 Top Pic]
+- Lock & Cash (speaker not attributable): WAS teaser leg (None) [Lock & Cash Sports — NFL Week 14 Top Pic]
+- Lock & Cash (speaker not attributable): NYJ +3 (None) [Lock & Cash Sports — NFL Week 14 Top Pic]
+- Lock & Cash (speaker not attributable): CHI -16.5 (None) [Lock & Cash Sports — NFL Week 14 Top Pic]
+- Lock & Cash (speaker not attributable): SEA teaser leg (None) [Lock & Cash Sports — NFL Week 14 Top Pic]
+- Lock & Cash (speaker not attributable): JAX -6.5 (None) [Lock & Cash Sports — NFL Week 14 Top Pic]
+- VSiN (speaker not attributable): MIN@NE Over 39.5 (None) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (speaker not attributable): CHI@MIA Under 43 (-108) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (speaker not attributable): IND@PHI Over 41.5 (None) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (speaker not attributable): KC -2.5 (-113) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (speaker not attributable): TEN +9 (-113) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (speaker not attributable): SF -6 (None) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (speaker not attributable): GB ML (122) [VSiN — We Found Value in NFL Week 14. Wh]
+- Jensen Lewis: KC -2.5 (None) [VSiN — We Found Value in NFL Week 14. Wh]
+- Jensen Lewis: SF -6 (None) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (both hosts): GB +2.5 (None) [VSiN — We Found Value in NFL Week 14. Wh]
+- VSiN (speaker not attributable): BUF@GB Over 50 (None) [VSiN — We Found Value in NFL Week 14. Wh]
+- Gil Alexander: WAS +3.5 (None) [VSiN Podcasts — Beating The Book: 2026 N]
+- Gil Alexander: LV -3 (-120) [VSiN Podcasts — Beating The Book: 2026 N]
+- Steve Fezzik: NE +5.5 (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Ross Tucker: NE +5.5 (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Steve Fezzik: NYJ +3 (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Even Money (both hosts): DET teaser leg (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Even Money (both hosts): TB teaser leg (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Even Money (both hosts): WAS teaser leg (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Ross Tucker: LAC +3.5 (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Ross Tucker: LAR +5.5 (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Ross Tucker: NYG +7 (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Even Money (both hosts): GB teaser leg (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Ross Tucker: PIT +6.5 (None) [Ross Tucker — 2026 NFL Week 14 BETS]
+- Pat Fitzmaurice: TEN@DET Over 54.5 (None) [BettingPros — Early NFL BEST BETS & Surv]
+- Matt Perrault: NE +5.5 (None) [BettingPros — Early NFL BEST BETS & Surv]
+- BettingPros (both hosts): CLE -4 (None) [BettingPros — Early NFL BEST BETS & Surv]
+- BettingPros (both hosts): KC@CIN Under 48.5 (None) [BettingPros — Early NFL BEST BETS & Surv]
+- Joe Holka: MIN -5.5 (None) [Joe Holka — long-term winner just bet $1]
+
+## Pull signals with 2+ distinct authors
+- spread | Jaguars -6.5 | 2: BettingPros, VSiN
+- total | Over 44.5 | 2: Andrew Erickson, Richard Janvrin
+- spread | Broncos -2.5 | 2: Andrew Erickson, VSiN
+- spread | Falcons +3 | 2: BettingPros, VSiN
+- spread | Titans +9.5 | 2: BettingPros, VSiN
+- spread | Vikings -4.5 | 2: Action Network, Walter Football
+- total | Under 39.5 | 2: Action Network, Andrew Erickson
+- spread | Patriots +4.5 | 2: Action Network, VSiN
+- moneyline | Minnesota Vikings | 2: Pro Football Talk, Walter Football
+- total | Over 39.5 | 2: Action Network, VSiN
+- spread | Cowboys +6.5 | 2: Action Network, BettingPros
