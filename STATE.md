@@ -1,5 +1,5 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEEDS ANDY: (1) Sun AM fresh chat: new round of player prop stacks (BEO re-capture first); (2) ticket-load chat: load the 6 placed tickets below + any AM tickets into data/official-picks/user-placed-wagers-2026.json, rebuild/republish Mobile Live Tracker, recommendation ledger D-numbers; (3) Alejandro reply pending on 25-1 stacks; (4) SC standings capture (gate FAIL 4); (5) main git index: 524 staged D + 75 MM not from Team 2 - untouched; register-kalshi-cron.ps1; BETBIG.
+NEEDS ANDY: (1) Sun AM prop stacks PROPOSED (w14-sunam-s1/s1-evans/s2/s3, late window + SNF; early games had locked) - Andy places, confirm which; (2) ticket-load chat: load the 6 placed tickets below + any AM tickets into data/official-picks/user-placed-wagers-2026.json, rebuild/republish Mobile Live Tracker, recommendation ledger D-numbers; (3) Alejandro reply pending on 25-1 stacks; (4) SC standings capture (gate FAIL 4); (5) main git index: 524 staged D + 75 MM not from Team 2 - untouched; register-kalshi-cron.ps1; BETBIG.
 Updated: Sun 2026-12-13 ~1:45 AM PT (Claude Team 2 close: Master Intel Sat rebuild + Sat-night placements; committed + pushed with Andy's OK).
 ## W14 late news / Master Intel
 - DET activated Pacheco + Sewell IR -> leans Gibbs OUT (Q); check inactives ~8:30 AM PT. BUF Rousseau OUT; Jacobs Q exp. play; Willis OUT (McCord); Bowers Q exp. play. NYG QB = J.J. McCarthy (Dart season-ending IR; card's 'Dart' label stale).
@@ -12,7 +12,7 @@ Updated: Sun 2026-12-13 ~1:45 AM PT (Claude Team 2 close: Master Intel Sat rebui
 - BEO #1023732404 First TD 3-leg $8.87->$1,197.45: Bijan / Croskey-Merritt / K. Walker (card 8a).
 - BEO #1023735267 ATD 8-leg +11700 $5->$590: card 7e 7 legs (drifted vs capture) + McCaffrey (AI w14-atd8-card).
 - BEO #1023737789 6-leg PROFIT BOOST USED $15->$945: Ja'Marr Chase ATD / McCaffrey ATD / Bucky ATD / Odunze ATD / Ayomanor o32.5 / CAR -5.5 (from AI w14-beo-boost-hybrid-unused).
-- NOT placed (as of 1:45 AM): card PR singles (status unknown - confirm), BEO 4-leg (Ayomanor/Chase Brown overlap), SNF SGP T1-T3, Alejandro stacks w14-aj-beo-25a/25b, KC@CIN U48.5 lean.
+- PLACED Sun ~10 AM (Alejandro splits, BEO, $10 each to win $200 = +2000): #1023822311 = w14-aj-beo-25a legs (Goff 2+ / Stroud o1.5 / Barkley ATD / Bucky ATD / Caleb o1.5 / Odunze ATD); #1023823427 = w14-aj-beo-25b legs (Allen ATD / Purdy o1.5 / Bijan ATD / Corum ATD / Marks ATD / K. Walker ATD). SOLO (Andy only): BEO #1023836026 $20 to win $500 (+2500) ATD 4-leg Kittle / James Cook / Jeanty / Isaiah Likely. SC-mirror BKR #743163146 $25 +2134: PIT +7 / SEA -7.5 / LV -3 + 2 OPEN (AI fill proposal w14-sc-parlay-open-fill: BUF@GB U51 + SF ML). | NOT placed (as of 1:45 AM): card PR singles (confirm), BEO 4-leg, SNF SGP T1-T3, KC@CIN U48.5 lean.
 ## Prop-stack inputs for Sun AM
 - BEO captures: data/generated/props/betonline-live-2026-12-13-week14.json (06:01Z; same 1170 rows as 12/12) - THIN (no ATD for TEN@DET, TB@BAL, LAC@LV, BUF@GB, PIT@JAX; no yardage for most early games) -> re-capture Sun AM (npm run props:bol:launch + runbolprops.cmd --week 14 --date 2026-12-13) and use Props Builder. ATD prices drifted shorter on RB1s overnight; WR/TE held.
 - Andy: arguments against legs = market/intel only, never his own tickets. Boost math: ~5%/leg margin compounds; short legs (-190..-250) add margin for little payout; BEO haircuts same-game correlated pairs (Caleb 2+ TD + Odunze TD).
@@ -32,7 +32,7 @@ Updated: Sun 2026-12-13 ~1:45 AM PT (Claude Team 2 close: Master Intel Sat rebui
 - DKP PENDING (exposure): 8-pick $10->$712; 9-pick W2 $10->$554 (Cook TD SNF last leg); 6-pick X1 $10->$276; 6-pick H1 $9.99->$390. No DKP/FD wagers this weekend. Open BKR #743036757 (1 won, 6 pending, 2 OPEN).
 - Pools: Sat 12/12 10 PM re-check DONE -> reports/pickem/2026-w14-pickem-sat.md (BLEND 70/30; Kenny's/Duma: LV up to 7/8, HOU 6/7, BUF 4/5, PHI 3/4, DEN->NYJ flip 2/3, TB flip kept; BUK BUK no change; TB1 PIT 16-JAX 23, BUF 26-GB 23; fair_lines_w14.py DET ADJ -1.0 uncommitted). Antigravity HELD Fezzik WAS +8.5 teaser.
 ## Next steps
-1. Sun AM chat: BEO re-capture -> prop stacks (one leg/game, <=2/game, single book) -> ai_record add -> Andy places.
+1. DONE Sun 10:2x AM: BEO re-capture 17:54Z (1464 rows, gate PASS; Props Builder capture FAILED x2 - 'Over/Under' locator timeout; LAC@LV + LAR@SF have ATD/targets only) -> BEO late stacks logged: s1/s1-evans, s1b/s1b-evans, s2, s3, s4, s5, s6 (59; AJ-ticket legs reusable per Andy). Evans/Bowers/Jacobs Q - check late inactives ~11:35 AM PT. Not committed.
 2. Ticket-load chat (can be same morning, separate chat): load all placed tickets -> generate-live-tracker-mobile --week 14 -> republish slug bb25b564 -> ledger D-numbers.
 3. Sun night: size SNF hedges (5-leg O49 cap via OPEN slot; ML 3-team/teaser GB legs via BUF ML). Mon/Tue: settle W14 (dry run first); Supabase sync needs OK.
 ## Backlog

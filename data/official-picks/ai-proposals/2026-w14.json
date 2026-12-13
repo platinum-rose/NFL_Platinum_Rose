@@ -2965,6 +2965,423 @@
    ],
    "created_at": "2026-12-13T09:03:19+00:00",
    "updated_at": "2026-12-13T09:03:26+00:00"
+  },
+  {
+   "id": "w14-sunam-s1",
+   "title": "Sun AM late ATD 3-leg (BEO): Hampton ATD / JSN ATD / Josh Allen ATD (SNF last)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks (BEO capture 17:54Z)",
+   "book": "BEO",
+   "price": "+539",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Market/intel only. One leg per game. Hampton: Welsh ATD +105 call, Erickson o69.5 rush; counter LAC TD u2.5 -170. JSN: SEA vs NYG HIGH secondary (sev 8.99, Newsome II out), SEA implied ~24.75; counter rec yds o101.5 drifted -115->+105. Allen: 25F cold, rushing share (card intel), BUF implied ~26.75. Margins 6.2/7.0/5.5; no-vig fair +665. Optional +Evans ATD +150 if ACTIVE (Q) -> +1497.",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+105"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-150"
+    }
+   ],
+   "created_at": "2026-12-13T18:00:12+00:00",
+   "updated_at": "2026-12-13T18:03:27+00:00"
+  },
+  {
+   "id": "w14-sunam-s1-evans",
+   "title": "Sun AM late ATD 4-leg (BEO): S1 + Mike Evans ATD (only if Evans ACTIVE)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks",
+   "book": "BEO",
+   "price": "+1497",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Conditional alternative to w14-sunam-s1. Evans Q (roster vet). Neiffer Evans ATD +145; SF vs LAR outside/alpha/red-zone boost (Jaylen Watson CB + Josh Wallace CB out); SF TD o2.5 -190. Margin 4.3%, held overnight.",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+105"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Mike Evans",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+150"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-150"
+    }
+   ],
+   "created_at": "2026-12-13T18:00:12+00:00",
+   "updated_at": "2026-12-13T18:03:27+00:00"
+  },
+  {
+   "id": "w14-sunam-s2",
+   "title": "Sun AM expert TE/under 3-leg ~28-1 (BEO): Parkinson ATD / Malachi Fields u2.5 rec / Tucker Kraft ATD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks",
+   "book": "BEO",
+   "price": "+2874",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Every leg has a named expert call. Parkinson: Neiffer +440; LAR vs SF te_middle boost (S Malik Mustapha out). Fields u2.5 rec: Erickson; held overnight. Kraft: Neiffer +240 (BEO +220 shorter than quoted); GB vs BUF te_middle tag. Margins 5.7/5.7/4.9; no-vig fair +3386. Doubles as a late-window 25-1 for Alejandro if wanted.",
+   "legs": [
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Colby Parkinson",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+450"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Malachi Fields",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "under",
+     "price": "-145"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Tucker Kraft",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+220"
+    }
+   ],
+   "created_at": "2026-12-13T18:00:12+00:00"
+  },
+  {
+   "id": "w14-sunam-s3",
+   "title": "Sun AM favorite-side 3-leg (BEO): Jeanty ATD / Charbonnet ATD / Josh Allen u1.5 pass TD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks",
+   "book": "BEO",
+   "price": "+450",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Jeanty: LV -3 fav, expert consensus LV (7 vs 3), LV TD o2.5 -120; 7.0% margin. Charbonnet: SEA RB1, SEA TD o2.5 -140, carries o17.5 -125. Allen u1.5 pass TD: card SNF Tier 1 intel (cold, low total, TDs on ground); COUNTER: BEO moved toward the Over overnight (O51 -110->-115, game TD o5.5 -125->-150, GB TD o2.5 -140->-155). no-vig fair +560.",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Ashton Jeanty",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Zach Charbonnet",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-135"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "under",
+     "price": "-145"
+    }
+   ],
+   "created_at": "2026-12-13T18:00:12+00:00"
+  },
+  {
+   "id": "w14-sunam-s1b",
+   "title": "Sun AM late ATD 3-leg v2 (BEO): Hampton ATD / JSN ATD / DJ Moore ATD (SNF last)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks (replaces s1: Allen ATD now on a placed ticket)",
+   "book": "BEO",
+   "price": "+1050",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Allen ATD swapped out (used leg). DJ Moore: Gilles Gallant ATD +200 call; BUF vs GB target receiver (alpha_x/z). 5.6% margin, new market (no overnight baseline). Optional +Evans ATD +150 if ACTIVE -> +2774.",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+105"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "DJ Moore",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+200"
+    }
+   ],
+   "created_at": "2026-12-13T18:01:06+00:00"
+  },
+  {
+   "id": "w14-sunam-s1b-evans",
+   "title": "Sun AM late ATD 4-leg v2 (BEO): s1b + Mike Evans ATD (only if Evans ACTIVE)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks",
+   "book": "BEO",
+   "price": "+2774",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Conditional alternative to w14-sunam-s1b; Evans Q.",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+105"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Mike Evans",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+150"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "DJ Moore",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+200"
+    }
+   ],
+   "created_at": "2026-12-13T18:01:06+00:00"
+  },
+  {
+   "id": "w14-sunam-s4",
+   "title": "Sun PM expert ATD 3-leg (BEO): Hampton ATD / Isaiah Likely ATD / Khalil Shakir ATD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks round 2",
+   "book": "BEO",
+   "price": "+3385",
+   "stake": 5,
+   "status": "proposed",
+   "note": "All named expert ATD calls: Welsh Hampton +105, Gallant Likely +310 (NYG te_middle/red-zone target vs SEA), Koerner Shakir +300 (BUF slot target vs GB). Counter: LAC TD u2.5 -170, NYG TD u1.5 -125. Margins 6.2/5.3/5.0; fair +3995.",
+   "legs": [
+    {
+     "game": "LAC @ LV",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+105"
+    },
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Isaiah Likely",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+325"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Khalil Shakir",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+300"
+    }
+   ],
+   "created_at": "2026-12-13T18:03:36+00:00"
+  },
+  {
+   "id": "w14-sunam-s5",
+   "title": "Sun PM non-TD 3-leg (BEO): Fields u2.5 rec / Allen u31.5 rush yds / Allen o0.5 INT",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks round 2",
+   "book": "BEO",
+   "price": "+469",
+   "stake": 5,
+   "status": "proposed",
+   "note": "McConkey targets leg dropped (targets not gradable in AI record). Fields u2.5: Erickson. Allen u31.5 rush: Welsh u30.5 (BEO line 1 pt better); COUNTER card intel (cold raises Allen rushing share). Allen o0.5 INT: Bogman -118; shortened -115->-125 overnight. 2 BUF@GB legs = cap. Fair +587.",
+   "legs": [
+    {
+     "game": "NYG @ SEA",
+     "kind": "prop",
+     "player": "Malachi Fields",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "under",
+     "price": "-145"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "rush_yds",
+     "line": 31.5,
+     "dir": "under",
+     "price": "-115"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "int_thrown",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-125"
+    }
+   ],
+   "created_at": "2026-12-13T18:03:36+00:00"
+  },
+  {
+   "id": "w14-sunam-s6",
+   "title": "SNF 2-leg (BEO): Josh Allen ATD / Tucker Kraft ATD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 Sun AM prop stacks round 2",
+   "book": "BEO",
+   "price": "+433",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Allen: card cold/ground-TD intel, BUF implied ~26.75. Kraft: Neiffer +240, GB te_middle tag. Opposite teams (no same-side haircut). Margins 5.5/4.9.",
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-150"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Tucker Kraft",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+220"
+    }
+   ],
+   "created_at": "2026-12-13T18:03:36+00:00"
+  },
+  {
+   "id": "w14-sc-parlay-open-fill",
+   "title": "Fill 2 OPEN spots on BKR #743163146 (SC parlay): BUF@GB Under 51 + SF ML",
+   "family": "game_line_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 10:50 AM PT; fair-lines-w14-sat.json; reports/bets/2026-w14-card.md",
+   "book": "BKR",
+   "price": "+1572 (est; full ticket with PIT +7 / SEA -7.5 / LV -3 at slip prices)",
+   "stake": 25,
+   "status": "proposed",
+   "note": "Only LAR@SF and BUF@GB are still unstarted (CAR/CLE kicked at 10 AM). BUF@GB U51: card PR total PLAY, fair 48.4 (2.6 pts); counter: BEO moved toward Over overnight (O51 -110->-115, game TD o5.5 -125->-150). Fill only at 50.5+. SF ML: card AI-backed ML, fair SF -6.9 (~-265+ fair) vs -240; SF -5.5 spread is only 1.4 pts = LEAN (S14) so ML not spread. Fill only at -260 or better.",
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "total",
+     "line": 51,
+     "dir": "under",
+     "price": "-108"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "ml",
+     "team": "SF",
+     "price": "-240"
+    }
+   ],
+   "created_at": "2026-12-13T18:51:09+00:00"
   }
  ]
 }
