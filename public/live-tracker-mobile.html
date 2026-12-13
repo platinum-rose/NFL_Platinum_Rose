@@ -1,4 +1,6 @@
+<!DOCTYPE html>
 <title>Platinum Rose Road Tracker</title>
+<meta name="claude:search" content="A phone-sized tracker for open sports bets: each ticket lists its legs with live scores, stat progress bars and won or lost marks. It shows cash at risk and potential winnings, and re-reads box scores during games on a timer or with a refresh button. Similar to a sportsbook's my-bets screen.">
 <meta charset="UTF-8">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,6 +24,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(16,185,129,.2); flex: 0 0 auto; }
 .fresh { font-size: 12px; color: var(--muted); }
 .fresh.stale { color: var(--gold); }
+#live-status.ok { color: var(--green); } #live-status.warn { color: var(--gold); }
 .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .kpi small { display: block; font-size: 10.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .kpi b { font-size: 19px; font-weight: 800; font-variant-numeric: tabular-nums; }
@@ -137,7 +140,8 @@ footer { color: var(--muted); font-size: 12px; padding-block: 4px 32px; display:
 
 <div class="top"><div class="wrap"><div class="panel">
   <div class="title-row"><span class="dot" aria-hidden="true"></span><h1>🏈 NFL Live Tracker • Week 14</h1></div>
-  <div class="fresh" id="fresh" data-built="2026-12-12T17:07:51.644Z">Graded 9:07 AM</div>
+  <div class="fresh" id="fresh" data-built="2026-12-13T01:36:46.746Z">Graded 5:36 PM</div>
+  <div class="live-bar" id="live-bar" hidden style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 2px;font-size:12px;color:var(--muted)"><button id="live-refresh" type="button" style="background:var(--bg-chip);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:5px 10px;font-size:12px">↻ Live refresh</button><span id="live-status"></span></div>
   <div class="kpis">
     <div class="kpi"><small>Cash risk</small><b>$54.99</b></div>
     <div class="kpi"><small>Potential win</small><b class="blue">$3,212.68</b></div>
@@ -157,17 +161,17 @@ footer { color: var(--muted); font-size: 12px; padding-block: 4px 32px; display:
     <div class="gc-top"><span class="chip time">10:00 AM PT</span></div>
     <div class="gc-team"><span class="tchip" style="background:#A71930;color:#fff">ATL</span><span>Falcons</span><b></b></div>
     <div class="gc-team"><span class="tchip" style="background:#FF3C00;color:#fff">CLE</span><span>Browns</span><b></b></div>
-    <div class="gc-odds">CLE -3 • O/U 35.5</div>
+    <div class="gc-odds">CLE -3 • O/U 36.5</div>
   </a><a class="game-card pre" href="https://www.espn.com/nfl/game/_/gameId/401873117" target="_blank" rel="noopener">
     <div class="gc-top"><span class="chip time">10:00 AM PT</span></div>
     <div class="gc-team"><span class="tchip" style="background:#4B92DB;color:#fff">TEN</span><span>Titans</span><b></b></div>
     <div class="gc-team"><span class="tchip" style="background:#0076B6;color:#fff">DET</span><span>Lions</span><b></b></div>
-    <div class="gc-odds">DET -10 • O/U 53.5</div>
+    <div class="gc-odds">DET -9.5 • O/U 53.5</div>
   </a><a class="game-card pre" href="https://www.espn.com/nfl/game/_/gameId/401873111" target="_blank" rel="noopener">
     <div class="gc-top"><span class="chip time">10:00 AM PT</span></div>
     <div class="gc-team"><span class="tchip" style="background:#C83803;color:#fff">CHI</span><span>Bears</span><b></b></div>
     <div class="gc-team"><span class="tchip" style="background:#008E97;color:#fff">MIA</span><span>Dolphins</span><b></b></div>
-    <div class="gc-odds">CHI -15.5 • O/U 40.5</div>
+    <div class="gc-odds">CHI -17.5 • O/U 40.5</div>
   </a><a class="game-card pre" href="https://www.espn.com/nfl/game/_/gameId/401873112" target="_blank" rel="noopener">
     <div class="gc-top"><span class="chip time">10:00 AM PT</span></div>
     <div class="gc-team"><span class="tchip" style="background:#FB4F14;color:#fff">DEN</span><span>Broncos</span><b></b></div>
@@ -215,7 +219,7 @@ footer { color: var(--muted); font-size: 12px; padding-block: 4px 32px; display:
     <div class="gc-odds">BUF -2.5 • O/U 50.5</div>
   </a></nav>
   <div class="slips-h"><span class="dot" aria-hidden="true"></span><span>⚡ Live Active Slips (5 Live)</span></div>
-  <div class="list">
+  <div class="list" id="open-list">
     <details class="bet-card" id="t-bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45">
   <summary>
     <div class="card-header"><div class="card-title" title="DKP 6-pick combo W14 Sunday (H1): LAC +3.5 / IND@PHI O42.5 / Brissett 1+ INT / Smith-Njigba ATD / Bryce Young 240+ pass yds / Josh Downs U4.5 rec">DKP 6-pick combo W14 Sunday (H1)</div><span class="chev" aria-hidden="true">▾</span></div>
@@ -569,5 +573,594 @@ footer { color: var(--muted); font-size: 12px; padding-block: 4px 32px; display:
       try { localStorage.setItem(KEY, JSON.stringify(openSet)); } catch (e) {}
     });
   });
+})();
+</script>
+
+<script type="application/json" id="live-data">{"week":14,"season":2026,"builtAt":"2026-12-13T01:36:46.764Z","events":[{"id":"401873096","week":13,"date":"2026-12-04T01:15Z","away":"KC","home":"LAR","awayScore":17,"homeScore":10,"awayLines":[0,9,0,8],"homeLines":[0,7,3,0],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873098","week":13,"date":"2026-12-06T18:00Z","away":"DET","home":"ATL","awayScore":20,"homeScore":12,"awayLines":[7,0,7,6],"homeLines":[2,0,0,10],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873100","week":13,"date":"2026-12-06T18:00Z","away":"JAX","home":"CHI","awayScore":9,"homeScore":27,"awayLines":[6,3,0,0],"homeLines":[0,10,7,10],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873097","week":13,"date":"2026-12-06T18:00Z","away":"CIN","home":"CLE","awayScore":10,"homeScore":27,"awayLines":[7,3,0,0],"homeLines":[14,0,10,3],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873102","week":13,"date":"2026-12-06T18:00Z","away":"WSH","home":"TEN","awayScore":20,"homeScore":27,"awayLines":[0,3,7,10],"homeLines":[10,3,7,7],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873099","week":13,"date":"2026-12-06T18:00Z","away":"GB","home":"NO","awayScore":33,"homeScore":20,"awayLines":[7,3,17,6],"homeLines":[7,3,3,7],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873095","week":13,"date":"2026-12-06T18:00Z","away":"SF","home":"NYG","awayScore":33,"homeScore":23,"awayLines":[6,14,3,10],"homeLines":[10,6,0,7],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873101","week":13,"date":"2026-12-06T18:00Z","away":"LAC","home":"TB","awayScore":12,"homeScore":20,"awayLines":[3,0,3,6],"homeLines":[3,10,0,7],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873103","week":13,"date":"2026-12-06T21:05Z","away":"MIA","home":"DEN","awayScore":10,"homeScore":41,"awayLines":[3,0,0,7],"homeLines":[6,14,14,7],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873104","week":13,"date":"2026-12-06T21:05Z","away":"PHI","home":"ARI","awayScore":38,"homeScore":39,"awayLines":[7,21,7,3],"homeLines":[14,3,10,12],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873106","week":13,"date":"2026-12-06T21:25Z","away":"CAR","home":"MIN","awayScore":17,"homeScore":30,"awayLines":[0,0,3,14],"homeLines":[10,10,7,3],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873105","week":13,"date":"2026-12-06T21:25Z","away":"BUF","home":"NE","awayScore":24,"homeScore":26,"awayLines":[7,3,7,7],"homeLines":[7,13,3,3],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873107","week":13,"date":"2026-12-07T01:20Z","away":"HOU","home":"PIT","awayScore":10,"homeScore":13,"awayLines":[0,3,7,0],"homeLines":[0,7,3,3],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873108","week":13,"date":"2026-12-08T01:15Z","away":"DAL","home":"SEA","awayScore":10,"homeScore":36,"awayLines":[10,0,0,0],"homeLines":[14,16,0,6],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873109","week":14,"date":"2026-12-11T01:15Z","away":"MIN","home":"NE","awayScore":10,"homeScore":9,"awayLines":[0,0,7,3],"homeLines":[0,3,0,6],"halftime":false,"state":"post","completed":true,"detail":"Final","period":4,"clock":"0:00","oddsLine":"","overUnder":null},{"id":"401873119","week":14,"date":"2026-12-13T18:00Z","away":"KC","home":"CIN","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"KC -2.5","overUnder":48.5},{"id":"401873110","week":14,"date":"2026-12-13T18:00Z","away":"ATL","home":"CLE","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"CLE -3","overUnder":36.5},{"id":"401873117","week":14,"date":"2026-12-13T18:00Z","away":"TEN","home":"DET","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"DET -9.5","overUnder":53.5},{"id":"401873111","week":14,"date":"2026-12-13T18:00Z","away":"CHI","home":"MIA","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"CHI -17.5","overUnder":40.5},{"id":"401873112","week":14,"date":"2026-12-13T18:00Z","away":"DEN","home":"NYJ","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"DEN -3","overUnder":42.5},{"id":"401873114","week":14,"date":"2026-12-13T18:00Z","away":"IND","home":"PHI","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"PHI -3","overUnder":42.5},{"id":"401873113","week":14,"date":"2026-12-13T18:00Z","away":"HOU","home":"WSH","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"HOU -3","overUnder":45.5},{"id":"401873115","week":14,"date":"2026-12-13T18:00Z","away":"NO","home":"CAR","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"CAR -5.5","overUnder":45.5},{"id":"401873116","week":14,"date":"2026-12-13T18:00Z","away":"TB","home":"BAL","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 1:00 PM EST","period":0,"clock":"0:00","oddsLine":"BAL -2.5","overUnder":43.5},{"id":"401873118","week":14,"date":"2026-12-13T21:05Z","away":"LAC","home":"LV","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 4:05 PM EST","period":0,"clock":"0:00","oddsLine":"LV -3","overUnder":43.5},{"id":"401873120","week":14,"date":"2026-12-13T21:25Z","away":"LAR","home":"SF","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 4:25 PM EST","period":0,"clock":"0:00","oddsLine":"SF -5.5","overUnder":46.5},{"id":"401873121","week":14,"date":"2026-12-13T21:25Z","away":"NYG","home":"SEA","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 4:25 PM EST","period":0,"clock":"0:00","oddsLine":"SEA -9.5","overUnder":39.5},{"id":"401873122","week":14,"date":"2026-12-14T01:20Z","away":"BUF","home":"GB","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/13 - 8:20 PM EST","period":0,"clock":"0:00","oddsLine":"BUF -2.5","overUnder":50.5},{"id":"401873123","week":14,"date":"2026-12-15T01:15Z","away":"PIT","home":"JAX","awayScore":0,"homeScore":0,"awayLines":[],"homeLines":[],"halftime":false,"state":"pre","completed":false,"detail":"12/14 - 8:15 PM EST","period":0,"clock":"0:00","oddsLine":"JAX -6.5","overUnder":37.5}],"open":[{"t":{"id":"bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45","ticket_number":null,"book_ticket_number":null,"placed_at":"2026-12-11T08:07:00-08:00","date":"2026-12-11","recorded_at":"2026-12-11T16:10:00Z","season":2026,"week":14,"game":"Multi (6 games)","game_title":"DKP 6-pick combo W14 Sunday (H1): LAC +3.5 / IND@PHI O42.5 / Brissett 1+ INT / Smith-Njigba ATD / Bryce Young 240+ pass yds / Josh Downs U4.5 rec","book":"DraftKings Predictions","book_source":"DKP 'Order Successful' screen pasted by Andy 2026-12-11 8:07 AM PT","ticket_type":"6 Pick Combo Contract (Event Trading)","category":"Prop/Prediction Market","funding_type":"cash","is_promo_credit":false,"owner":"Andy","ownership_type":"solo","bankroll_owner":"Andy","ownership_shares":{"Andy":1,"Amanda":0,"Alejandro":0},"andy_cash_risk_usd":9.99,"alejandro_cash_risk_usd":0,"amanda_cash_risk_usd":0,"cash_risk_usd":9.99,"stake_usd":9.99,"fee_usd":null,"odds_american":"+3804","odds_decimal":39.04,"odds_source":"DKP slip: total $9.99, payout $390 (2.4% implied)","base_payout_usd":390,"potential_payout_usd":390,"potential_profit_usd":380.01,"displayed_probability_pct":2.4,"promotion":null,"boost_pct":null,"boost_included_in_payout":false,"status":"PENDING","is_split":false,"split_partner":null,"split_designation":null,"split_type":null,"split_count":null,"split_details":null,"bankroll_exempt":true,"bankroll_exempt_reason":"DKP order after the Nov. 29, 2026, 8:56 p.m. PT cash-window cutoff: off the official bankroll.","needs_confirmation":["order id not shown"],"card_section":"W14 Sunday - solo DKP 6-pick (Claude W14 DKP lane hybrid proposal w14-sun-dkp-h1, placed as proposed)","external_url":null,"payout_status":null,"result":null,"legs":[{"player":null,"team":"LAC","opponent":"LV","market":"spread","target_stat":"spread","direction":"cover","line":3.5,"selection":"LA Chargers +3.5 Spread","leg_num":1,"key":"leg_bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45_1","game":"LAC @ LV","game_id":"nfl_2026_2_w14_LAC_at_LV","kickoff_utc":"2026-12-13T21:05:00.000Z","game_start":"12/13/2026 @ 1:05 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":null,"team":null,"opponent":null,"market":"total","target_stat":"total_points","direction":"over","line":42.5,"selection":"Over 42.5 Total Points","leg_num":2,"key":"leg_bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45_2","game":"IND @ PHI","game_id":"nfl_2026_2_w14_IND_at_PHI","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Jacoby Brissett","team":"BAL","opponent":"TB","market":"interceptions_thrown","target_stat":"interceptions_thrown","direction":"over","line":0.5,"selection":"Jacoby Brissett 1+ Interceptions Thrown","leg_num":3,"key":"leg_bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45_3","game":"TB @ BAL","game_id":"nfl_2026_2_w14_TB_at_BAL","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Jaxon Smith-Njigba","team":"SEA","opponent":"NYG","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"Jaxon Smith-Njigba Anytime TD Scorer","leg_num":4,"key":"leg_bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45_4","game":"NYG @ SEA","game_id":"nfl_2026_2_w14_NYG_at_SEA","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Bryce Young","team":"CAR","opponent":"NO","market":"passing_yards","target_stat":"passing_yards","direction":"over","line":239.5,"selection":"Bryce Young 240+ Passing Yards","leg_num":5,"key":"leg_bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45_5","game":"NO @ CAR","game_id":"nfl_2026_2_w14_NO_at_CAR","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Josh Downs","team":"KC","opponent":"CIN","market":"receptions","target_stat":"receptions","direction":"under","line":4.5,"selection":"Josh Downs Under 4.5 Receptions","leg_num":6,"key":"leg_bet_20261211_dkp_6pick_w14sun_h1_lacp35_indphio425_brissett1int_jsntd_byoung240_downsu45_6","game":"KC @ CIN","game_id":"nfl_2026_2_w14_KC_at_CIN","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"}],"profit_usd":null,"settled_payout_usd":null,"graded_at":null,"progress_notes":null},"graded":[{"eventId":"401873118","status":"PENDING","now":"Sun 1:05 PM","locked":false},{"eventId":"401873114","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873116","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873121","status":"PENDING","now":"Sun 1:25 PM","locked":false},{"eventId":"401873115","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873119","status":"PENDING","now":"Sun 10:00 AM","locked":false}]},{"t":{"id":"bet_20261211_dkp_6pick_w14sun_goff250_hall3_vele3_jeantytd_stafford1int_jtaylortd","ticket_number":null,"book_ticket_number":null,"placed_at":"2026-12-11T07:38:00-08:00","date":"2026-12-11","recorded_at":"2026-12-11T15:40:00Z","season":2026,"week":14,"game":"Multi (6 games)","game_title":"DKP 6-pick combo W14 Sunday (X1): Goff 250+ pass yds / B. Hall O2.5 rec / Vele 3+ rec / Jeanty ATD / Stafford 1+ INT / J. Taylor ATD","book":"DraftKings Predictions","book_source":"DKP 'Order Successful' screen pasted by Andy 2026-12-11 7:38 AM PT","ticket_type":"6 Pick Combo Contract (Event Trading)","category":"Prop/Prediction Market","funding_type":"cash","is_promo_credit":false,"owner":"Andy","ownership_type":"solo","bankroll_owner":"Andy","ownership_shares":{"Andy":1,"Amanda":0,"Alejandro":0},"andy_cash_risk_usd":10,"alejandro_cash_risk_usd":0,"amanda_cash_risk_usd":0,"cash_risk_usd":10,"stake_usd":10,"fee_usd":null,"odds_american":"+2660","odds_decimal":27.6,"odds_source":"DKP slip: total $10, payout $276 (3.4% implied)","base_payout_usd":276,"potential_payout_usd":276,"potential_profit_usd":266,"displayed_probability_pct":3.4,"promotion":null,"boost_pct":null,"boost_included_in_payout":false,"status":"PENDING","is_split":false,"split_partner":null,"split_designation":null,"split_type":null,"split_count":null,"split_details":null,"bankroll_exempt":true,"bankroll_exempt_reason":"DKP order after the Nov. 29, 2026, 8:56 p.m. PT cash-window cutoff: off the official bankroll.","needs_confirmation":["order id not shown"],"card_section":"W14 Sunday - solo DKP 6-pick (Claude W14 DKP lane proposal w14-sun-dkp-x1, placed as proposed)","external_url":null,"payout_status":null,"result":null,"legs":[{"player":"Jared Goff","team":"DET","opponent":"TEN","market":"passing_yards","target_stat":"passing_yards","direction":"over","line":249.5,"selection":"Jared Goff 250+ Passing Yards","leg_num":1,"key":"leg_bet_20261211_dkp_6pick_w14sun_goff250_hall3_vele3_jeantytd_stafford1int_jtaylortd_1","game":"TEN @ DET","game_id":"nfl_2026_2_w14_TEN_at_DET","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Breece Hall","team":"NYJ","opponent":"DEN","market":"receptions","target_stat":"receptions","direction":"over","line":2.5,"selection":"Breece Hall Over 2.5 Receptions","leg_num":2,"key":"leg_bet_20261211_dkp_6pick_w14sun_goff250_hall3_vele3_jeantytd_stafford1int_jtaylortd_2","game":"DEN @ NYJ","game_id":"nfl_2026_2_w14_DEN_at_NYJ","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Devaughn Vele","team":"NO","opponent":"CAR","market":"receptions","target_stat":"receptions","direction":"over","line":2.5,"selection":"Devaughn Vele 3+ Receptions","leg_num":3,"key":"leg_bet_20261211_dkp_6pick_w14sun_goff250_hall3_vele3_jeantytd_stafford1int_jtaylortd_3","game":"NO @ CAR","game_id":"nfl_2026_2_w14_NO_at_CAR","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Ashton Jeanty","team":"LV","opponent":"LAC","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"Ashton Jeanty Anytime TD Scorer","leg_num":4,"key":"leg_bet_20261211_dkp_6pick_w14sun_goff250_hall3_vele3_jeantytd_stafford1int_jtaylortd_4","game":"LAC @ LV","game_id":"nfl_2026_2_w14_LAC_at_LV","kickoff_utc":"2026-12-13T21:05:00.000Z","game_start":"12/13/2026 @ 1:05 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Matthew Stafford","team":"LAR","opponent":"SF","market":"interceptions_thrown","target_stat":"interceptions_thrown","direction":"over","line":0.5,"selection":"Matthew Stafford 1+ Interceptions Thrown","leg_num":5,"key":"leg_bet_20261211_dkp_6pick_w14sun_goff250_hall3_vele3_jeantytd_stafford1int_jtaylortd_5","game":"LAR @ SF","game_id":"nfl_2026_2_w14_LAR_at_SF","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Jonathan Taylor","team":"IND","opponent":"PHI","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"Jonathan Taylor Anytime TD Scorer","leg_num":6,"key":"leg_bet_20261211_dkp_6pick_w14sun_goff250_hall3_vele3_jeantytd_stafford1int_jtaylortd_6","game":"IND @ PHI","game_id":"nfl_2026_2_w14_IND_at_PHI","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"}],"profit_usd":null,"settled_payout_usd":null,"graded_at":null,"progress_notes":null},"graded":[{"eventId":"401873117","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873112","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873115","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873118","status":"PENDING","now":"Sun 1:05 PM","locked":false},{"eventId":"401873120","status":"PENDING","now":"Sun 1:25 PM","locked":false},{"eventId":"401873114","status":"PENDING","now":"Sun 10:00 AM","locked":false}]},{"t":{"id":"bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd","ticket_number":"743036757","book_ticket_number":"743036757","placed_at":"2026-12-10T17:10:00-08:00","date":"2026-12-10","recorded_at":"2026-12-11T01:12:07Z","season":2026,"week":14,"game":"MIN @ NE + W14 Sunday (+2 open spots)","game_title":"Bookmaker 9-team parlay #743036757: MIN@NE U41.5 / DEN ML / D. Henry ATD / C. Williams O1.5 pass TD / CAR ML / McCaffrey ATD / Charbonnet ATD + 2 open spots","book":"Bookmaker","book_source":"Bookmaker \"Success!\" slip text pasted by Andy 2026-12-10 5:11 PM PT","ticket_type":"9 Team Parlay (2 open spots)","category":"Parlay","funding_type":"cash","is_promo_credit":false,"owner":"Andy","ownership_type":"solo","bankroll_owner":"Andy","ownership_shares":{"Andy":1,"Amanda":0,"Alejandro":0},"is_split":false,"split_partner":null,"cash_risk_usd":15,"andy_cash_risk_usd":15,"stake_usd":15,"units":1.5,"odds_american":"+8804","odds_decimal":89.0447,"odds_source":"Bookmaker slip: stake $15, win $1,320.67, returns $1,335.67, +8804 with the 2 open spots unfilled","promotion":null,"potential_payout_usd":1335.67,"potential_profit_usd":1320.67,"locked_multiplier":89.0447,"open_spots":2,"open_spot_rule":"Fill the 2 open spots in My Bets before their games; Andy flagged the ticket for hedging","bankroll_exempt":false,"bankroll_exempt_reason":null,"status":"PENDING","needs_confirmation":[],"card_section":"W14 - BKR 9-team open-spot parlay (Andy-built), TNF leg first; hedge candidate","result":null,"legs":[{"leg_num":1,"game":"MIN @ NE","game_id":"nfl_2026_2_w14_MIN_at_NE","kickoff_utc":"2026-12-11T01:15:00.000Z","game_start":"12/10/2026 @ 5:15 PM","player":null,"team":null,"opponent":null,"market":"total","target_stat":"total_points","selection":"Under 41.5","line":41.5,"price":"-149","status":"PENDING","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_1","direction":"under"},{"leg_num":2,"game":"DEN @ NYJ","game_id":"nfl_2026_2_w14_DEN_at_NYJ","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","player":null,"team":"DEN","opponent":"NYJ","market":"moneyline","target_stat":"moneyline","selection":"Denver Broncos Moneyline","line":null,"price":"-151","status":"PENDING","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_2"},{"leg_num":3,"game":"TB @ BAL","game_id":"nfl_2026_2_w14_TB_at_BAL","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","player":"Derrick Henry","team":"BAL","opponent":"TB","market":"anytime_touchdown","target_stat":"touchdowns","selection":"Derrick Henry Player To Score 1+ Touchdown","line":0.5,"price":"-209","status":"PENDING","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_3","direction":"over"},{"leg_num":4,"game":"CHI @ MIA","game_id":"nfl_2026_2_w14_CHI_at_MIA","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","player":"Caleb Williams","team":"CHI","opponent":"MIA","market":"passing_touchdowns","target_stat":"passing_touchdowns","selection":"Caleb Williams Over 1.5 Total Passing Touchdowns","line":1.5,"price":"-122","status":"PENDING","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_4","direction":"over"},{"leg_num":5,"game":"NO @ CAR","game_id":"nfl_2026_2_w14_NO_at_CAR","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","player":null,"team":"CAR","opponent":"NO","market":"moneyline","target_stat":"moneyline","selection":"Carolina Panthers Moneyline","line":null,"price":"-253","status":"PENDING","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_5"},{"leg_num":6,"game":"LAR @ SF","game_id":"nfl_2026_2_w14_LAR_at_SF","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","player":"Christian McCaffrey","team":"SF","opponent":"LAR","market":"anytime_touchdown","target_stat":"touchdowns","selection":"Christian McCaffrey Player To Score 1+ Touchdown","line":0.5,"price":"-209","status":"PENDING","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_6","direction":"over"},{"leg_num":7,"game":"NYG @ SEA","game_id":"nfl_2026_2_w14_NYG_at_SEA","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","player":"Zach Charbonnet","team":"SEA","opponent":"NYG","market":"anytime_touchdown","target_stat":"touchdowns","selection":"Zach Charbonnet Player To Score 1+ Touchdown","line":0.5,"price":"-171","status":"PENDING","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_7","direction":"over"},{"leg_num":8,"game":null,"player":null,"team":null,"opponent":null,"market":"open_slot","selection":"OPEN SPOT (fill in My Bets)","status":"OPEN","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_open1"},{"leg_num":9,"game":null,"player":null,"team":null,"opponent":null,"market":"open_slot","selection":"OPEN SPOT (fill in My Bets)","status":"OPEN","source":"Bookmaker","key":"leg_bet_20261210_bkr_743036757_9leg_open2_minne_u41p5_denml_henrytd_caleb2ptd_carml_cmctd_charbtd_open2"}],"settled_payout_usd":null,"profit_usd":null,"graded_at":null,"progress_notes":null},"graded":[{"eventId":"401873109","status":"WON","value":19,"now":"total 19","locked":true},{"eventId":"401873112","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873116","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873111","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873115","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873120","status":"PENDING","now":"Sun 1:25 PM","locked":false},{"eventId":"401873121","status":"PENDING","now":"Sun 1:25 PM","locked":false},{"status":"OPEN","now":"Reserved for a future game","locked":false},{"status":"OPEN","now":"Reserved for a future game","locked":false}]},{"t":{"id":"bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int","ticket_number":null,"book_ticket_number":null,"placed_at":"2026-12-10T20:28:00-08:00","date":"2026-12-10","recorded_at":"2026-12-11T04:35:00Z","season":2026,"week":14,"game":"Multi (6 games)","game_title":"DKP 8-pick combo W14 Sunday: TEN@DET O48.5 alt / Cook ATD / Bijan 80+ rush / Coleman ATD / Charbonnet ATD / McCaffrey ATD / J. Sanders 2+ FGM / Darnold 1+ INT","book":"DraftKings Predictions","book_source":"DKP 'Order Successful' screen pasted by Andy 2026-12-10 8:28 PM PT","ticket_type":"8 Pick Combo Contract (Event Trading)","category":"Prop/Prediction Market","funding_type":"cash","is_promo_credit":false,"owner":"Andy","ownership_type":"solo","bankroll_owner":"Andy","ownership_shares":{"Andy":1,"Amanda":0,"Alejandro":0},"andy_cash_risk_usd":10,"alejandro_cash_risk_usd":0,"amanda_cash_risk_usd":0,"cash_risk_usd":10,"stake_usd":10,"fee_usd":null,"odds_american":"+7020","odds_decimal":71.2,"odds_source":"DKP slip: total $10, payout $712 (1.3% implied)","base_payout_usd":712,"potential_payout_usd":712,"potential_profit_usd":702,"displayed_probability_pct":1.3,"promotion":null,"boost_pct":null,"boost_included_in_payout":false,"status":"PENDING","is_split":false,"split_partner":null,"split_designation":null,"split_type":null,"split_count":null,"split_details":null,"bankroll_exempt":true,"bankroll_exempt_reason":"DKP order after the Nov. 29, 2026, 8:56 p.m. PT cash-window cutoff: off the official bankroll.","needs_confirmation":["order id not shown","McCaffrey DNP on Thu 12/10 report (LAR@SF QB gate failed in Claude lane)"],"card_section":"W14 Sunday - solo DKP 8-pick (Andy-built; Cook/Coleman/Charbonnet ATD + Bijan rush from Claude W14 DKP lane menu)","external_url":null,"payout_status":null,"result":null,"legs":[{"player":null,"team":null,"opponent":null,"market":"alternate_total","target_stat":"total_points","direction":"over","line":48.5,"selection":"Over 48.5 Alternate Total Points","leg_num":1,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_1","game":"TEN @ DET","game_id":"nfl_2026_2_w14_TEN_at_DET","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"James Cook","team":"BUF","opponent":"GB","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"James Cook Anytime TD Scorer","leg_num":2,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_2","game":"BUF @ GB","game_id":"nfl_2026_2_w14_BUF_at_GB","kickoff_utc":"2026-12-14T01:20:00.000Z","game_start":"12/13/2026 @ 5:20 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Bijan Robinson","team":"ATL","opponent":"CLE","market":"rushing_yards","target_stat":"rushing_yards","direction":"over","line":79.5,"selection":"Bijan Robinson 80+ Rushing Yards","leg_num":3,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_3","game":"ATL @ CLE","game_id":"nfl_2026_2_w14_ATL_at_CLE","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Jonah Coleman","team":"DEN","opponent":"NYJ","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"Jonah Coleman Anytime TD Scorer","leg_num":4,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_4","game":"DEN @ NYJ","game_id":"nfl_2026_2_w14_DEN_at_NYJ","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Zach Charbonnet","team":"SEA","opponent":"NYG","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"Zach Charbonnet Anytime TD Scorer","leg_num":5,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_5","game":"NYG @ SEA","game_id":"nfl_2026_2_w14_NYG_at_SEA","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Christian McCaffrey","team":"SF","opponent":"LAR","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"Christian McCaffrey Anytime TD Scorer","leg_num":6,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_6","game":"LAR @ SF","game_id":"nfl_2026_2_w14_LAR_at_SF","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Jason Sanders","team":"DEN","opponent":"NYJ","market":"field_goals_made","target_stat":"field_goals_made","direction":"over","line":1.5,"selection":"Jason Sanders 2+ Field Goals Made","leg_num":7,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_7","game":"DEN @ NYJ","game_id":"nfl_2026_2_w14_DEN_at_NYJ","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Sam Darnold","team":"SEA","opponent":"NYG","market":"interceptions_thrown","target_stat":"interceptions_thrown","direction":"over","line":0.5,"selection":"Sam Darnold 1+ Interceptions Thrown","leg_num":8,"key":"leg_bet_20261210_dkp_8pick_w14sun_detover485_cooktd_bijan80_colemantd_charbtd_cmctd_sanders2fg_darnold1int_8","game":"NYG @ SEA","game_id":"nfl_2026_2_w14_NYG_at_SEA","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"}],"profit_usd":null,"settled_payout_usd":null,"graded_at":null,"progress_notes":null},"graded":[{"eventId":"401873117","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873122","status":"PENDING","now":"Sun 5:20 PM","locked":false},{"eventId":"401873110","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873112","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873121","status":"PENDING","now":"Sun 1:25 PM","locked":false},{"eventId":"401873120","status":"PENDING","now":"Sun 1:25 PM","locked":false},{"eventId":"401873112","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873121","status":"PENDING","now":"Sun 1:25 PM","locked":false}]},{"t":{"id":"bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd","ticket_number":null,"book_ticket_number":null,"placed_at":"2026-12-11T07:25:00-08:00","date":"2026-12-11","recorded_at":"2026-12-11T15:30:00Z","season":2026,"week":14,"game":"Multi (9 games)","game_title":"DKP 9-pick combo W14 Sunday: KC@CIN U54.5 alt / Otton 3+ rec / J. Williams 4+ rec / Herbert 1+ INT / Hubbard ATD / Charbonnet 70+ rush / M. Taylor 2+ rec / Diggs 30+ rec yds / Cook ATD","book":"DraftKings Predictions","book_source":"DKP 'Order Successful' screen pasted by Andy 2026-12-11 7:25 AM PT","ticket_type":"9 Pick Combo Contract (Event Trading)","category":"Prop/Prediction Market","funding_type":"cash","is_promo_credit":false,"owner":"Andy","ownership_type":"solo","bankroll_owner":"Andy","ownership_shares":{"Andy":1,"Amanda":0,"Alejandro":0},"andy_cash_risk_usd":10,"alejandro_cash_risk_usd":0,"amanda_cash_risk_usd":0,"cash_risk_usd":10,"stake_usd":10,"fee_usd":null,"odds_american":"+5440","odds_decimal":55.4,"odds_source":"DKP slip: total $10, payout $554 (1.7% implied)","base_payout_usd":554,"potential_payout_usd":554,"potential_profit_usd":544,"displayed_probability_pct":1.7,"promotion":null,"boost_pct":null,"boost_included_in_payout":false,"status":"PENDING","is_split":false,"split_partner":null,"split_designation":null,"split_type":null,"split_count":null,"split_details":null,"bankroll_exempt":true,"bankroll_exempt_reason":"DKP order after the Nov. 29, 2026, 8:56 p.m. PT cash-window cutoff: off the official bankroll.","needs_confirmation":["order id not shown","9 legs: DKP cash rule (max 6) says promo-only; logged cash + bankroll_exempt like the 12/10 8-pick - Andy to confirm funding"],"card_section":"W14 Sunday - solo DKP 9-pick (Andy-built from Claude W14 DKP lane: W2 = W1 + Charbonnet/M. Taylor/Diggs)","external_url":null,"payout_status":null,"result":null,"legs":[{"player":null,"team":null,"opponent":null,"market":"alternate_total","target_stat":"total_points","direction":"under","line":54.5,"selection":"Under 54.5 Alternate Total Points","leg_num":1,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_1","game":"KC @ CIN","game_id":"nfl_2026_2_w14_KC_at_CIN","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Cade Otton","team":"TB","opponent":"BAL","market":"receptions","target_stat":"receptions","direction":"over","line":2.5,"selection":"Cade Otton 3+ Receptions","leg_num":2,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_2","game":"TB @ BAL","game_id":"nfl_2026_2_w14_TB_at_BAL","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Jameson Williams","team":"DET","opponent":"TEN","market":"receptions","target_stat":"receptions","direction":"over","line":3.5,"selection":"Jameson Williams 4+ Receptions","leg_num":3,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_3","game":"TEN @ DET","game_id":"nfl_2026_2_w14_TEN_at_DET","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Justin Herbert","team":"LAC","opponent":"LV","market":"interceptions_thrown","target_stat":"interceptions_thrown","direction":"over","line":0.5,"selection":"Justin Herbert 1+ Interceptions Thrown","leg_num":4,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_4","game":"LAC @ LV","game_id":"nfl_2026_2_w14_LAC_at_LV","kickoff_utc":"2026-12-13T21:05:00.000Z","game_start":"12/13/2026 @ 1:05 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Chuba Hubbard","team":"CAR","opponent":"NO","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"Chuba Hubbard Anytime TD Scorer","leg_num":5,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_5","game":"NO @ CAR","game_id":"nfl_2026_2_w14_NO_at_CAR","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Zach Charbonnet","team":"SEA","opponent":"NYG","market":"rushing_yards","target_stat":"rushing_yards","direction":"over","line":69.5,"selection":"Zach Charbonnet 70+ Rushing Yards","leg_num":6,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_6","game":"NYG @ SEA","game_id":"nfl_2026_2_w14_NYG_at_SEA","kickoff_utc":"2026-12-13T21:25:00.000Z","game_start":"12/13/2026 @ 1:25 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Mason Taylor","team":"NYJ","opponent":"DEN","market":"receptions","target_stat":"receptions","direction":"over","line":1.5,"selection":"Mason Taylor 2+ Receptions","leg_num":7,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_7","game":"DEN @ NYJ","game_id":"nfl_2026_2_w14_DEN_at_NYJ","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"Stefon Diggs","team":"WAS","opponent":"HOU","market":"receiving_yards","target_stat":"receiving_yards","direction":"over","line":29.5,"selection":"Stefon Diggs 30+ Receiving Yards","leg_num":8,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_8","game":"HOU @ WAS","game_id":"nfl_2026_2_w14_HOU_at_WAS","kickoff_utc":"2026-12-13T18:00:00.000Z","game_start":"12/13/2026 @ 10:00 AM","source":"DraftKings Predictions","price":null,"status":"PENDING"},{"player":"James Cook","team":"BUF","opponent":"GB","market":"anytime_touchdown","target_stat":"touchdowns","direction":"over","line":0.5,"selection":"James Cook Anytime TD Scorer","leg_num":9,"key":"leg_bet_20261211_dkp_9pick_w14sun_kccinu545_otton3_jwilliams4_herbert1int_hubbardtd_charb70_mtaylor2_diggs30_cooktd_9","game":"BUF @ GB","game_id":"nfl_2026_2_w14_BUF_at_GB","kickoff_utc":"2026-12-14T01:20:00.000Z","game_start":"12/13/2026 @ 5:20 PM","source":"DraftKings Predictions","price":null,"status":"PENDING"}],"profit_usd":null,"settled_payout_usd":null,"graded_at":null,"progress_notes":null},"graded":[{"eventId":"401873119","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873116","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873117","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873118","status":"PENDING","now":"Sun 1:05 PM","locked":false},{"eventId":"401873115","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873121","status":"PENDING","now":"Sun 1:25 PM","locked":false},{"eventId":"401873112","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873113","status":"PENDING","now":"Sun 10:00 AM","locked":false},{"eventId":"401873122","status":"PENDING","now":"Sun 5:20 PM","locked":false}]}],"paper":[]}</script>
+<script>
+(function () {
+'use strict';
+const TZ = "America/Los_Angeles";
+const ABBR_FIX = {"WAS":"WSH","LVR":"LV","JAC":"JAX","LA":"LAR","OAK":"LV","SD":"LAC","ARZ":"ARI","GNB":"GB","KAN":"KC","NWE":"NE","NOR":"NO","SFO":"SF","TAM":"TB"};
+const normAbbr = (a) => { const u = String(a || '').toUpperCase().trim(); return ABBR_FIX[u] || u; };
+const NICK = {"cardinals":"ARI","falcons":"ATL","ravens":"BAL","bills":"BUF","panthers":"CAR","bears":"CHI","bengals":"CIN","browns":"CLE","cowboys":"DAL","broncos":"DEN","lions":"DET","packers":"GB","texans":"HOU","colts":"IND","jaguars":"JAX","chiefs":"KC","raiders":"LV","chargers":"LAC","rams":"LAR","dolphins":"MIA","vikings":"MIN","patriots":"NE","saints":"NO","giants":"NYG","jets":"NYJ","eagles":"PHI","steelers":"PIT","49ers":"SF","niners":"SF","seahawks":"SEA","buccaneers":"TB","titans":"TEN","commanders":"WSH","washington":"WSH"};
+function teamFromText(text) {
+  const t = String(text || '').toLowerCase();
+  for (const [nick, ab] of Object.entries(NICK)) if (new RegExp(`\\b${nick}\\b`).test(t)) return ab;
+  return null;
+}
+function parseGame(g) {
+  const m = String(g || '').match(/([A-Za-z]{2,4})\s*@\s*([A-Za-z]{2,4})/);
+  return m ? { away: normAbbr(m[1]), home: normAbbr(m[2]) } : null;
+}
+const nameKey = (s) => String(s || '').toLowerCase().replace(/[.'’]/g, '').replace(/\b(jr|sr|ii|iii|iv|v)\b/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+const num = (v) => { const n = parseFloat(String(v ?? '').split(/[/-]/)[0]); return Number.isFinite(n) ? n : 0; };
+const frac = (v, i) => { const p = String(v ?? '').split('/'); return Number.isFinite(parseFloat(p[i])) ? parseFloat(p[i]) : 0; };
+function findPlayer(players, leg) {
+  if (!players) return null;
+  const k = nameKey(leg.player || String(leg.selection || '').replace(/\(.*?\).*$/, '').replace(/\s(over|under|\d).*$/i, ''));
+  if (players.has(k)) return players.get(k);
+  const ALIAS = { 'zonovan knight': 'bam knight', 'cameron skattebo': 'cam skattebo', 'chigoziem okonkwo': 'chig okonkwo' };
+  if (ALIAS[k] && players.has(ALIAS[k])) return players.get(ALIAS[k]);
+  const [first, ...rest] = k.split(' ');
+  const last = rest.join(' ');
+  for (const [pk, p] of players) {
+    if (last && pk.endsWith(' ' + last) && pk[0] === first?.[0]) return p;
+  }
+  return null;
+}
+const STAT = {"receptions": (g) => num(g.receiving?.receptions),
+"receiving_yards": (g) => num(g.receiving?.receivingYards),
+"rushing_yards": (g) => num(g.rushing?.rushingYards),
+"rushing_receiving_yards": (g) => num(g.rushing?.rushingYards) + num(g.receiving?.receivingYards),
+"carries": (g) => num(g.rushing?.rushingAttempts),
+"passing_yards": (g) => num(g.passing?.passingYards),
+"pass_completions": (g) => frac(g.passing?.['completions/passingAttempts'], 0),
+"pass_attempts": (g) => frac(g.passing?.['completions/passingAttempts'], 1),
+"passing_touchdowns": (g) => num(g.passing?.passingTouchdowns),
+"pass_interceptions": (g) => num(g.passing?.interceptions),
+"tackles_assists": (g) => num(g.defensive?.totalTackles),
+"sacks": (g) => num(g.defensive?.sacks),
+"field_goals_made": (g) => frac(g.kicking?.['fieldGoalsMade/fieldGoalAttempts'], 0),
+"kicking_points": (g) => num(g.kicking?.totalKickingPoints),
+"sacks_taken": (g) => num(g.passing?.['sacks-sackYardsLost']),
+"longest_reception": (g) => num(g.receiving?.longReception),
+"touchdowns": (g) => num(g.rushing?.rushingTouchdowns) + num(g.receiving?.receivingTouchdowns)
+    + num(g.kickReturns?.kickReturnTouchdowns) + num(g.puntReturns?.puntReturnTouchdowns)
+    + num(g.interceptions?.interceptionTouchdowns) + num(g.defensive?.defensiveTouchdowns)};
+const MARKET_STAT = {"anytime_touchdown":"touchdowns","touchdowns_2plus":"touchdowns","touchdowns":"touchdowns","anytime_td":"touchdowns","two_plus_touchdowns":"touchdowns","touchdowns_2_plus":"touchdowns","pass_td":"passing_touchdowns","passing_tds":"passing_touchdowns","completions":"pass_completions","tackles_assists":"tackles_assists","pass_interceptions":"pass_interceptions","interceptions_thrown":"pass_interceptions","interceptions":"pass_interceptions","tackles_combined":"tackles_assists","kicker_points":"kicking_points","rushing_attempts":"carries","rush_attempts":"carries"};
+const STAT_LABEL = {"receptions":"rec","receiving_yards":"rec yds","rushing_yards":"rush yds","carries":"carries","passing_yards":"pass yds","rushing_receiving_yards":"rush+rec yds","pass_completions":"cmp","pass_attempts":"att","passing_touchdowns":"pass TD","pass_interceptions":"INT","tackles_assists":"tkl+ast","sacks":"sacks","field_goals_made":"FG","kicking_points":"kick pts","touchdowns":"TD","sacks_taken":"sacks taken","longest_reception":"long rec"};
+function overUnder(out, v, line, dir, final, label) {
+  if (dir === 'over') {
+    if (v > line) return { ...out, status: 'WON', now: `${v} ${label}`, locked: true, value: v };
+    if (final) return { ...out, status: v === line ? 'PUSH' : 'LOST', now: `${v} ${label}`, locked: true, value: v };
+    return { ...out, status: 'LIVE', lean: 'behind', now: `${v} ${label} · needs ${Math.floor(line) + 1 - v} more`, locked: false, value: v };
+  }
+  if (v > line) return { ...out, status: 'LOST', now: `${v} ${label}`, locked: true, value: v };
+  if (final) return { ...out, status: v === line ? 'PUSH' : 'WON', now: `${v} ${label}`, locked: true, value: v };
+  return { ...out, status: 'LIVE', lean: 'ahead', now: `${v} ${label} · ${Math.ceil(line) - 1 - v} to spare`, locked: false, value: v };
+}
+function findEvent(events, leg) {
+  const g = parseGame(leg.game);
+  if (!g) return null;
+  const cands = events.filter((e) => (e.away === g.away && e.home === g.home) || (e.away === g.home && e.home === g.away));
+  if (cands.length <= 1) return cands[0] || null;
+  const want = Date.parse(String(leg.game_start || '').replace(' @ ', ' ')) || Date.now();
+  return cands.sort((a, b) => Math.abs(Date.parse(a.date) - want) - Math.abs(Date.parse(b.date) - want))[0];
+}
+const fmtLine = (n) => (n > 0 ? `+${n}` : `${n}`);
+const kickoffPT = (iso) => new Date(iso).toLocaleString('en-US', { timeZone: TZ, weekday: 'short', hour: 'numeric', minute: '2-digit' });
+const HALF_RE = /^(first_half|second_half|1h|2h)_/;
+function legHalf(leg) {
+  const p = String(leg.period || '').toUpperCase();
+  if (p === '1H' || p === '2H') return p;
+  const m = String(leg.market || '').replace(/^sgp_/, '');
+  return /^(first_half|1h)_/.test(m) ? '1H' : /^(second_half|2h)_/.test(m) ? '2H' : '';
+}
+function halfView(ev, half) {
+  const sum = (arr, from, to) => (arr || []).slice(from, to).reduce((s, v) => s + (Number(v) || 0), 0);
+  if (half === '1H') {
+    const done = ev.completed || ev.halftime || Number(ev.period) >= 3;
+    return { ...ev, awayScore: sum(ev.awayLines, 0, 2), homeScore: sum(ev.homeLines, 0, 2), completed: done };
+  }
+  const started = ev.completed || (Number(ev.period) >= 3 && !ev.halftime);
+  if (!started) return null;
+  return { ...ev, awayScore: sum(ev.awayLines, 2), homeScore: sum(ev.homeLines, 2) };
+}
+const legTeams = (leg) => {
+  const t = normAbbr(leg.team) || teamFromText(leg.selection);
+  return t ? [t] : [];
+};
+function summarizeTicket(t, graded) {
+  const legs = graded;
+  const counts = { WON: 0, LOST: 0, PUSH: 0, LIVE: 0, PENDING: 0, CHECK: 0, VOID: 0, OPEN: 0 };
+  legs.forEach((g) => { counts[g.status] = (counts[g.status] || 0) + 1; });
+  if (t.round_robin?.combinations?.length) {
+    const byTeam = new Map();
+    const byNum = new Map();
+    t.legs.forEach((l, i) => { legTeams(l).forEach((tm) => byTeam.set(tm, legs[i])); byNum.set(Number(l.leg_num ?? i + 1), legs[i]); });
+    let alive = 0; let cashed = 0; let wonUsd = 0; let maxUsd = 0;
+    for (const c of t.round_robin.combinations) {
+      const gs = c.leg_nums?.length ? c.leg_nums.map((n) => byNum.get(Number(n))) : c.teams.map((tm) => byTeam.get(normAbbr(tm)));
+      if (gs.some((g) => !g)) { alive++; maxUsd += c.to_win_usd + c.stake_usd; continue; }
+      if (gs.some((g) => g.status === 'LOST')) continue;
+      if (gs.every((g) => ['WON', 'PUSH', 'VOID'].includes(g.status))) { cashed++; wonUsd += c.to_win_usd + c.stake_usd; maxUsd += c.to_win_usd + c.stake_usd; continue; }
+      alive++; maxUsd += c.to_win_usd + c.stake_usd;
+    }
+    const total = t.round_robin.combinations.length;
+    const state = alive > 0 ? 'open' : cashed > 0 ? 'cashed' : 'burnt';
+    return { kind: 'rr', state, counts, alive, cashed, total, returnedUsd: +wonUsd.toFixed(2), maxProfitUsd: +(maxUsd - Number(t.stake_usd || 0)).toFixed(2) };
+  }
+  const state = counts.LOST > 0 ? 'burnt' : legs.every((g) => ['WON', 'PUSH', 'VOID'].includes(g.status)) ? 'cashed' : 'open';
+  return { kind: 'parlay', state, counts };
+}
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const usd = (n) => `$${Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const timePT = (iso) => new Date(iso).toLocaleString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' }) + ' PT';
+const STATUS_ORDER = {"LIVE":0,"CHECK":1,"PENDING":2,"LOST":3,"WON":4,"PUSH":5,"VOID":6,"OPEN":7};
+function clockChip(ev) {
+  if (!ev) return '';
+  if (ev.state === 'pre') return `<span class="chip time">${esc(timePT(ev.date))}</span>`;
+  if (ev.state === 'in') return `<span class="chip live"><i class="pulse"></i>${esc(ev.detail)}</span>`;
+  return `<span class="chip final">${esc(ev.detail || 'Final')}</span>`;
+}
+function legName(leg) {
+  const sel = String(leg.selection || '');
+  const p = String(leg.player || '');
+  if (p && sel.startsWith(p)) {
+    const rest = sel.slice(p.length).trim();
+    return `<b>${esc(p)}</b>${rest ? ` • ${esc(rest)}` : ''}`;
+  }
+  return `<b>${esc(sel)}</b>`;
+}
+function legRow(leg, g, ev) {
+  const cls = { WON: 'hit', PUSH: 'push', VOID: 'push', LOST: 'burnt', LIVE: 'live', PENDING: 'pending', CHECK: 'check' }[g.status] || 'pending';
+  const mark = { hit: '✓', push: '=', burnt: '✕', check: '!' }[cls] || '';
+  const hasNum = Number.isFinite(g.value) && leg.line != null && !/spread|moneyline/.test(String(leg.market));
+  let progress = '';
+  if (hasNum) {
+    const line = Number(leg.line);
+    const over = (leg.direction || 'over') === 'over';
+    const target = over ? Math.floor(line) + 1 : line;
+    const pct = Math.max(0, Math.min(100, (g.value / (target || 1)) * 100));
+    const tail = cls === 'hit' ? ' ✅' : cls === 'burnt' ? ' ❌' : '';
+    const fill = cls === 'hit' ? 'green' : cls === 'burnt' ? 'red' : over ? 'blue' : 'amber';
+    progress = `<div class="prog-row"><span>Stat Progress${over ? '' : ' (under)'}</span><b>${g.value} / ${leg.team_market && over ? target : line}${tail}</b></div>
+      <div class="pbar"><i class="${fill}" style="width:${pct.toFixed(0)}%"></i></div>`;
+  } else if (g.status === 'OPEN') {
+    progress = `<div class="prog-row"><span>Open spot</span><b class="${cls}">${esc(g.now)}</b></div>`;
+  } else if (g.status !== 'PENDING' || !ev) {
+    progress = `<div class="prog-row"><span>${g.status === 'CHECK' ? 'Needs a hand grade' : 'Score'}</span><b class="${cls}">${esc(g.now || '')}</b></div>`;
+  }
+  return `<div class="leg-item ${cls}">
+    <span class="chk" aria-hidden="true">${mark}</span>
+    <div class="leg-body">
+      <div class="leg-name">${legName(leg)}</div>
+      <div class="leg-meta">${clockChip(ev)}<span class="leg-game">${esc(leg.game)}</span></div>
+      ${progress}
+    </div></div>`;
+}
+function ticketCard(t, graded, sum, evById) {
+  const order = t.legs.map((l, i) => i).sort((a, b) => (STATUS_ORDER[graded[a].status] ?? 9) - (STATUS_ORDER[graded[b].status] ?? 9));
+  const c = sum.counts;
+  const left = c.LIVE + c.PENDING + c.CHECK;
+  const done = c.WON + c.PUSH + (c.VOID || 0);
+  const fixedLegs = t.legs.length - c.OPEN;
+  const openSpots = c.OPEN ? ` · ${c.OPEN} open spot${c.OPEN === 1 ? '' : 's'}` : '';
+  const line = sum.state === 'burnt' ? `Burnt · ${c.LOST} missed · ${done} hit` : sum.state === 'cashed' ? `Cashed · ${done} hit` : sum.kind === 'rr'
+    ? `${sum.alive} of ${sum.total} combos alive${sum.cashed ? ` · ${sum.cashed} cashed (${usd(sum.returnedUsd)} back)` : ''}`
+    : `${done} of ${fixedLegs} hit · ${left} to go${c.LIVE ? ` · ${c.LIVE} live` : ''}${openSpots}`;
+  const toWin = sum.kind === 'rr' ? sum.maxProfitUsd : t.potential_profit_usd;
+  let title = String(t.game_title || t.game || t.ticket_type || t.id).replace(/^Platinum Rose AI paper:\s*/, '');
+  if (title.length > 90 && title.includes(':')) title = title.slice(0, title.indexOf(':'));
+  const legsLabel = sum.kind === 'rr' ? `Round robin (${t.legs.length} picks)` : `${t.category || 'Parlay'} (${t.legs.length} legs)`;
+  const funding = String(t.funding_type || 'cash').toUpperCase();
+  const pct = sum.kind === 'rr' ? (sum.cashed / sum.total) * 100 : (done / t.legs.length) * 100;
+  const tid = t.ticket_number || t.id;
+  const badges = t.is_paper
+    ? `<span class="badge badge-paper">📝 Imaginary</span>${t.card_section ? `<span class="badge badge-id">Card §${esc(t.card_section)}</span>` : ''}`
+    : `<span class="badge badge-cash">${esc(funding)}</span><span class="badge badge-id">${t.ticket_number ? '#' + esc(t.ticket_number) : 'Ticket # not supplied'}</span>`;
+  return `<details class="bet-card${t.is_paper ? ' paper' : ''}" id="t-${esc(tid)}">
+  <summary>
+    <div class="card-header"><div class="card-title" title="${esc(t.game_title || t.game || title)}">${esc(title)}</div><span class="chev" aria-hidden="true">▾</span></div>
+    <div class="card-subtitle">${esc(t.book)} • ${esc(legsLabel)}</div>
+    <div class="badges">${badges}${c.CHECK ? '<span class="badge badge-check">check leg</span>' : ''}</div>
+    ${t.owner && t.ownership_type === 'solo' ? `<div class="badge">${esc(t.owner)} SOLO</div>` : ''}
+    ${t.historical_backfill ? `<p class="card-line">Historical ${esc(t.date)} snapshot · added after kickoff · reference prices</p>` : ''}
+    ${(t.priced_components || []).filter(c => c.type === 'sgp').map(c => `<p class="card-line">${c.leg_nums.length}-leg SGP ${esc(c.price)}: ${c.leg_nums.map(n => esc(t.legs.find(l => l.leg_num === n)?.selection || 'Leg ' + n)).join(' + ')}</p>`).join('')}
+    ${t.is_split ? `<div class="badge">🤝 ${esc(wagerSplit(t).label)}</div><p class="card-line">${esc(wagerSplit(t).note)}</p>` : ''}
+    <div class="money-row">
+      <div><small>Stake:</small><b>${usd(t.stake_usd)}</b></div>
+      <div><small>Odds:</small><b class="odds">${esc(t.odds_american || (sum.kind === 'rr' ? 'RR' : '—'))}</b></div>
+      <div><small>To Win:</small><b class="towin">${t.payout_status === 'pending_confirmation' ? 'Pending confirmation' : usd(toWin)}</b></div>
+    </div>
+    <div class="progress-bar-wrap"><div class="progress-fill" style="width:${pct.toFixed(0)}%"></div></div>
+    <div class="card-line">${esc(line)}</div>
+  </summary>
+  <div class="card-legs">${order.map((i) => legRow(t.legs[i], graded[i], evById.get(graded[i].eventId))).join('')}</div>
+</details>`;
+}
+function extractTeamScoringCounts(summary, expectedEventId) {
+  const eventId = String(summary?.header?.id || '');
+  if (!eventId || (expectedEventId && eventId !== String(expectedEventId))) return {};
+  const comp = summary.header.competitions?.[0];
+  const teams = comp?.competitors || [];
+  const norm = (t) => ({ WSH: 'WAS', JAC: 'JAX', LVR: 'LV' }[t] || t);
+  const plays = summary.scoringPlays;
+  const scores = teams.map((t) => Number(t.score));
+  const noScore = scores.length === 2 && scores.every((s) => s === 0);
+  // A missing scoring log during a nonzero-score game is unknown, not zero TDs.
+  const hasLog = Array.isArray(plays) && (plays.length > 0 || noScore) && plays.every((p) => p.team?.id != null);
+  const out = {};
+  for (const side of teams) {
+    const team = norm(side.team?.abbreviation);
+    if (!team) continue;
+    const mine = (plays || []).filter((p) => String(p.team?.id) === String(side.team?.id));
+    // Count scoring events, never passer + receiver totals (which double-count
+    // passing TDs). This also includes defensive and special-teams touchdowns.
+    const td = hasLog || noScore ? mine.filter((p) => p.scoringType?.name === 'touchdown' || p.type?.abbreviation === 'TD' || /touchdown/i.test(p.type?.text || '')).length : null;
+    const logFg = hasLog || noScore ? mine.filter((p) => (p.scoringType?.name === 'field-goal' || p.type?.abbreviation === 'FG') && !/miss|block|no good/i.test(p.type?.text || '')).length : null;
+    const kicking = summary.boxscore?.players?.find((t) => norm(t.team?.abbreviation) === team)?.statistics?.find((g) => g.name === 'kicking');
+    const idx = kicking?.keys?.indexOf('fieldGoalsMade/fieldGoalAttempts') ?? -1;
+    const made = (value) => {
+      const m = String(value ?? '').match(/^(\d+)\s*\/\s*\d+$/);
+      return m ? Number(m[1]) : null;
+    };
+    let fg = idx >= 0 ? made(kicking.totals?.[idx]) : null;
+    if (fg === null && idx >= 0 && kicking.athletes?.length) {
+      const values = kicking.athletes.map((a) => made(a.stats?.[idx]));
+      if (values.every((n) => n !== null)) fg = values.reduce((a, b) => a + b, 0);
+    }
+    // Totals and individual kicker rows are alternatives, never added together.
+    // If the scoring log and kicking box disagree, wait for the next refresh.
+    if (fg !== null && logFg !== null && fg !== logFg) fg = null;
+    else if (fg === null) fg = logFg;
+    out[team] = { eventId, touchdowns: td, fieldGoals: fg, completed: comp.status?.type?.completed === true, state: comp.status?.type?.state || '', clock: comp.status?.displayClock || '', period: comp.status?.period || 0 };
+  }
+  return out;
+}
+function gradeTeamCountLeg(leg, counts) {
+  const team = ({ WSH: 'WAS', JAC: 'JAX', LVR: 'LV' }[leg.team] || leg.team);
+  const data = counts?.[team];
+  const isTd = leg.market === 'team_touchdowns';
+  const value = data?.[isTd ? 'touchdowns' : 'fieldGoals'];
+  const label = `${team} ${isTd ? 'TD' : 'FG made'}`;
+  if (!['team_touchdowns', 'team_field_goals'].includes(leg.market) || !data || (leg.eventId && String(leg.eventId) !== data.eventId) || !Number.isFinite(value) || leg.line == null || !Number.isFinite(Number(leg.line))) {
+    return { status: 'CHECK', locked: false, now: `${label}: awaiting box score`, value: null };
+  }
+  const line = Number(leg.line);
+  const over = leg.direction !== 'under';
+  let status = data.state === 'pre' ? 'PENDING' : 'LIVE';
+  if (over && value > line) status = 'WON';
+  else if (!over && value > line) status = 'LOST';
+  else if (data.completed) status = value === line ? 'PUSH' : over ? 'LOST' : 'WON';
+  return { status, value, locked: ['WON', 'LOST', 'PUSH'].includes(status), lean: over ? 'behind' : 'ahead', now: `${value} ${label}${status === 'LIVE' ? ` · ${over ? 'needs ' + (Math.floor(line) + 1 - value) + ' more' : 'under ' + line + ' still open'}` : ''}` };
+}
+function wagerSplit(wager) {
+  const count = Number(wager.split_count || 2);
+  const participants = wager.split_participants || [];
+  const partner = participants.find((p) => p.name === 'Alejandro');
+  const fraction = partner
+    ? Number(partner.share_numerator) / Number(partner.share_denominator)
+    : 1 / count;
+  if (!Number.isInteger(count) || count < 2 || !(fraction > 0 && fraction <= 1)) {
+    throw new Error(`Invalid split metadata: ${wager.id}`);
+  }
+  // Andy 2026-11-08: a split partner owes his share of the ticket's face stake even when Andy
+  // funded it with promo credit or free money; he never benefits from Andy's promos.
+  const stake = Math.max(Number(wager.cash_risk_usd || 0), Number(wager.stake_usd || 0), Number(wager.promo_credit_stake_usd || 0));
+  const payout = Number(wager.potential_payout_usd ?? (stake + Number(wager.potential_profit_usd || 0)));
+  const contribution = Number(partner?.contribution_usd ?? (stake * fraction));
+  const payoutCents = Math.round(payout * 100);
+  const payoutShareCents = Math.floor(payoutCents / count);
+  const payoutRemainderUsd = (payoutCents - payoutShareCents * count) / 100;
+  const label = count === 2 ? '50/50 SPLIT' : `${count}-WAY ${wager.split_designation || 'SPLIT'}`;
+  const note = wager.payout_status === 'pending_confirmation'
+    ? `Andy / ${wager.split_partner || 'Alejandro'}: $${contribution.toFixed(2)} each. Payout pending confirmation.`
+    : count === 3
+    ? `Andy, Amanda, Alejandro: $${contribution.toFixed(2)} each; potential return $${(payout * fraction).toFixed(2)} each. $${Number(wager.split_details?.unspent_contributions_usd || 0).toFixed(2)} unspent shared pool.`
+    : `Andy / ${wager.split_partner || 'Alejandro'}: equal shares; potential return $${(payoutShareCents / 100).toFixed(2)} each.${payoutRemainderUsd ? ` $${payoutRemainderUsd.toFixed(2)} payout remainder to allocate.` : ''}`;
+  return { enabled: !!wager.is_split, count, fraction, contribution, label, note, payoutRemainderUsd };
+}
+async function gradeLeg(leg, events) {
+  const preset = String(leg.status || '').toUpperCase();
+  if (['WON', 'LOST', 'PUSH', 'VOID'].includes(preset)) return { status: preset, now: leg.grading_note ? 'graded' : '', locked: true };
+  if (leg.market === 'open_slot' || preset === 'OPEN') {
+    return { status: 'OPEN', now: 'Reserved for a future game', locked: false };
+  }
+  const half = legHalf(leg);
+  if (half) {
+    const fullEv = findEvent(events, leg);
+    if (!fullEv) return { status: 'CHECK', now: 'game not found on ESPN', locked: false };
+    if (fullEv.state === 'pre') return { eventId: fullEv.id, status: 'PENDING', now: kickoffPT(fullEv.date), locked: false };
+    const hv = halfView(fullEv, half);
+    if (!hv) return { eventId: fullEv.id, status: 'PENDING', now: '2nd half · after halftime', locked: false };
+    const m = String(leg.market || '').replace(/^sgp_/, '').replace(HALF_RE, '');
+    const r = await gradeLeg({ ...leg, market: m, period: '' }, events.map((e) => (e.id === fullEv.id ? hv : e)));
+    return { ...r, now: r.now ? `${half} · ${r.now}` : half };
+  }
+  const ev = findEvent(events, leg);
+  if (String(leg.grading || '').startsWith('manual:') && !['team_touchdowns', 'team_field_goals'].includes(leg.market)) return { eventId: ev?.id, status: 'CHECK', now: leg.grading, locked: false };
+  if (!ev) return { status: 'CHECK', now: 'game not found on ESPN', locked: false };
+  const out = { eventId: ev.id };
+  if (ev.state === 'pre') return { ...out, status: 'PENDING', now: kickoffPT(ev.date), locked: false };
+  const final = ev.completed;
+  const market = String(leg.market || '').replace(/^sgp_/, '').replace(/^alternate_/, '').replace(/^(first_td|first_touchdown_scorer)$/, 'first_touchdown');
+  const sel = String(leg.selection || '');
+  const total = ev.awayScore + ev.homeScore;
+
+  if (market === 'team_touchdowns' || market === 'team_field_goals') {
+    const players = await loadBox(ev);
+    return { ...out, ...gradeTeamCountLeg({ ...leg, eventId: ev.id }, players?.teamScoringCounts) };
+  }
+
+  if (market === 'spread' || market === 'moneyline') {
+    const team = normAbbr(leg.team) || teamFromText(sel);
+    if (team !== ev.away && team !== ev.home) return { ...out, status: 'CHECK', now: 'team not matched', locked: false };
+    const mine = team === ev.home ? ev.homeScore : ev.awayScore;
+    const theirs = team === ev.home ? ev.awayScore : ev.homeScore;
+    const line = market === 'spread' ? Number(leg.line ?? 0) : 0;
+    const adj = mine - theirs + line;
+    const now = market === 'spread' ? `${team} ${mine}-${theirs} · ${adj > 0 ? 'covering by ' + adj : adj === 0 ? 'on the number' : 'short by ' + -adj}` : `${team} ${mine}-${theirs}`;
+    if (final) return { ...out, status: adj > 0 ? 'WON' : adj === 0 ? 'PUSH' : 'LOST', now, locked: true };
+    return { ...out, status: 'LIVE', lean: adj > 0 ? 'ahead' : 'behind', now, locked: false };
+  }
+  if (market === 'total' || market === 'total_points') {
+    const line = Number(leg.line);
+    const dir = leg.direction || (/\bu(nder)?\s?\d/i.test(sel) ? 'under' : 'over');
+    if (dir === 'over') {
+      if (total > line) return { ...out, status: 'WON', value: total, now: `total ${total}`, locked: true };
+      if (final) return { ...out, status: total === line ? 'PUSH' : 'LOST', value: total, now: `total ${total}`, locked: true };
+      return { ...out, status: 'LIVE', lean: 'behind', value: total, now: `total ${total} · needs ${Math.floor(line) + 1 - total} more`, locked: false };
+    }
+    if (total > line) return { ...out, status: 'LOST', value: total, now: `total ${total}`, locked: true };
+    if (final) return { ...out, status: total === line ? 'PUSH' : 'WON', value: total, now: `total ${total}`, locked: true };
+    return { ...out, status: 'LIVE', lean: 'ahead', value: total, now: `total ${total} · ${Math.ceil(line) - 1 - total} pts of room`, locked: false };
+  }
+
+  // game- and team-level counts from the box score
+  if (market === 'game_field_goals' || market === 'first_touchdown') {
+    const players = await loadBox(ev);
+    if (!players) return { ...out, status: 'CHECK', now: 'box score unavailable', locked: false };
+    const line = Number(leg.line ?? 0.5);
+    const dir = leg.direction || 'over';
+    if (market === 'game_field_goals') {
+      let fg = 0;
+      for (const p of players.values()) fg += STAT.field_goals_made(p.groups);
+      return overUnder(out, fg, line, dir, final, 'FG (both teams)');
+    }
+    // first_touchdown
+    const ft = players.firstTd;
+    if (!ft) return final ? { ...out, status: 'LOST', now: 'no touchdowns scored', locked: true } : { ...out, status: 'LIVE', lean: 'behind', now: 'no TD scored yet', locked: false };
+    const me = nameKey(leg.player || sel.replace(/\sfirst\s+td.*$/i, ''));
+    const hit = ft.scorer === me || (me && ft.scorer.endsWith(me.split(' ').slice(1).join(' ')) && ft.scorer[0] === me[0]);
+    return { ...out, status: hit ? 'WON' : 'LOST', now: `first TD: ${String(ft.text).slice(0, 60)}`, locked: true };
+  }
+
+  // player props
+  const statKey = MARKET_STAT[leg.market] || leg.target_stat || leg.market;
+  const getter = STAT[MARKET_STAT[statKey] || statKey];
+  if (!getter) return { ...out, status: 'CHECK', now: `grade by hand (${leg.market})`, locked: false };
+  const players = await loadBox(ev);
+  const p = findPlayer(players, leg);
+  const label = STAT_LABEL[MARKET_STAT[statKey] || statKey] || statKey;
+  if (!p) {
+    if (final) return { ...out, status: 'CHECK', now: 'not in final box score (inactive?)', locked: false };
+    return { ...out, status: 'LIVE', lean: 'behind', now: `0 ${label} · not in box score yet`, locked: false, value: 0 };
+  }
+  const value = getter(p.groups);
+  // A receipt's "0.5+ Total Sacks" includes a shared half-sack. Keep ordinary
+  // over/under sack lines separate: those still use the strict comparison below.
+  const sacksAtLeast = market === 'sacks' && (leg.direction || 'over') === 'over'
+    ? sel.match(/\b(\d+(?:\.\d+)?)\+\s+(?:total\s+)?sacks?\b/i) : null;
+  if (sacksAtLeast) {
+    const threshold = Number(sacksAtLeast[1]);
+    if (value >= threshold) return { ...out, status: 'WON', now: `${value} ${label}`, locked: true, value };
+    if (final) return { ...out, status: 'LOST', now: `${value} ${label}`, locked: true, value };
+    return { ...out, status: 'LIVE', lean: 'behind', now: `${value} ${label} · needs ${threshold - value} more`, locked: false, value };
+  }
+  return overUnder(out, value, Number(leg.line ?? 0.5), leg.direction || 'over', final, label);
+}
+const KEEP_BAKED = /^(sgp_)?(first_td|first_touchdown|first_touchdown_scorer|team_touchdowns|team_field_goals)$/;
+const DATA = JSON.parse(document.getElementById('live-data').textContent);
+const events = DATA.events;
+const evIndex = new Map(events.map((e) => [e.id, e]));
+const boxCache = new Map();
+const AUTO_EVERY_MS = 4.5 * 60 * 1000;   // auto re-read cadence while the page is visible
+const AUTO_DAILY_CAP = 450;              // Firecrawl free plan = 1,000 credits/month
+const dayKey = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
+const LS_BOX = 'pr-live-box-' + DATA.season + '-w' + DATA.week;
+const LS_READS = 'pr-live-reads-' + dayKey;
+const FATAL = { needs_reauth: 'Reconnect Firecrawl in claude.ai Settings → Connectors.', server_not_connected: "Firecrawl isn't connected for this account (claude.ai Settings → Connectors).",
+  not_in_manifest: 'Live reads are turned off for this page.', blocked_by_policy: 'Firecrawl is unavailable to this page.', approval_required: 'Tap Live refresh to allow Firecrawl reads.',
+  not_granted: 'Live reads are not available in this view.', capability_disabled: 'Live reads are not available in this view.', capability_removed: 'Live reads are not available in this view.',
+  held_export: 'Live reads are not available in this view.', selection_required: 'Choose which Firecrawl connector to use when prompted.' };
+let mcp = null; let busy = false; let lastRound = 0; let stopped = '';
+const bar = document.getElementById('live-bar');
+const statusEl = document.getElementById('live-status');
+const btn = document.getElementById('live-refresh');
+const reads = () => { try { return Number(localStorage.getItem(LS_READS) || 0); } catch (e) { return 0; } };
+const addRead = () => { try { localStorage.setItem(LS_READS, String(reads() + 1)); } catch (e) {} };
+function setStatus(text, cls) { if (!statusEl) return; statusEl.textContent = text; statusEl.className = cls || ''; }
+
+function packBox(players) { return { players: [...players.entries()], teamScoringCounts: players.teamScoringCounts || null, firstTd: players.firstTd || null }; }
+function unpackBox(b) { const m = new Map(b.players || []); m.teamScoringCounts = b.teamScoringCounts; m.firstTd = b.firstTd; return m; }
+try {
+  const saved = JSON.parse(localStorage.getItem(LS_BOX) || '{}');
+  for (const [id, v] of Object.entries(saved)) {
+    if (!evIndex.has(id)) continue;
+    boxCache.set(id, unpackBox(v.box));
+    Object.assign(evIndex.get(id), v.ev);
+  }
+} catch (e) {}
+function persistFinal(id) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(LS_BOX) || '{}');
+    saved[id] = { box: packBox(boxCache.get(id)), ev: evIndex.get(id) };
+    localStorage.setItem(LS_BOX, JSON.stringify(saved));
+  } catch (e) {}
+}
+
+// gradeLeg() calls loadBox(); live data comes from the cache filled by each round.
+async function loadBox(ev) { return boxCache.get(ev.id) || null; }
+
+function extract(x, depth) {
+  depth = depth || 0;
+  if (x == null || depth > 6) return null;
+  if (typeof x === 'string') {
+    const s = x.trim();
+    if (s[0] !== '{' && s[0] !== '[') return null;
+    try { return extract(JSON.parse(s), depth + 1); } catch (e) { return null; }
+  }
+  if (typeof x !== 'object') return null;
+  if (x.gamepackageJSON) return x.gamepackageJSON;
+  if (x.boxscore && x.header) return x;
+  if (typeof x.rawHtml === 'string') return extract(x.rawHtml, depth + 1);
+  for (const v of Object.values(x)) { if (v && (typeof v === 'object' || (typeof v === 'string' && v.length > 200))) { const f = extract(v, depth + 1); if (f) return f; } }
+  return null;
+}
+async function fetchBox(id) {
+  const input = { url: 'https://cdn.espn.com/core/nfl/boxscore?xhr=1&gameId=' + id, formats: ['rawHtml'], maxAge: 0, onlyMainContent: false,
+    objective: "Live NFL box score so Andy's mobile bet tracker can grade open legs." };
+  const r = await mcp.callTool('Firecrawl', 'firecrawl_scrape', input, { cache: false });
+  addRead();
+  let gp = extract(r && r.payload);
+  if (!gp && r && Array.isArray(r.content)) for (const c of r.content) { if (c && c.type === 'text') { gp = extract(c.text); if (gp) break; } }
+  if (!gp || !gp.boxscore || !gp.header) throw Object.assign(new Error('box score not in the reply'), { code: 'parse_error' });
+  return gp;
+}
+function applyHeader(id, header) {
+  const e = evIndex.get(id); const c = header && header.competitions && header.competitions[0];
+  if (!e || !c) return;
+  const side = (ha) => (c.competitors || []).find((x) => x.homeAway === ha) || {};
+  const st = c.status || {}; const ty = st.type || {};
+  e.awayScore = Number(side('away').score || 0); e.homeScore = Number(side('home').score || 0);
+  e.awayLines = (side('away').linescores || []).map((l) => Number(l && (l.value != null ? l.value : l.displayValue)) || 0);
+  e.homeLines = (side('home').linescores || []).map((l) => Number(l && (l.value != null ? l.value : l.displayValue)) || 0);
+  e.halftime = ty.name === 'STATUS_HALFTIME' || ty.description === 'Halftime';
+  if (ty.state) e.state = ty.state;
+  e.completed = !!ty.completed;
+  e.detail = ty.shortDetail || ty.detail || e.detail;
+  e.period = st.period; e.clock = st.displayClock;
+}
+function buildPlayers(gp) {
+  const players = new Map();
+  players.teamScoringCounts = null; players.firstTd = null;
+  for (const t of (gp.boxscore && gp.boxscore.players) || []) {
+    const team = normAbbr(t.team && t.team.abbreviation);
+    for (const g of t.statistics || []) {
+      for (const a of g.athletes || []) {
+        const k = nameKey(a.athlete && a.athlete.displayName);
+        if (!k) continue;
+        const rec = players.get(k) || { name: a.athlete.displayName, team, groups: {} };
+        const vals = {};
+        (g.keys || []).forEach((key, i) => { vals[key] = a.stats && a.stats[i]; });
+        rec.groups[g.name] = vals;
+        players.set(k, rec);
+      }
+    }
+  }
+  return players;
+}
+function neededEvents() {
+  const need = new Set(); const now = Date.now();
+  for (const o of [...DATA.open, ...DATA.paper]) o.graded.forEach((g) => { if (!g.locked && g.eventId) need.add(g.eventId); });
+  return [...need].filter((id) => {
+    const e = evIndex.get(id);
+    if (!e) return false;
+    if (e.state === 'in') return true;
+    if (e.state === 'pre') return now >= Date.parse(e.date) - 5 * 60 * 1000;
+    return !boxCache.has(id);   // finished since the last rebuild: read it once
+  });
+}
+async function regrade() {
+  for (const o of [...DATA.open, ...DATA.paper]) {
+    const g = [];
+    for (let i = 0; i < o.t.legs.length; i++) {
+      const leg = o.t.legs[i]; const base = o.graded[i];
+      if (base.locked || KEEP_BAKED.test(String(leg.market || ''))) { g.push(base); continue; }
+      try { g.push(await gradeLeg(leg, events)); } catch (e) { g.push(base); }
+    }
+    o.graded = g; o.sum = summarizeTicket(o.t, g);
+  }
+}
+const closeness = (a, b) => {
+  const la = a.graded.filter((g) => !g.locked).length; const lb = b.graded.filter((g) => !g.locked).length;
+  const pa = a.sum.kind === 'rr' ? a.sum.maxProfitUsd : a.t.potential_profit_usd || 0; const pb = b.sum.kind === 'rr' ? b.sum.maxProfitUsd : b.t.potential_profit_usd || 0;
+  const sa = a.sum.state === 'open' ? 0 : 1; const sb = b.sum.state === 'open' ? 0 : 1;
+  return sa - sb || la - lb || pb - pa;
+};
+function restoreOpen() {
+  let openSet = {};
+  try { openSet = JSON.parse(localStorage.getItem('pr-mobile-open') || '{}') || {}; } catch (e) {}
+  document.querySelectorAll('#open-list details.bet-card, #paper-list details.bet-card').forEach((d) => {
+    if (openSet[d.id]) d.open = true;
+    d.addEventListener('toggle', () => {
+      if (d.open) openSet[d.id] = 1; else delete openSet[d.id];
+      try { localStorage.setItem('pr-mobile-open', JSON.stringify(openSet)); } catch (e) {}
+    });
+  });
+}
+function render() {
+  const ol = document.getElementById('open-list');
+  if (ol && DATA.open.length) ol.innerHTML = DATA.open.slice().sort(closeness).map((o) => ticketCard(o.t, o.graded, o.sum, evIndex)).join('\n');
+  const pl = document.getElementById('paper-list');
+  if (pl && DATA.paper.length) pl.innerHTML = DATA.paper.slice().sort(closeness).map((o) => ticketCard(o.t, o.graded, o.sum, evIndex)).join('\n');
+  restoreOpen();
+}
+const fmtTime = (d) => d.toLocaleTimeString('en-US', { timeZone: 'America/Los_Angeles', hour: 'numeric', minute: '2-digit' });
+async function round(manual) {
+  if (busy || !mcp) return;
+  if (stopped && !manual) return;
+  const ids = neededEvents();
+  if (!ids.length) { setStatus(manual ? 'No games in progress with open legs right now · ' + reads() + ' reads today' : 'Live: waiting for kickoff · ' + reads() + ' reads today'); return; }
+  if (!manual && reads() >= AUTO_DAILY_CAP) { setStatus('Auto refresh paused (daily read cap ' + AUTO_DAILY_CAP + '); tap Live refresh', 'warn'); return; }
+  busy = true; stopped = ''; if (btn) btn.disabled = true;
+  setStatus('Reading ' + ids.length + ' box score' + (ids.length === 1 ? '' : 's') + '…');
+  let ok = 0; const failed = [];
+  for (const id of ids) {
+    try {
+      const gp = await fetchBox(id);
+      applyHeader(id, gp.header);
+      boxCache.set(id, buildPlayers(gp));
+      if (evIndex.get(id).completed) persistFinal(id);
+      ok++;
+    } catch (err) {
+      const code = (err && err.code) || 'upstream_error';
+      if (FATAL[code]) { stopped = FATAL[code]; break; }
+      const e = evIndex.get(id); failed.push(e ? e.away + '@' + e.home : id);
+    }
+  }
+  if (ok) { await regrade(); render(); }
+  lastRound = Date.now();
+  busy = false; if (btn) btn.disabled = false;
+  if (stopped) setStatus(stopped + ' Showing the ' + fmtTime(new Date(DATA.builtAt)) + ' snapshot.', 'warn');
+  else setStatus('Live · updated ' + fmtTime(new Date()) + ' · ' + ok + ' game' + (ok === 1 ? '' : 's') + (failed.length ? ' · missed ' + failed.join(', ') : '') + ' · ' + reads() + ' reads today', failed.length ? 'warn' : 'ok');
+}
+if (btn) btn.addEventListener('click', () => round(true));
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - lastRound > 2 * 60 * 1000) round(false); });
+setInterval(() => { if (document.visibilityState === 'visible' && Date.now() - lastRound >= AUTO_EVERY_MS) round(false); }, 60 * 1000);
+if (bar) bar.hidden = false;
+setStatus('Live updates: connecting…');
+function waitClaude(ms) {
+  return new Promise((resolve) => {
+    const t0 = Date.now();
+    (function poll() {
+      if (window.claude && typeof window.claude.use === 'function') return resolve(window.claude);
+      if (Date.now() - t0 > ms) return resolve(null);
+      setTimeout(poll, 250);
+    })();
+  });
+}
+waitClaude(10000).then((c) => {
+  if (!c) { setStatus('Live updates need the Claude app; showing the snapshot.', 'warn'); if (btn) btn.disabled = true; return undefined; }
+  return c.use('mcp');
+}).then((m) => {
+  if (m === undefined) return;
+  mcp = m;
+  if (!mcp) { setStatus('Live updates are not available in this view; showing the snapshot.', 'warn'); if (btn) btn.disabled = true; return; }
+  if (boxCache.size) { regrade().then(render); }
+  round(false);
+}).catch(() => { setStatus('Live updates are not available in this view; showing the snapshot.', 'warn'); if (btn) btn.disabled = true; });
 })();
 </script>

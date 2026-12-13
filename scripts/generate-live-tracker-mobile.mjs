@@ -36,6 +36,7 @@ const argVal = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1
 let WEEK = argVal('--week', 'auto');
 let SEASON = argVal('--season', null);
 const NO_PAPER = args.includes('--no-paper');
+const NO_LIVE = args.includes('--no-live');
 const OUT_HTML = path.join(ROOT, argVal('--out', 'public/live-tracker-mobile.html'));
 const OUT_STATE = path.join(ROOT, 'public/live-tracker-mobile-state.json');
 const OUT_ALERTS = path.join(ROOT, 'public/hedge-alerts.json');
@@ -507,7 +508,7 @@ function paperSection(paper, evById) {
   return `<details class="paper-wrap" id="paper-section" open>
   <summary class="slips-h paper-h"><span class="dot purple" aria-hidden="true"></span><span>📝 Imaginary · Platinum AI Card (${paper.all.length} total · ${paper.open.length} live)</span><span class="chev" aria-hidden="true">▾</span></summary>
   <p class="paper-note">Not placed. Kept out of Cash Risk and Potential Win. Paper record so far: ${paper.settled.filter((o) => o.sum.state === 'cashed').length} cashed, ${paper.settled.filter((o) => o.sum.state === 'burnt').length} burnt, <b class="${pl >= 0 ? 'hit' : 'burnt'}">${pl >= 0 ? '+' : '−'}${usd(Math.abs(pl))}</b> known paper P&amp;L.${unpriced ? ` ${unpriced} settled slip(s) have an unknown payout and are excluded from P&amp;L.` : ''} Open paper risk ${usd(paper.risk)} to win ${usd(paper.toWin)} where priced.</p>
-  <div class="list">${paper.open.map((o) => ticketCard(o.t, o.graded, o.sum, evById)).join('\n') || '<div class="empty">Every paper ticket has settled.</div>'}</div>
+  <div class="list" id="paper-list">${paper.open.map((o) => ticketCard(o.t, o.graded, o.sum, evById)).join('\n') || '<div class="empty">Every paper ticket has settled.</div>'}</div>
   ${paper.settled.length ? `<details class="paper-settled" id="paper-settled"><summary>Settled paper tickets (${paper.settled.length}) — expand for slips and legs</summary><div class="paper-rows">${paper.settled.map(o => paperRow(o, evById)).join('')}</div></details>` : ''}
 </details>`;
 }
@@ -560,7 +561,9 @@ function alertsSection(alerts, evById) {
 function page({ open, settledCounts, games, builtAt, totals, evById, paper, alerts = [] }) {
   const builtIso = builtAt.toISOString();
   const builtLabel = 'Graded ' + builtAt.toLocaleString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
-  return `<title>Platinum Rose Road Tracker</title>
+  return `<!DOCTYPE html>
+<title>Platinum Rose Road Tracker</title>
+<meta name="claude:search" content="A phone-sized tracker for open sports bets: each ticket lists its legs with live scores, stat progress bars and won or lost marks. It shows cash at risk and potential winnings, and re-reads box scores during games on a timer or with a refresh button. Similar to a sportsbook's my-bets screen.">
 <meta charset="UTF-8">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -584,6 +587,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(16,185,129,.2); flex: 0 0 auto; }
 .fresh { font-size: 12px; color: var(--muted); }
 .fresh.stale { color: var(--gold); }
+#live-status.ok { color: var(--green); } #live-status.warn { color: var(--gold); }
 .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .kpi small { display: block; font-size: 10.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .kpi b { font-size: 19px; font-weight: 800; font-variant-numeric: tabular-nums; }
@@ -700,6 +704,7 @@ footer { color: var(--muted); font-size: 12px; padding-block: 4px 32px; display:
 <div class="top"><div class="wrap"><div class="panel">
   <div class="title-row"><span class="dot" aria-hidden="true"></span><h1>🏈 NFL Live Tracker • Week ${WEEK}</h1></div>
   <div class="fresh" id="fresh" data-built="${builtIso}">${esc(builtLabel)}</div>
+  <div class="live-bar" id="live-bar" hidden style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 2px;font-size:12px;color:var(--muted)"><button id="live-refresh" type="button" style="background:var(--bg-chip);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:5px 10px;font-size:12px">↻ Live refresh</button><span id="live-status"></span></div>
   <div class="kpis">
     <div class="kpi"><small>Cash risk</small><b>${usd(totals.risk)}</b></div>
     <div class="kpi"><small>Potential win</small><b class="blue">${usd(totals.toWin)}</b></div>
@@ -712,7 +717,7 @@ footer { color: var(--muted); font-size: 12px; padding-block: 4px 32px; display:
   ${games.length ? `<div class="board-h"><span>📅 Game Board</span><span>${games.length} games · tap for ESPN</span></div>
   <nav class="games" aria-label="Games your open tickets depend on">${games.map(gameCard).join('')}</nav>` : ''}
   <div class="slips-h"><span class="dot" aria-hidden="true"></span><span>⚡ Live Active Slips (${open.length} Live)</span></div>
-  <div class="list">
+  <div class="list" id="open-list">
     ${open.length ? open.map((o) => ticketCard(o.t, o.graded, o.sum, evById)).join('\n') : '<div class="empty">No open tickets right now. Everything for this week has settled.</div>'}
   </div>
   ${paperSection(paper, evById)}
@@ -746,6 +751,256 @@ footer { color: var(--muted); font-size: 12px; padding-block: 4px 32px; display:
 })();
 </script>
 `;
+}
+
+
+// ---------- live layer (2026-12-12, Andy): the page re-grades open legs from ESPN box scores read through the
+// viewer's Firecrawl connector (artifact `mcp` capability), so the phone sees prop totals move between rebuilds.
+// The grading/rendering code is this file's own functions, serialized with toString(), so live and baked grades
+// match. Data: ESPN CDN box score (boxscore + header, ~220 KB; no scoringPlays, so First-TD and team-TD-count
+// legs keep their baked grade until the next rebuild).
+function liveEngineSource() {
+  const fnSrc = (f) => f.toString();
+  return [
+    `const TZ = ${JSON.stringify(TZ)};`,
+    `const ABBR_FIX = ${JSON.stringify(ABBR_FIX)};`,
+    `const normAbbr = ${fnSrc(normAbbr)};`,
+    `const NICK = ${JSON.stringify(NICK)};`,
+    fnSrc(teamFromText), fnSrc(parseGame),
+    `const nameKey = ${fnSrc(nameKey)};`,
+    `const num = ${fnSrc(num)};`, `const frac = ${fnSrc(frac)};`,
+    fnSrc(findPlayer),
+    `const STAT = {${Object.entries(STAT).map(([k, f]) => `${JSON.stringify(k)}: ${fnSrc(f)}`).join(',\n')}};`,
+    `const MARKET_STAT = ${JSON.stringify(MARKET_STAT)};`,
+    `const STAT_LABEL = ${JSON.stringify(STAT_LABEL)};`,
+    fnSrc(overUnder), fnSrc(findEvent),
+    `const fmtLine = ${fnSrc(fmtLine)};`, `const kickoffPT = ${fnSrc(kickoffPT)};`,
+    `const HALF_RE = ${HALF_RE.toString()};`, fnSrc(legHalf), fnSrc(halfView),
+    `const legTeams = ${fnSrc(legTeams)};`,
+    fnSrc(summarizeTicket),
+    `const esc = ${fnSrc(esc)};`, `const usd = ${fnSrc(usd)};`, `const timePT = ${fnSrc(timePT)};`,
+    `const STATUS_ORDER = ${JSON.stringify(STATUS_ORDER)};`,
+    fnSrc(clockChip), fnSrc(legName), fnSrc(legRow), fnSrc(ticketCard),
+    fnSrc(extractTeamScoringCounts), fnSrc(gradeTeamCountLeg), fnSrc(wagerSplit),
+    fnSrc(gradeLeg),
+  ].join('\n');
+}
+
+const LIVE_KEEP_BAKED = /^(sgp_)?(first_td|first_touchdown|first_touchdown_scorer|team_touchdowns|team_field_goals)$/;
+
+function liveLayer({ events, open, paperOpen }) {
+  const pack = (o) => ({ t: o.t, graded: o.graded });
+  const data = { week: WEEK, season: SEASON, builtAt: new Date().toISOString(), events, open: open.map(pack), paper: paperOpen.map(pack) };
+  const json = JSON.stringify(data).replace(/</g, '\\u003c');
+  return `
+<script type="application/json" id="live-data">${json}</script>
+<script>
+(function () {
+'use strict';
+${liveEngineSource()}
+const KEEP_BAKED = ${LIVE_KEEP_BAKED.toString()};
+const DATA = JSON.parse(document.getElementById('live-data').textContent);
+const events = DATA.events;
+const evIndex = new Map(events.map((e) => [e.id, e]));
+const boxCache = new Map();
+const AUTO_EVERY_MS = 4.5 * 60 * 1000;   // auto re-read cadence while the page is visible
+const AUTO_DAILY_CAP = 450;              // Firecrawl free plan = 1,000 credits/month
+const dayKey = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
+const LS_BOX = 'pr-live-box-' + DATA.season + '-w' + DATA.week;
+const LS_READS = 'pr-live-reads-' + dayKey;
+const FATAL = { needs_reauth: 'Reconnect Firecrawl in claude.ai Settings → Connectors.', server_not_connected: "Firecrawl isn't connected for this account (claude.ai Settings → Connectors).",
+  not_in_manifest: 'Live reads are turned off for this page.', blocked_by_policy: 'Firecrawl is unavailable to this page.', approval_required: 'Tap Live refresh to allow Firecrawl reads.',
+  not_granted: 'Live reads are not available in this view.', capability_disabled: 'Live reads are not available in this view.', capability_removed: 'Live reads are not available in this view.',
+  held_export: 'Live reads are not available in this view.', selection_required: 'Choose which Firecrawl connector to use when prompted.' };
+let mcp = null; let busy = false; let lastRound = 0; let stopped = '';
+const bar = document.getElementById('live-bar');
+const statusEl = document.getElementById('live-status');
+const btn = document.getElementById('live-refresh');
+const reads = () => { try { return Number(localStorage.getItem(LS_READS) || 0); } catch (e) { return 0; } };
+const addRead = () => { try { localStorage.setItem(LS_READS, String(reads() + 1)); } catch (e) {} };
+function setStatus(text, cls) { if (!statusEl) return; statusEl.textContent = text; statusEl.className = cls || ''; }
+
+function packBox(players) { return { players: [...players.entries()], teamScoringCounts: players.teamScoringCounts || null, firstTd: players.firstTd || null }; }
+function unpackBox(b) { const m = new Map(b.players || []); m.teamScoringCounts = b.teamScoringCounts; m.firstTd = b.firstTd; return m; }
+try {
+  const saved = JSON.parse(localStorage.getItem(LS_BOX) || '{}');
+  for (const [id, v] of Object.entries(saved)) {
+    if (!evIndex.has(id)) continue;
+    boxCache.set(id, unpackBox(v.box));
+    Object.assign(evIndex.get(id), v.ev);
+  }
+} catch (e) {}
+function persistFinal(id) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(LS_BOX) || '{}');
+    saved[id] = { box: packBox(boxCache.get(id)), ev: evIndex.get(id) };
+    localStorage.setItem(LS_BOX, JSON.stringify(saved));
+  } catch (e) {}
+}
+
+// gradeLeg() calls loadBox(); live data comes from the cache filled by each round.
+async function loadBox(ev) { return boxCache.get(ev.id) || null; }
+
+function extract(x, depth) {
+  depth = depth || 0;
+  if (x == null || depth > 6) return null;
+  if (typeof x === 'string') {
+    const s = x.trim();
+    if (s[0] !== '{' && s[0] !== '[') return null;
+    try { return extract(JSON.parse(s), depth + 1); } catch (e) { return null; }
+  }
+  if (typeof x !== 'object') return null;
+  if (x.gamepackageJSON) return x.gamepackageJSON;
+  if (x.boxscore && x.header) return x;
+  if (typeof x.rawHtml === 'string') return extract(x.rawHtml, depth + 1);
+  for (const v of Object.values(x)) { if (v && (typeof v === 'object' || (typeof v === 'string' && v.length > 200))) { const f = extract(v, depth + 1); if (f) return f; } }
+  return null;
+}
+async function fetchBox(id) {
+  const input = { url: 'https://cdn.espn.com/core/nfl/boxscore?xhr=1&gameId=' + id, formats: ['rawHtml'], maxAge: 0, onlyMainContent: false,
+    objective: "Live NFL box score so Andy's mobile bet tracker can grade open legs." };
+  const r = await mcp.callTool('Firecrawl', 'firecrawl_scrape', input, { cache: false });
+  addRead();
+  let gp = extract(r && r.payload);
+  if (!gp && r && Array.isArray(r.content)) for (const c of r.content) { if (c && c.type === 'text') { gp = extract(c.text); if (gp) break; } }
+  if (!gp || !gp.boxscore || !gp.header) throw Object.assign(new Error('box score not in the reply'), { code: 'parse_error' });
+  return gp;
+}
+function applyHeader(id, header) {
+  const e = evIndex.get(id); const c = header && header.competitions && header.competitions[0];
+  if (!e || !c) return;
+  const side = (ha) => (c.competitors || []).find((x) => x.homeAway === ha) || {};
+  const st = c.status || {}; const ty = st.type || {};
+  e.awayScore = Number(side('away').score || 0); e.homeScore = Number(side('home').score || 0);
+  e.awayLines = (side('away').linescores || []).map((l) => Number(l && (l.value != null ? l.value : l.displayValue)) || 0);
+  e.homeLines = (side('home').linescores || []).map((l) => Number(l && (l.value != null ? l.value : l.displayValue)) || 0);
+  e.halftime = ty.name === 'STATUS_HALFTIME' || ty.description === 'Halftime';
+  if (ty.state) e.state = ty.state;
+  e.completed = !!ty.completed;
+  e.detail = ty.shortDetail || ty.detail || e.detail;
+  e.period = st.period; e.clock = st.displayClock;
+}
+function buildPlayers(gp) {
+  const players = new Map();
+  players.teamScoringCounts = null; players.firstTd = null;
+  for (const t of (gp.boxscore && gp.boxscore.players) || []) {
+    const team = normAbbr(t.team && t.team.abbreviation);
+    for (const g of t.statistics || []) {
+      for (const a of g.athletes || []) {
+        const k = nameKey(a.athlete && a.athlete.displayName);
+        if (!k) continue;
+        const rec = players.get(k) || { name: a.athlete.displayName, team, groups: {} };
+        const vals = {};
+        (g.keys || []).forEach((key, i) => { vals[key] = a.stats && a.stats[i]; });
+        rec.groups[g.name] = vals;
+        players.set(k, rec);
+      }
+    }
+  }
+  return players;
+}
+function neededEvents() {
+  const need = new Set(); const now = Date.now();
+  for (const o of [...DATA.open, ...DATA.paper]) o.graded.forEach((g) => { if (!g.locked && g.eventId) need.add(g.eventId); });
+  return [...need].filter((id) => {
+    const e = evIndex.get(id);
+    if (!e) return false;
+    if (e.state === 'in') return true;
+    if (e.state === 'pre') return now >= Date.parse(e.date) - 5 * 60 * 1000;
+    return !boxCache.has(id);   // finished since the last rebuild: read it once
+  });
+}
+async function regrade() {
+  for (const o of [...DATA.open, ...DATA.paper]) {
+    const g = [];
+    for (let i = 0; i < o.t.legs.length; i++) {
+      const leg = o.t.legs[i]; const base = o.graded[i];
+      if (base.locked || KEEP_BAKED.test(String(leg.market || ''))) { g.push(base); continue; }
+      try { g.push(await gradeLeg(leg, events)); } catch (e) { g.push(base); }
+    }
+    o.graded = g; o.sum = summarizeTicket(o.t, g);
+  }
+}
+const closeness = (a, b) => {
+  const la = a.graded.filter((g) => !g.locked).length; const lb = b.graded.filter((g) => !g.locked).length;
+  const pa = a.sum.kind === 'rr' ? a.sum.maxProfitUsd : a.t.potential_profit_usd || 0; const pb = b.sum.kind === 'rr' ? b.sum.maxProfitUsd : b.t.potential_profit_usd || 0;
+  const sa = a.sum.state === 'open' ? 0 : 1; const sb = b.sum.state === 'open' ? 0 : 1;
+  return sa - sb || la - lb || pb - pa;
+};
+function restoreOpen() {
+  let openSet = {};
+  try { openSet = JSON.parse(localStorage.getItem('pr-mobile-open') || '{}') || {}; } catch (e) {}
+  document.querySelectorAll('#open-list details.bet-card, #paper-list details.bet-card').forEach((d) => {
+    if (openSet[d.id]) d.open = true;
+    d.addEventListener('toggle', () => {
+      if (d.open) openSet[d.id] = 1; else delete openSet[d.id];
+      try { localStorage.setItem('pr-mobile-open', JSON.stringify(openSet)); } catch (e) {}
+    });
+  });
+}
+function render() {
+  const ol = document.getElementById('open-list');
+  if (ol && DATA.open.length) ol.innerHTML = DATA.open.slice().sort(closeness).map((o) => ticketCard(o.t, o.graded, o.sum, evIndex)).join('\\n');
+  const pl = document.getElementById('paper-list');
+  if (pl && DATA.paper.length) pl.innerHTML = DATA.paper.slice().sort(closeness).map((o) => ticketCard(o.t, o.graded, o.sum, evIndex)).join('\\n');
+  restoreOpen();
+}
+const fmtTime = (d) => d.toLocaleTimeString('en-US', { timeZone: 'America/Los_Angeles', hour: 'numeric', minute: '2-digit' });
+async function round(manual) {
+  if (busy || !mcp) return;
+  if (stopped && !manual) return;
+  const ids = neededEvents();
+  if (!ids.length) { setStatus(manual ? 'No games in progress with open legs right now · ' + reads() + ' reads today' : 'Live: waiting for kickoff · ' + reads() + ' reads today'); return; }
+  if (!manual && reads() >= AUTO_DAILY_CAP) { setStatus('Auto refresh paused (daily read cap ' + AUTO_DAILY_CAP + '); tap Live refresh', 'warn'); return; }
+  busy = true; stopped = ''; if (btn) btn.disabled = true;
+  setStatus('Reading ' + ids.length + ' box score' + (ids.length === 1 ? '' : 's') + '…');
+  let ok = 0; const failed = [];
+  for (const id of ids) {
+    try {
+      const gp = await fetchBox(id);
+      applyHeader(id, gp.header);
+      boxCache.set(id, buildPlayers(gp));
+      if (evIndex.get(id).completed) persistFinal(id);
+      ok++;
+    } catch (err) {
+      const code = (err && err.code) || 'upstream_error';
+      if (FATAL[code]) { stopped = FATAL[code]; break; }
+      const e = evIndex.get(id); failed.push(e ? e.away + '@' + e.home : id);
+    }
+  }
+  if (ok) { await regrade(); render(); }
+  lastRound = Date.now();
+  busy = false; if (btn) btn.disabled = false;
+  if (stopped) setStatus(stopped + ' Showing the ' + fmtTime(new Date(DATA.builtAt)) + ' snapshot.', 'warn');
+  else setStatus('Live · updated ' + fmtTime(new Date()) + ' · ' + ok + ' game' + (ok === 1 ? '' : 's') + (failed.length ? ' · missed ' + failed.join(', ') : '') + ' · ' + reads() + ' reads today', failed.length ? 'warn' : 'ok');
+}
+if (btn) btn.addEventListener('click', () => round(true));
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - lastRound > 2 * 60 * 1000) round(false); });
+setInterval(() => { if (document.visibilityState === 'visible' && Date.now() - lastRound >= AUTO_EVERY_MS) round(false); }, 60 * 1000);
+if (bar) bar.hidden = false;
+setStatus('Live updates: connecting…');
+function waitClaude(ms) {
+  return new Promise((resolve) => {
+    const t0 = Date.now();
+    (function poll() {
+      if (window.claude && typeof window.claude.use === 'function') return resolve(window.claude);
+      if (Date.now() - t0 > ms) return resolve(null);
+      setTimeout(poll, 250);
+    })();
+  });
+}
+waitClaude(10000).then((c) => {
+  if (!c) { setStatus('Live updates need the Claude app; showing the snapshot.', 'warn'); if (btn) btn.disabled = true; return undefined; }
+  return c.use('mcp');
+}).then((m) => {
+  if (m === undefined) return;
+  mcp = m;
+  if (!mcp) { setStatus('Live updates are not available in this view; showing the snapshot.', 'warn'); if (btn) btn.disabled = true; return; }
+  if (boxCache.size) { regrade().then(render); }
+  round(false);
+}).catch(() => { setStatus('Live updates are not available in this view; showing the snapshot.', 'warn'); if (btn) btn.disabled = true; });
+})();
+</script>`;
 }
 
 // ---------- main ----------
@@ -879,7 +1134,7 @@ const fresh = alerts.filter((a) => !seenIds.includes(a.id));
 
 const builtAt = new Date();
 const evById = new Map(events.map((e) => [e.id, e]));
-await writeFile(OUT_HTML, page({ open, settledCounts, games, builtAt, totals, evById, paper, alerts }), 'utf8');
+await writeFile(OUT_HTML, page({ open, settledCounts, games, builtAt, totals, evById, paper, alerts }) + (NO_LIVE ? '' : liveLayer({ events, open, paperOpen })), 'utf8');
 await writeFile(OUT_STATE, JSON.stringify({
   built_at: builtAt.toISOString(), week: WEEK,
   tickets: [...graded, ...paperGraded].map((o) => ({
