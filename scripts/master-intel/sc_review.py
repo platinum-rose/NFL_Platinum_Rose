@@ -215,8 +215,8 @@ def _expert_sides(week, teams):
             if team not in selected:
                 continue
             name = ', '.join(row.get('persons') or []) or row.get('outlet') or 'Expert'
-            line = row.get('selection') or team
-            if re.search(r'\b(?:ML|money\s*line|over|under|total|prop)\b', str(line), re.I):
+            line = re.split(r',\s', str(row.get('selection') or team))[0].strip()  # 2026-12-12: drop trailing trend blurbs ('Bears -3, Player Props Trends: ...')
+            if re.search(r'\b(?:ML|money\s*line|over|under|total|props?|O/U)\b', str(line), re.I):
                 continue
             if row.get('line') is not None:
                 try:
