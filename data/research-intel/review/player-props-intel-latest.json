@@ -1,15 +1,15 @@
 {
   "schema": "player_props_intel_v1",
-  "generated_at": "2026-12-12T18:00:20.674Z",
+  "generated_at": "2026-12-13T01:51:12.162Z",
   "week": 14,
   "season": 2026,
   "summary": {
-    "articles_scanned": 468,
-    "total_props": 10,
-    "tier_1_props": 7,
-    "touchdown_props": 0,
-    "curated_parlays": 3,
-    "games_covered": 6
+    "articles_scanned": 497,
+    "total_props": 13,
+    "tier_1_props": 10,
+    "touchdown_props": 1,
+    "curated_parlays": 4,
+    "games_covered": 7
   },
   "parlayCards": [
     {
@@ -127,14 +127,124 @@
       "synergy_rationale": "Combines 3 real props extracted this week from Josh Shepardson (Sharp Football), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Adam Burke (VSiN) for LAC @ LV."
     },
     {
-      "id": "parlay__KC_at_CIN__kc_stack",
-      "title": "KC Prop Stack SGP (KC @ CIN)",
+      "id": "parlay__ATL_at_CLE__atl_stack",
+      "title": "ATL Prop Stack SGP (ATL @ CLE)",
+      "game": "ATL @ CLE",
+      "game_slate": "Sunday Early Window",
+      "type": "same_game_parlay",
+      "book": "DraftKings / FanDuel",
+      "leg_count": 2,
+      "legs": [
+        {
+          "id": "prop__16452__bijan_robinson__rushing_yards",
+          "player": "Bijan Robinson",
+          "team": "ATL",
+          "game": "ATL @ CLE",
+          "game_slate": "Sunday Early Window",
+          "category": "rushing_yards",
+          "category_label": "Rushing Yards",
+          "stat_type": "rushing",
+          "line": "87.5",
+          "side": "over",
+          "price": "-113",
+          "book": "DraftKings/FanDuel (per source article)",
+          "analyst": "Nick Giffen (Action Network)",
+          "source_article_id": 16452,
+          "source_url": "https://www.actionnetwork.com/nfl/player-props-nfl-week-14-bijan-robinson-brock-purdy-samaje-perine-more",
+          "rationale": "Brock Purdy To Throw an Interception (+106 at FanDuel) Samaje Perine Under 10.5 Longest Rush (−110 at bet365) Bijan Robinson Rushing Yards Sunday, Dec 13 1 p.m. ET CBS Bijan Robinson Over 87.5 Rushing Yards (-113) I'm a bit confused why this line is so low given Bijan Robinson 's rushing attempts line is around 21 (20.5 juiced over or 21.5 juiced under depending on the sportsbook).",
+          "week": 14,
+          "tier": 1,
+          "tier_label": "Tier 1: Featured Pick",
+          "weight": 1,
+          "parlay_utility": {
+            "role": "Ground Game Piece",
+            "synergy_tags": [
+              "rushing_yards",
+              "ATL_offense"
+            ],
+            "positive_correlations": []
+          },
+          "selection": "Over 87.5 Rushing Yards"
+        },
+        {
+          "id": "prop__16400__bijan_robinson__rushing_yards",
+          "player": "Bijan Robinson",
+          "team": "ATL",
+          "game": "ATL @ CLE",
+          "game_slate": "Sunday Early Window",
+          "category": "rushing_yards",
+          "category_label": "Rushing Yards",
+          "stat_type": "rushing",
+          "line": "87.5",
+          "side": "under",
+          "price": "-113",
+          "book": "DraftKings/FanDuel (per source article)",
+          "analyst": "Adam Burke (VSiN)",
+          "source_article_id": 16400,
+          "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-14-from-adam-burke/",
+          "rationale": "This play may seem counterintuitive for two reasons. One, Cleveland is a rain and wind game location.",
+          "week": 14,
+          "tier": 1,
+          "tier_label": "Tier 1: Featured Pick",
+          "weight": 1,
+          "parlay_utility": {
+            "role": "Ground Game Piece",
+            "synergy_tags": [
+              "rushing_yards",
+              "ATL_offense"
+            ],
+            "positive_correlations": []
+          },
+          "selection": "Under 87.5 Rushing Yards"
+        }
+      ],
+      "estimated_odds": "+255",
+      "payout_multiplier": "3.55x",
+      "payout_on_10": "$35.53",
+      "payout_on_25": "$88.83",
+      "correlation_rating": "Same-Team Stack",
+      "synergy_rationale": "Combines 2 real props extracted this week from Nick Giffen (Action Network), Adam Burke (VSiN) for ATL @ CLE."
+    },
+    {
+      "id": "parlay__KC_at_CIN__kc/cin_stack",
+      "title": "KC/CIN Prop Stack SGP (KC @ CIN)",
       "game": "KC @ CIN",
       "game_slate": "Sunday Early Window",
       "type": "same_game_parlay",
       "book": "DraftKings / FanDuel",
       "leg_count": 2,
       "legs": [
+        {
+          "id": "prop__16452__samaje_perine__longest_play",
+          "player": "Samaje Perine",
+          "team": "CIN",
+          "game": "KC @ CIN",
+          "game_slate": "Sunday Early Window",
+          "category": "longest_play",
+          "category_label": "Longest Play",
+          "stat_type": "other",
+          "line": "10.5",
+          "side": "under",
+          "price": "-110",
+          "book": "DraftKings/FanDuel (per source article)",
+          "analyst": "Nick Giffen (Action Network)",
+          "source_article_id": 16452,
+          "source_url": "https://www.actionnetwork.com/nfl/player-props-nfl-week-14-bijan-robinson-brock-purdy-samaje-perine-more",
+          "rationale": "Smart betting starts here Koerner's player prop & TD projections Tail picks the sharps are betting Money percentages, profitable systems & more TRY PRO NOW Free Guide: 10 Tips to Hit Bigger Same Game Parlays More Often 10 real, data-backed strategies for SGP bettors. Just enter your email and we'll send it.",
+          "week": 14,
+          "tier": 1,
+          "tier_label": "Tier 1: Featured Pick",
+          "weight": 1,
+          "parlay_utility": {
+            "role": "Complementary Piece",
+            "synergy_tags": [
+              "longest_play",
+              "CIN_offense"
+            ],
+            "positive_correlations": []
+          },
+          "selection": "Under 10.5 Longest Play"
+        },
         {
           "id": "prop__16394__josh_downs__receiving_yards",
           "player": "Josh Downs",
@@ -167,47 +277,14 @@
             ]
           },
           "selection": "Over 60+ Receiving Yards"
-        },
-        {
-          "id": "prop__16402__josh_downs__receiving_yards",
-          "player": "Josh Downs",
-          "team": "KC",
-          "game": "KC @ CIN",
-          "game_slate": "Sunday Early Window",
-          "category": "receiving_yards",
-          "category_label": "Receiving Yards",
-          "stat_type": "receiving",
-          "line": "48.5",
-          "side": "over",
-          "price": "-113",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Josh Shepardson (Sharp Football)",
-          "source_article_id": 16402,
-          "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-14-2026/",
-          "rationale": "It's not a guarantee that Downs' playing time and route participation rate will continue to rise linearly, but both have increased every week since he joined the Chiefs, and they had a mini-bye before this contest after playing on Thursday Night Football in Week 13. According to the Fantasy Points Data Suite, Downs had highs with the Chiefs of a 43.5% snap share, 44.4% route participation rate, 20.9% target share, 9 targets, 8 receptions, and 86 receiving yards in Week 13.",
-          "week": 14,
-          "tier": 2,
-          "tier_label": "Tier 2: Secondary Pick",
-          "weight": 0.7,
-          "parlay_utility": {
-            "role": "Pass-Catching Piece",
-            "synergy_tags": [
-              "receiving_yards",
-              "KC_offense"
-            ],
-            "positive_correlations": [
-              "Josh Downs Receiving Yards"
-            ]
-          },
-          "selection": "Over 48.5 Receiving Yards"
         }
       ],
-      "estimated_odds": "+356",
-      "payout_multiplier": "4.56x",
-      "payout_on_10": "$45.62",
-      "payout_on_25": "$114.05",
-      "correlation_rating": "Same-Team Stack",
-      "synergy_rationale": "Combines 2 real props extracted this week from Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL), Josh Shepardson (Sharp Football) for KC @ CIN."
+      "estimated_odds": "+362",
+      "payout_multiplier": "4.62x",
+      "payout_on_10": "$46.20",
+      "payout_on_25": "$115.50",
+      "correlation_rating": "Cross-Team Game Stack",
+      "synergy_rationale": "Combines 2 real props extracted this week from Nick Giffen (Action Network), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) for KC @ CIN."
     },
     {
       "id": "parlay__BUF_at_GB__gb_stack",
@@ -294,6 +371,96 @@
     }
   ],
   "props": [
+    {
+      "id": "prop__16467__salvon_ahmed__last_td",
+      "player": "Salvon Ahmed",
+      "team": "CHI",
+      "game": "CHI @ MIA",
+      "game_slate": "Sunday Early Window",
+      "category": "last_td",
+      "category_label": "Last Touchdown Scorer",
+      "stat_type": "touchdown",
+      "line": "Yes",
+      "side": "anytime",
+      "price": "+2200",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Sean Koerner (Action Network)",
+      "source_article_id": 16467,
+      "source_url": "https://www.actionnetwork.com/nfl/week-14-nfl-player-props-sean-koerner-best-bets-parlays-for-sunday",
+      "rationale": "This was around +3000 when I gave it out on the TD show earlier this week, but I’m still going to track it at the current +2200 price. I think this sets up perfectly for Salvon Ahmed to handle some 4th-quarter garbage time work, and there’s also a little revenge game angle here as a former Dolphin.",
+      "week": 14,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "End-Zone Target",
+        "synergy_tags": [
+          "last_td",
+          "CHI_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__16452__bijan_robinson__rushing_yards",
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "game": "ATL @ CLE",
+      "game_slate": "Sunday Early Window",
+      "category": "rushing_yards",
+      "category_label": "Rushing Yards",
+      "stat_type": "rushing",
+      "line": "87.5",
+      "side": "over",
+      "price": "-113",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Nick Giffen (Action Network)",
+      "source_article_id": 16452,
+      "source_url": "https://www.actionnetwork.com/nfl/player-props-nfl-week-14-bijan-robinson-brock-purdy-samaje-perine-more",
+      "rationale": "Brock Purdy To Throw an Interception (+106 at FanDuel) Samaje Perine Under 10.5 Longest Rush (−110 at bet365) Bijan Robinson Rushing Yards Sunday, Dec 13 1 p.m. ET CBS Bijan Robinson Over 87.5 Rushing Yards (-113) I'm a bit confused why this line is so low given Bijan Robinson 's rushing attempts line is around 21 (20.5 juiced over or 21.5 juiced under depending on the sportsbook).",
+      "week": 14,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "Ground Game Piece",
+        "synergy_tags": [
+          "rushing_yards",
+          "ATL_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__16452__samaje_perine__longest_play",
+      "player": "Samaje Perine",
+      "team": "CIN",
+      "game": "KC @ CIN",
+      "game_slate": "Sunday Early Window",
+      "category": "longest_play",
+      "category_label": "Longest Play",
+      "stat_type": "other",
+      "line": "10.5",
+      "side": "under",
+      "price": "-110",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Nick Giffen (Action Network)",
+      "source_article_id": 16452,
+      "source_url": "https://www.actionnetwork.com/nfl/player-props-nfl-week-14-bijan-robinson-brock-purdy-samaje-perine-more",
+      "rationale": "Smart betting starts here Koerner's player prop & TD projections Tail picks the sharps are betting Money percentages, profitable systems & more TRY PRO NOW Free Guide: 10 Tips to Hit Bigger Same Game Parlays More Often 10 real, data-backed strategies for SGP bettors. Just enter your email and we'll send it.",
+      "week": 14,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "Complementary Piece",
+        "synergy_tags": [
+          "longest_play",
+          "CIN_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
     {
       "id": "prop__16400__bijan_robinson__rushing_yards",
       "player": "Bijan Robinson",

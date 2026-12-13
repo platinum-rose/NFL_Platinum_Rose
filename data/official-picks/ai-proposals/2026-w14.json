@@ -2298,6 +2298,673 @@
     }
    ],
    "created_at": "2026-12-11T15:43:51+00:00"
+  },
+  {
+   "id": "w14-wong-candidates",
+   "title": "Wong teaser candidate pool W14",
+   "family": "candidates",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-12 6:20 PM PT",
+   "book": "BKR",
+   "price": "n/a",
+   "stake": 0,
+   "status": "proposed",
+   "note": "Ranked: TB +8, IND +8.5, NYJ +8.5 (DKP DEN@NYJ exposure group), CIN +8.5 (model opposed, total 48.5), GB +8.5 (total 51, skip). No favorites in the -7.5..-8.5 band.",
+   "legs": [
+    {
+     "game": "TB @ BAL",
+     "kind": "spread",
+     "team": "TB",
+     "line": 8
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "spread",
+     "team": "IND",
+     "line": 8.5
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "spread",
+     "team": "NYJ",
+     "line": 8.5
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "spread",
+     "team": "CIN",
+     "line": 8.5
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "spread",
+     "team": "GB",
+     "line": 8.5
+    }
+   ],
+   "created_at": "2026-12-13T02:18:31+00:00"
+  },
+  {
+   "id": "w14-wong-t1",
+   "title": "Wong teaser 2-team 6pt: TB +8 / IND +8.5",
+   "family": "game_line_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-12 6:20 PM PT (BKR 5:14 PM lines)",
+   "book": "BKR",
+   "price": "-120 (est.; confirm BKR teaser board)",
+   "stake": 10,
+   "status": "proposed",
+   "note": "Wong dogs +1.5..+2.5 teased through 3 and 7, totals 42.5-43.5. TB model side (fair BAL -0.8); IND model-neutral (fair PHI -2.7). No PR play in either game.",
+   "legs": [
+    {
+     "game": "TB @ BAL",
+     "kind": "spread",
+     "team": "TB",
+     "line": 8
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "spread",
+     "team": "IND",
+     "line": 8.5
+    }
+   ],
+   "created_at": "2026-12-13T02:18:31+00:00"
+  },
+  {
+   "id": "w14-dog-ml-rr",
+   "title": "ML Underdog RR 5 legs x 2-team (10 combos @ $3): NYG / TB / WAS / PIT / NYJ",
+   "family": "round_robin",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-12 6:25 PM PT (BKR 5:14 PM MLs; Wed FTN fair lines, normal sd 13.5)",
+   "book": "BKR",
+   "price": "combos +403..+1598",
+   "stake": 30,
+   "status": "proposed",
+   "note": "Model win% vs implied: NYG 30.2 vs 21.6 (core), TB 47.6 vs 46.1, WAS 42.4 vs 41.3, PIT 28.7 vs 27.3 (MNF; model spread side is JAX, thin), NYJ 42.9 vs 43.1 (neutral; DKP exposure). MIA +1064 excluded (normal model overstates big dogs; fair predates Willis OUT).",
+   "legs": [
+    {
+     "game": "NYG @ SEA",
+     "kind": "ml",
+     "team": "NYG"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "ml",
+     "team": "TB"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "ml",
+     "team": "WAS"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "ml",
+     "team": "PIT"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "ml",
+     "team": "NYJ"
+    }
+   ],
+   "created_at": "2026-12-13T02:25:03+00:00"
+  },
+  {
+   "id": "w14-dog-ml-rr-b",
+   "title": "ML Underdog RR alt: ATL replaces PIT (NYG / TB / WAS / ATL / NYJ, 10 x $3)",
+   "family": "round_robin",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-12 6:27 PM PT",
+   "book": "BKR",
+   "price": "combos +420..+1088",
+   "stake": 30,
+   "status": "proposed",
+   "note": "PIT (MNF) swapped for ATL +156: sharp x3 on ATL +3 (Caesars, Tuley, lockandcash), lowest total 36, CLE RB Judkins OUT, no other exposure; model opposes (fair CLE -4.7, 36.4% vs 39.1%). Alt-alt: IND +124 (model-neutral, total 42.5).",
+   "legs": [
+    {
+     "game": "NYG @ SEA",
+     "kind": "ml",
+     "team": "NYG"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "ml",
+     "team": "TB"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "ml",
+     "team": "WAS"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "ml",
+     "team": "ATL"
+    },
+    {
+     "game": "DEN @ NYJ",
+     "kind": "ml",
+     "team": "NYJ"
+    }
+   ],
+   "created_at": "2026-12-13T02:27:02+00:00"
+  },
+  {
+   "id": "w14-aj-beo-a",
+   "title": "Alejandro legs revised A (BEO): Caleb 2+ pass TD / Goff 2+ pass TD / Bucky Irving ATD / Stroud 2+ pass TD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 (intel/market-only review per Andy)",
+   "book": "BEO",
+   "price": "~+625 (est; Caleb/Goff/Irving/Stroud priced in BEO Props Builder)",
+   "stake": 10,
+   "status": "proposed",
+   "note": "Intel/market only. Goff 2+ kept (TEN 31st D EPA, DET implied ~31.5) but -420 is a low-yield anchor. Dropped on intel/price: McCarthy INT (-180 rich vs season INT rate), Burrow 2+ (KC D 5th EPA, rain, model total 45.9 under 48.5), Love 2+ (25F, model total 48.4 under 51; Rousseau OUT is the counter), Hubbard ATD (-200 price). Geno INT: no intel edge, price-dependent.",
+   "legs": [
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Caleb Williams",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Jared Goff",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "-420"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Bucky Irving",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "C.J. Stroud",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "-148"
+    }
+   ],
+   "created_at": "2026-12-13T07:17:27+00:00",
+   "updated_at": "2026-12-13T07:40:50+00:00"
+  },
+  {
+   "id": "w14-aj-beo-b",
+   "title": "Alejandro legs revised B (BEO, Allen SNF last): Purdy 2+ pass TD / K. Walker ATD / Josh Allen ATD (rush)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 (intel/market-only review per Andy)",
+   "book": "BEO",
+   "price": "~+465 (est; Allen/Purdy priced in Props Builder)",
+   "stake": 10,
+   "status": "proposed",
+   "note": "Intel/market only. Purdy once (AJ had him on two tickets). Allen: 25F, rushing share rises, BUF implied ~26.75.",
+   "legs": [
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Brock Purdy",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "-185"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-190"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over"
+    }
+   ],
+   "created_at": "2026-12-13T07:17:27+00:00",
+   "updated_at": "2026-12-13T07:40:50+00:00"
+  },
+  {
+   "id": "w14-aj-beo-25a",
+   "title": "AJ 25-1 stack A (BEO 6-leg): Caleb 2+ / Odunze ATD / Goff 2+ / Bucky ATD / Stroud 2+ / Barkley ATD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-12 11:58 PM PT",
+   "book": "BEO",
+   "price": "~+3600 (est; Caleb/Goff/Bucky/Stroud priced in Props Builder)",
+   "stake": 10,
+   "status": "proposed",
+   "note": "Target >25-1. AJ core A + card BEO ATD board legs Odunze (+155) and Barkley (+100). CHI@MIA 2 legs (BEO cap).",
+   "legs": [
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Caleb Williams",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Rome Odunze",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+155"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Jared Goff",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "-420"
+    },
+    {
+     "game": "TB @ BAL",
+     "kind": "prop",
+     "player": "Bucky Irving",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "C.J. Stroud",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "-148"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "prop",
+     "player": "Saquon Barkley",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+100"
+    }
+   ],
+   "created_at": "2026-12-13T07:54:43+00:00"
+  },
+  {
+   "id": "w14-aj-beo-25b",
+   "title": "AJ 25-1 stack B (BEO 6-leg, Allen SNF last): Walker ATD / Bijan ATD / Marks ATD / Purdy 2+ / Corum ATD / Allen ATD",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-12 11:58 PM PT",
+   "book": "BEO",
+   "price": "~+4000 (est; Allen/Purdy priced in Props Builder)",
+   "stake": 10,
+   "status": "proposed",
+   "note": "Target >25-1. AJ core B + card BEO ATD board legs Bijan (-115), Marks (+110), Corum (-115). LAR@SF 2 legs (BEO cap).",
+   "legs": [
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-190"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "prop",
+     "player": "Bijan Robinson",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Woody Marks",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+110"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Brock Purdy",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "over",
+     "price": "-185"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Blake Corum",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over"
+    }
+   ],
+   "created_at": "2026-12-13T07:54:43+00:00"
+  },
+  {
+   "id": "w14-atd6-fair",
+   "title": "BEO ATD 6-leg ~100-1, low-hold legs: Odunze / McMillan / Evans / McCaffrey / K. Walker / Higgins",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 12:30 AM PT (BEO capture 12/13 06:01Z, hold from Yes/No pairs; secondary-matchup w14)",
+   "book": "BEO",
+   "price": "~+9900 at capture prices",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Every leg <=4.6% two-way hold. Odunze (CHI vs MIA seam/slot boost), McMillan (CAR vs NO alpha/boundary boost, NO CB Emerson OUT), Evans (SF vs LAR alpha/boundary; Q, expected to play), CMC (SF implied ~26), Walker (CIN light boxes; drifted to -200 live), Higgins (CIN vs KC boundary boost). Live price below ~+9000 = legs drifted; swap drifted RBs for JSN -115 (SEA vs NYG high).",
+   "legs": [
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Rome Odunze",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+155"
+    },
+    {
+     "game": "NO @ CAR",
+     "kind": "prop",
+     "player": "Tetairoa McMillan",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+140"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Mike Evans",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+150"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Christian McCaffrey",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-190"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-190"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Tee Higgins",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+180"
+    }
+   ],
+   "created_at": "2026-12-13T08:27:12+00:00"
+  },
+  {
+   "id": "w14-atd8-card",
+   "title": "BEO ATD 8-leg ~100-1: card's 7 verified ATD legs + McCaffrey (alt: Hubbard)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 12:33 AM PT (live BEO slip prices for the 7; CMC from 06:01Z capture)",
+   "book": "BEO",
+   "price": "~+11800 (live 7-leg +7715 x CMC -190)",
+   "stake": 5,
+   "status": "proposed",
+   "note": "Card slot 7e legs at Andy's live slip prices + 8th leg CMC -190 (two-way hold 4.0%, SF implied ~26). Card held CMC/Hubbard out only for DKP exposure groups; every other short ATD on the board is in one too.",
+   "legs": [
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-200"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Woody Marks",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+100"
+    },
+    {
+     "game": "ATL @ CLE",
+     "kind": "prop",
+     "player": "Bijan Robinson",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-125"
+    },
+    {
+     "game": "HOU @ WAS",
+     "kind": "prop",
+     "player": "Jacory Croskey-Merritt",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-125"
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "prop",
+     "player": "Saquon Barkley",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-112"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Blake Corum",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-143"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Rome Odunze",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+150"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "prop",
+     "player": "Christian McCaffrey",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-190"
+    }
+   ],
+   "created_at": "2026-12-13T08:30:41+00:00"
+  },
+  {
+   "id": "w14-beo-boost-2leg",
+   "title": "BEO +50% profit boost: 2-leg NYG +9.5 / BUF@GB Under 51 (both -110)",
+   "family": "game_line_parlay",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 1:00 AM PT (BEO capture 06:01Z)",
+   "book": "BEO",
+   "price": "+264 base -> ~+397 boosted",
+   "stake": 10,
+   "status": "proposed",
+   "note": "Two Platinum Rose plays at BEO's better numbers: NYG +9.5 (fair SEA -7.0, 2.5 pts) and U51 (fair 48.4, 2.6 pts). Win chance ~30% (model ~34%, halved edges ~30%); boosted EV ~+45-70% vs ~+27% for best ATD 2-leg and ~+6% for 7/8-leg ATD. If boost needs 3+ legs add LAC@LV Over 43.5 -110 (fair 45.5) -> ~+894 boosted.",
+   "legs": [
+    {
+     "game": "NYG @ SEA",
+     "kind": "spread",
+     "team": "NYG",
+     "line": 9.5
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "total",
+     "line": 51,
+     "dir": "under"
+    }
+   ],
+   "created_at": "2026-12-13T08:57:24+00:00"
+  },
+  {
+   "id": "w14-beo-boost-hybrid",
+   "title": "BEO +50% boost hybrid 5-leg ~25-1: NYG +9.5 / BUF@GB U51 / Odunze ATD / K. Walker o82.5 rush / SF ML",
+   "family": "other",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 1:05 AM PT (BEO capture 06:01Z + Andy's live slip for Odunze)",
+   "book": "BEO",
+   "price": "~+2300 base -> ~+3450 boosted",
+   "stake": 10,
+   "status": "proposed",
+   "note": "One leg per game, every category: spread (PR NYG +9.5, fair SEA -7.0), total (PR U51, fair 48.4), ATD (Odunze +150, card ATD board), yardage (Walker o82.5 rush -115, card 4-leg), ML (SF -240ish, fair SF -6.9). Win ~4-4.5%; boosted EV ~+40-60%. Alt (31-1 base): swap SF ML for Egbuka o45.5 rec yds -114.",
+   "legs": [
+    {
+     "game": "NYG @ SEA",
+     "kind": "spread",
+     "team": "NYG",
+     "line": 9.5
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "total",
+     "line": 51,
+     "dir": "under"
+    },
+    {
+     "game": "CHI @ MIA",
+     "kind": "prop",
+     "player": "Rome Odunze",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+150"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Kenneth Walker III",
+     "key": "rush_yds",
+     "line": 82.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "LAR @ SF",
+     "kind": "ml",
+     "team": "SF"
+    }
+   ],
+   "created_at": "2026-12-13T09:01:33+00:00"
+  },
+  {
+   "id": "w14-beo-boost-hybrid-unused",
+   "title": "BEO +50% boost hybrid, unused legs ~25-1: CAR -5.5 / IND@PHI Over 42.5 / Ja'Marr Chase ATD / Ayomanor o32.5 rec / Chase Brown u28.5 rush",
+   "family": "other",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 1:10 AM PT (BEO capture 06:01Z)",
+   "book": "BEO",
+   "price": "~+2440 base -> ~+3660 boosted",
+   "stake": 10,
+   "status": "proposed",
+   "note": "No player/line already on Andy's placed tickets. CAR (fair -7.4, AI SC side), IND@PHI O42.5 (fair 44.3, IND vs PHI secondary HIGH 9.64, YT Over x4; lean), Ja'Marr Chase ATD +100 (CIN vs KC alpha/boundary boost), Ayomanor o32.5 + Brown u28.5 (card 4-leg legs, that ticket unplaced). Win ~3.5-4%; boosted EV ~+40%.",
+   "legs": [
+    {
+     "game": "NO @ CAR",
+     "kind": "spread",
+     "team": "CAR",
+     "line": -5.5
+    },
+    {
+     "game": "IND @ PHI",
+     "kind": "total",
+     "line": 42.5,
+     "dir": "over"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Ja'Marr Chase",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+100"
+    },
+    {
+     "game": "TEN @ DET",
+     "kind": "prop",
+     "player": "Elic Ayomanor",
+     "key": "rec_yds",
+     "line": 32.5,
+     "dir": "over",
+     "price": "-115"
+    },
+    {
+     "game": "KC @ CIN",
+     "kind": "prop",
+     "player": "Chase Brown",
+     "key": "rush_yds",
+     "line": 28.5,
+     "dir": "under",
+     "price": "-115"
+    }
+   ],
+   "created_at": "2026-12-13T09:03:19+00:00",
+   "updated_at": "2026-12-13T09:03:26+00:00"
   }
  ]
 }
