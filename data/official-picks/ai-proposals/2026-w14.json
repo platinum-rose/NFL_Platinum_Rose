@@ -3382,6 +3382,244 @@
     }
    ],
    "created_at": "2026-12-13T18:51:09+00:00"
+  },
+  {
+   "id": "w14-snf-beo-a",
+   "title": "SNF under-script 5-leg (BEO SGP): Game under 51.5 total / Josh Allen under 1.5 pass_td / Jordan Love under 265.5 pass_yds / Christian Watson under 72.5 rec_yds / DJ Moore under 50.5 rec_yds",
+   "family": "island_ladder",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 3:56 PM PT; BEO movement capture 23:57Z; card SNF tiers + Master Intel expert props",
+   "book": "BEO",
+   "price": "+2101 nominal (BEO SGP reprices correlated legs; slip price governs)",
+   "stake": 5,
+   "status": "proposed",
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "total",
+     "line": 51.5,
+     "dir": "under",
+     "price": "-110"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "under",
+     "price": "-145"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Jordan Love",
+     "key": "pass_yds",
+     "line": 265.5,
+     "dir": "under",
+     "price": "-115"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Christian Watson",
+     "key": "rec_yds",
+     "line": 72.5,
+     "dir": "under",
+     "price": "-105"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "DJ Moore",
+     "key": "rec_yds",
+     "line": 50.5,
+     "dir": "under",
+     "price": "-115"
+    }
+   ],
+   "note": "Card under script: fair total 48.4 vs 51.5 now (3.1 pts); Allen u1.5 pass TD (cold, ground TDs), Love u265.5, Watson u72.5 (card T2), DJ Moore u50.5 (card T3 at 49.5). COUNTER: market moved Over all day (51->51.5, game TD o5.5 -150); Watson o72.5 shortened -115->-125. Legs positively correlated -> expect BEO haircut.",
+   "created_at": "2026-12-13T23:57:59+00:00"
+  },
+  {
+   "id": "w14-snf-beo-b",
+   "title": "SNF Allen ground + Kraft 4-leg (BEO SGP): Josh Allen over 0.5 atd / Josh Allen under 1.5 pass_td / Tucker Kraft over 0.5 atd / Jordan Love under 265.5 pass_yds",
+   "family": "island_ladder",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 3:56 PM PT; BEO movement capture 23:57Z; card SNF tiers + Master Intel expert props",
+   "book": "BEO",
+   "price": "+1543 nominal (BEO SGP reprices correlated legs; slip price governs)",
+   "stake": 5,
+   "status": "proposed",
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-160"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "under",
+     "price": "-145"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Tucker Kraft",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+220"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Jordan Love",
+     "key": "pass_yds",
+     "line": 265.5,
+     "dir": "under",
+     "price": "-115"
+    }
+   ],
+   "note": "Allen ATD (cold, rushing share; shortened -150->-160) + Allen u1.5 pass TD same thesis; Kraft ATD Neiffer +240 call, GB vs BUF te_middle tag; Love u265.5 card T1.",
+   "created_at": "2026-12-13T23:57:59+00:00"
+  },
+  {
+   "id": "w14-snf-beo-c",
+   "title": "SNF expert + under 4-leg (BEO SGP): Josh Allen over 0.5 int_thrown / Jordan Love under 1.5 pass_td / Dalton Kincaid under 36.5 rec_yds / Khalil Shakir over 0.5 atd",
+   "family": "island_ladder",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-13 3:56 PM PT; BEO movement capture 23:57Z; card SNF tiers + Master Intel expert props",
+   "book": "BEO",
+   "price": "+2861 nominal (BEO SGP reprices correlated legs; slip price governs)",
+   "stake": 5,
+   "status": "proposed",
+   "legs": [
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Josh Allen",
+     "key": "int_thrown",
+     "line": 0.5,
+     "dir": "over",
+     "price": "-125"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Jordan Love",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "under",
+     "price": "+120"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Dalton Kincaid",
+     "key": "rec_yds",
+     "line": 36.5,
+     "dir": "under",
+     "price": "-115"
+    },
+    {
+     "game": "BUF @ GB",
+     "kind": "prop",
+     "player": "Khalil Shakir",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+300"
+    }
+   ],
+   "note": "Allen o0.5 INT Bogman -118 (now -125); Love u1.5 pass TD +120 card T3 (Erickson has Love o1.5 = expert conflict); Kincaid u36.5 card T2 (was 37.5); Shakir ATD Koerner +300, BUF slot target.",
+   "created_at": "2026-12-13T23:57:59+00:00"
+  },
+  {
+   "id": "w14-mnf-prop-candidates",
+   "title": "MNF PIT@JAX prop pieces (intel-backed, not on BKR #743218185)",
+   "family": "candidates",
+   "funding": "cash",
+   "source_doc": "chat 2026-12-14 4:50 PM PT; Master Intel W14 expert props + BKR Sat main lines; secondary-matchup w14",
+   "book": "BKR",
+   "price": "n/a (no live capture: BEO ERR_CONNECTION_CLOSED x2, BKR scraper sees W15 board)",
+   "stake": 0,
+   "status": "proposed",
+   "note": "Warren legs depend on Rico Dowdle (concussion, LP Thu) being inactive. Rain forecast 85% + total down to ~37-38.5 favors run legs over pass yards.",
+   "legs": [
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Jaylen Warren",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+160"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Jaylen Warren",
+     "key": "rec",
+     "line": 2.5,
+     "dir": "over",
+     "price": "-112"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Jaylen Warren",
+     "key": "rush_yds",
+     "line": 55.5,
+     "dir": "over",
+     "price": "-111"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Pat Freiermuth",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+450"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Trevor Lawrence",
+     "key": "atd",
+     "line": 0.5,
+     "dir": "over",
+     "price": "+475"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Darnell Washington",
+     "key": "rec_yds",
+     "line": 12.5,
+     "dir": "under",
+     "price": "-115"
+    },
+    {
+     "game": "PIT @ JAX",
+     "kind": "prop",
+     "player": "Mason Rudolph",
+     "key": "pass_yds",
+     "line": 181.5,
+     "dir": "over",
+     "price": "-114"
+    }
+   ],
+   "created_at": "2026-12-15T00:46:41+00:00"
   }
  ]
 }
