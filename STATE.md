@@ -1,10 +1,10 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
 NEXT LANE: W15 card lanes (fresh chat). W14 closeout DONE incl. W15 team dossiers + team post-mortems (2026-w15; validate 0 errors / 0 warnings).
-Updated: Tue 2026-12-15 ~1:00 PM PT (Claude Team 2, W14 closeout part 2). Branch claude/w5-prop-cards-2026-10-11; origin = 50204937; local W15-dossier commit on top, NOT pushed (Andy to OK). Supabase sync done 12/15 (546 rows upserted).
+Updated: Tue 2026-12-15 ~1:00 PM PT (Claude Team 2, W14 closeout part 2). Branch claude/w5-prop-cards-2026-10-11; PUSHED 12/15 1:26 PM: origin = b2a23202 (W15 dossiers). Supabase sync done 12/15 (546 rows upserted).
 ## NEEDS ANDY
 - Push + Supabase bankroll sync: DONE 12/15 (Andy OK).
-- Push the W15 dossier commit (1 ahead of origin 50204937).
-- Accept up to 3 W15 rules (candidates R14-1..3, reports/bets/2026-w14-postmortem.md section 6) via rules.py propose/accept.
+- W15 dossier push: DONE 12/15 (b2a23202). STATE.md edit after that push is uncommitted (rides with the next commit).
+- W15 rules DONE 12/15: R14-1 (DKP combos as proposed; added leg = separate paper ticket) + R14-3 (MNF/island single-game cash inside R11-1 $60, checked before 3rd ticket) ACCEPTED, effective wk15. R14-2 declined. Note: rules.py propose --week = post-mortem week (effective +1); use accept --effective N to override. R11-2 still proposed since wk13.
 - Carried: delete scheduled task trig_01FKuqiwdik6evzGBjZ94Doy; SC standings capture (gate FAIL 4); register-kalshi-cron.ps1; BETBIG; Drive archive of W14 Master Intel; rec-ledger D-numbers for W14; 12/13 hourly runs republished the Tracker 3x despite "do not republish".
 ## W14 DONE (settled 12/15)
 - 25 tickets SETTLED, 0 open (MNF 0-3 -$80; DKP 8-pick + 9-pick settled loss via settle_from_mobile_state.py --apply). ALL SOLO except AJ 50/50 splits BEO 1023822311 (25a) + 1023823427 (25b), both lost.
