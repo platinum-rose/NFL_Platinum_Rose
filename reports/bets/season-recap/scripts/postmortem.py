@@ -27,7 +27,7 @@ STAMP = datetime.datetime.now().strftime('%Y%m%d-%H%M')
 
 def run(args, env=None, cwd=None, ok=(0,)):
     e = dict(os.environ, **(env or {}))
-    print(f"\n>> {' '.join(os.path.relpath(a, ROOT) if os.path.isabs(a) else a for a in args)}", flush=True)
+    print(f"\n>> {' '.join((os.path.relpath(a, ROOT) if os.path.splitdrive(a)[0].lower() == os.path.splitdrive(ROOT)[0].lower() else a) if os.path.isabs(a) else a for a in args)}", flush=True)
     r = subprocess.run(args, cwd=cwd or RECAP, env=e, text=True, capture_output=True, encoding='utf-8', errors='replace')
     out = (r.stdout or '') + (r.stderr or '')
     tail = out.strip().splitlines()[-25:]
