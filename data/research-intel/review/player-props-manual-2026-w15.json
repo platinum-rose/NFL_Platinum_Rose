@@ -1,0 +1,75 @@
+{
+  "schema": "player_props_manual_v1",
+  "season": 2026,
+  "week": 15,
+  "created_at": "2026-12-15T23:54:04+00:00",
+  "created_by": "Claude Team 2 (hand-read of local archive data/intel/articles/2026-w15, Tue 12/15 baseline)",
+  "skipped": {
+    "ESPN 'Early bets for Week 15' (Walder)": "archived body shows W14 MNF lines (Lawrence u0.5 INT, PIT TT u15.5) - not W15; recheck on refetch",
+    "AN game-total picks (CHI@BUF o56.5, BAL@PIT u38.5)": "game totals, not player props (captured via article archive)"
+  },
+  "props": [
+    {
+      "id": "prop__manual_an_undery_w15__josh_allen__passing_yards",
+      "player": "Josh Allen",
+      "team": "BUF",
+      "category": "passing_yards",
+      "category_label": "Passing Yards",
+      "stat_type": "passing",
+      "line": "249.5",
+      "side": "over",
+      "price": null,
+      "book": null,
+      "analyst": "Ian Undery (Action Network)",
+      "source_article_id": null,
+      "source_url": "https://www.actionnetwork.com/nfl/bears-bills-ravens-steelers-nfl-week-15-picks",
+      "rationale": "Undery: Allen to showcase vs a surprisingly vulnerable CHI defense; pairs with o56.5 game total",
+      "flag": "no price in article",
+      "week": 15,
+      "tier": 2,
+      "tier_label": "Tier 2: Supporting Pick",
+      "weight": 0.75,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "passing_yards",
+          "BUF_offense",
+          "CHI@BUF_over"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__manual_an_undery_w15__josh_allen__anytime_td",
+      "player": "Josh Allen",
+      "team": "BUF",
+      "category": "anytime_td",
+      "category_label": "Anytime TD",
+      "stat_type": "scoring",
+      "line": "0.5",
+      "side": "over",
+      "price": null,
+      "book": null,
+      "analyst": "Ian Undery (Action Network)",
+      "source_article_id": null,
+      "source_url": "https://www.actionnetwork.com/nfl/bears-bills-ravens-steelers-nfl-week-15-picks",
+      "rationale": "Undery: Allen 1+ anytime TD (rushing TD) alongside 249.5+ pass yards",
+      "flag": "no price in article",
+      "week": 15,
+      "tier": 2,
+      "tier_label": "Tier 2: Supporting Pick",
+      "weight": 0.75,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "BUF_offense",
+          "CHI@BUF_over"
+        ],
+        "positive_correlations": []
+      }
+    }
+  ]
+}
