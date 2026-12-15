@@ -1,0 +1,471 @@
+{
+  "schema": "team_postmortem_v1",
+  "team": "LV",
+  "nickname": "Raiders",
+  "season": 2026,
+  "target_week": 15,
+  "completed_weeks": 14,
+  "built_from": {
+    "dossier": "2026-w15/LV.json",
+    "dossier_built_at": "2026-12-15T20:46:56.726Z",
+    "dossier_git_head": "50204937"
+  },
+  "market_data_included": false,
+  "roster_gate": "not_run_no_player_names",
+  "record": "5-8-0",
+  "pf": 309,
+  "pa": 381,
+  "diff": -72,
+  "bye_weeks_played": [
+    13
+  ],
+  "pythag": {
+    "wins_expected": 4.92,
+    "delta": 0.08,
+    "rank": 16
+  },
+  "one_score": {
+    "wins": 3,
+    "losses": 3,
+    "ties": 0,
+    "games": 6,
+    "win_pct": 0.5
+  },
+  "power": {
+    "model_rank": 24,
+    "srs_rank": 24,
+    "net_ppg_rank": 25,
+    "pythag_rank": 24
+  },
+  "ranks": {
+    "ppg": {
+      "value": 23.769,
+      "rank": 12
+    },
+    "papg": {
+      "value": 29.308,
+      "rank": 30
+    },
+    "net_ppg": {
+      "value": -5.538,
+      "rank": 25
+    },
+    "ypp_diff": {
+      "value": -0.992,
+      "rank": 30
+    },
+    "to_margin": {
+      "value": 5,
+      "rank": 8
+    },
+    "pts_per_drive": {
+      "value": 2.131,
+      "rank": 14
+    },
+    "third_down": {
+      "value": 0.422,
+      "rank": 9
+    },
+    "rz_td": {
+      "value": 0.477,
+      "rank": 26
+    },
+    "off_epa": {
+      "value": -0.045,
+      "rank": 20
+    },
+    "def_epa": {
+      "value": 0.091,
+      "rank": 30
+    },
+    "off_dvoa": {
+      "value": null,
+      "rank": null
+    },
+    "def_dvoa": {
+      "value": null,
+      "rank": null
+    },
+    "off_succ": {
+      "value": 39.7,
+      "rank": 26
+    },
+    "def_succ": {
+      "value": 46.8,
+      "rank": 30
+    },
+    "pass_off_dvoa": {
+      "value": null,
+      "rank": null
+    },
+    "rush_off_dvoa": {
+      "value": null,
+      "rank": null
+    },
+    "pass_def_dvoa": {
+      "value": null,
+      "rank": null
+    },
+    "rush_def_dvoa": {
+      "value": null,
+      "rank": null
+    },
+    "pressure_allowed": {
+      "value": 31.4,
+      "rank": 22
+    },
+    "pressure_made": {
+      "value": 28.8,
+      "rank": 18
+    },
+    "pythag_delta": {
+      "value": 0.08,
+      "rank": 16
+    }
+  },
+  "games": [
+    {
+      "week": 1,
+      "opponent": "MIA",
+      "home_away": "home",
+      "result": "W",
+      "score": "27-13",
+      "margin": 14,
+      "ypp_diff": -0.9,
+      "to_margin": 0,
+      "pts_per_drive": 2.45,
+      "verdict": {
+        "yd": -0.9,
+        "aligned": false,
+        "tags": [
+          "won despite losing the yards-per-play battle"
+        ]
+      }
+    },
+    {
+      "week": 2,
+      "opponent": "LAC",
+      "home_away": "away",
+      "result": "W",
+      "score": "26-14",
+      "margin": 12,
+      "ypp_diff": 0.1,
+      "to_margin": 2,
+      "pts_per_drive": 2,
+      "verdict": {
+        "yd": 0.1,
+        "aligned": true,
+        "tags": []
+      }
+    },
+    {
+      "week": 3,
+      "opponent": "NO",
+      "home_away": "away",
+      "result": "W",
+      "score": "35-27",
+      "margin": 8,
+      "ypp_diff": 0.1,
+      "to_margin": 3,
+      "pts_per_drive": 2.92,
+      "verdict": {
+        "yd": 0.1,
+        "aligned": true,
+        "tags": [
+          "turnover margin +3"
+        ]
+      }
+    },
+    {
+      "week": 4,
+      "opponent": "KC",
+      "home_away": "home",
+      "result": "L",
+      "score": "27-30",
+      "margin": -3,
+      "ypp_diff": -1.3,
+      "to_margin": -2,
+      "pts_per_drive": 2.25,
+      "verdict": {
+        "yd": -1.3,
+        "aligned": true,
+        "tags": []
+      }
+    },
+    {
+      "week": 5,
+      "opponent": "NE",
+      "home_away": "away",
+      "result": "L",
+      "score": "17-45",
+      "margin": -28,
+      "ypp_diff": -2.7,
+      "to_margin": 0,
+      "pts_per_drive": 1.55,
+      "verdict": {
+        "yd": -2.7,
+        "aligned": true,
+        "tags": [
+          "blowout loss"
+        ]
+      }
+    },
+    {
+      "week": 6,
+      "opponent": "BUF",
+      "home_away": "home",
+      "result": "L",
+      "score": "30-33",
+      "margin": -3,
+      "ypp_diff": 0.8,
+      "to_margin": -1,
+      "pts_per_drive": 3,
+      "verdict": {
+        "yd": 0.8,
+        "aligned": false,
+        "tags": [
+          "lost despite winning the yards-per-play battle"
+        ]
+      }
+    },
+    {
+      "week": 7,
+      "opponent": "LAR",
+      "home_away": "home",
+      "result": "L",
+      "score": "21-35",
+      "margin": -14,
+      "ypp_diff": -0.2,
+      "to_margin": 2,
+      "pts_per_drive": 1.91,
+      "verdict": {
+        "yd": -0.2,
+        "aligned": true,
+        "tags": [
+          "red-zone stalls"
+        ]
+      }
+    },
+    {
+      "week": 8,
+      "opponent": "NYJ",
+      "home_away": "away",
+      "result": "W",
+      "score": "38-33",
+      "margin": 5,
+      "ypp_diff": -1.6,
+      "to_margin": 1,
+      "pts_per_drive": 3.45,
+      "verdict": {
+        "yd": -1.6,
+        "aligned": false,
+        "tags": [
+          "won despite losing the yards-per-play battle",
+          "2 defensive/ST TD"
+        ]
+      }
+    },
+    {
+      "week": 9,
+      "opponent": "SF",
+      "home_away": "away",
+      "result": "L",
+      "score": "17-38",
+      "margin": -21,
+      "ypp_diff": -0.9,
+      "to_margin": -4,
+      "pts_per_drive": 1.89,
+      "verdict": {
+        "yd": -0.9,
+        "aligned": true,
+        "tags": [
+          "turnover margin -4",
+          "blowout loss"
+        ]
+      }
+    },
+    {
+      "week": 10,
+      "opponent": "SEA",
+      "home_away": "home",
+      "result": "L",
+      "score": "13-21",
+      "margin": -8,
+      "ypp_diff": -4.1,
+      "to_margin": 2,
+      "pts_per_drive": 1.3,
+      "verdict": {
+        "yd": -4.1,
+        "aligned": true,
+        "tags": [
+          "red-zone stalls",
+          "6 sacks taken"
+        ]
+      }
+    },
+    {
+      "week": 11,
+      "opponent": "DEN",
+      "home_away": "away",
+      "result": "L",
+      "score": "24-38",
+      "margin": -14,
+      "ypp_diff": 0.6,
+      "to_margin": 0,
+      "pts_per_drive": 1.85,
+      "verdict": {
+        "yd": 0.6,
+        "aligned": false,
+        "tags": [
+          "lost despite winning the yards-per-play battle",
+          "5 sacks taken"
+        ]
+      }
+    },
+    {
+      "week": 12,
+      "opponent": "CLE",
+      "home_away": "away",
+      "result": "W",
+      "score": "16-13",
+      "margin": 3,
+      "ypp_diff": -1.1,
+      "to_margin": 1,
+      "pts_per_drive": 1.33,
+      "verdict": {
+        "yd": -1.1,
+        "aligned": false,
+        "tags": [
+          "won despite losing the yards-per-play battle",
+          "6 sacks taken"
+        ]
+      }
+    },
+    {
+      "week": 14,
+      "opponent": "LAC",
+      "home_away": "home",
+      "result": "L",
+      "score": "18-41",
+      "margin": -23,
+      "ypp_diff": -1.7,
+      "to_margin": 1,
+      "pts_per_drive": 1.8,
+      "verdict": {
+        "yd": -1.7,
+        "aligned": true,
+        "tags": [
+          "blowout loss",
+          "red-zone stalls",
+          "7 sacks taken"
+        ]
+      }
+    }
+  ],
+  "trend": {
+    "games_early": 11,
+    "games_late": 2,
+    "ppg": [
+      25,
+      17
+    ],
+    "papg": [
+      29.7,
+      27
+    ],
+    "ypp_diff": [
+      -0.92,
+      -1.4
+    ],
+    "pts_per_drive": [
+      2.23,
+      1.56
+    ],
+    "margin": [
+      -4.7,
+      -10
+    ],
+    "direction": "flat",
+    "note": "Two-game window on small samples; descriptive, not predictive."
+  },
+  "flags": [
+    {
+      "k": "turnovers",
+      "text": "Turnover margin +5 (14 give / 19 take): extreme margins tend to regress.",
+      "dir": "positive_to_luck"
+    }
+  ],
+  "opponent_lens": {
+    "opponent": "DEN",
+    "home_away": "home",
+    "kickoff_pt": "Sun 12/20 13:25",
+    "rows": [
+      {
+        "matchup": "team offense EPA/play vs opp defense EPA/play allowed",
+        "label": "",
+        "team": -0.04,
+        "team_rank": 20,
+        "opp_unit": "def_epa",
+        "opp": -0.03,
+        "opp_rank": 13
+      },
+      {
+        "matchup": "team offense DVOA vs opp defense DVOA allowed",
+        "label": "",
+        "team": null,
+        "team_rank": null,
+        "opp_unit": "def_dvoa",
+        "opp": null,
+        "opp_rank": null
+      },
+      {
+        "matchup": "team pass offense DVOA vs opp pass defense DVOA allowed",
+        "label": "",
+        "team": null,
+        "team_rank": null,
+        "opp_unit": "pass_def_dvoa",
+        "opp": null,
+        "opp_rank": null
+      },
+      {
+        "matchup": "team rush offense DVOA vs opp run defense DVOA allowed",
+        "label": "",
+        "team": null,
+        "team_rank": null,
+        "opp_unit": "rush_def_dvoa",
+        "opp": null,
+        "opp_rank": null
+      },
+      {
+        "matchup": "team pressure allowed vs opp pressure generated",
+        "label": "",
+        "team": 31.4,
+        "team_rank": 22,
+        "opp_unit": "pressure_made",
+        "opp": 31.2,
+        "opp_rank": 8
+      },
+      {
+        "matchup": "team defense EPA/play allowed vs opp offense EPA/play",
+        "label": "",
+        "team": 0.09,
+        "team_rank": 30,
+        "opp_unit": "off_epa",
+        "opp": -0.02,
+        "opp_rank": 18
+      }
+    ]
+  },
+  "data_quality": {
+    "standing": "current",
+    "game_log": "current",
+    "season_profile_espn": "current",
+    "efficiency_nflverse": "current",
+    "ftn": "stale",
+    "power": "current",
+    "scheme_context": "historical_context_only",
+    "availability": "built",
+    "priors": "built",
+    "null_metrics": 17
+  }
+}

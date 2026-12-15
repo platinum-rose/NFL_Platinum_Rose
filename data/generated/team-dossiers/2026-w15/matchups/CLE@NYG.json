@@ -1,0 +1,282 @@
+{
+  "schema": "team_dossier_matchup_v1",
+  "target_week": 15,
+  "away": "CLE",
+  "home": "NYG",
+  "kickoff_pt": "Sun 12/20 10:00",
+  "market_data_included": false,
+  "dossier_refs": {
+    "away": "CLE.json",
+    "home": "NYG.json"
+  },
+  "side_by_side": {
+    "away": {
+      "off_epa_per_play": -0.0221,
+      "def_epa_per_play": -0.0212,
+      "ppg": 19.615,
+      "papg": 19.923,
+      "ypp": 5.262,
+      "opp_ypp": 5.1,
+      "srs": -1.406,
+      "turnover_margin": 0,
+      "record": "8-5-0"
+    },
+    "home": {
+      "off_epa_per_play": -0.0075,
+      "def_epa_per_play": 0.0102,
+      "ppg": 22.538,
+      "papg": 24.231,
+      "ypp": 5.054,
+      "opp_ypp": 5.446,
+      "srs": -2.45,
+      "turnover_margin": -4,
+      "record": "7-5-1"
+    }
+  },
+  "unit_vs_unit": {
+    "away_offense_vs_home_defense": {
+      "away_off_epa": -0.0221,
+      "home_def_epa": 0.0102,
+      "away_ypp": 5.262,
+      "home_opp_ypp": 5.446,
+      "away_ppg": 19.615,
+      "home_papg": 24.231
+    },
+    "home_offense_vs_away_defense": {
+      "home_off_epa": -0.0075,
+      "away_def_epa": -0.0212,
+      "home_ypp": 5.054,
+      "away_opp_ypp": 5.1,
+      "home_ppg": 22.538,
+      "away_papg": 19.923
+    },
+    "note": "EPA sign convention per nflverse: lower defensive EPA/play is better. Values side by side only; no projection."
+  },
+  "shared_opponents_so_far": [
+    "HOU",
+    "JAX",
+    "NO",
+    "TEN"
+  ],
+  "availability": {
+    "status": "built",
+    "roster_gate": "passed",
+    "as_of": {
+      "espn_status": "2026-12-15T20:46:40Z",
+      "availability_events": "2026-12-15T00:12:32.308Z",
+      "impact_digest": "2026-10-22T14:39:29.587Z",
+      "projected_starters": "2026-12-15T18:00:38.926Z",
+      "roster_snapshot": "2026-12-15T16:38:22.346313+00:00"
+    },
+    "away": {
+      "qb": {
+        "espn_starter": "Shedeur Sanders",
+        "flag": "ok",
+        "operator_confirmed": null
+      },
+      "out_ir": [],
+      "questionable_doubtful": [
+        "Quinshon Judkins RB Questionable",
+        "Denzel Boston WR Questionable"
+      ],
+      "operator_reported": [],
+      "ol_risk": "none",
+      "dl_risk": "none"
+    },
+    "home": {
+      "qb": {
+        "espn_starter": "J.J. McCarthy",
+        "flag": "ok",
+        "operator_confirmed": null
+      },
+      "out_ir": [
+        "Chauncey Golston DE Injured Reserve",
+        "Jaxson Dart QB Injured Reserve"
+      ],
+      "questionable_doubtful": [
+        "Bryan Hudson C Questionable",
+        "Jevon Holland S Questionable",
+        "Darnell Mooney WR Questionable"
+      ],
+      "operator_reported": [],
+      "ol_risk": "none",
+      "dl_risk": "watch"
+    }
+  },
+  "freshness": {
+    "away": {
+      "standing": {
+        "status": "current",
+        "through_week": 14
+      },
+      "game_log": {
+        "status": "current",
+        "through_week": 14,
+        "byes": [
+          11
+        ]
+      },
+      "season_profile_espn": {
+        "status": "current",
+        "through_week": 14
+      },
+      "efficiency_nflverse": {
+        "status": "current",
+        "through_week": 14,
+        "null_fields": [
+          "analytic.dropback_success_rate",
+          "analytic.success_rate",
+          "analytic.explosive_play_rate",
+          "analytic.explosive_pass_rate",
+          "analytic.explosive_run_rate",
+          "analytic.pressure_rate_allowed",
+          "analytic.pressure_rate_generated",
+          "analytic.early_down_pass_rate",
+          "analytic.shotgun_rate",
+          "analytic.no_huddle_rate",
+          "analytic.play_action_rate",
+          "analytic.motion_rate",
+          "regression.fumble_recovery_pct",
+          "regression.takeaway_margin",
+          "regression.rz_td_pct_off",
+          "regression.rz_td_pct_def",
+          "regression.third_down_over_expected"
+        ]
+      },
+      "ftn": {
+        "status": "stale",
+        "through_week": 12
+      },
+      "power": {
+        "status": "current",
+        "through_week": 14
+      },
+      "scheme_context": {
+        "status": "historical_context_only",
+        "caveats": [
+          "coaching snapshot stale after 2026-12-29T18:10:29.630Z",
+          "secondary-matchup source week 14"
+        ]
+      },
+      "availability": {
+        "status": "built",
+        "through_week": null,
+        "as_of": {
+          "espn_status": "2026-12-15T20:46:40Z",
+          "availability_events": "2026-12-15T00:12:32.308Z",
+          "impact_digest": "2026-10-22T14:39:29.587Z",
+          "projected_starters": "2026-12-15T18:00:38.926Z",
+          "roster_snapshot": "2026-12-15T16:38:22.346313+00:00"
+        },
+        "roster_gate": "passed",
+        "null_fields": [],
+        "caveats": [
+          "ESPN injury statuses lag game-day truth; official inactives decide.",
+          "roster_ir_out_unconfirmed = ESPN roster IR/Out group not in the injury feed (ESPN marks them day-to-day): not confirmed Out.",
+          "no operator-confirmed starters file for W15; QB status is ESPN depth chart + feed only",
+          "impact_digest is stale (>36h at build)"
+        ]
+      },
+      "priors": {
+        "status": "built",
+        "through_week": null,
+        "as_of": {
+          "prior_season": "2025 w18 final",
+          "camp": "2026-07-31",
+          "trench": "2026-09-02"
+        },
+        "null_fields": [],
+        "caveats": [
+          "prior_season / preseason_prior only"
+        ]
+      }
+    },
+    "home": {
+      "standing": {
+        "status": "current",
+        "through_week": 14
+      },
+      "game_log": {
+        "status": "current",
+        "through_week": 14,
+        "byes": [
+          8
+        ]
+      },
+      "season_profile_espn": {
+        "status": "current",
+        "through_week": 14
+      },
+      "efficiency_nflverse": {
+        "status": "current",
+        "through_week": 14,
+        "null_fields": [
+          "analytic.dropback_success_rate",
+          "analytic.success_rate",
+          "analytic.explosive_play_rate",
+          "analytic.explosive_pass_rate",
+          "analytic.explosive_run_rate",
+          "analytic.pressure_rate_allowed",
+          "analytic.pressure_rate_generated",
+          "analytic.early_down_pass_rate",
+          "analytic.shotgun_rate",
+          "analytic.no_huddle_rate",
+          "analytic.play_action_rate",
+          "analytic.motion_rate",
+          "regression.fumble_recovery_pct",
+          "regression.takeaway_margin",
+          "regression.rz_td_pct_off",
+          "regression.rz_td_pct_def",
+          "regression.third_down_over_expected"
+        ]
+      },
+      "ftn": {
+        "status": "stale",
+        "through_week": 12
+      },
+      "power": {
+        "status": "current",
+        "through_week": 14
+      },
+      "scheme_context": {
+        "status": "historical_context_only",
+        "caveats": [
+          "coaching snapshot stale after 2026-12-29T18:10:29.630Z",
+          "secondary-matchup source week 14"
+        ]
+      },
+      "availability": {
+        "status": "built",
+        "through_week": null,
+        "as_of": {
+          "espn_status": "2026-12-15T20:46:40Z",
+          "availability_events": "2026-12-15T00:12:32.308Z",
+          "impact_digest": "2026-10-22T14:39:29.587Z",
+          "projected_starters": "2026-12-15T18:00:38.926Z",
+          "roster_snapshot": "2026-12-15T16:38:22.346313+00:00"
+        },
+        "roster_gate": "passed",
+        "null_fields": [],
+        "caveats": [
+          "ESPN injury statuses lag game-day truth; official inactives decide.",
+          "roster_ir_out_unconfirmed = ESPN roster IR/Out group not in the injury feed (ESPN marks them day-to-day): not confirmed Out.",
+          "no operator-confirmed starters file for W15; QB status is ESPN depth chart + feed only",
+          "impact_digest is stale (>36h at build)"
+        ]
+      },
+      "priors": {
+        "status": "built",
+        "through_week": null,
+        "as_of": {
+          "prior_season": "2025 w18 final",
+          "camp": "2026-07-31",
+          "trench": "2026-09-02"
+        },
+        "null_fields": [],
+        "caveats": [
+          "prior_season / preseason_prior only"
+        ]
+      }
+    }
+  }
+}

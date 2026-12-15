@@ -1,9 +1,9 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEXT LANE: W14 CLOSEOUT part 2 (fresh chat): W15 team dossiers once w15-slate.json exists -> team post-mortems -> then W15 card lanes.
-Updated: Tue 2026-12-15 ~9:50 AM PT (Claude Team 2, W14 closeout chat). Branch claude/w5-prop-cards-2026-10-11; commits d2351145, 520a0357 (+ this STATE fix) LOCAL ONLY - push needs Andy's OK.
+NEXT LANE: W15 card lanes (fresh chat). W14 closeout DONE incl. W15 team dossiers + team post-mortems (2026-w15; validate 0 errors / 0 warnings).
+Updated: Tue 2026-12-15 ~1:00 PM PT (Claude Team 2, W14 closeout part 2). Branch claude/w5-prop-cards-2026-10-11; origin = 50204937; local W15-dossier commit on top, NOT pushed (Andy to OK). Supabase sync done 12/15 (546 rows upserted).
 ## NEEDS ANDY
-- OK to push (commits ahead of origin 796f1e9f). OK to run sync-placed-wagers-to-bankroll.mjs (Supabase write) for W14 - not run.
-- w15-slate.json (operator-confirmed) missing -> build-team-dossiers --week=15 stops. Draft from ESPN W15 scoreboard (shape of w14-slate.json) for Andy to confirm?
+- Push + Supabase bankroll sync: DONE 12/15 (Andy OK).
+- Push the W15 dossier commit (1 ahead of origin 50204937).
 - Accept up to 3 W15 rules (candidates R14-1..3, reports/bets/2026-w14-postmortem.md section 6) via rules.py propose/accept.
 - Carried: delete scheduled task trig_01FKuqiwdik6evzGBjZ94Doy; SC standings capture (gate FAIL 4); register-kalshi-cron.ps1; BETBIG; Drive archive of W14 Master Intel; rec-ledger D-numbers for W14; 12/13 hourly runs republished the Tracker 3x despite "do not republish".
 ## W14 DONE (settled 12/15)
@@ -14,10 +14,11 @@ Updated: Tue 2026-12-15 ~9:50 AM PT (Claude Team 2, W14 closeout chat). Branch c
 ## Post-mortem (done)
 - postmortem.py --week 14 --fetch (crosscheck 0 blocking / 2 warn). Page reports/bets/season-recap/week14-post-mortem.html (recap = AUTO DRAFT in cfg_w14.py/recaps_w14.py). Write-up reports/bets/2026-w14-postmortem.md + project doc claude/w14-postmortem-2026-12-15.md.
 - Key: AI paper 7 cashed of 55 cash proposals (W1 6-0, H4 6-0, MNF F 3-0, S1/S1b/S4 3-0, Wong); island ladders 0/6; placed ATD 21-29, first TD 0-3; S1/R12-1/R12-3 broken, profitable only via the $925 ticket; R11-1 broken MNF ($80).
-## Dossiers (partial)
+## Dossiers (done 12/15)
 - Team dossiers = data/generated/team-dossiers/<tag>/ (build-team-dossiers.mjs, validate-team-dossiers.mjs, build-team-postmortems.mjs; Tuesday cadence step 10 = scripts/intel/weekly_team_refresh.py). No separate weekly player-dossier files (only docs/fantasy IDP preseason suite); player content = team dossiers' availability section + data/generated/player-usage-history.
-- Done 12/15: roster gate PASS (npm run roster:vet -- --fetch --week 15 --date 2026-12-15; info-only: Travis Hunter + Mukuamu not on ESPN roster, Desrosiers NYG vs LAC, Kilmer). nflverse pbp has all 15 W14 games. weekly_team_refresh.py --week 14 (system python): games.csv +15, team_stats +30 (wks 1-14), power/analytics/coaching/regression snapshots + standings through W14 (uncommitted).
-- Left: w15-slate.json -> node scripts/build-team-dossiers.mjs --week=15 -> validate -> build-team-postmortems.mjs --week=15.
+- Done 12/15: roster gate PASS (npm run roster:vet -- --fetch --week 15 --date 2026-12-15; info-only: Travis Hunter + Mukuamu not on ESPN roster, Desrosiers NYG vs LAC, Kilmer). nflverse pbp has all 15 W14 games. weekly_team_refresh.py --week 14 (system python): games.csv +15, team_stats +30 (wks 1-14), power/analytics/coaching/regression snapshots + standings through W14.
+- W15 DONE: w15-slate.json (Andy-confirmed) -> build-team-dossiers --week=15 (32 dossiers, 16 matchups) -> validate 0/0 -> build-team-postmortems --week=15 (32 + league summary). latest.json -> 2026-w15. Committed with team-profile W14 snapshots + power ratings.
+- Gotchas: validate-team-dossiers.mjs ignores --week (needs --tag=2026-wNN; defaults to w06). Availability section needs source-evidence/espn-status-wNN.json: python scripts/intel/fetch-espn-status.py --out data/research-intel/source-evidence/espn-status-wNN.json (default --out is w05), else 7 availability keys x 32 teams fail. vault-seed nflverse games.csv/team_stats.csv are gitignored (team_stats 1.07 MB) - local only.
 ## Repo / env
 - Commit from Windows (Desktop Commander) with a temp index: $env:GIT_INDEX_FILE=temp; read-tree HEAD; add ONLY named files; write-tree; commit-tree; update-ref. Main index has ~524 staged D + MM from other lanes - never touch. Re-read HEAD right before committing. E:\dev was not connected to device_bash this session.
 - Never commit data/research-intel/source-evidence (BetOnline session JWTs), scratch/, media, >1 MB files.

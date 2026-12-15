@@ -1,0 +1,522 @@
+{
+  "schema": "league_postmortem_v1",
+  "target_week": 15,
+  "completed_weeks": 14,
+  "built_from": "2026-w15/index.json",
+  "market_data_included": false,
+  "teams": [
+    {
+      "team": "SF",
+      "record": "12-1-0",
+      "net_ppg": 10.6,
+      "net_rank": 1,
+      "ypp_diff": 1.58,
+      "off_epa_rank": 1,
+      "def_epa_rank": 11,
+      "pythag_delta": 2.46,
+      "to_margin": 9,
+      "trend": "flat",
+      "flags": [
+        "overperforming_results",
+        "positive_to_luck",
+        "rz_hot",
+        "close_game_lucky"
+      ]
+    },
+    {
+      "team": "JAX",
+      "record": "9-4-0",
+      "net_ppg": 10.5,
+      "net_rank": 2,
+      "ypp_diff": 0.42,
+      "off_epa_rank": 7,
+      "def_epa_rank": 4,
+      "pythag_delta": -0.84,
+      "to_margin": 3,
+      "trend": "declining",
+      "flags": [
+        "underperforming_results"
+      ]
+    },
+    {
+      "team": "BUF",
+      "record": "11-2-0",
+      "net_ppg": 8.4,
+      "net_rank": 3,
+      "ypp_diff": 0.82,
+      "off_epa_rank": 5,
+      "def_epa_rank": 12,
+      "pythag_delta": 2.09,
+      "to_margin": -6,
+      "trend": "declining",
+      "flags": [
+        "overperforming_results",
+        "negative_to_luck",
+        "pass_rush_strong"
+      ]
+    },
+    {
+      "team": "KC",
+      "record": "9-4-0",
+      "net_ppg": 7.8,
+      "net_rank": 4,
+      "ypp_diff": 1.41,
+      "off_epa_rank": 3,
+      "def_epa_rank": 2,
+      "pythag_delta": -0.29,
+      "to_margin": 4,
+      "trend": "flat",
+      "flags": [
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "SEA",
+      "record": "8-5-0",
+      "net_ppg": 7.6,
+      "net_rank": 5,
+      "ypp_diff": 1.38,
+      "off_epa_rank": 17,
+      "def_epa_rank": 2,
+      "pythag_delta": -1.24,
+      "to_margin": 1,
+      "trend": "improving",
+      "flags": [
+        "underperforming_results",
+        "pass_pro_weak",
+        "pass_rush_strong"
+      ]
+    },
+    {
+      "team": "CHI",
+      "record": "11-2-0",
+      "net_ppg": 7.2,
+      "net_rank": 6,
+      "ypp_diff": -0.22,
+      "off_epa_rank": 12,
+      "def_epa_rank": 6,
+      "pythag_delta": 2.27,
+      "to_margin": -1,
+      "trend": "improving",
+      "flags": [
+        "overperforming_results"
+      ]
+    },
+    {
+      "team": "CIN",
+      "record": "9-4-0",
+      "net_ppg": 6.6,
+      "net_rank": 7,
+      "ypp_diff": 0.28,
+      "off_epa_rank": 6,
+      "def_epa_rank": 17,
+      "pythag_delta": 0.45,
+      "to_margin": 4,
+      "trend": "declining",
+      "flags": [
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "DET",
+      "record": "10-3-0",
+      "net_ppg": 6.1,
+      "net_rank": 8,
+      "ypp_diff": 1.06,
+      "off_epa_rank": 4,
+      "def_epa_rank": 20,
+      "pythag_delta": 1.72,
+      "to_margin": 4,
+      "trend": "flat",
+      "flags": [
+        "overperforming_results",
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "MIN",
+      "record": "10-3-0",
+      "net_ppg": 4.1,
+      "net_rank": 9,
+      "ypp_diff": 0.16,
+      "off_epa_rank": 27,
+      "def_epa_rank": 5,
+      "pythag_delta": 1.74,
+      "to_margin": 7,
+      "trend": "improving",
+      "flags": [
+        "overperforming_results",
+        "positive_to_luck",
+        "pass_rush_strong"
+      ]
+    },
+    {
+      "team": "LAR",
+      "record": "7-6-0",
+      "net_ppg": 4,
+      "net_rank": 10,
+      "ypp_diff": 0.54,
+      "off_epa_rank": 9,
+      "def_epa_rank": 1,
+      "pythag_delta": -0.96,
+      "to_margin": -1,
+      "trend": "declining",
+      "flags": [
+        "underperforming_results"
+      ]
+    },
+    {
+      "team": "DEN",
+      "record": "10-3-0",
+      "net_ppg": 2.8,
+      "net_rank": 11,
+      "ypp_diff": -0.27,
+      "off_epa_rank": 18,
+      "def_epa_rank": 13,
+      "pythag_delta": 2.51,
+      "to_margin": 2,
+      "trend": "improving",
+      "flags": [
+        "overperforming_results",
+        "close_game_lucky"
+      ]
+    },
+    {
+      "team": "HOU",
+      "record": "5-8-0",
+      "net_ppg": 2.6,
+      "net_rank": 12,
+      "ypp_diff": 0.05,
+      "off_epa_rank": 10,
+      "def_epa_rank": 15,
+      "pythag_delta": -2.38,
+      "to_margin": 3,
+      "trend": "declining",
+      "flags": [
+        "underperforming_results"
+      ]
+    },
+    {
+      "team": "PIT",
+      "record": "8-5-0",
+      "net_ppg": 1.5,
+      "net_rank": 13,
+      "ypp_diff": 0.09,
+      "off_epa_rank": 22,
+      "def_epa_rank": 10,
+      "pythag_delta": 0.89,
+      "to_margin": 9,
+      "trend": "flat",
+      "flags": [
+        "overperforming_results",
+        "positive_to_luck",
+        "rz_cold"
+      ]
+    },
+    {
+      "team": "CAR",
+      "record": "7-6-0",
+      "net_ppg": 0.5,
+      "net_rank": 14,
+      "ypp_diff": 0.22,
+      "off_epa_rank": 8,
+      "def_epa_rank": 23,
+      "pythag_delta": 0.35,
+      "to_margin": 8,
+      "trend": "flat",
+      "flags": [
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "NE",
+      "record": "7-6-0",
+      "net_ppg": 0.4,
+      "net_rank": 15,
+      "ypp_diff": -0.08,
+      "off_epa_rank": 11,
+      "def_epa_rank": 24,
+      "pythag_delta": 0.37,
+      "to_margin": -6,
+      "trend": "declining",
+      "flags": [
+        "negative_to_luck"
+      ]
+    },
+    {
+      "team": "TB",
+      "record": "5-8-0",
+      "net_ppg": 0.4,
+      "net_rank": 15,
+      "ypp_diff": -0.65,
+      "off_epa_rank": 24,
+      "def_epa_rank": 7,
+      "pythag_delta": -1.63,
+      "to_margin": 8,
+      "trend": "flat",
+      "flags": [
+        "underperforming_results",
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "GB",
+      "record": "7-6-0",
+      "net_ppg": 0.2,
+      "net_rank": 17,
+      "ypp_diff": 0.63,
+      "off_epa_rank": 15,
+      "def_epa_rank": 8,
+      "pythag_delta": 0.45,
+      "to_margin": 7,
+      "trend": "flat",
+      "flags": [
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "DAL",
+      "record": "5-8-0",
+      "net_ppg": -0.2,
+      "net_rank": 18,
+      "ypp_diff": -0.42,
+      "off_epa_rank": 2,
+      "def_epa_rank": 32,
+      "pythag_delta": -1.46,
+      "to_margin": -5,
+      "trend": "flat",
+      "flags": [
+        "underperforming_results",
+        "negative_to_luck",
+        "rz_hot",
+        "pass_rush_strong"
+      ]
+    },
+    {
+      "team": "CLE",
+      "record": "8-5-0",
+      "net_ppg": -0.3,
+      "net_rank": 19,
+      "ypp_diff": 0.16,
+      "off_epa_rank": 23,
+      "def_epa_rank": 9,
+      "pythag_delta": 1.62,
+      "to_margin": 0,
+      "trend": "flat",
+      "flags": [
+        "overperforming_results",
+        "rz_cold",
+        "pass_pro_weak",
+        "pass_rush_strong"
+      ]
+    },
+    {
+      "team": "WAS",
+      "record": "6-6-1",
+      "net_ppg": -1.5,
+      "net_rank": 20,
+      "ypp_diff": 0.05,
+      "off_epa_rank": 19,
+      "def_epa_rank": 21,
+      "pythag_delta": 0.49,
+      "to_margin": 12,
+      "trend": "improving",
+      "flags": [
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "NYG",
+      "record": "7-5-1",
+      "net_ppg": -1.7,
+      "net_rank": 21,
+      "ypp_diff": -0.39,
+      "off_epa_rank": 13,
+      "def_epa_rank": 14,
+      "pythag_delta": 1.56,
+      "to_margin": -4,
+      "trend": "declining",
+      "flags": [
+        "overperforming_results",
+        "negative_to_luck"
+      ]
+    },
+    {
+      "team": "NYJ",
+      "record": "4-9-0",
+      "net_ppg": -3.7,
+      "net_rank": 22,
+      "ypp_diff": 0.18,
+      "off_epa_rank": 14,
+      "def_epa_rank": 26,
+      "pythag_delta": -1.24,
+      "to_margin": 5,
+      "trend": "flat",
+      "flags": [
+        "underperforming_results",
+        "positive_to_luck",
+        "rz_cold"
+      ]
+    },
+    {
+      "team": "BAL",
+      "record": "4-9-0",
+      "net_ppg": -4.3,
+      "net_rank": 23,
+      "ypp_diff": 0.44,
+      "off_epa_rank": 16,
+      "def_epa_rank": 19,
+      "pythag_delta": -1.19,
+      "to_margin": -9,
+      "trend": "improving",
+      "flags": [
+        "underperforming_results",
+        "negative_to_luck",
+        "pass_pro_weak"
+      ]
+    },
+    {
+      "team": "IND",
+      "record": "4-9-0",
+      "net_ppg": -4.8,
+      "net_rank": 24,
+      "ypp_diff": -1.14,
+      "off_epa_rank": 31,
+      "def_epa_rank": 24,
+      "pythag_delta": -0.91,
+      "to_margin": -11,
+      "trend": "improving",
+      "flags": [
+        "underperforming_results",
+        "negative_to_luck"
+      ]
+    },
+    {
+      "team": "LV",
+      "record": "5-8-0",
+      "net_ppg": -5.5,
+      "net_rank": 25,
+      "ypp_diff": -0.99,
+      "off_epa_rank": 20,
+      "def_epa_rank": 30,
+      "pythag_delta": 0.08,
+      "to_margin": 5,
+      "trend": "flat",
+      "flags": [
+        "positive_to_luck"
+      ]
+    },
+    {
+      "team": "NO",
+      "record": "3-10-0",
+      "net_ppg": -6.3,
+      "net_rank": 26,
+      "ypp_diff": -0.9,
+      "off_epa_rank": 25,
+      "def_epa_rank": 18,
+      "pythag_delta": -1.57,
+      "to_margin": -13,
+      "trend": "flat",
+      "flags": [
+        "underperforming_results",
+        "negative_to_luck"
+      ]
+    },
+    {
+      "team": "ATL",
+      "record": "3-10-0",
+      "net_ppg": -7.2,
+      "net_rank": 27,
+      "ypp_diff": -0.13,
+      "off_epa_rank": 29,
+      "def_epa_rank": 16,
+      "pythag_delta": -1.1,
+      "to_margin": -13,
+      "trend": "flat",
+      "flags": [
+        "underperforming_results",
+        "negative_to_luck",
+        "close_game_unlucky"
+      ]
+    },
+    {
+      "team": "PHI",
+      "record": "4-9-0",
+      "net_ppg": -7.5,
+      "net_rank": 28,
+      "ypp_diff": -0.87,
+      "off_epa_rank": 28,
+      "def_epa_rank": 28,
+      "pythag_delta": -0.05,
+      "to_margin": -6,
+      "trend": "flat",
+      "flags": [
+        "negative_to_luck",
+        "pass_pro_weak"
+      ]
+    },
+    {
+      "team": "LAC",
+      "record": "2-11-0",
+      "net_ppg": -8.3,
+      "net_rank": 29,
+      "ypp_diff": -0.64,
+      "off_epa_rank": 32,
+      "def_epa_rank": 22,
+      "pythag_delta": -1.73,
+      "to_margin": -8,
+      "trend": "improving",
+      "flags": [
+        "underperforming_results",
+        "negative_to_luck",
+        "pass_pro_weak"
+      ]
+    },
+    {
+      "team": "TEN",
+      "record": "2-11-0",
+      "net_ppg": -8.5,
+      "net_rank": 30,
+      "ypp_diff": -1.01,
+      "off_epa_rank": 21,
+      "def_epa_rank": 31,
+      "pythag_delta": -1.99,
+      "to_margin": -1,
+      "trend": "flat",
+      "flags": [
+        "underperforming_results"
+      ]
+    },
+    {
+      "team": "ARI",
+      "record": "4-9-0",
+      "net_ppg": -10.8,
+      "net_rank": 31,
+      "ypp_diff": -0.88,
+      "off_epa_rank": 25,
+      "def_epa_rank": 29,
+      "pythag_delta": 0.68,
+      "to_margin": -6,
+      "trend": "improving",
+      "flags": [
+        "negative_to_luck",
+        "rz_cold"
+      ]
+    },
+    {
+      "team": "MIA",
+      "record": "1-12-0",
+      "net_ppg": -10.8,
+      "net_rank": 31,
+      "ypp_diff": -0.86,
+      "off_epa_rank": 30,
+      "def_epa_rank": 27,
+      "pythag_delta": -1.88,
+      "to_margin": -1,
+      "trend": "flat",
+      "flags": [
+        "underperforming_results"
+      ]
+    }
+  ]
+}
