@@ -1,6 +1,6 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEXT LANE: W15 card lanes (fresh chat). W14 closeout DONE incl. W15 team dossiers + team post-mortems (2026-w15; validate 0 errors / 0 warnings).
-Updated: Tue 2026-12-15 ~1:00 PM PT (Claude Team 2, W14 closeout part 2). Branch claude/w5-prop-cards-2026-10-11; PUSHED 12/15 1:26 PM: origin = b2a23202 (W15 dossiers). Supabase sync done 12/15 (546 rows upserted).
+NEXT LANE: W15 INTEL CAPTURE (fresh chat). Andy 12/15: nothing for the W15 card gets built until weekly intel is captured; then fair lines (reports/intel/w15-model) -> card. W15 rules done (R14-1, R14-3).
+Updated: Tue 2026-12-15 ~3:30 PM PT (Claude Team 2, W15 rules). Branch claude/w5-prop-cards-2026-10-11; origin = see git log -1 (W15 rules commit). W15 inputs so far: BEO + DKP props 12/15 ~1 PM, espn-status-w15, w15-roster-vet 8:38 AM.
 ## NEEDS ANDY
 - Push + Supabase bankroll sync: DONE 12/15 (Andy OK).
 - W15 dossier push: DONE 12/15 (b2a23202). STATE.md edit after that push is uncommitted (rides with the next commit).
