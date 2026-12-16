@@ -1,0 +1,8091 @@
+{
+ "schema": "price_movement_v1",
+ "season": 2026,
+ "week": 15,
+ "built_at": "2026-12-16T01:59:14+00:00",
+ "rules": "same venue + market + side + line only; opener = first price we captured; no default openers; line moves separate",
+ "files": {
+  "BEO": [
+   "betonline-movement-2026-12-15-week15.json",
+   "betonline-movement-2026-12-16-week15.json"
+  ],
+  "DKP": [
+   "draftkings-predictions-feed-2026-12-15-week15.json",
+   "draftkings-predictions-live-2026-12-15-49ers-at-chargers.json",
+   "draftkings-predictions-live-2026-12-15-bears-at-bills.json",
+   "draftkings-predictions-live-2026-12-15-bengals-at-panthers.json",
+   "draftkings-predictions-live-2026-12-15-broncos-at-raiders.json",
+   "draftkings-predictions-live-2026-12-15-browns-at-giants.json",
+   "draftkings-predictions-live-2026-12-15-colts-at-titans.json",
+   "draftkings-predictions-live-2026-12-15-cowboys-at-rams.json",
+   "draftkings-predictions-live-2026-12-15-dolphins-at-packers.json",
+   "draftkings-predictions-live-2026-12-15-falcons-at-commanders.json",
+   "draftkings-predictions-live-2026-12-15-jaguars-at-texans.json",
+   "draftkings-predictions-live-2026-12-15-jets-at-cardinals.json",
+   "draftkings-predictions-live-2026-12-15-lions-at-vikings.json",
+   "draftkings-predictions-live-2026-12-15-patriots-at-chiefs.json",
+   "draftkings-predictions-live-2026-12-15-ravens-at-steelers.json",
+   "draftkings-predictions-live-2026-12-15-saints-at-buccaneers.json",
+   "draftkings-predictions-live-2026-12-15-seahawks-at-eagles.json",
+   "draftkings-predictions-live-2026-12-15-week15.json"
+  ],
+  "KAL": [
+   "kalshi-props-2026-12-15-week15.json"
+  ]
+ },
+ "snapshots": {
+  "BEO": [
+   "2026-12-15T21:10:00+00:00",
+   "2026-12-16T01:46:00+00:00"
+  ],
+  "DKP": [
+   "2026-12-15T21:20:00+00:00",
+   "2026-12-16T01:58:00+00:00"
+  ],
+  "KAL": [
+   "2026-12-16T01:47:00+00:00"
+  ]
+ },
+ "moves": [
+  {
+   "venue": "DKP",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "GB",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -809.0,
+   "first_prob": 0.89,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 194.0,
+   "latest_prob": 0.34,
+   "pp": -55.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -809.0,
+     0.89
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     194.0,
+     0.34
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "DEN",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -270.0,
+   "first_prob": 0.73,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 138.0,
+   "latest_prob": 0.42,
+   "pp": -31.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -270.0,
+     0.73
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     138.0,
+     0.42
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "LAR",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -186.0,
+   "first_prob": 0.65,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 178.0,
+   "latest_prob": 0.36,
+   "pp": -29.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -186.0,
+     0.65
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     178.0,
+     0.36
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CHI",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 138.0,
+   "first_prob": 0.42,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -233.0,
+   "latest_prob": 0.7,
+   "pp": 28.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     138.0,
+     0.42
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -233.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "SEA",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -567.0,
+   "first_prob": 0.85,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -233.0,
+   "latest_prob": 0.7,
+   "pp": -15.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -567.0,
+     0.85
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -233.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "PHI",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 525.0,
+   "first_prob": 0.16,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 233.0,
+   "latest_prob": 0.3,
+   "pp": 14.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     525.0,
+     0.16
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     233.0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 39.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 113.0,
+   "first_prob": 0.47,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -144.0,
+   "latest_prob": 0.59,
+   "pp": 12.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     113.0,
+     0.47
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -144.0,
+     0.59
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 39.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -144.0,
+   "latest_prob": 0.59,
+   "pp": 8.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -144.0,
+     0.59
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 39.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -122.0,
+   "first_prob": 0.55,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 104.0,
+   "latest_prob": 0.49,
+   "pp": -6.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -122.0,
+     0.55
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     104.0,
+     0.49
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 113.0,
+   "first_prob": 0.47,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 5.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     113.0,
+     0.47
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -127.0,
+   "latest_prob": 0.56,
+   "pp": 5.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -127.0,
+     0.56
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 113.0,
+   "first_prob": 0.47,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 5.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     113.0,
+     0.47
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 51.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 108.0,
+   "first_prob": 0.48,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 4.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     108.0,
+     0.48
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NYJ@ARI",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "NYJ",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -185.0,
+   "first_prob": 0.6491,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -210.0,
+   "latest_prob": 0.6774,
+   "pp": 2.83,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -185.0,
+     0.6491
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -210.0,
+     0.6774
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NYJ@ARI",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "ARI",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 161.0,
+   "first_prob": 0.3831,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 180.0,
+   "latest_prob": 0.3571,
+   "pp": -2.6,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     161.0,
+     0.3831
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     180.0,
+     0.3571
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NYJ@ARI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "ARI",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 105.0,
+   "latest_prob": 0.4878,
+   "pp": -2.44,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     105.0,
+     0.4878
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 26.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 100.0,
+   "latest_prob": 0.5,
+   "pp": -2.38,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     100.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 48.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 2.16,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 48.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": -2.16,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NYJ@ARI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NYJ",
+   "line": -2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -125.0,
+   "latest_prob": 0.5556,
+   "pp": 2.07,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -125.0,
+     0.5556
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 51.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -117.0,
+   "first_prob": 0.54,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": -2.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -117.0,
+     0.54
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 39.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 104.0,
+   "latest_prob": 0.49,
+   "pp": -2.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     104.0,
+     0.49
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "BUF",
+   "line": -2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -113.0,
+   "first_prob": 0.53,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -122.0,
+   "latest_prob": 0.55,
+   "pp": 2.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -113.0,
+     0.53
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -122.0,
+     0.55
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -117.0,
+   "first_prob": 0.54,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -127.0,
+   "latest_prob": 0.56,
+   "pp": 2.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -117.0,
+     0.54
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -127.0,
+     0.56
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "DET",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 178.0,
+   "first_prob": 0.36,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 194.0,
+   "latest_prob": 0.34,
+   "pp": -2.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     178.0,
+     0.36
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     194.0,
+     0.34
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 26.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -130.0,
+   "latest_prob": 0.5652,
+   "pp": 1.98,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -130.0,
+     0.5652
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 190.0,
+   "first_prob": 0.3448,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 180.0,
+   "latest_prob": 0.3571,
+   "pp": 1.23,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     190.0,
+     0.3448
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     180.0,
+     0.3571
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "SF",
+   "line": -7.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": -1.16,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LAC",
+   "line": 7.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 1.11,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "LAC",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 525.0,
+   "first_prob": 0.16,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 567.0,
+   "latest_prob": 0.15,
+   "pp": -1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     525.0,
+     0.16
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     567.0,
+     0.15
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "BUF",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -144.0,
+   "first_prob": 0.59,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -150.0,
+   "latest_prob": 0.6,
+   "pp": 1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -144.0,
+     0.59
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -150.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CLE",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 108.0,
+   "first_prob": 0.48,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 113.0,
+   "latest_prob": 0.47,
+   "pp": -1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     108.0,
+     0.48
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     113.0,
+     0.47
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CIN",
+   "line": -3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.52,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": -1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -108.0,
+     0.52
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 51.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 45.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 100.0,
+   "first_prob": 0.5,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     100.0,
+     0.5
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 45.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -113.0,
+   "first_prob": 0.53,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": -1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -113.0,
+     0.53
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DEN",
+   "line": -6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 100.0,
+   "latest_prob": 0.5,
+   "pp": -1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     100.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "MIN",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -194.0,
+   "first_prob": 0.66,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -203.0,
+   "latest_prob": 0.67,
+   "pp": 1.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -194.0,
+     0.66
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -203.0,
+     0.67
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -230.0,
+   "first_prob": 0.697,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -220.0,
+   "latest_prob": 0.6875,
+   "pp": -0.95,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -230.0,
+     0.697
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -220.0,
+     0.6875
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "DAL",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 157.0,
+   "first_prob": 0.3891,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 161.0,
+   "latest_prob": 0.3831,
+   "pp": -0.6,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     157.0,
+     0.3891
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     161.0,
+     0.3831
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "LAR",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -180.0,
+   "first_prob": 0.6429,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -184.0,
+   "latest_prob": 0.6479,
+   "pp": 0.5,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -180.0,
+     0.6429
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -184.0,
+     0.6479
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "MIN",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -215.0,
+   "first_prob": 0.6825,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -220.0,
+   "latest_prob": 0.6875,
+   "pp": 0.5,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -215.0,
+     0.6825
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -220.0,
+     0.6875
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "DET",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 183.0,
+   "first_prob": 0.3534,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 186.0,
+   "latest_prob": 0.3497,
+   "pp": -0.37,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     183.0,
+     0.3534
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     186.0,
+     0.3497
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "SF",
+   "line": -11.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "SF",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -700.0,
+   "first_prob": 0.875,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -700.0,
+   "latest_prob": 0.875,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -700.0,
+     0.875
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -700.0,
+     0.875
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 50.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LAC",
+   "line": 11.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "LAC",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 505.0,
+   "first_prob": 0.1653,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 505.0,
+   "latest_prob": 0.1653,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     505.0,
+     0.1653
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     505.0,
+     0.1653
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 50.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Yes",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 250.0,
+   "first_prob": 0.2857,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 250.0,
+   "latest_prob": 0.2857,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     250.0,
+     0.2857
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     250.0,
+     0.2857
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "No",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -325.0,
+   "first_prob": 0.7647,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -325.0,
+   "latest_prob": 0.7647,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -325.0,
+     0.7647
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -325.0,
+     0.7647
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 40.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 40.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 135.0,
+   "first_prob": 0.4255,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 135.0,
+   "latest_prob": 0.4255,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     135.0,
+     0.4255
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     135.0,
+     0.4255
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -165.0,
+   "first_prob": 0.6226,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -165.0,
+   "latest_prob": 0.6226,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -165.0,
+     0.6226
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -165.0,
+     0.6226
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 5.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -150.0,
+   "first_prob": 0.6,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -150.0,
+   "latest_prob": 0.6,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -150.0,
+     0.6
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -150.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 5.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 120.0,
+   "first_prob": 0.4545,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 120.0,
+   "latest_prob": 0.4545,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     120.0,
+     0.4545
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     120.0,
+     0.4545
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -140.0,
+   "first_prob": 0.5833,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -140.0,
+   "latest_prob": 0.5833,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -140.0,
+     0.5833
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -140.0,
+     0.5833
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 110.0,
+   "first_prob": 0.4762,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 110.0,
+   "latest_prob": 0.4762,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     110.0,
+     0.4762
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     110.0,
+     0.4762
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 145.0,
+   "first_prob": 0.4082,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 145.0,
+   "latest_prob": 0.4082,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     145.0,
+     0.4082
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     145.0,
+     0.4082
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -175.0,
+   "first_prob": 0.6364,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -175.0,
+   "latest_prob": 0.6364,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -175.0,
+     0.6364
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -175.0,
+     0.6364
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 140.0,
+   "first_prob": 0.4167,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 140.0,
+   "latest_prob": 0.4167,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     140.0,
+     0.4167
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     140.0,
+     0.4167
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "game_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -170.0,
+   "first_prob": 0.6296,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -170.0,
+   "latest_prob": 0.6296,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -170.0,
+     0.6296
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -170.0,
+     0.6296
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "team_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 115.0,
+   "first_prob": 0.4651,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 115.0,
+   "latest_prob": 0.4651,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     115.0,
+     0.4651
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     115.0,
+     0.4651
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SF@LAC",
+   "market": "team_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -145.0,
+   "first_prob": 0.5918,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -145.0,
+   "latest_prob": 0.5918,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -145.0,
+     0.5918
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -145.0,
+     0.5918
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "SEA",
+   "line": -12.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.5192,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.5192,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -108.0,
+     0.5192
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -108.0,
+     0.5192
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "SEA",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -650.0,
+   "first_prob": 0.8667,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -650.0,
+   "latest_prob": 0.8667,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -650.0,
+     0.8667
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -650.0,
+     0.8667
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 39.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "PHI",
+   "line": 12.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -112.0,
+   "first_prob": 0.5283,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -112.0,
+   "latest_prob": 0.5283,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -112.0,
+     0.5283
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -112.0,
+     0.5283
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "PHI",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 476.0,
+   "first_prob": 0.1736,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 476.0,
+   "latest_prob": 0.1736,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     476.0,
+     0.1736
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     476.0,
+     0.1736
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 39.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "SEA",
+   "line": -6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "PHI",
+   "line": 6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 100.0,
+   "first_prob": 0.5,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 100.0,
+   "latest_prob": 0.5,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     100.0,
+     0.5
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     100.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Yes",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 475.0,
+   "first_prob": 0.1739,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 475.0,
+   "latest_prob": 0.1739,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     475.0,
+     0.1739
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     475.0,
+     0.1739
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "No",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -750.0,
+   "first_prob": 0.8824,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -750.0,
+   "latest_prob": 0.8824,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -750.0,
+     0.8824
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -750.0,
+     0.8824
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 36.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 36.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 49.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 49.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 27.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 27.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 4.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 120.0,
+   "first_prob": 0.4545,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 120.0,
+   "latest_prob": 0.4545,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     120.0,
+     0.4545
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     120.0,
+     0.4545
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 4.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -150.0,
+   "first_prob": 0.6,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -150.0,
+   "latest_prob": 0.6,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -150.0,
+     0.6
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -150.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -150.0,
+   "first_prob": 0.6,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -150.0,
+   "latest_prob": 0.6,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -150.0,
+     0.6
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -150.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 120.0,
+   "first_prob": 0.4545,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 120.0,
+   "latest_prob": 0.4545,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     120.0,
+     0.4545
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     120.0,
+     0.4545
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 110.0,
+   "first_prob": 0.4762,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 110.0,
+   "latest_prob": 0.4762,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     110.0,
+     0.4762
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     110.0,
+     0.4762
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -140.0,
+   "first_prob": 0.5833,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -140.0,
+   "latest_prob": 0.5833,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -140.0,
+     0.5833
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -140.0,
+     0.5833
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 110.0,
+   "first_prob": 0.4762,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 110.0,
+   "latest_prob": 0.4762,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     110.0,
+     0.4762
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     110.0,
+     0.4762
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "game_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -140.0,
+   "first_prob": 0.5833,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -140.0,
+   "latest_prob": 0.5833,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -140.0,
+     0.5833
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -140.0,
+     0.5833
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "team_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 140.0,
+   "first_prob": 0.4167,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 140.0,
+   "latest_prob": 0.4167,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     140.0,
+     0.4167
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     140.0,
+     0.4167
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "SEA@PHI",
+   "market": "team_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -170.0,
+   "first_prob": 0.6296,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -170.0,
+   "latest_prob": 0.6296,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -170.0,
+     0.6296
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -170.0,
+     0.6296
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CHI",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -102.0,
+   "first_prob": 0.505,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -102.0,
+   "latest_prob": 0.505,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -102.0,
+     0.505
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -102.0,
+     0.505
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CHI",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 125.0,
+   "first_prob": 0.4444,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 125.0,
+   "latest_prob": 0.4444,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     125.0,
+     0.4444
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     125.0,
+     0.4444
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "BUF",
+   "line": -2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -118.0,
+   "first_prob": 0.5413,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -118.0,
+   "latest_prob": 0.5413,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -118.0,
+     0.5413
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -118.0,
+     0.5413
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "BUF",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -145.0,
+   "first_prob": 0.5918,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -145.0,
+   "latest_prob": 0.5918,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -145.0,
+     0.5918
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -145.0,
+     0.5918
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CHI",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -112.0,
+   "first_prob": 0.5283,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -112.0,
+   "latest_prob": 0.5283,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -112.0,
+     0.5283
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -112.0,
+     0.5283
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "BUF",
+   "line": -1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.5192,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.5192,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -108.0,
+     0.5192
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -108.0,
+     0.5192
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Yes",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 200.0,
+   "first_prob": 0.3333,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 200.0,
+   "latest_prob": 0.3333,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     200.0,
+     0.3333
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     200.0,
+     0.3333
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "No",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -260.0,
+   "first_prob": 0.7222,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -260.0,
+   "latest_prob": 0.7222,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -260.0,
+     0.7222
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -260.0,
+     0.7222
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 47.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 47.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Over",
+   "line": 25.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_special",
+   "bet": "special",
+   "player": "",
+   "side": "Under",
+   "line": 25.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -135.0,
+   "first_prob": 0.5745,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -135.0,
+   "latest_prob": 0.5745,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -135.0,
+     0.5745
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -135.0,
+     0.5745
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 105.0,
+   "first_prob": 0.4878,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 105.0,
+   "latest_prob": 0.4878,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     105.0,
+     0.4878
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     105.0,
+     0.4878
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "team_td_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 115.0,
+   "first_prob": 0.4651,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 115.0,
+   "latest_prob": 0.4651,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     115.0,
+     0.4651
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     115.0,
+     0.4651
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -145.0,
+   "first_prob": 0.5918,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -145.0,
+   "latest_prob": 0.5918,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -145.0,
+     0.5918
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -145.0,
+     0.5918
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "team_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -125.0,
+   "first_prob": 0.5556,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -125.0,
+   "latest_prob": 0.5556,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -125.0,
+     0.5556
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -125.0,
+     0.5556
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "team_fg_total",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "ATL",
+   "line": 5.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "ATL",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 215.0,
+   "first_prob": 0.3175,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 215.0,
+   "latest_prob": 0.3175,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     215.0,
+     0.3175
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     215.0,
+     0.3175
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 41.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "WAS",
+   "line": -5.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "WAS",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -260.0,
+   "first_prob": 0.7222,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -260.0,
+   "latest_prob": 0.7222,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -260.0,
+     0.7222
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -260.0,
+     0.7222
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 41.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "ATL",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "WAS",
+   "line": -3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "MIA",
+   "line": 13.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "MIA",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 650.0,
+   "first_prob": 0.1333,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 650.0,
+   "latest_prob": 0.1333,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     650.0,
+     0.1333
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     650.0,
+     0.1333
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "GB",
+   "line": -13.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "GB",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -975.0,
+   "first_prob": 0.907,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -975.0,
+   "latest_prob": 0.907,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -975.0,
+     0.907
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -975.0,
+     0.907
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "MIA",
+   "line": 7.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "GB",
+   "line": -7.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 100.0,
+   "first_prob": 0.5,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 100.0,
+   "latest_prob": 0.5,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     100.0,
+     0.5
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     100.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CIN",
+   "line": -3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -113.0,
+   "first_prob": 0.5305,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -113.0,
+   "latest_prob": 0.5305,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -113.0,
+     0.5305
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -113.0,
+     0.5305
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CIN",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -195.0,
+   "first_prob": 0.661,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -195.0,
+   "latest_prob": 0.661,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -195.0,
+     0.661
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -195.0,
+     0.661
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 56.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CAR",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -107.0,
+   "first_prob": 0.5169,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -107.0,
+   "latest_prob": 0.5169,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -107.0,
+     0.5169
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -107.0,
+     0.5169
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CAR",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 170.0,
+   "first_prob": 0.3704,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 170.0,
+   "latest_prob": 0.3704,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     170.0,
+     0.3704
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     170.0,
+     0.3704
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 56.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CIN",
+   "line": -2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -125.0,
+   "first_prob": 0.5556,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -125.0,
+   "latest_prob": 0.5556,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -125.0,
+     0.5556
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -125.0,
+     0.5556
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CAR",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 105.0,
+   "first_prob": 0.4878,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 105.0,
+   "latest_prob": 0.4878,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     105.0,
+     0.4878
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     105.0,
+     0.4878
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CLE",
+   "line": 3.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CLE",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 135.0,
+   "first_prob": 0.4255,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 135.0,
+   "latest_prob": 0.4255,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     135.0,
+     0.4255
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     135.0,
+     0.4255
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NYG",
+   "line": -3.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "NYG",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -155.0,
+   "first_prob": 0.6078,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -155.0,
+   "latest_prob": 0.6078,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -155.0,
+     0.6078
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -155.0,
+     0.6078
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CLE",
+   "line": 1.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NYG",
+   "line": -1.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "JAX",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -112.0,
+   "first_prob": 0.5283,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -112.0,
+   "latest_prob": 0.5283,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -112.0,
+     0.5283
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -112.0,
+     0.5283
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "JAX",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 157.0,
+   "first_prob": 0.3891,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 157.0,
+   "latest_prob": 0.3891,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     157.0,
+     0.3891
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     157.0,
+     0.3891
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "HOU",
+   "line": -3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.5192,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.5192,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -108.0,
+     0.5192
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -108.0,
+     0.5192
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "HOU",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -180.0,
+   "first_prob": 0.6429,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -180.0,
+   "latest_prob": 0.6429,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -180.0,
+     0.6429
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -180.0,
+     0.6429
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "JAX",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "JAX@HOU",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "HOU",
+   "line": -1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NO",
+   "line": 6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "NO",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 249.0,
+   "first_prob": 0.2865,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 249.0,
+   "latest_prob": 0.2865,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     249.0,
+     0.2865
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     249.0,
+     0.2865
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 43.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "TB",
+   "line": -6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "TB",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -305.0,
+   "first_prob": 0.7531,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -305.0,
+   "latest_prob": 0.7531,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -305.0,
+     0.7531
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -305.0,
+     0.7531
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 43.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NO",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NO@TB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "TB",
+   "line": -3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "BAL",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.5192,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.5192,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -108.0,
+     0.5192
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -108.0,
+     0.5192
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "BAL",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 120.0,
+   "first_prob": 0.4545,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 120.0,
+   "latest_prob": 0.4545,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     120.0,
+     0.4545
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     120.0,
+     0.4545
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 39.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "PIT",
+   "line": -2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -112.0,
+   "first_prob": 0.5283,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -112.0,
+   "latest_prob": 0.5283,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -112.0,
+     0.5283
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -112.0,
+     0.5283
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "PIT",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -140.0,
+   "first_prob": 0.5833,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -140.0,
+   "latest_prob": 0.5833,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -140.0,
+     0.5833
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -140.0,
+     0.5833
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 39.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "BAL",
+   "line": 0.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "BAL@PIT",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "PIT",
+   "line": -0.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NYJ@ARI",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 43.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NYJ@ARI",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 43.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DAL",
+   "line": 3.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 100.0,
+   "first_prob": 0.5,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 100.0,
+   "latest_prob": 0.5,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     100.0,
+     0.5
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     100.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 51.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LAR",
+   "line": -3.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -120.0,
+   "first_prob": 0.5455,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -120.0,
+   "latest_prob": 0.5455,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -120.0,
+     0.5455
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -120.0,
+     0.5455
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 51.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DAL",
+   "line": 1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LAR",
+   "line": -1.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DEN",
+   "line": -6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "DEN",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -285.0,
+   "first_prob": 0.7403,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -285.0,
+   "latest_prob": 0.7403,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -285.0,
+     0.7403
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -285.0,
+     0.7403
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 45.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LV",
+   "line": 6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "LV",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 234.0,
+   "first_prob": 0.2994,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 234.0,
+   "latest_prob": 0.2994,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     234.0,
+     0.2994
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     234.0,
+     0.2994
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 45.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DEN",
+   "line": -3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LV",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DET",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "MIN",
+   "line": -2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NE",
+   "line": 11.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "NE",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": 458.0,
+   "first_prob": 0.1792,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": 458.0,
+   "latest_prob": 0.1792,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     458.0,
+     0.1792
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     458.0,
+     0.1792
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 39.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "KC",
+   "line": -11.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -110.0,
+   "first_prob": 0.5238,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -110.0,
+   "latest_prob": 0.5238,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -110.0,
+     0.5238
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -110.0,
+     0.5238
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "KC",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -620.0,
+   "first_prob": 0.8611,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -620.0,
+   "latest_prob": 0.8611,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -620.0,
+     0.8611
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -620.0,
+     0.8611
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 39.0,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NE",
+   "line": 6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -105.0,
+   "first_prob": 0.5122,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -105.0,
+   "latest_prob": 0.5122,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -105.0,
+     0.5122
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -105.0,
+     0.5122
+    ]
+   ]
+  },
+  {
+   "venue": "BEO",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "KC",
+   "line": -6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "first_odds": -115.0,
+   "first_prob": 0.5349,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "latest_odds": -115.0,
+   "latest_prob": 0.5349,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:10:18.560000+00:00",
+     -115.0,
+     0.5349
+    ],
+    [
+     "2026-12-16T01:46:17.111000+00:00",
+     -115.0,
+     0.5349
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "SF",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -614.0,
+   "first_prob": 0.86,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -614.0,
+   "latest_prob": 0.86,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -614.0,
+     0.86
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -614.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "SEA",
+   "line": -11.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "SEA@PHI",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "PHI",
+   "line": 11.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.52,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -108.0,
+     0.52
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 57.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 108.0,
+   "first_prob": 0.48,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 108.0,
+   "latest_prob": 0.48,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     108.0,
+     0.48
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     108.0,
+     0.48
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 57.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -117.0,
+   "first_prob": 0.54,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -117.0,
+   "latest_prob": 0.54,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -117.0,
+     0.54
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -117.0,
+     0.54
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CHI",
+   "line": 2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 108.0,
+   "first_prob": 0.48,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 108.0,
+   "latest_prob": 0.48,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     108.0,
+     0.48
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     108.0,
+     0.48
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -127.0,
+   "first_prob": 0.56,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -127.0,
+   "latest_prob": 0.56,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -127.0,
+     0.56
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -127.0,
+     0.56
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CLE",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 138.0,
+   "first_prob": 0.42,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 138.0,
+   "latest_prob": 0.42,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     138.0,
+     0.42
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     138.0,
+     0.42
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "NYG",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -144.0,
+   "first_prob": 0.59,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -144.0,
+   "latest_prob": 0.59,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -144.0,
+     0.59
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -144.0,
+     0.59
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NYG",
+   "line": -2.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -117.0,
+   "first_prob": 0.54,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -117.0,
+   "latest_prob": 0.54,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -117.0,
+     0.54
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -117.0,
+     0.54
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 54.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -127.0,
+   "first_prob": 0.56,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -127.0,
+   "latest_prob": 0.56,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -127.0,
+     0.56
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -127.0,
+     0.56
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 54.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 113.0,
+   "first_prob": 0.47,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 113.0,
+   "latest_prob": 0.47,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     113.0,
+     0.47
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     113.0,
+     0.47
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CIN",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -186.0,
+   "first_prob": 0.65,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -186.0,
+   "latest_prob": 0.65,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -186.0,
+     0.65
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -186.0,
+     0.65
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "CAR",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 170.0,
+   "first_prob": 0.37,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 170.0,
+   "latest_prob": 0.37,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     170.0,
+     0.37
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     170.0,
+     0.37
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "CIN@CAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "CAR",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 42.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.52,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -108.0,
+     0.52
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "MIA",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 669.0,
+   "first_prob": 0.13,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 669.0,
+   "latest_prob": 0.13,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     669.0,
+     0.13
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     669.0,
+     0.13
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "GB",
+   "line": -13.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "MIA@GB",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "MIA",
+   "line": 13.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "ATL",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 223.0,
+   "first_prob": 0.31,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 223.0,
+   "latest_prob": 0.31,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     223.0,
+     0.31
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     223.0,
+     0.31
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "WAS",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -233.0,
+   "first_prob": 0.7,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -233.0,
+   "latest_prob": 0.7,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -233.0,
+     0.7
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -233.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "WAS",
+   "line": -5.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "ATL@WAS",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "ATL",
+   "line": 5.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.52,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -108.0,
+     0.52
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 51.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.52,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -108.0,
+     0.52
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "DAL",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 178.0,
+   "first_prob": 0.36,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 178.0,
+   "latest_prob": 0.36,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     178.0,
+     0.36
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     178.0,
+     0.36
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LAR",
+   "line": -3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DAL@LAR",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DAL",
+   "line": 3.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 100.0,
+   "first_prob": 0.5,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 100.0,
+   "latest_prob": 0.5,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     100.0,
+     0.5
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     100.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "LV",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 257.0,
+   "first_prob": 0.28,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 257.0,
+   "latest_prob": 0.28,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     257.0,
+     0.28
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     257.0,
+     0.28
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DEN@LV",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LV",
+   "line": 6.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "line": 45.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "line": 45.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -108.0,
+   "first_prob": 0.52,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -108.0,
+   "latest_prob": 0.52,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -108.0,
+     0.52
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -108.0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "NE",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": 488.0,
+   "first_prob": 0.17,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": 488.0,
+   "latest_prob": 0.17,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     488.0,
+     0.17
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     488.0,
+     0.17
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "moneyline",
+   "player": "",
+   "side": "KC",
+   "line": null,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -525.0,
+   "first_prob": 0.84,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -525.0,
+   "latest_prob": 0.84,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -525.0,
+     0.84
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -525.0,
+     0.84
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "KC",
+   "line": -10.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  },
+  {
+   "venue": "DKP",
+   "game": "NE@KC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "NE",
+   "line": 10.5,
+   "snapshots": 2,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "first_odds": -104.0,
+   "first_prob": 0.51,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "latest_odds": -104.0,
+   "latest_prob": 0.51,
+   "pp": 0.0,
+   "history": [
+    [
+     "2026-12-15T21:20:24.927000+00:00",
+     -104.0,
+     0.51
+    ],
+    [
+     "2026-12-16T01:58:07.672000+00:00",
+     -104.0,
+     0.51
+    ]
+   ]
+  }
+ ],
+ "line_moves": [
+  {
+   "venue": "DKP",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "SF",
+   "first_line": -10.5,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "latest_line": -11.5,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "DKP",
+   "game": "SF@LAC",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "LAC",
+   "first_line": 10.5,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "latest_line": 11.5,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "DKP",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "MIN",
+   "first_line": -3.5,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "latest_line": -4.5,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "DKP",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "spread",
+   "player": "",
+   "side": "DET",
+   "first_line": 3.5,
+   "first_seen": "2026-12-15T21:20:24.927000+00:00",
+   "latest_line": 4.5,
+   "latest_at": "2026-12-16T01:58:07.672000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "first_line": 56.5,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "latest_line": 56.0,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "BEO",
+   "game": "CHI@BUF",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "first_line": 56.5,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "latest_line": 56.0,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "first_line": 41.0,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "latest_line": 41.5,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "BEO",
+   "game": "CLE@NYG",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "first_line": 41.0,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "latest_line": 41.5,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "BEO",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Over",
+   "first_line": 44.5,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "latest_line": 45.0,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "snapshots": 2
+  },
+  {
+   "venue": "BEO",
+   "game": "DET@MIN",
+   "market": "game_lines",
+   "bet": "total",
+   "player": "",
+   "side": "Under",
+   "first_line": 44.5,
+   "first_seen": "2026-12-15T21:10:18.560000+00:00",
+   "latest_line": 45.0,
+   "latest_at": "2026-12-16T01:46:17.111000+00:00",
+   "snapshots": 2
+  }
+ ],
+ "futures": [
+  {
+   "exchange": "kalshi",
+   "team": "NE",
+   "taxonomy": "team_win_total",
+   "title": "Will the New England pro football team win at least 10 games this season?",
+   "side": "yes",
+   "from_cents": 37,
+   "to_cents": 22,
+   "pp": -15,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NE",
+   "taxonomy": "team_win_total",
+   "title": "Will the New England pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 71,
+   "to_cents": 59,
+   "pp": -12,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Minnesota pro football team win at least 13 games this season?",
+   "side": "yes",
+   "from_cents": 36,
+   "to_cents": 48,
+   "pp": 12,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Minnesota pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 70,
+   "to_cents": 80,
+   "pp": 10,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NE",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will New England be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 57,
+   "to_cents": 48,
+   "pp": -9,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Minnesota pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 89,
+   "to_cents": 97,
+   "pp": 8,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Minnesota pro football team win at least 14 games this season?",
+   "side": "yes",
+   "from_cents": 12,
+   "to_cents": 19,
+   "pp": 7,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CLE",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Cleveland be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 51,
+   "to_cents": 57,
+   "pp": 6,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYJ",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York J pro football team win at least 7 games this season?",
+   "side": "yes",
+   "from_cents": 42,
+   "to_cents": 37,
+   "pp": -5,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CHI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Chicago pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 90,
+   "to_cents": 95,
+   "pp": 5,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CLE",
+   "taxonomy": "team_win_total",
+   "title": "Will the Cleveland pro football team win at least 10 games this season?",
+   "side": "yes",
+   "from_cents": 45,
+   "to_cents": 50,
+   "pp": 5,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NE",
+   "taxonomy": "team_win_total",
+   "title": "Will the New England pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 94,
+   "to_cents": 90,
+   "pp": -4,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYG",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York G pro football team win at least 10 games this season?",
+   "side": "yes",
+   "from_cents": 43,
+   "to_cents": 39,
+   "pp": -4,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "ARI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Arizona pro football team win at least 5 games this season?",
+   "side": "yes",
+   "from_cents": 79,
+   "to_cents": 76,
+   "pp": -3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NE",
+   "taxonomy": "team_win_total",
+   "title": "Will the New England pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 9,
+   "to_cents": 6,
+   "pp": -3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "SF",
+   "taxonomy": "team_win_total",
+   "title": "Will the San Francisco pro football team win at least 13 games this season?",
+   "side": "yes",
+   "from_cents": 94,
+   "to_cents": 97,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "SEA",
+   "taxonomy": "team_win_total",
+   "title": "Will the Seattle pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 13,
+   "to_cents": 16,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "TEN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Tennessee pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 2,
+   "to_cents": 5,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "ATL",
+   "taxonomy": "team_win_total",
+   "title": "Will the Atlanta pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 3,
+   "to_cents": 6,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "PIT",
+   "taxonomy": "team_win_total",
+   "title": "Will the Pittsburgh pro football team win at least 13 games this season?",
+   "side": "yes",
+   "from_cents": 5,
+   "to_cents": 8,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "KC",
+   "taxonomy": "team_win_total",
+   "title": "Will the Kansas City pro football team win at least 13 games this season?",
+   "side": "yes",
+   "from_cents": 52,
+   "to_cents": 55,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DAL",
+   "taxonomy": "team_win_total",
+   "title": "Will the Dallas pro football team win at least 7 games this season?",
+   "side": "yes",
+   "from_cents": 57,
+   "to_cents": 60,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LAC",
+   "taxonomy": "team_win_total",
+   "title": "Will the Los Angeles C pro football team win at least 3 games this season?",
+   "side": "yes",
+   "from_cents": 47,
+   "to_cents": 44,
+   "pp": -3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYG",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York G pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 95,
+   "to_cents": 92,
+   "pp": -3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYG",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York G pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 5,
+   "to_cents": 2,
+   "pp": -3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYG",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York G pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 15,
+   "to_cents": 12,
+   "pp": -3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LAR",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Los Angeles R be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 37,
+   "to_cents": 34,
+   "pp": -3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "WAS",
+   "taxonomy": "team_division_winner",
+   "title": "Will Washington Commanders win the 2026 NFC East?",
+   "side": "yes",
+   "from_cents": 11,
+   "to_cents": 14,
+   "pp": 3,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DET",
+   "taxonomy": "team_win_total",
+   "title": "Will the Detroit pro football team win at least 13 games this season?",
+   "side": "yes",
+   "from_cents": 28,
+   "to_cents": 30,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DET",
+   "taxonomy": "team_win_total",
+   "title": "Will the Detroit pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 59,
+   "to_cents": 61,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CAR",
+   "taxonomy": "team_win_total",
+   "title": "Will the Carolina pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 47,
+   "to_cents": 49,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CAR",
+   "taxonomy": "team_win_total",
+   "title": "Will the Carolina pro football team win at least 7 games this season?",
+   "side": "yes",
+   "from_cents": 98,
+   "to_cents": 96,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "ARI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Arizona pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 39,
+   "to_cents": 41,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "PHI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Philadelphia pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 51,
+   "to_cents": 53,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CIN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Cincinnati pro football team win at least 10 games this season?",
+   "side": "yes",
+   "from_cents": 91,
+   "to_cents": 93,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "WAS",
+   "taxonomy": "team_win_total",
+   "title": "Will the Washington pro football team win at least 7 games this season?",
+   "side": "yes",
+   "from_cents": 75,
+   "to_cents": 73,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "ATL",
+   "taxonomy": "team_win_total",
+   "title": "Will the Atlanta pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 31,
+   "to_cents": 33,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "PIT",
+   "taxonomy": "team_win_total",
+   "title": "Will the Pittsburgh pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 98,
+   "to_cents": 96,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "PIT",
+   "taxonomy": "team_win_total",
+   "title": "Will the Pittsburgh pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 21,
+   "to_cents": 19,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "PIT",
+   "taxonomy": "team_win_total",
+   "title": "Will the Pittsburgh pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 49,
+   "to_cents": 51,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "KC",
+   "taxonomy": "team_win_total",
+   "title": "Will the Kansas City pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 93,
+   "to_cents": 95,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DAL",
+   "taxonomy": "team_win_total",
+   "title": "Will the Dallas pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 87,
+   "to_cents": 89,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LAC",
+   "taxonomy": "team_win_total",
+   "title": "Will the Los Angeles C pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 3,
+   "to_cents": 1,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LAC",
+   "taxonomy": "team_win_total",
+   "title": "Will the Los Angeles C pro football team win at least 5 games this season?",
+   "side": "yes",
+   "from_cents": 8,
+   "to_cents": 6,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIA",
+   "taxonomy": "team_win_total",
+   "title": "Will the Miami pro football team win at least 3 games this season?",
+   "side": "yes",
+   "from_cents": 21,
+   "to_cents": 23,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIA",
+   "taxonomy": "team_win_total",
+   "title": "Will the Miami pro football team win at least 2 games this season?",
+   "side": "yes",
+   "from_cents": 63,
+   "to_cents": 65,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "GB",
+   "taxonomy": "team_win_total",
+   "title": "Will the Green Bay pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 86,
+   "to_cents": 88,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "GB",
+   "taxonomy": "team_win_total",
+   "title": "Will the Green Bay pro football team win at least 10 games this season?",
+   "side": "yes",
+   "from_cents": 60,
+   "to_cents": 58,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CLE",
+   "taxonomy": "team_win_total",
+   "title": "Will the Cleveland pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 75,
+   "to_cents": 77,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CLE",
+   "taxonomy": "team_win_total",
+   "title": "Will the Cleveland pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 96,
+   "to_cents": 94,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "WAS",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Washington be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 14,
+   "to_cents": 16,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "PIT",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Pittsburgh be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 82,
+   "to_cents": 84,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIN",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Minnesota be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 96,
+   "to_cents": 98,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CAR",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Carolina be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 83,
+   "to_cents": 85,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "BUF",
+   "taxonomy": "team_conference_winner",
+   "title": "Will Buffalo Bills win the 2027 NFL AFC Championship?",
+   "side": "yes",
+   "from_cents": 28,
+   "to_cents": 30,
+   "pp": 2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "CIN",
+   "taxonomy": "team_conference_winner",
+   "title": "Will Cincinnati Bengals win the 2027 NFL AFC Championship?",
+   "side": "yes",
+   "from_cents": 14,
+   "to_cents": 12,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "NYG",
+   "taxonomy": "team_division_winner",
+   "title": "Will New York Giants win the 2026 NFC East?",
+   "side": "yes",
+   "from_cents": 85,
+   "to_cents": 83,
+   "pp": -2,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "IND",
+   "taxonomy": "team_win_total",
+   "title": "Will the Indianapolis pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 1,
+   "to_cents": 2,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "BUF",
+   "taxonomy": "team_win_total",
+   "title": "Will the Buffalo pro football team win at least 14 games this season?",
+   "side": "yes",
+   "from_cents": 43,
+   "to_cents": 44,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DET",
+   "taxonomy": "team_win_total",
+   "title": "Will the Detroit pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 86,
+   "to_cents": 87,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NO",
+   "taxonomy": "team_win_total",
+   "title": "Will the New Orleans pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 2,
+   "to_cents": 3,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CAR",
+   "taxonomy": "team_win_total",
+   "title": "Will the Carolina pro football team win at least 10 games this season?",
+   "side": "yes",
+   "from_cents": 22,
+   "to_cents": 23,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYJ",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York J pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 15,
+   "to_cents": 16,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYJ",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York J pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 71,
+   "to_cents": 70,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "PHI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Philadelphia pro football team win at least 7 games this season?",
+   "side": "yes",
+   "from_cents": 20,
+   "to_cents": 21,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CHI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Chicago pro football team win at least 14 games this season?",
+   "side": "yes",
+   "from_cents": 42,
+   "to_cents": 43,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CHI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Chicago pro football team win at least 13 games this season?",
+   "side": "yes",
+   "from_cents": 76,
+   "to_cents": 75,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CHI",
+   "taxonomy": "team_win_total",
+   "title": "Will the Chicago pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 96,
+   "to_cents": 97,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LV",
+   "taxonomy": "team_win_total",
+   "title": "Will the Las Vegas pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 21,
+   "to_cents": 20,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LV",
+   "taxonomy": "team_win_total",
+   "title": "Will the Las Vegas pro football team win at least 8 games this season?",
+   "side": "yes",
+   "from_cents": 46,
+   "to_cents": 45,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LV",
+   "taxonomy": "team_win_total",
+   "title": "Will the Las Vegas pro football team win at least 7 games this season?",
+   "side": "yes",
+   "from_cents": 77,
+   "to_cents": 78,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LV",
+   "taxonomy": "team_win_total",
+   "title": "Will the Las Vegas pro football team win at least 6 games this season?",
+   "side": "yes",
+   "from_cents": 97,
+   "to_cents": 98,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "KC",
+   "taxonomy": "team_win_total",
+   "title": "Will the Kansas City pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 83,
+   "to_cents": 84,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DAL",
+   "taxonomy": "team_win_total",
+   "title": "Will the Dallas pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 6,
+   "to_cents": 5,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "LAC",
+   "taxonomy": "team_win_total",
+   "title": "Will the Los Angeles C pro football team win at least 4 games this season?",
+   "side": "yes",
+   "from_cents": 16,
+   "to_cents": 17,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYG",
+   "taxonomy": "team_win_total",
+   "title": "Will the New York G pro football team win at least 9 games this season?",
+   "side": "yes",
+   "from_cents": 75,
+   "to_cents": 74,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "MIA",
+   "taxonomy": "team_win_total",
+   "title": "Will the Miami pro football team win at least 4 games this season?",
+   "side": "yes",
+   "from_cents": 6,
+   "to_cents": 7,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DEN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Denver pro football team win at least 14 games this season?",
+   "side": "yes",
+   "from_cents": 18,
+   "to_cents": 19,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DEN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Denver pro football team win at least 13 games this season?",
+   "side": "yes",
+   "from_cents": 42,
+   "to_cents": 43,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DEN",
+   "taxonomy": "team_win_total",
+   "title": "Will the Denver pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 72,
+   "to_cents": 73,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "GB",
+   "taxonomy": "team_win_total",
+   "title": "Will the Green Bay pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 28,
+   "to_cents": 29,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CLE",
+   "taxonomy": "team_win_total",
+   "title": "Will the Cleveland pro football team win at least 12 games this season?",
+   "side": "yes",
+   "from_cents": 6,
+   "to_cents": 5,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CLE",
+   "taxonomy": "team_win_total",
+   "title": "Will the Cleveland pro football team win at least 11 games this season?",
+   "side": "yes",
+   "from_cents": 19,
+   "to_cents": 20,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "TB",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Tampa Bay be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 14,
+   "to_cents": 13,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "SEA",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Seattle be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 51,
+   "to_cents": 52,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYJ",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will New York J be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 2,
+   "to_cents": 1,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "NYG",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will New York G be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 84,
+   "to_cents": 85,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "GB",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Green Bay be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 33,
+   "to_cents": 32,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DET",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Detroit be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 88,
+   "to_cents": 87,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DEN",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Denver be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 98,
+   "to_cents": 99,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DAL",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Dallas be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 2,
+   "to_cents": 3,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "CIN",
+   "taxonomy": "team_make_playoffs",
+   "title": "Will Cincinnati be one of the 2026-27 Pro Football playoff qualifiers?",
+   "side": "yes",
+   "from_cents": 92,
+   "to_cents": 93,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "KC",
+   "taxonomy": "team_division_winner",
+   "title": "Will Kansas City win the Pro Football AFC West Division?",
+   "side": "yes",
+   "from_cents": 54,
+   "to_cents": 55,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "kalshi",
+   "team": "DEN",
+   "taxonomy": "team_division_winner",
+   "title": "Will Denver win the Pro Football AFC West Division?",
+   "side": "yes",
+   "from_cents": 46,
+   "to_cents": 45,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "GB",
+   "taxonomy": "team_super_bowl_winner",
+   "title": "Will the Green Bay Packers win the 2027 NFL league championship?",
+   "side": "yes",
+   "from_cents": 1,
+   "to_cents": 2,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "KC",
+   "taxonomy": "team_super_bowl_winner",
+   "title": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+   "side": "yes",
+   "from_cents": 10,
+   "to_cents": 11,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "NE",
+   "taxonomy": "team_super_bowl_winner",
+   "title": "Will the New England Patriots win the 2027 NFL league championship?",
+   "side": "yes",
+   "from_cents": 1,
+   "to_cents": 2,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "NYG",
+   "taxonomy": "team_super_bowl_winner",
+   "title": "Will the New York Giants win the 2027 NFL league championship?",
+   "side": "yes",
+   "from_cents": 2,
+   "to_cents": 1,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "DEN",
+   "taxonomy": "team_conference_winner",
+   "title": "Will Denver Broncos win the 2027 NFL AFC Championship?",
+   "side": "yes",
+   "from_cents": 11,
+   "to_cents": 12,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "KC",
+   "taxonomy": "team_conference_winner",
+   "title": "Will Kansas City Chiefs win the 2027 NFL AFC Championship?",
+   "side": "yes",
+   "from_cents": 20,
+   "to_cents": 21,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "DET",
+   "taxonomy": "team_division_winner",
+   "title": "Will Detroit Lions win the 2026 NFC North?",
+   "side": "yes",
+   "from_cents": 17,
+   "to_cents": 16,
+   "pp": -1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "ATL",
+   "taxonomy": "team_division_winner",
+   "title": "Will Atlanta Falcons win the 2026 NFC South?",
+   "side": "yes",
+   "from_cents": 1,
+   "to_cents": 2,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  },
+  {
+   "exchange": "polymarket",
+   "team": "TB",
+   "taxonomy": "team_division_winner",
+   "title": "Will Tampa Bay Buccaneers win the 2026 NFC South?",
+   "side": "yes",
+   "from_cents": 11,
+   "to_cents": 12,
+   "pp": 1,
+   "base_map": "team-market-map-2026-12-09.json",
+   "latest_map": "team-market-map-2026-12-13.json"
+  }
+ ]
+}
