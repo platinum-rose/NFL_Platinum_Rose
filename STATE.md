@@ -1,5 +1,6 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
 NEXT LANE: W15 INTEL CAPTURE pass 2 (fresh chat, Wed 12/16+): re-run capture as prop articles + AN expert picks land (Wed-Sat), hand-extract article props, then fair lines (reports/intel/w15-model) -> card. Card waits for intel (Andy 12/15).
+H2C2: full W14/W15 cross-team briefing for Claude Team 2 - handoffs/2026-12-15-1620-claude-h2c2-team2-briefing-w14w15.md (written 12/15 ~4:20 PM PT; replaces 12/3 w13 briefing).
 Updated: Tue 2026-12-15 ~4:10 PM PT (Claude Team 2, W15 intel capture pass 1). Branch claude/w5-prop-cards-2026-10-11; origin = see git log -1.
 SIDE LANE (Bowl Mania CFB pool): handed to Claude Team 2 12/15 - briefing handoffs/2026-12-15-1610-claude-h2c2-team2-briefing-bowl-mania.md; live state reports/cfb-bowls/STATE-bowl-mania-2026.md.
 ## W15 INTEL (pass 1 = Tuesday baseline, done 12/15 ~3:45-4:05 PM)
