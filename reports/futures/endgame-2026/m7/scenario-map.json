@@ -1,0 +1,1957 @@
+{
+ "generated": "m7_scenarios.py",
+ "n": 40000,
+ "sims": "m2/sim/chunk-[1-4].npz",
+ "stake_total": 661.73,
+ "mu": -5.69,
+ "sd": 130.8,
+ "p_V_neg": 0.5453,
+ "bad_world_loss": 45.37,
+ "sb_return": {
+  "BUF": 645.45,
+  "GB": 3281.04,
+  "DET": 937.0
+ },
+ "pair_return": {
+  "GB-BUF": 6210.0,
+  "SEA-BUF": 1686.87,
+  "DET-BUF": 390.0,
+  "GB-KC": 4363.0,
+  "GB-CIN": 1792.0,
+  "GB-PIT": 4674.0,
+  "GB-DEN": 1980.0,
+  "CHI-KC": 1120.0,
+  "CHI-BUF": 1666.0,
+  "SF-BUF": 1009.25,
+  "SEA-KC": 440.0,
+  "LAR-KC": 420.0,
+  "LAR-BUF": 360.0,
+  "GB-JAX": 1029.0,
+  "SEA-CIN": 1014.0,
+  "CHI-JAX": 836.88,
+  "SF-KC": 523.9
+ },
+ "gb_playoffs_ret": 36.67,
+ "buf_o105_ret": 34.81,
+ "buf_o105_p": 1.0,
+ "exposure": {
+  "BUF": {
+   "stake": 301.35,
+   "face_if_in_SB_max": 11967.57,
+   "p_playoffs": 1.0,
+   "p_conf": 0.329,
+   "p_sb": 0.1582
+  },
+  "CIN": {
+   "stake": 23.0,
+   "face_if_in_SB_max": 2806.0,
+   "p_playoffs": 0.9859,
+   "p_conf": 0.1036,
+   "p_sb": 0.0422
+  },
+  "PIT": {
+   "stake": 7.0,
+   "face_if_in_SB_max": 4674.0,
+   "p_playoffs": 0.853,
+   "p_conf": 0.0222,
+   "p_sb": 0.0064
+  },
+  "JAX": {
+   "stake": 41.87,
+   "face_if_in_SB_max": 1865.88,
+   "p_playoffs": 0.9992,
+   "p_conf": 0.2172,
+   "p_sb": 0.1075
+  },
+  "DEN": {
+   "stake": 5.0,
+   "face_if_in_SB_max": 1980.0,
+   "p_playoffs": 0.9977,
+   "p_conf": 0.0791,
+   "p_sb": 0.0256
+  },
+  "KC": {
+   "stake": 119.39,
+   "face_if_in_SB_max": 6866.9,
+   "p_playoffs": 0.9965,
+   "p_conf": 0.2278,
+   "p_sb": 0.122
+  },
+  "CHI": {
+   "stake": 105.05,
+   "face_if_in_SB_max": 3622.88,
+   "p_playoffs": 0.9966,
+   "p_conf": 0.1105,
+   "p_sb": 0.048
+  },
+  "DET": {
+   "stake": 45.0,
+   "face_if_in_SB_max": 1327.0,
+   "p_playoffs": 0.948,
+   "p_conf": 0.0931,
+   "p_sb": 0.0404
+  },
+  "GB": {
+   "stake": 215.12,
+   "face_if_in_SB_max": 23329.04,
+   "p_playoffs": 0.1912,
+   "p_conf": 0.0096,
+   "p_sb": 0.0037
+  },
+  "LAR": {
+   "stake": 20.0,
+   "face_if_in_SB_max": 780.0,
+   "p_playoffs": 0.1764,
+   "p_conf": 0.0114,
+   "p_sb": 0.0048
+  },
+  "SF": {
+   "stake": 105.38,
+   "face_if_in_SB_max": 1533.15,
+   "p_playoffs": 1.0,
+   "p_conf": 0.5588,
+   "p_sb": 0.351
+  },
+  "SEA": {
+   "stake": 67.09,
+   "face_if_in_SB_max": 3140.87,
+   "p_playoffs": 0.683,
+   "p_conf": 0.0672,
+   "p_sb": 0.0318
+  }
+ },
+ "dead_lt2pct": [
+  "ARI",
+  "ATL",
+  "BAL",
+  "HOU",
+  "IND",
+  "LAC",
+  "LV",
+  "MIA",
+  "NO",
+  "NYJ",
+  "PHI",
+  "TEN"
+ ],
+ "seed_path": {
+  "SF": {
+   "0": [
+    0.0,
+    null
+   ],
+   "1": [
+    0.9713,
+    -7.0
+   ],
+   "2": [
+    0.0287,
+    37.4
+   ],
+   "3": [
+    0.0,
+    null
+   ],
+   "4": [
+    0.0,
+    null
+   ],
+   "5": [
+    0.0,
+    null
+   ],
+   "6": [
+    0.0,
+    null
+   ],
+   "7": [
+    0.0,
+    null
+   ]
+  },
+  "CHI": {
+   "0": [
+    0.0034,
+    185.9
+   ],
+   "1": [
+    0.0213,
+    57.3
+   ],
+   "2": [
+    0.4224,
+    -10.0
+   ],
+   "3": [
+    0.0,
+    null
+   ],
+   "4": [
+    0.0,
+    null
+   ],
+   "5": [
+    0.3213,
+    1.6
+   ],
+   "6": [
+    0.2061,
+    -24.0
+   ],
+   "7": [
+    0.0254,
+    43.9
+   ]
+  },
+  "MIN": {
+   "0": [
+    0.0044,
+    113.7
+   ],
+   "1": [
+    0.0013,
+    -20.9
+   ],
+   "2": [
+    0.3399,
+    4.3
+   ],
+   "3": [
+    0.0,
+    null
+   ],
+   "4": [
+    0.0,
+    null
+   ],
+   "5": [
+    0.342,
+    -5.8
+   ],
+   "6": [
+    0.2518,
+    -16.9
+   ],
+   "7": [
+    0.0606,
+    -22.6
+   ]
+  },
+  "DET": {
+   "0": [
+    0.052,
+    191.4
+   ],
+   "1": [
+    0.006,
+    -20.0
+   ],
+   "2": [
+    0.2089,
+    -19.1
+   ],
+   "3": [
+    0.0,
+    null
+   ],
+   "4": [
+    0.0,
+    null
+   ],
+   "5": [
+    0.2954,
+    -14.6
+   ],
+   "6": [
+    0.2743,
+    -17.1
+   ],
+   "7": [
+    0.1634,
+    -15.4
+   ]
+  },
+  "GB": {
+   "0": [
+    0.8088,
+    -52.1
+   ],
+   "1": [
+    0.0,
+    null
+   ],
+   "2": [
+    0.0,
+    null
+   ],
+   "3": [
+    0.0,
+    null
+   ],
+   "4": [
+    0.0,
+    null
+   ],
+   "5": [
+    0.0019,
+    291.9
+   ],
+   "6": [
+    0.0444,
+    272.8
+   ],
+   "7": [
+    0.1449,
+    164.0
+   ]
+  },
+  "SEA": {
+   "0": [
+    0.317,
+    37.9
+   ],
+   "1": [
+    0.0,
+    null
+   ],
+   "2": [
+    0.0,
+    null
+   ],
+   "3": [
+    0.0,
+    null
+   ],
+   "4": [
+    0.0,
+    null
+   ],
+   "5": [
+    0.0369,
+    -10.8
+   ],
+   "6": [
+    0.185,
+    -12.0
+   ],
+   "7": [
+    0.4612,
+    -32.7
+   ]
+  },
+  "LAR": {
+   "0": [
+    0.8236,
+    8.6
+   ],
+   "1": [
+    0.0,
+    null
+   ],
+   "2": [
+    0.0,
+    null
+   ],
+   "3": [
+    0.0,
+    null
+   ],
+   "4": [
+    0.0,
+    null
+   ],
+   "5": [
+    0.0026,
+    -29.6
+   ],
+   "6": [
+    0.0379,
+    -43.5
+   ],
+   "7": [
+    0.1359,
+    -81.5
+   ]
+  },
+  "BUF": {
+   "0": [
+    0.0,
+    -400.3
+   ],
+   "1": [
+    0.7186,
+    43.6
+   ],
+   "2": [
+    0.1883,
+    -113.5
+   ],
+   "3": [
+    0.0669,
+    -152.8
+   ],
+   "4": [
+    0.0261,
+    -207.5
+   ],
+   "5": [
+    0.0001,
+    -194.9
+   ],
+   "6": [
+    0.0,
+    null
+   ],
+   "7": [
+    0.0,
+    null
+   ]
+  },
+  "DEN": {
+   "0": [
+    0.0023,
+    43.7
+   ],
+   "1": [
+    0.2167,
+    -131.0
+   ],
+   "2": [
+    0.2683,
+    31.5
+   ],
+   "3": [
+    0.0767,
+    6.2
+   ],
+   "4": [
+    0.027,
+    -3.6
+   ],
+   "5": [
+    0.3291,
+    32.9
+   ],
+   "6": [
+    0.0663,
+    35.7
+   ],
+   "7": [
+    0.0135,
+    42.8
+   ]
+  },
+  "KC": {
+   "0": [
+    0.0035,
+    -28.4
+   ],
+   "1": [
+    0.0067,
+    -99.2
+   ],
+   "2": [
+    0.1351,
+    59.4
+   ],
+   "3": [
+    0.1616,
+    33.8
+   ],
+   "4": [
+    0.1078,
+    9.8
+   ],
+   "5": [
+    0.4858,
+    -33.3
+   ],
+   "6": [
+    0.0833,
+    -30.6
+   ],
+   "7": [
+    0.0162,
+    -46.9
+   ]
+  },
+  "JAX": {
+   "0": [
+    0.0008,
+    22.5
+   ],
+   "1": [
+    0.0445,
+    -144.1
+   ],
+   "2": [
+    0.2561,
+    -5.3
+   ],
+   "3": [
+    0.3751,
+    1.2
+   ],
+   "4": [
+    0.323,
+    5.1
+   ],
+   "5": [
+    0.0,
+    null
+   ],
+   "6": [
+    0.0001,
+    -69.0
+   ],
+   "7": [
+    0.0005,
+    -77.3
+   ]
+  },
+  "CIN": {
+   "0": [
+    0.014,
+    39.0
+   ],
+   "1": [
+    0.0133,
+    -117.4
+   ],
+   "2": [
+    0.1443,
+    5.0
+   ],
+   "3": [
+    0.2533,
+    -7.4
+   ],
+   "4": [
+    0.2749,
+    -11.1
+   ],
+   "5": [
+    0.0763,
+    -3.3
+   ],
+   "6": [
+    0.1361,
+    5.1
+   ],
+   "7": [
+    0.0879,
+    -10.5
+   ]
+  },
+  "PIT": {
+   "0": [
+    0.147,
+    1.5
+   ],
+   "1": [
+    0.0002,
+    -68.1
+   ],
+   "2": [
+    0.0066,
+    -16.7
+   ],
+   "3": [
+    0.0425,
+    -7.4
+   ],
+   "4": [
+    0.1106,
+    3.3
+   ],
+   "5": [
+    0.0765,
+    0.3
+   ],
+   "6": [
+    0.3409,
+    -11.3
+   ],
+   "7": [
+    0.2757,
+    -7.3
+   ]
+  }
+ },
+ "leverage": [
+  {
+   "k": 18,
+   "week": 16,
+   "game": "BUF@DEN",
+   "kickoff_utc": "2026-12-25T21:30Z",
+   "p_home_model": 0.397,
+   "ev_home_wins": -66.77,
+   "ev_away_wins": 34.79,
+   "delta": -101.57,
+   "book_roots_for": "BUF",
+   "hedge_side": "DEN",
+   "var_contrib": 2458.1
+  },
+  {
+   "k": 51,
+   "week": 18,
+   "game": "DET@GB",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.49,
+   "ev_home_wins": 30.4,
+   "ev_away_wins": -40.46,
+   "delta": 70.86,
+   "book_roots_for": "GB",
+   "hedge_side": "DET",
+   "var_contrib": 1246.9
+  },
+  {
+   "k": 17,
+   "week": 16,
+   "game": "GB@CHI",
+   "kickoff_utc": "2026-12-25T18:00Z",
+   "p_home_model": 0.614,
+   "ev_home_wins": -30.99,
+   "ev_away_wins": 34.91,
+   "delta": -65.91,
+   "book_roots_for": "GB",
+   "hedge_side": "CHI",
+   "var_contrib": 1022.3
+  },
+  {
+   "k": 47,
+   "week": 17,
+   "game": "HOU@GB",
+   "kickoff_utc": "2027-01-05T01:15Z",
+   "p_home_model": 0.581,
+   "ev_home_wins": 17.96,
+   "ev_away_wins": -38.55,
+   "delta": 56.52,
+   "book_roots_for": "GB",
+   "hedge_side": "HOU",
+   "var_contrib": 772.6
+  },
+  {
+   "k": 41,
+   "week": 17,
+   "game": "BUF@MIA",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_home_model": 0.141,
+   "ev_home_wins": -51.84,
+   "ev_away_wins": 1.95,
+   "delta": -53.79,
+   "book_roots_for": "BUF",
+   "hedge_side": "MIA",
+   "var_contrib": 348.7
+  },
+  {
+   "k": 48,
+   "week": 18,
+   "game": "NYJ@BUF",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.779,
+   "ev_home_wins": 4.21,
+   "ev_away_wins": -41.29,
+   "delta": 45.5,
+   "book_roots_for": "BUF",
+   "hedge_side": "NYJ",
+   "var_contrib": 352.2
+  },
+  {
+   "k": 3,
+   "week": 15,
+   "game": "MIA@GB",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.834,
+   "ev_home_wins": 1.53,
+   "ev_away_wins": -42.04,
+   "delta": 43.58,
+   "book_roots_for": "GB",
+   "hedge_side": "MIA",
+   "var_contrib": 258.7
+  },
+  {
+   "k": 2,
+   "week": 15,
+   "game": "CHI@BUF",
+   "kickoff_utc": "2026-12-20T01:20Z",
+   "p_home_model": 0.593,
+   "ev_home_wins": 8.41,
+   "ev_away_wins": -26.39,
+   "delta": 34.8,
+   "book_roots_for": "BUF",
+   "hedge_side": "CHI",
+   "var_contrib": 290.3
+  },
+  {
+   "k": 43,
+   "week": 17,
+   "game": "SEA@CAR",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_home_model": 0.393,
+   "ev_home_wins": 13.63,
+   "ev_away_wins": -18.22,
+   "delta": 31.85,
+   "book_roots_for": "CAR",
+   "hedge_side": "SEA",
+   "var_contrib": 240.8
+  },
+  {
+   "k": 12,
+   "week": 15,
+   "game": "DEN@LV",
+   "kickoff_utc": "2026-12-20T21:25Z",
+   "p_home_model": 0.329,
+   "ev_home_wins": 14.47,
+   "ev_away_wins": -15.56,
+   "delta": 30.03,
+   "book_roots_for": "LV",
+   "hedge_side": "DEN",
+   "var_contrib": 198.2
+  },
+  {
+   "k": 50,
+   "week": 18,
+   "game": "LAC@DEN",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.784,
+   "ev_home_wins": -10.97,
+   "ev_away_wins": 13.77,
+   "delta": -24.74,
+   "book_roots_for": "LAC",
+   "hedge_side": "DEN",
+   "var_contrib": 102.2
+  },
+  {
+   "k": 33,
+   "week": 17,
+   "game": "DEN@NE",
+   "kickoff_utc": "2027-01-03T05:00Z",
+   "p_home_model": 0.397,
+   "ev_home_wins": 9.09,
+   "ev_away_wins": -15.5,
+   "delta": 24.6,
+   "book_roots_for": "NE",
+   "hedge_side": "DEN",
+   "var_contrib": 144.0
+  },
+  {
+   "k": 45,
+   "week": 17,
+   "game": "DET@CHI",
+   "kickoff_utc": "2027-01-03T21:25Z",
+   "p_home_model": 0.539,
+   "ev_home_wins": 4.19,
+   "ev_away_wins": -17.22,
+   "delta": 21.42,
+   "book_roots_for": "CHI",
+   "hedge_side": "DET",
+   "var_contrib": 113.2
+  },
+  {
+   "k": 10,
+   "week": 15,
+   "game": "JAX@HOU",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.483,
+   "ev_home_wins": 4.0,
+   "ev_away_wins": -14.89,
+   "delta": 18.89,
+   "book_roots_for": "HOU",
+   "hedge_side": "JAX",
+   "var_contrib": 88.5
+  },
+  {
+   "k": 1,
+   "week": 15,
+   "game": "SEA@PHI",
+   "kickoff_utc": "2026-12-19T22:00Z",
+   "p_home_model": 0.19,
+   "ev_home_wins": 9.12,
+   "ev_away_wins": -9.22,
+   "delta": 18.34,
+   "book_roots_for": "PHI",
+   "hedge_side": "SEA",
+   "var_contrib": 51.7
+  },
+  {
+   "k": 31,
+   "week": 16,
+   "game": "NYG@DET",
+   "kickoff_utc": "2026-12-29T01:15Z",
+   "p_home_model": 0.692,
+   "ev_home_wins": -11.0,
+   "ev_away_wins": 6.22,
+   "delta": -17.22,
+   "book_roots_for": "NYG",
+   "hedge_side": "DET",
+   "var_contrib": 62.7
+  },
+  {
+   "k": 30,
+   "week": 16,
+   "game": "JAX@DAL",
+   "kickoff_utc": "2026-12-28T01:20Z",
+   "p_home_model": 0.337,
+   "ev_home_wins": 4.46,
+   "ev_away_wins": -10.92,
+   "delta": 15.38,
+   "book_roots_for": "DAL",
+   "hedge_side": "JAX",
+   "var_contrib": 52.6
+  },
+  {
+   "k": 36,
+   "week": 17,
+   "game": "WAS@JAX",
+   "kickoff_utc": "2027-01-03T05:00Z",
+   "p_home_model": 0.8,
+   "ev_home_wins": -8.77,
+   "ev_away_wins": 6.47,
+   "delta": -15.25,
+   "book_roots_for": "WAS",
+   "hedge_side": "JAX",
+   "var_contrib": 36.7
+  },
+  {
+   "k": 35,
+   "week": 17,
+   "game": "LAR@TB",
+   "kickoff_utc": "2027-01-03T05:00Z",
+   "p_home_model": 0.414,
+   "ev_home_wins": 3.2,
+   "ev_away_wins": -12.0,
+   "delta": 15.2,
+   "book_roots_for": "TB",
+   "hedge_side": "LAR",
+   "var_contrib": 55.8
+  },
+  {
+   "k": 19,
+   "week": 16,
+   "game": "LAR@SEA",
+   "kickoff_utc": "2026-12-26T01:15Z",
+   "p_home_model": 0.613,
+   "ev_home_wins": -0.01,
+   "ev_away_wins": -14.6,
+   "delta": 14.59,
+   "book_roots_for": "SEA",
+   "hedge_side": "LAR",
+   "var_contrib": 50.1
+  },
+  {
+   "k": 53,
+   "week": 18,
+   "game": "LV@KC",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.884,
+   "ev_home_wins": -4.12,
+   "ev_away_wins": -17.89,
+   "delta": 13.77,
+   "book_roots_for": "KC",
+   "hedge_side": "LV",
+   "var_contrib": 19.0
+  },
+  {
+   "k": 13,
+   "week": 15,
+   "game": "DAL@LAR",
+   "kickoff_utc": "2026-12-20T21:25Z",
+   "p_home_model": 0.644,
+   "ev_home_wins": -10.44,
+   "ev_away_wins": 2.85,
+   "delta": -13.28,
+   "book_roots_for": "DAL",
+   "hedge_side": "LAR",
+   "var_contrib": 40.1
+  },
+  {
+   "k": 34,
+   "week": 17,
+   "game": "KC@LAC",
+   "kickoff_utc": "2027-01-03T05:00Z",
+   "p_home_model": 0.127,
+   "ev_home_wins": -16.98,
+   "ev_away_wins": -3.99,
+   "delta": -12.99,
+   "book_roots_for": "KC",
+   "hedge_side": "LAC",
+   "var_contrib": 18.6
+  },
+  {
+   "k": 52,
+   "week": 18,
+   "game": "JAX@IND",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.171,
+   "ev_home_wins": 4.85,
+   "ev_away_wins": -7.92,
+   "delta": 12.77,
+   "book_roots_for": "IND",
+   "hedge_side": "JAX",
+   "var_contrib": 23.0
+  },
+  {
+   "k": 29,
+   "week": 16,
+   "game": "SF@KC",
+   "kickoff_utc": "2026-12-27T21:25Z",
+   "p_home_model": 0.453,
+   "ev_home_wins": 1.07,
+   "ev_away_wins": -11.27,
+   "delta": 12.34,
+   "book_roots_for": "KC",
+   "hedge_side": "SF",
+   "var_contrib": 37.6
+  },
+  {
+   "k": 15,
+   "week": 15,
+   "game": "NE@KC",
+   "kickoff_utc": "2026-12-22T01:15Z",
+   "p_home_model": 0.814,
+   "ev_home_wins": -3.48,
+   "ev_away_wins": -15.58,
+   "delta": 12.11,
+   "book_roots_for": "KC",
+   "hedge_side": "NE",
+   "var_contrib": 21.8
+  },
+  {
+   "k": 55,
+   "week": 18,
+   "game": "CHI@MIN",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.502,
+   "ev_home_wins": -11.7,
+   "ev_away_wins": 0.38,
+   "delta": -12.08,
+   "book_roots_for": "CHI",
+   "hedge_side": "MIN",
+   "var_contrib": 36.3
+  },
+  {
+   "k": 59,
+   "week": 18,
+   "game": "SF@ARI",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.081,
+   "ev_home_wins": 4.46,
+   "ev_away_wins": -6.57,
+   "delta": 11.03,
+   "book_roots_for": "ARI",
+   "hedge_side": "SF",
+   "var_contrib": 9.0
+  },
+  {
+   "k": 46,
+   "week": 17,
+   "game": "PHI@SF",
+   "kickoff_utc": "2027-01-04T01:20Z",
+   "p_home_model": 0.935,
+   "ev_home_wins": -6.38,
+   "ev_away_wins": 4.29,
+   "delta": -10.68,
+   "book_roots_for": "PHI",
+   "hedge_side": "SF",
+   "var_contrib": 6.5
+  },
+  {
+   "k": 20,
+   "week": 16,
+   "game": "CIN@IND",
+   "kickoff_utc": "2026-12-26T21:30Z",
+   "p_home_model": 0.265,
+   "ev_home_wins": 1.5,
+   "ev_away_wins": -8.24,
+   "delta": 9.74,
+   "book_roots_for": "IND",
+   "hedge_side": "CIN",
+   "var_contrib": 18.4
+  },
+  {
+   "k": 14,
+   "week": 15,
+   "game": "DET@MIN",
+   "kickoff_utc": "2026-12-21T01:20Z",
+   "p_home_model": 0.567,
+   "ev_home_wins": -1.67,
+   "ev_away_wins": -10.88,
+   "delta": 9.21,
+   "book_roots_for": "MIN",
+   "hedge_side": "DET",
+   "var_contrib": 20.7
+  },
+  {
+   "k": 54,
+   "week": 18,
+   "game": "SEA@LAR",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.485,
+   "ev_home_wins": -9.49,
+   "ev_away_wins": -2.12,
+   "delta": -7.37,
+   "book_roots_for": "SEA",
+   "hedge_side": "LAR",
+   "var_contrib": 13.5
+  },
+  {
+   "k": 49,
+   "week": 18,
+   "game": "CLE@CIN",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.69,
+   "ev_home_wins": -7.63,
+   "ev_away_wins": -1.33,
+   "delta": -6.3,
+   "book_roots_for": "CLE",
+   "hedge_side": "CIN",
+   "var_contrib": 8.4
+  },
+  {
+   "k": 21,
+   "week": 16,
+   "game": "WAS@MIN",
+   "kickoff_utc": "2026-12-27T01:00Z",
+   "p_home_model": 0.686,
+   "ev_home_wins": -7.44,
+   "ev_away_wins": -1.72,
+   "delta": -5.72,
+   "book_roots_for": "WAS",
+   "hedge_side": "MIN",
+   "var_contrib": 7.0
+  },
+  {
+   "k": 32,
+   "week": 17,
+   "game": "BAL@CIN",
+   "kickoff_utc": "2027-01-01T01:15Z",
+   "p_home_model": 0.741,
+   "ev_home_wins": -6.79,
+   "ev_away_wins": -2.59,
+   "delta": -4.2,
+   "book_roots_for": "BAL",
+   "hedge_side": "CIN",
+   "var_contrib": 3.3
+  },
+  {
+   "k": 9,
+   "week": 15,
+   "game": "CIN@CAR",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.415,
+   "ev_home_wins": -3.32,
+   "ev_away_wins": -7.36,
+   "delta": 4.04,
+   "book_roots_for": "CAR",
+   "hedge_side": "CIN",
+   "var_contrib": 3.9
+  },
+  {
+   "k": 6,
+   "week": 15,
+   "game": "BAL@PIT",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.597,
+   "ev_home_wins": -7.32,
+   "ev_away_wins": -3.33,
+   "delta": -3.99,
+   "book_roots_for": "BAL",
+   "hedge_side": "PIT",
+   "var_contrib": 3.8
+  },
+  {
+   "k": 42,
+   "week": 17,
+   "game": "MIN@NYJ",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_home_model": 0.402,
+   "ev_home_wins": -3.67,
+   "ev_away_wins": -7.07,
+   "delta": 3.39,
+   "book_roots_for": "NYJ",
+   "hedge_side": "MIN",
+   "var_contrib": 2.8
+  },
+  {
+   "k": 8,
+   "week": 15,
+   "game": "ATL@WAS",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.64,
+   "ev_home_wins": -6.68,
+   "ev_away_wins": -3.82,
+   "delta": -2.86,
+   "book_roots_for": "ATL",
+   "hedge_side": "WAS",
+   "var_contrib": 1.9
+  },
+  {
+   "k": 0,
+   "week": 15,
+   "game": "SF@LAC",
+   "kickoff_utc": "2026-12-18T01:15Z",
+   "p_home_model": 0.152,
+   "ev_home_wins": -3.43,
+   "ev_away_wins": -6.14,
+   "delta": 2.7,
+   "book_roots_for": "LAC",
+   "hedge_side": "SF",
+   "var_contrib": 0.9
+  },
+  {
+   "k": 26,
+   "week": 16,
+   "game": "CAR@PIT",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_home_model": 0.528,
+   "ev_home_wins": -4.75,
+   "ev_away_wins": -6.82,
+   "delta": 2.07,
+   "book_roots_for": "PIT",
+   "hedge_side": "CAR",
+   "var_contrib": 1.1
+  },
+  {
+   "k": 62,
+   "week": 18,
+   "game": "PIT@BAL",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.463,
+   "ev_home_wins": -4.81,
+   "ev_away_wins": -6.62,
+   "delta": 1.81,
+   "book_roots_for": "BAL",
+   "hedge_side": "PIT",
+   "var_contrib": 0.8
+  },
+  {
+   "k": 63,
+   "week": 18,
+   "game": "TEN@HOU",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.787,
+   "ev_home_wins": -6.0,
+   "ev_away_wins": -4.34,
+   "delta": -1.66,
+   "book_roots_for": "TEN",
+   "hedge_side": "HOU",
+   "var_contrib": 0.5
+  },
+  {
+   "k": 56,
+   "week": 18,
+   "game": "MIA@NE",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.691,
+   "ev_home_wins": -5.2,
+   "ev_away_wins": -6.79,
+   "delta": 1.59,
+   "book_roots_for": "NE",
+   "hedge_side": "MIA",
+   "var_contrib": 0.5
+  },
+  {
+   "k": 22,
+   "week": 16,
+   "game": "TB@ATL",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_home_model": 0.407,
+   "ev_home_wins": -6.57,
+   "ev_away_wins": -5.06,
+   "delta": -1.51,
+   "book_roots_for": "TB",
+   "hedge_side": "ATL",
+   "var_contrib": 0.5
+  },
+  {
+   "k": 61,
+   "week": 18,
+   "game": "ATL@CAR",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.695,
+   "ev_home_wins": -6.18,
+   "ev_away_wins": -4.7,
+   "delta": -1.48,
+   "book_roots_for": "ATL",
+   "hedge_side": "CAR",
+   "var_contrib": 0.5
+  },
+  {
+   "k": 16,
+   "week": 16,
+   "game": "HOU@PHI",
+   "kickoff_utc": "2026-12-25T01:15Z",
+   "p_home_model": 0.295,
+   "ev_home_wins": -6.72,
+   "ev_away_wins": -5.29,
+   "delta": -1.43,
+   "book_roots_for": "HOU",
+   "hedge_side": "PHI",
+   "var_contrib": 0.4
+  },
+  {
+   "k": 4,
+   "week": 15,
+   "game": "IND@TEN",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.525,
+   "ev_home_wins": -6.33,
+   "ev_away_wins": -5.11,
+   "delta": -1.23,
+   "book_roots_for": "IND",
+   "hedge_side": "TEN",
+   "var_contrib": 0.4
+  },
+  {
+   "k": 28,
+   "week": 16,
+   "game": "TEN@LV",
+   "kickoff_utc": "2026-12-27T21:05Z",
+   "p_home_model": 0.59,
+   "ev_home_wins": -6.11,
+   "ev_away_wins": -5.17,
+   "delta": -0.93,
+   "book_roots_for": "TEN",
+   "hedge_side": "LV",
+   "var_contrib": 0.2
+  },
+  {
+   "k": 57,
+   "week": 18,
+   "game": "TB@NO",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.338,
+   "ev_home_wins": -5.08,
+   "ev_away_wins": -5.96,
+   "delta": 0.89,
+   "book_roots_for": "NO",
+   "hedge_side": "TB",
+   "var_contrib": 0.2
+  },
+  {
+   "k": 37,
+   "week": 17,
+   "game": "NO@ATL",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_home_model": 0.617,
+   "ev_home_wins": -5.92,
+   "ev_away_wins": -5.32,
+   "delta": -0.61,
+   "book_roots_for": "NO",
+   "hedge_side": "ATL",
+   "var_contrib": 0.1
+  },
+  {
+   "k": 58,
+   "week": 18,
+   "game": "PHI@NYG",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.715,
+   "ev_home_wins": -5.83,
+   "ev_away_wins": -5.26,
+   "delta": -0.56,
+   "book_roots_for": "PHI",
+   "hedge_side": "NYG",
+   "var_contrib": 0.1
+  },
+  {
+   "k": 5,
+   "week": 15,
+   "game": "CLE@NYG",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.554,
+   "ev_home_wins": -5.88,
+   "ev_away_wins": -5.41,
+   "delta": -0.47,
+   "book_roots_for": "CLE",
+   "hedge_side": "NYG",
+   "var_contrib": 0.1
+  },
+  {
+   "k": 38,
+   "week": 17,
+   "game": "IND@CLE",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_home_model": 0.709,
+   "ev_home_wins": -5.77,
+   "ev_away_wins": -5.31,
+   "delta": -0.46,
+   "book_roots_for": "IND",
+   "hedge_side": "CLE",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 39,
+   "week": 17,
+   "game": "NYG@DAL",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_home_model": 0.554,
+   "ev_home_wins": -5.59,
+   "ev_away_wins": -6.03,
+   "delta": 0.44,
+   "book_roots_for": "DAL",
+   "hedge_side": "NYG",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 23,
+   "week": 16,
+   "game": "LAC@MIA",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_home_model": 0.452,
+   "ev_home_wins": -5.91,
+   "ev_away_wins": -5.5,
+   "delta": -0.41,
+   "book_roots_for": "LAC",
+   "hedge_side": "MIA",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 44,
+   "week": 17,
+   "game": "LV@ARI",
+   "kickoff_utc": "2027-01-03T21:05Z",
+   "p_home_model": 0.438,
+   "ev_home_wins": -5.44,
+   "ev_away_wins": -5.8,
+   "delta": 0.37,
+   "book_roots_for": "ARI",
+   "hedge_side": "LV",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 24,
+   "week": 16,
+   "game": "ARI@NO",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_home_model": 0.593,
+   "ev_home_wins": -5.79,
+   "ev_away_wins": -5.46,
+   "delta": -0.33,
+   "book_roots_for": "ARI",
+   "hedge_side": "NO",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 40,
+   "week": 17,
+   "game": "PIT@TEN",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_home_model": 0.324,
+   "ev_home_wins": -5.44,
+   "ev_away_wins": -5.73,
+   "delta": 0.29,
+   "book_roots_for": "TEN",
+   "hedge_side": "PIT",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 11,
+   "week": 15,
+   "game": "NYJ@ARI",
+   "kickoff_utc": "2026-12-20T21:05Z",
+   "p_home_model": 0.35,
+   "ev_home_wins": -5.63,
+   "ev_away_wins": -5.77,
+   "delta": 0.13,
+   "book_roots_for": "ARI",
+   "hedge_side": "NYJ",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 7,
+   "week": 15,
+   "game": "NO@TB",
+   "kickoff_utc": "2026-12-20T18:00Z",
+   "p_home_model": 0.711,
+   "ev_home_wins": -5.72,
+   "ev_away_wins": -5.83,
+   "delta": 0.11,
+   "book_roots_for": "TB",
+   "hedge_side": "NO",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 27,
+   "week": 16,
+   "game": "CLE@BAL",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_home_model": 0.524,
+   "ev_home_wins": -5.7,
+   "ev_away_wins": -5.78,
+   "delta": 0.08,
+   "book_roots_for": "BAL",
+   "hedge_side": "CLE",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 25,
+   "week": 16,
+   "game": "NE@NYJ",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_home_model": 0.581,
+   "ev_home_wins": -5.62,
+   "ev_away_wins": -5.65,
+   "delta": 0.02,
+   "book_roots_for": "NYJ",
+   "hedge_side": "NE",
+   "var_contrib": 0.0
+  },
+  {
+   "k": 60,
+   "week": 18,
+   "game": "DAL@WAS",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_home_model": 0.515,
+   "ev_home_wins": -5.67,
+   "ev_away_wins": -5.66,
+   "delta": -0.01,
+   "book_roots_for": "DAL",
+   "hedge_side": "WAS",
+   "var_contrib": 0.0
+  }
+ ],
+ "events": [
+  {
+   "team": "GB",
+   "event": "out",
+   "p": 0.8088,
+   "ev_given": -52.06,
+   "hurt": 46.38,
+   "captured": 37.51,
+   "bad_share": 0.993
+  },
+  {
+   "team": "BUF",
+   "event": "not #1",
+   "p": 0.2814,
+   "ev_given": -131.63,
+   "hurt": 125.94,
+   "captured": 35.44,
+   "bad_share": 0.859
+  },
+  {
+   "team": "DEN",
+   "event": "#1 seed",
+   "p": 0.2167,
+   "ev_given": -131.0,
+   "hurt": 125.32,
+   "captured": 27.16,
+   "bad_share": 0.661
+  },
+  {
+   "team": "DEN",
+   "event": "top 2",
+   "p": 0.485,
+   "ev_given": -41.12,
+   "hurt": 35.43,
+   "captured": 17.18,
+   "bad_share": 0.749
+  },
+  {
+   "team": "DEN",
+   "event": "div",
+   "p": 0.5887,
+   "ev_given": -33.24,
+   "hurt": 27.55,
+   "captured": 16.22,
+   "bad_share": 0.825
+  },
+  {
+   "team": "KC",
+   "event": "no div",
+   "p": 0.5887,
+   "ev_given": -33.24,
+   "hurt": 27.55,
+   "captured": 16.22,
+   "bad_share": 0.825
+  },
+  {
+   "team": "KC",
+   "event": "wild card",
+   "p": 0.5853,
+   "ev_given": -33.26,
+   "hurt": 27.58,
+   "captured": 16.14,
+   "bad_share": 0.821
+  },
+  {
+   "team": "BUF",
+   "event": "not top 2",
+   "p": 0.0931,
+   "ev_given": -168.23,
+   "hurt": 162.54,
+   "captured": 15.13,
+   "bad_share": 0.346
+  },
+  {
+   "team": "SEA",
+   "event": "in",
+   "p": 0.683,
+   "ev_given": -25.91,
+   "hurt": 20.22,
+   "captured": 13.81,
+   "bad_share": 0.694
+  },
+  {
+   "team": "SEA",
+   "event": "wild card",
+   "p": 0.683,
+   "ev_given": -25.91,
+   "hurt": 20.22,
+   "captured": 13.81,
+   "bad_share": 0.694
+  },
+  {
+   "team": "LAR",
+   "event": "in",
+   "p": 0.1764,
+   "ev_given": -72.56,
+   "hurt": 66.88,
+   "captured": 11.79,
+   "bad_share": 0.299
+  },
+  {
+   "team": "LAR",
+   "event": "wild card",
+   "p": 0.1764,
+   "ev_given": -72.56,
+   "hurt": 66.88,
+   "captured": 11.79,
+   "bad_share": 0.299
+  },
+  {
+   "team": "KC",
+   "event": "not top 2",
+   "p": 0.8581,
+   "ev_given": -15.2,
+   "hurt": 9.51,
+   "captured": 8.16,
+   "bad_share": 0.96
+  },
+  {
+   "team": "DET",
+   "event": "wild card",
+   "p": 0.733,
+   "ev_given": -15.73,
+   "hurt": 10.04,
+   "captured": 7.36,
+   "bad_share": 0.773
+  },
+  {
+   "team": "JAX",
+   "event": "#1 seed",
+   "p": 0.0445,
+   "ev_given": -144.13,
+   "hurt": 138.45,
+   "captured": 6.16,
+   "bad_share": 0.144
+  },
+  {
+   "team": "JAX",
+   "event": "top 2",
+   "p": 0.3006,
+   "ev_given": -25.86,
+   "hurt": 20.18,
+   "captured": 6.07,
+   "bad_share": 0.394
+  },
+  {
+   "team": "MIN",
+   "event": "wild card",
+   "p": 0.6544,
+   "ev_given": -11.63,
+   "hurt": 5.94,
+   "captured": 3.89,
+   "bad_share": 0.671
+  },
+  {
+   "team": "MIN",
+   "event": "no div",
+   "p": 0.6588,
+   "ev_given": -10.79,
+   "hurt": 5.11,
+   "captured": 3.36,
+   "bad_share": 0.673
+  },
+  {
+   "team": "MIN",
+   "event": "not top 2",
+   "p": 0.6588,
+   "ev_given": -10.79,
+   "hurt": 5.11,
+   "captured": 3.36,
+   "bad_share": 0.673
+  },
+  {
+   "team": "DET",
+   "event": "div",
+   "p": 0.215,
+   "ev_given": -19.1,
+   "hurt": 13.42,
+   "captured": 2.88,
+   "bad_share": 0.217
+  },
+  {
+   "team": "DET",
+   "event": "top 2",
+   "p": 0.215,
+   "ev_given": -19.1,
+   "hurt": 13.42,
+   "captured": 2.88,
+   "bad_share": 0.217
+  },
+  {
+   "team": "NE",
+   "event": "out",
+   "p": 0.6273,
+   "ev_given": -9.83,
+   "hurt": 4.14,
+   "captured": 2.6,
+   "bad_share": 0.664
+  },
+  {
+   "team": "PIT",
+   "event": "wild card",
+   "p": 0.693,
+   "ev_given": -8.41,
+   "hurt": 2.72,
+   "captured": 1.89,
+   "bad_share": 0.718
+  },
+  {
+   "team": "CIN",
+   "event": "div",
+   "p": 0.6857,
+   "ev_given": -8.4,
+   "hurt": 2.71,
+   "captured": 1.86,
+   "bad_share": 0.702
+  },
+  {
+   "team": "CLE",
+   "event": "wild card",
+   "p": 0.6304,
+   "ev_given": -8.4,
+   "hurt": 2.71,
+   "captured": 1.71,
+   "bad_share": 0.65
+  },
+  {
+   "team": "CIN",
+   "event": "#1 seed",
+   "p": 0.0133,
+   "ev_given": -117.38,
+   "hurt": 111.69,
+   "captured": 1.48,
+   "bad_share": 0.037
+  },
+  {
+   "team": "PIT",
+   "event": "in",
+   "p": 0.853,
+   "ev_given": -6.92,
+   "hurt": 1.23,
+   "captured": 1.05,
+   "bad_share": 0.871
+  },
+  {
+   "team": "CLE",
+   "event": "no div",
+   "p": 0.8457,
+   "ev_given": -6.9,
+   "hurt": 1.21,
+   "captured": 1.02,
+   "bad_share": 0.856
+  },
+  {
+   "team": "PIT",
+   "event": "no div",
+   "p": 0.84,
+   "ev_given": -6.68,
+   "hurt": 0.99,
+   "captured": 0.84,
+   "bad_share": 0.846
+  },
+  {
+   "team": "CLE",
+   "event": "in",
+   "p": 0.7847,
+   "ev_given": -6.56,
+   "hurt": 0.87,
+   "captured": 0.68,
+   "bad_share": 0.795
+  },
+  {
+   "team": "NYG",
+   "event": "in",
+   "p": 0.7331,
+   "ev_given": -6.5,
+   "hurt": 0.81,
+   "captured": 0.59,
+   "bad_share": 0.744
+  },
+  {
+   "team": "CHI",
+   "event": "div",
+   "p": 0.4438,
+   "ev_given": -6.77,
+   "hurt": 1.08,
+   "captured": 0.48,
+   "bad_share": 0.456
+  },
+  {
+   "team": "CHI",
+   "event": "top 2",
+   "p": 0.4438,
+   "ev_given": -6.77,
+   "hurt": 1.08,
+   "captured": 0.48,
+   "bad_share": 0.456
+  },
+  {
+   "team": "NYG",
+   "event": "div",
+   "p": 0.729,
+   "ev_given": -6.24,
+   "hurt": 0.55,
+   "captured": 0.4,
+   "bad_share": 0.739
+  },
+  {
+   "team": "WAS",
+   "event": "no div",
+   "p": 0.7525,
+   "ev_given": -5.91,
+   "hurt": 0.22,
+   "captured": 0.17,
+   "bad_share": 0.76
+  },
+  {
+   "team": "CHI",
+   "event": "wild card",
+   "p": 0.5528,
+   "ev_given": -5.99,
+   "hurt": 0.3,
+   "captured": 0.17,
+   "bad_share": 0.544
+  },
+  {
+   "team": "TB",
+   "event": "in",
+   "p": 0.0903,
+   "ev_given": -7.01,
+   "hurt": 1.33,
+   "captured": 0.12,
+   "bad_share": 0.09
+  },
+  {
+   "team": "CAR",
+   "event": "in",
+   "p": 0.9132,
+   "ev_given": -5.81,
+   "hurt": 0.12,
+   "captured": 0.11,
+   "bad_share": 0.915
+  },
+  {
+   "team": "WAS",
+   "event": "out",
+   "p": 0.751,
+   "ev_given": -5.83,
+   "hurt": 0.14,
+   "captured": 0.1,
+   "bad_share": 0.758
+  },
+  {
+   "team": "CAR",
+   "event": "div",
+   "p": 0.9129,
+   "ev_given": -5.79,
+   "hurt": 0.1,
+   "captured": 0.09,
+   "bad_share": 0.915
+  },
+  {
+   "team": "TB",
+   "event": "no div",
+   "p": 0.9129,
+   "ev_given": -5.79,
+   "hurt": 0.1,
+   "captured": 0.09,
+   "bad_share": 0.915
+  },
+  {
+   "team": "CIN",
+   "event": "not top 2",
+   "p": 0.8424,
+   "ev_given": -5.77,
+   "hurt": 0.08,
+   "captured": 0.07,
+   "bad_share": 0.847
+  },
+  {
+   "team": "CIN",
+   "event": "top 2",
+   "p": 0.1576,
+   "ev_given": -5.27,
+   "hurt": -0.42,
+   "captured": -0.07,
+   "bad_share": 0.153
+  },
+  {
+   "team": "CAR",
+   "event": "no div",
+   "p": 0.0871,
+   "ev_given": -4.66,
+   "hurt": -1.03,
+   "captured": -0.09,
+   "bad_share": 0.085
+  },
+  {
+   "team": "TB",
+   "event": "div",
+   "p": 0.0871,
+   "ev_given": -4.66,
+   "hurt": -1.03,
+   "captured": -0.09,
+   "bad_share": 0.085
+  },
+  {
+   "team": "WAS",
+   "event": "in",
+   "p": 0.249,
+   "ev_given": -5.27,
+   "hurt": -0.42,
+   "captured": -0.1,
+   "bad_share": 0.242
+  },
+  {
+   "team": "CAR",
+   "event": "out",
+   "p": 0.0868,
+   "ev_given": -4.43,
+   "hurt": -1.26,
+   "captured": -0.11,
+   "bad_share": 0.085
+  },
+  {
+   "team": "TB",
+   "event": "out",
+   "p": 0.9097,
+   "ev_given": -5.56,
+   "hurt": -0.13,
+   "captured": -0.12,
+   "bad_share": 0.91
+  },
+  {
+   "team": "WAS",
+   "event": "div",
+   "p": 0.2475,
+   "ev_given": -5.02,
+   "hurt": -0.67,
+   "captured": -0.17,
+   "bad_share": 0.24
+  },
+  {
+   "team": "DAL",
+   "event": "in",
+   "p": 0.0236,
+   "ev_given": 3.9,
+   "hurt": -9.58,
+   "captured": -0.23,
+   "bad_share": 0.021
+  },
+  {
+   "team": "DAL",
+   "event": "div",
+   "p": 0.0234,
+   "ev_given": 4.49,
+   "hurt": -10.18,
+   "captured": -0.24,
+   "bad_share": 0.021
+  },
+  {
+   "team": "NYG",
+   "event": "no div",
+   "p": 0.271,
+   "ev_given": -4.2,
+   "hurt": -1.49,
+   "captured": -0.4,
+   "bad_share": 0.261
+  },
+  {
+   "team": "CHI",
+   "event": "no div",
+   "p": 0.5562,
+   "ev_given": -4.83,
+   "hurt": -0.86,
+   "captured": -0.48,
+   "bad_share": 0.544
+  },
+  {
+   "team": "CHI",
+   "event": "not top 2",
+   "p": 0.5562,
+   "ev_given": -4.83,
+   "hurt": -0.86,
+   "captured": -0.48,
+   "bad_share": 0.544
+  },
+  {
+   "team": "NYG",
+   "event": "out",
+   "p": 0.2669,
+   "ev_given": -3.47,
+   "hurt": -2.22,
+   "captured": -0.59,
+   "bad_share": 0.256
+  },
+  {
+   "team": "CIN",
+   "event": "out",
+   "p": 0.014,
+   "ev_given": 39.0,
+   "hurt": -44.69,
+   "captured": -0.63,
+   "bad_share": 0.008
+  },
+  {
+   "team": "CLE",
+   "event": "out",
+   "p": 0.2153,
+   "ev_given": -2.51,
+   "hurt": -3.18,
+   "captured": -0.68,
+   "bad_share": 0.205
+  },
+  {
+   "team": "PIT",
+   "event": "div",
+   "p": 0.16,
+   "ev_given": -0.47,
+   "hurt": -5.22,
+   "captured": -0.84,
+   "bad_share": 0.154
+  },
+  {
+   "team": "CLE",
+   "event": "div",
+   "p": 0.1543,
+   "ev_given": 0.95,
+   "hurt": -6.64,
+   "captured": -1.02,
+   "bad_share": 0.144
+  },
+  {
+   "team": "PIT",
+   "event": "out",
+   "p": 0.147,
+   "ev_given": 1.47,
+   "hurt": -7.16,
+   "captured": -1.05,
+   "bad_share": 0.129
+  }
+ ]
+}

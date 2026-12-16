@@ -1,0 +1,90 @@
+{
+ "season": 2026,
+ "week": 16,
+ "proposals": [
+  {
+   "id": "w16-m7-L1",
+   "title": "M7 S1 hedge: legacy BKR 731536472 open-spot SIDE fill = DEN ML v BUF 12/25 (total spot later)",
+   "family": "single",
+   "funding": "promo",
+   "source_doc": "reports/futures/endgame-2026/m7/HEDGE-NETWORK.md",
+   "book": "BKR",
+   "price": "+131",
+   "stake": 77.01,
+   "status": "proposed",
+   "note": "Legacy open-spot fill: not new stake; stake field = locked equity at risk ($77.01 -> ~$178 if DEN wins). Off-bankroll. Same W15 gate as N1. One side + one total rule: total filled later (WC/Div).",
+   "legs": [
+    {
+     "game": "BUF @ DEN",
+     "kind": "ml",
+     "team": "DEN",
+     "price": "+131"
+    }
+   ],
+   "created_at": "2026-12-16T03:32:14+00:00"
+  },
+  {
+   "id": "w16-m7-N1",
+   "title": "M7 S1 hedge N1: BKR open-slot ladder, DEN ML v BUF 12/25 + 2 OPEN slots (W17/W18 fills per m7 HEDGE-NETWORK.md)",
+   "family": "game_line_parlay",
+   "funding": "promo",
+   "source_doc": "reports/futures/endgame-2026/m7/HEDGE-NETWORK.md",
+   "book": "BKR",
+   "price": "+131",
+   "stake": 20.0,
+   "status": "proposed",
+   "note": "Futures hedge (not a weekly card pick). BKR BetPoints (off-bankroll). Price ESTIMATED (Kalshi mid + hold), floor +125. Gate: skip if BUF beat CHI and DEN lost at LV in W15. Fills: DEN@NE + DEN v LAC; re-aim to SEA@CAR+SEA@LAR (GB alive) or CAR v SEA + LAR v SEA (GB dead) if P(S1) >= 85% after 12/25. Open slots count as legs (3 legs).",
+   "legs": [
+    {
+     "game": "BUF @ DEN",
+     "kind": "ml",
+     "team": "DEN",
+     "price": "+131"
+    }
+   ],
+   "created_at": "2026-12-16T03:32:14+00:00"
+  },
+  {
+   "id": "w16-m7-N3",
+   "title": "M7 S1b hedge N3: BKR open-slot, DEN ML v BUF 12/25 + OPEN W17 (MIA ML v BUF) + OPEN W18 (DEN ML v LAC)",
+   "family": "game_line_parlay",
+   "funding": "promo",
+   "source_doc": "reports/futures/endgame-2026/m7/HEDGE-NETWORK.md",
+   "book": "BKR",
+   "price": "+131",
+   "stake": 4.0,
+   "status": "proposed",
+   "note": "BKR BetPoints (off-bankroll). Same W15 gate as N1. W18 slot re-aims to NYJ ML v BUF if DEN lost W17. ~$70 if all three hit.",
+   "legs": [
+    {
+     "game": "BUF @ DEN",
+     "kind": "ml",
+     "team": "DEN",
+     "price": "+131"
+    }
+   ],
+   "created_at": "2026-12-16T03:32:14+00:00"
+  },
+  {
+   "id": "w16-m7-N4",
+   "title": "M7 carrier N4: BKR open-slot, CIN ML @IND 12/26 + 2 OPEN slots re-aimed after 12/25 (DEN path / GB no-fault / SEA-out)",
+   "family": "game_line_parlay",
+   "funding": "promo",
+   "source_doc": "reports/futures/endgame-2026/m7/HEDGE-NETWORK.md",
+   "book": "BKR",
+   "price": "-500",
+   "stake": 12.0,
+   "status": "proposed",
+   "note": "BKR BetPoints (off-bankroll). Price ESTIMATED, floor -549. Fills per HEDGE-NETWORK.md sec 3.",
+   "legs": [
+    {
+     "game": "CIN @ IND",
+     "kind": "ml",
+     "team": "CIN",
+     "price": "-500"
+    }
+   ],
+   "created_at": "2026-12-16T03:32:14+00:00"
+  }
+ ]
+}

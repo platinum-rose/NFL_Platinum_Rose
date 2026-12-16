@@ -1,0 +1,1734 @@
+{
+ "generated": "m7_design.py",
+ "quotes": "kalshi-quotes-20261215-1935.json",
+ "mu": -5.7,
+ "stakes": {
+  "N1": 20.0,
+  "N3": 4.0,
+  "N4": 12.0,
+  "N5": 8.0,
+  "RESERVE": 15.0,
+  "M6_A": 2.5,
+  "M6_LAR": 2.6,
+  "M6_SEALITE": 6.5
+ },
+ "scenarios": {
+  "S1": {
+   "name": "BUF loses the AFC #1 seed",
+   "p": 0.2814,
+   "ev_given": -131.6,
+   "hurt_vs_mu": 125.9,
+   "share_bad_within_gb_stratum": 0.978,
+   "share_bad_whole_book": 0.859,
+   "defining_sets": [
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W17 DEN beats NE",
+      "W18 DEN beats LAC",
+      "W16 SF beats KC"
+     ],
+     "p_set": 0.1025,
+     "p_E_given_set": 0.877,
+     "share_of_E": 0.319
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W18 NYJ beats BUF"
+     ],
+     "p_set": 0.0875,
+     "p_E_given_set": 0.893,
+     "share_of_E": 0.278
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W17 MIA beats BUF"
+     ],
+     "p_set": 0.0574,
+     "p_E_given_set": 0.902,
+     "share_of_E": 0.184
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W17 DEN beats NE",
+      "W18 DEN beats LAC",
+      "W18 PHI beats NYG"
+     ],
+     "p_set": 0.0543,
+     "p_E_given_set": 0.852,
+     "share_of_E": 0.165
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W17 DEN beats NE",
+      "W18 DEN beats LAC",
+      "W17 LAC beats KC"
+     ],
+     "p_set": 0.0236,
+     "p_E_given_set": 0.879,
+     "share_of_E": 0.074
+    }
+   ],
+   "positions_hurt": [
+    "SF-BUF (stake $52.99) -58.8",
+    "SB BUF (stake $59.09) -32.3",
+    "CHI-BUF (stake $50.18) -18.5",
+    "SEA-BUF (stake $44.09) -11.9",
+    "GB-BUF (stake $60.00) -6.0"
+   ]
+  },
+  "S1a": {
+   "name": "DEN takes the AFC #1 seed",
+   "p": 0.2167,
+   "ev_given": -131.0,
+   "hurt_vs_mu": 125.3,
+   "share_bad_within_gb_stratum": 0.746,
+   "share_bad_whole_book": 0.661,
+   "defining_sets": [
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W17 DEN beats NE",
+      "W18 DEN beats LAC",
+      "W16 SF beats KC"
+     ],
+     "p_set": 0.1025,
+     "p_E_given_set": 0.868,
+     "share_of_E": 0.411
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W18 NYJ beats BUF",
+      "W17 DEN beats NE",
+      "W18 DEN beats LAC"
+     ],
+     "p_set": 0.0413,
+     "p_E_given_set": 0.885,
+     "share_of_E": 0.169
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W18 NYJ beats BUF",
+      "W17 DEN beats NE",
+      "W16 SF beats KC"
+     ],
+     "p_set": 0.0293,
+     "p_E_given_set": 0.922,
+     "share_of_E": 0.125
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W17 MIA beats BUF",
+      "W17 DEN beats NE",
+      "W18 DEN beats LAC"
+     ],
+     "p_set": 0.0269,
+     "p_E_given_set": 0.886,
+     "share_of_E": 0.11
+    },
+    {
+     "results": [
+      "W16 DEN beats BUF",
+      "W17 DEN beats NE",
+      "W18 DEN beats LAC",
+      "W17 LAC beats KC"
+     ],
+     "p_set": 0.0236,
+     "p_E_given_set": 0.869,
+     "share_of_E": 0.095
+    }
+   ],
+   "positions_hurt": [
+    "SF-BUF (stake $52.99) -55.5",
+    "SB BUF (stake $59.09) -30.6",
+    "CHI-BUF (stake $50.18) -17.7",
+    "SEA-BUF (stake $44.09) -11.1",
+    "GB-BUF (stake $60.00) -5.8"
+   ]
+  },
+  "S1b": {
+   "name": "BUF falls to the #3 seed or lower",
+   "p": 0.0931,
+   "ev_given": -168.2,
+   "hurt_vs_mu": 162.5,
+   "share_bad_within_gb_stratum": 0.416,
+   "share_bad_whole_book": 0.346,
+   "defining_sets": [
+    {
+     "results": [
+      "W17 MIA beats BUF",
+      "W18 NYJ beats BUF",
+      "W16 DEN beats BUF"
+     ],
+     "p_set": 0.0132,
+     "p_E_given_set": 0.9,
+     "share_of_E": 0.128
+    }
+   ],
+   "positions_hurt": [
+    "SF-BUF (stake $52.99) -77.8",
+    "SB BUF (stake $59.09) -42.6",
+    "CHI-BUF (stake $50.18) -24.1",
+    "SEA-BUF (stake $44.09) -15.9",
+    "GB-BUF (stake $60.00) -8.1"
+   ]
+  },
+  "S2": {
+   "name": "GB wins out and still misses (no-fault, M6)",
+   "p": 0.0091,
+   "ev_given": -50.4,
+   "hurt_vs_mu": 44.7,
+   "share_bad_within_gb_stratum": 0.009,
+   "share_bad_whole_book": 0.012,
+   "positions_hurt": [
+    "GB-BUF (stake $60.00) -19.6",
+    "SB GB (stake $79.12) -12.2",
+    "GB-KC (stake $27.00) -9.5",
+    "PLAYOFFS GB (stake $20.00) -7.0",
+    "CHI-BUF (stake $50.18) -3.2"
+   ]
+  },
+  "S3": {
+   "name": "SEA misses the playoffs while GB is out",
+   "p": 0.1669,
+   "ev_given": -86.0,
+   "hurt_vs_mu": 80.4,
+   "share_bad_within_gb_stratum": 0.206,
+   "share_bad_whole_book": 0.3,
+   "defining_sets": [
+    {
+     "results": [
+      "W16 LAR beats SEA",
+      "W18 LAR beats SEA",
+      "W16 CHI beats GB"
+     ],
+     "p_set": 0.1119,
+     "p_E_given_set": 0.874,
+     "share_of_E": 0.586
+    },
+    {
+     "results": [
+      "W16 LAR beats SEA",
+      "W18 LAR beats SEA",
+      "W17 LAR beats TB"
+     ],
+     "p_set": 0.1083,
+     "p_E_given_set": 0.898,
+     "share_of_E": 0.583
+    },
+    {
+     "results": [
+      "W16 LAR beats SEA",
+      "W18 LAR beats SEA",
+      "W18 DET beats GB"
+     ],
+     "p_set": 0.0937,
+     "p_E_given_set": 0.908,
+     "share_of_E": 0.51
+    },
+    {
+     "results": [
+      "W16 LAR beats SEA",
+      "W18 LAR beats SEA",
+      "W17 HOU beats GB"
+     ],
+     "p_set": 0.0767,
+     "p_E_given_set": 0.887,
+     "share_of_E": 0.408
+    },
+    {
+     "results": [
+      "W16 LAR beats SEA",
+      "W18 LAR beats SEA",
+      "W17 CAR beats SEA",
+      "W16 DET beats NYG"
+     ],
+     "p_set": 0.0491,
+     "p_E_given_set": 0.871,
+     "share_of_E": 0.256
+    }
+   ],
+   "positions_hurt": [
+    "SEA-BUF (stake $44.09) -37.3",
+    "GB-BUF (stake $60.00) -19.6",
+    "SB GB (stake $79.12) -12.2",
+    "GB-KC (stake $27.00) -9.5",
+    "SEA-CIN (stake $13.00) -7.1"
+   ]
+  }
+ },
+ "columns": {
+  "S2": {
+   "p": 0.0091,
+   "ev_given": -50.4
+  },
+  "S1b": {
+   "p": 0.0921,
+   "ev_given": -167.8
+  },
+  "S1a": {
+   "p": 0.1449,
+   "ev_given": -111.6
+  },
+  "S1c": {
+   "p": 0.0418,
+   "ev_given": -118.7
+  },
+  "S3": {
+   "p": 0.119,
+   "ev_given": -41.8
+  },
+  "fine": {
+   "p": 0.5932,
+   "ev_given": 61.2
+  }
+ },
+ "coverage_of_bad_world_loss": {
+  "within": 0.994,
+  "whole": 0.96
+ },
+ "w15_branches": [
+  {
+   "branch": "BUF beats CHI, DEN wins at LV",
+   "p": 0.3946,
+   "p_S1": 0.2535,
+   "p_S1_if_DEN_beats_BUF": 0.623,
+   "p_S1_if_BUF_beats_DEN": 0.011,
+   "p_S1b_if_DEN_beats_BUF": 0.137
+  },
+  {
+   "branch": "BUF beats CHI, DEN loses at LV",
+   "p": 0.198,
+   "p_S1": 0.0884,
+   "p_S1_if_DEN_beats_BUF": 0.208,
+   "p_S1_if_BUF_beats_DEN": 0.01,
+   "p_S1b_if_DEN_beats_BUF": 0.068
+  },
+  {
+   "branch": "BUF loses to CHI, DEN wins at LV",
+   "p": 0.2735,
+   "p_S1": 0.4391,
+   "p_S1_if_DEN_beats_BUF": 0.936,
+   "p_S1_if_BUF_beats_DEN": 0.104,
+   "p_S1b_if_DEN_beats_BUF": 0.403
+  },
+  {
+   "branch": "BUF loses to CHI, DEN loses at LV",
+   "p": 0.1338,
+   "p_S1": 0.3269,
+   "p_S1_if_DEN_beats_BUF": 0.639,
+   "p_S1_if_BUF_beats_DEN": 0.119,
+   "p_S1b_if_DEN_beats_BUF": 0.285
+  }
+ ],
+ "w16_leverage": [
+  {
+   "game": "HOU@PHI",
+   "kickoff_utc": "2026-12-25T01:15Z",
+   "delta": -1.4,
+   "hedge_side": "PHI",
+   "hedge_leg": {
+    "team": "PHI",
+    "week": 16,
+    "game": "HOU@PHI",
+    "kickoff_utc": "2026-12-25T01:15Z",
+    "p_model": 0.296,
+    "p_mkt": 0.275,
+    "kalshi_ask": 29,
+    "dec": 3.361,
+    "am": "+236",
+    "floor": "+223",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "GB@CHI",
+   "kickoff_utc": "2026-12-25T18:00Z",
+   "delta": -65.9,
+   "hedge_side": "CHI",
+   "hedge_leg": {
+    "team": "CHI",
+    "week": 16,
+    "game": "GB@CHI",
+    "kickoff_utc": "2026-12-25T18:00Z",
+    "p_model": 0.613,
+    "p_mkt": 0.653,
+    "kalshi_ask": 67,
+    "dec": 1.479,
+    "am": "-209",
+    "floor": "-221",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "BUF@DEN",
+   "kickoff_utc": "2026-12-25T21:30Z",
+   "delta": -101.6,
+   "hedge_side": "DEN",
+   "hedge_leg": {
+    "team": "DEN",
+    "week": 16,
+    "game": "BUF@DEN",
+    "kickoff_utc": "2026-12-25T21:30Z",
+    "p_model": 0.401,
+    "p_mkt": 0.41,
+    "kalshi_ask": 42,
+    "dec": 2.312,
+    "am": "+131",
+    "floor": "+125",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "LAR@SEA",
+   "kickoff_utc": "2026-12-26T01:15Z",
+   "delta": 14.6,
+   "hedge_side": "LAR",
+   "hedge_leg": {
+    "team": "LAR",
+    "week": 16,
+    "game": "LAR@SEA",
+    "kickoff_utc": "2026-12-26T01:15Z",
+    "p_model": 0.385,
+    "p_mkt": 0.34,
+    "kalshi_ask": 35,
+    "dec": 2.759,
+    "am": "+176",
+    "floor": "+167",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "CIN@IND",
+   "kickoff_utc": "2026-12-26T21:30Z",
+   "delta": 9.7,
+   "hedge_side": "CIN",
+   "hedge_leg": {
+    "team": "CIN",
+    "week": 16,
+    "game": "CIN@IND",
+    "kickoff_utc": "2026-12-26T21:30Z",
+    "p_model": 0.738,
+    "p_mkt": 0.811,
+    "kalshi_ask": 82,
+    "dec": 1.2,
+    "am": "-500",
+    "floor": "-549",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "WAS@MIN",
+   "kickoff_utc": "2026-12-27T01:00Z",
+   "delta": -5.7,
+   "hedge_side": "MIN",
+   "hedge_leg": {
+    "team": "MIN",
+    "week": 16,
+    "game": "WAS@MIN",
+    "kickoff_utc": "2026-12-27T01:00Z",
+    "p_model": 0.688,
+    "p_mkt": 0.705,
+    "kalshi_ask": 72,
+    "dec": 1.375,
+    "am": "-267",
+    "floor": "-285",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "TB@ATL",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "delta": -1.5,
+   "hedge_side": "ATL",
+   "hedge_leg": {
+    "team": "ATL",
+    "week": 16,
+    "game": "TB@ATL",
+    "kickoff_utc": "2026-12-27T18:00Z",
+    "p_model": 0.407,
+    "p_mkt": 0.357,
+    "kalshi_ask": 37,
+    "dec": 2.637,
+    "am": "+164",
+    "floor": "+155",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "LAC@MIA",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "delta": -0.4,
+   "hedge_side": "MIA",
+   "hedge_leg": {
+    "team": "MIA",
+    "week": 16,
+    "game": "LAC@MIA",
+    "kickoff_utc": "2026-12-27T18:00Z",
+    "p_model": 0.454,
+    "p_mkt": 0.375,
+    "kalshi_ask": 39,
+    "dec": 2.516,
+    "am": "+152",
+    "floor": "+144",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "ARI@NO",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "delta": -0.3,
+   "hedge_side": "NO",
+   "hedge_leg": {
+    "team": "NO",
+    "week": 16,
+    "game": "ARI@NO",
+    "kickoff_utc": "2026-12-27T18:00Z",
+    "p_model": 0.596,
+    "p_mkt": 0.608,
+    "kalshi_ask": 62,
+    "dec": 1.586,
+    "am": "-171",
+    "floor": "-180",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "NE@NYJ",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "delta": 0.0,
+   "hedge_side": "NE",
+   "hedge_leg": {
+    "team": "NE",
+    "week": 16,
+    "game": "NE@NYJ",
+    "kickoff_utc": "2026-12-27T18:00Z",
+    "p_model": 0.416,
+    "p_mkt": 0.453,
+    "kalshi_ask": 46,
+    "dec": 2.104,
+    "am": "+110",
+    "floor": "+105",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "CAR@PIT",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "delta": 2.1,
+   "hedge_side": "CAR",
+   "hedge_leg": {
+    "team": "CAR",
+    "week": 16,
+    "game": "CAR@PIT",
+    "kickoff_utc": "2026-12-27T18:00Z",
+    "p_model": 0.468,
+    "p_mkt": 0.458,
+    "kalshi_ask": 47,
+    "dec": 2.082,
+    "am": "+108",
+    "floor": "+103",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "CLE@BAL",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "delta": 0.1,
+   "hedge_side": "CLE",
+   "hedge_leg": {
+    "team": "CLE",
+    "week": 16,
+    "game": "CLE@BAL",
+    "kickoff_utc": "2026-12-27T18:00Z",
+    "p_model": 0.472,
+    "p_mkt": 0.47,
+    "kalshi_ask": 48,
+    "dec": 2.03,
+    "am": "+103",
+    "floor": "-102",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "TEN@LV",
+   "kickoff_utc": "2026-12-27T21:05Z",
+   "delta": -0.9,
+   "hedge_side": "LV",
+   "hedge_leg": {
+    "team": "LV",
+    "week": 16,
+    "game": "TEN@LV",
+    "kickoff_utc": "2026-12-27T21:05Z",
+    "p_model": 0.593,
+    "p_mkt": 0.571,
+    "kalshi_ask": 58,
+    "dec": 1.686,
+    "am": "-146",
+    "floor": "-154",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "SF@KC",
+   "kickoff_utc": "2026-12-27T21:25Z",
+   "delta": 12.3,
+   "hedge_side": "SF",
+   "hedge_leg": {
+    "team": "SF",
+    "week": 16,
+    "game": "SF@KC",
+    "kickoff_utc": "2026-12-27T21:25Z",
+    "p_model": 0.545,
+    "p_mkt": 0.58,
+    "kalshi_ask": 59,
+    "dec": 1.66,
+    "am": "-152",
+    "floor": "-160",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "JAX@DAL",
+   "kickoff_utc": "2026-12-28T01:20Z",
+   "delta": 15.4,
+   "hedge_side": "JAX",
+   "hedge_leg": {
+    "team": "JAX",
+    "week": 16,
+    "game": "JAX@DAL",
+    "kickoff_utc": "2026-12-28T01:20Z",
+    "p_model": 0.658,
+    "p_mkt": 0.624,
+    "kalshi_ask": 64,
+    "dec": 1.547,
+    "am": "-183",
+    "floor": "-193",
+    "est": "Kalshi mid+hold"
+   }
+  },
+  {
+   "game": "NYG@DET",
+   "kickoff_utc": "2026-12-29T01:15Z",
+   "delta": -17.2,
+   "hedge_side": "DET",
+   "hedge_leg": {
+    "team": "DET",
+    "week": 16,
+    "game": "NYG@DET",
+    "kickoff_utc": "2026-12-29T01:15Z",
+    "p_model": 0.699,
+    "p_mkt": 0.73,
+    "kalshi_ask": 74,
+    "dec": 1.329,
+    "am": "-304",
+    "floor": "-326",
+    "est": "Kalshi mid+hold"
+   }
+  }
+ ],
+ "carrier": {
+  "game": "CIN@IND",
+  "kickoff_utc": "2026-12-26T21:30Z",
+  "delta": 9.7,
+  "hedge_side": "CIN",
+  "hedge_leg": {
+   "team": "CIN",
+   "week": 16,
+   "game": "CIN@IND",
+   "kickoff_utc": "2026-12-26T21:30Z",
+   "p_model": 0.738,
+   "p_mkt": 0.811,
+   "kalshi_ask": 82,
+   "dec": 1.2,
+   "am": "-500",
+   "floor": "-549",
+   "est": "Kalshi mid+hold"
+  }
+ },
+ "legs": {
+  "PHI W16": {
+   "team": "PHI",
+   "week": 16,
+   "game": "HOU@PHI",
+   "kickoff_utc": "2026-12-25T01:15Z",
+   "p_model": 0.296,
+   "p_mkt": 0.275,
+   "kalshi_ask": 29,
+   "dec": 3.361,
+   "am": "+236",
+   "floor": "+223",
+   "est": "Kalshi mid+hold"
+  },
+  "CHI W16": {
+   "team": "CHI",
+   "week": 16,
+   "game": "GB@CHI",
+   "kickoff_utc": "2026-12-25T18:00Z",
+   "p_model": 0.613,
+   "p_mkt": 0.653,
+   "kalshi_ask": 67,
+   "dec": 1.479,
+   "am": "-209",
+   "floor": "-221",
+   "est": "Kalshi mid+hold"
+  },
+  "DEN W16": {
+   "team": "DEN",
+   "week": 16,
+   "game": "BUF@DEN",
+   "kickoff_utc": "2026-12-25T21:30Z",
+   "p_model": 0.401,
+   "p_mkt": 0.41,
+   "kalshi_ask": 42,
+   "dec": 2.312,
+   "am": "+131",
+   "floor": "+125",
+   "est": "Kalshi mid+hold"
+  },
+  "LAR W16": {
+   "team": "LAR",
+   "week": 16,
+   "game": "LAR@SEA",
+   "kickoff_utc": "2026-12-26T01:15Z",
+   "p_model": 0.385,
+   "p_mkt": 0.34,
+   "kalshi_ask": 35,
+   "dec": 2.759,
+   "am": "+176",
+   "floor": "+167",
+   "est": "Kalshi mid+hold"
+  },
+  "CIN W16": {
+   "team": "CIN",
+   "week": 16,
+   "game": "CIN@IND",
+   "kickoff_utc": "2026-12-26T21:30Z",
+   "p_model": 0.738,
+   "p_mkt": 0.811,
+   "kalshi_ask": 82,
+   "dec": 1.2,
+   "am": "-500",
+   "floor": "-549",
+   "est": "Kalshi mid+hold"
+  },
+  "MIN W16": {
+   "team": "MIN",
+   "week": 16,
+   "game": "WAS@MIN",
+   "kickoff_utc": "2026-12-27T01:00Z",
+   "p_model": 0.688,
+   "p_mkt": 0.705,
+   "kalshi_ask": 72,
+   "dec": 1.375,
+   "am": "-267",
+   "floor": "-285",
+   "est": "Kalshi mid+hold"
+  },
+  "ATL W16": {
+   "team": "ATL",
+   "week": 16,
+   "game": "TB@ATL",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_model": 0.407,
+   "p_mkt": 0.357,
+   "kalshi_ask": 37,
+   "dec": 2.637,
+   "am": "+164",
+   "floor": "+155",
+   "est": "Kalshi mid+hold"
+  },
+  "MIA W16": {
+   "team": "MIA",
+   "week": 16,
+   "game": "LAC@MIA",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_model": 0.454,
+   "p_mkt": 0.375,
+   "kalshi_ask": 39,
+   "dec": 2.516,
+   "am": "+152",
+   "floor": "+144",
+   "est": "Kalshi mid+hold"
+  },
+  "NO W16": {
+   "team": "NO",
+   "week": 16,
+   "game": "ARI@NO",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_model": 0.596,
+   "p_mkt": 0.608,
+   "kalshi_ask": 62,
+   "dec": 1.586,
+   "am": "-171",
+   "floor": "-180",
+   "est": "Kalshi mid+hold"
+  },
+  "NE W16": {
+   "team": "NE",
+   "week": 16,
+   "game": "NE@NYJ",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_model": 0.416,
+   "p_mkt": 0.453,
+   "kalshi_ask": 46,
+   "dec": 2.104,
+   "am": "+110",
+   "floor": "+105",
+   "est": "Kalshi mid+hold"
+  },
+  "CAR W16": {
+   "team": "CAR",
+   "week": 16,
+   "game": "CAR@PIT",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_model": 0.468,
+   "p_mkt": 0.458,
+   "kalshi_ask": 47,
+   "dec": 2.082,
+   "am": "+108",
+   "floor": "+103",
+   "est": "Kalshi mid+hold"
+  },
+  "CLE W16": {
+   "team": "CLE",
+   "week": 16,
+   "game": "CLE@BAL",
+   "kickoff_utc": "2026-12-27T18:00Z",
+   "p_model": 0.472,
+   "p_mkt": 0.47,
+   "kalshi_ask": 48,
+   "dec": 2.03,
+   "am": "+103",
+   "floor": "-102",
+   "est": "Kalshi mid+hold"
+  },
+  "LV W16": {
+   "team": "LV",
+   "week": 16,
+   "game": "TEN@LV",
+   "kickoff_utc": "2026-12-27T21:05Z",
+   "p_model": 0.593,
+   "p_mkt": 0.571,
+   "kalshi_ask": 58,
+   "dec": 1.686,
+   "am": "-146",
+   "floor": "-154",
+   "est": "Kalshi mid+hold"
+  },
+  "SF W16": {
+   "team": "SF",
+   "week": 16,
+   "game": "SF@KC",
+   "kickoff_utc": "2026-12-27T21:25Z",
+   "p_model": 0.545,
+   "p_mkt": 0.58,
+   "kalshi_ask": 59,
+   "dec": 1.66,
+   "am": "-152",
+   "floor": "-160",
+   "est": "Kalshi mid+hold"
+  },
+  "JAX W16": {
+   "team": "JAX",
+   "week": 16,
+   "game": "JAX@DAL",
+   "kickoff_utc": "2026-12-28T01:20Z",
+   "p_model": 0.658,
+   "p_mkt": 0.624,
+   "kalshi_ask": 64,
+   "dec": 1.547,
+   "am": "-183",
+   "floor": "-193",
+   "est": "Kalshi mid+hold"
+  },
+  "DET W16": {
+   "team": "DET",
+   "week": 16,
+   "game": "NYG@DET",
+   "kickoff_utc": "2026-12-29T01:15Z",
+   "p_model": 0.699,
+   "p_mkt": 0.73,
+   "kalshi_ask": 74,
+   "dec": 1.329,
+   "am": "-304",
+   "floor": "-326",
+   "est": "Kalshi mid+hold"
+  },
+  "GB W16": {
+   "team": "GB",
+   "week": 16,
+   "game": "GB@CHI",
+   "kickoff_utc": "2026-12-25T18:00Z",
+   "p_model": 0.387,
+   "p_mkt": 0.347,
+   "kalshi_ask": 36,
+   "dec": 2.71,
+   "am": "+171",
+   "floor": "+162",
+   "est": "Kalshi mid+hold"
+  },
+  "SEA W16": {
+   "team": "SEA",
+   "week": 16,
+   "game": "LAR@SEA",
+   "kickoff_utc": "2026-12-26T01:15Z",
+   "p_model": 0.615,
+   "p_mkt": 0.66,
+   "kalshi_ask": 68,
+   "dec": 1.465,
+   "am": "-215",
+   "floor": "-228",
+   "est": "Kalshi mid+hold"
+  },
+  "GB W17": {
+   "team": "GB",
+   "week": 17,
+   "game": "HOU@GB",
+   "kickoff_utc": "2027-01-05T01:15Z",
+   "p_model": 0.58,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.659,
+   "am": "-152",
+   "floor": "-160",
+   "est": "model+hold (no line yet)"
+  },
+  "SEA W17": {
+   "team": "SEA",
+   "week": 17,
+   "game": "SEA@CAR",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_model": 0.604,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.595,
+   "am": "-168",
+   "floor": "-177",
+   "est": "model+hold (no line yet)"
+  },
+  "GB W18": {
+   "team": "GB",
+   "week": 18,
+   "game": "DET@GB",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_model": 0.493,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.939,
+   "am": "-106",
+   "floor": "-112",
+   "est": "model+hold (no line yet)"
+  },
+  "SEA W18": {
+   "team": "SEA",
+   "week": 18,
+   "game": "SEA@LAR",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_model": 0.511,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.874,
+   "am": "-114",
+   "floor": "-120",
+   "est": "model+hold (no line yet)"
+  },
+  "LAR W17": {
+   "team": "LAR",
+   "week": 17,
+   "game": "LAR@TB",
+   "kickoff_utc": "2027-01-03T05:00Z",
+   "p_model": 0.586,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.643,
+   "am": "-156",
+   "floor": "-164",
+   "est": "model+hold (no line yet)"
+  },
+  "LAR W18": {
+   "team": "LAR",
+   "week": 18,
+   "game": "SEA@LAR",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_model": 0.489,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.956,
+   "am": "-105",
+   "floor": "-110",
+   "est": "model+hold (no line yet)"
+  },
+  "DEN W17": {
+   "team": "DEN",
+   "week": 17,
+   "game": "DEN@NE",
+   "kickoff_utc": "2027-01-03T05:00Z",
+   "p_model": 0.6,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.606,
+   "am": "-165",
+   "floor": "-174",
+   "est": "model+hold (no line yet)"
+  },
+  "DEN W18": {
+   "team": "DEN",
+   "week": 18,
+   "game": "LAC@DEN",
+   "kickoff_utc": "2027-01-10T05:00Z",
+   "p_model": 0.784,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 1.239,
+   "am": "-418",
+   "floor": "-454",
+   "est": "model+hold (no line yet)"
+  },
+  "CAR W17": {
+   "team": "CAR",
+   "week": 17,
+   "game": "SEA@CAR",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_model": 0.396,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 2.391,
+   "am": "+139",
+   "floor": "+132",
+   "est": "model+hold (no line yet)"
+  },
+  "MIA W17": {
+   "team": "MIA",
+   "week": 17,
+   "game": "BUF@MIA",
+   "kickoff_utc": "2027-01-03T18:00Z",
+   "p_model": 0.142,
+   "p_mkt": null,
+   "kalshi_ask": null,
+   "dec": 6.086,
+   "am": "+509",
+   "floor": "+466",
+   "est": "model+hold (no line yet)"
+  }
+ },
+ "pieces": [
+  {
+   "id": "M6-A",
+   "title": "GB no-fault ladder (M6 Ticket A, rolled weekly): W15 GB+SEA+DET, then GB+SEA ML each week",
+   "legs": "W15 GB,SEA,DET | W16 GB@CHI,SEA v LAR | W17 GB v HOU,SEA@CAR | W18 GB v DET,SEA@LAR",
+   "funding": "DKP winnings (fallback BEO cash)",
+   "bankroll": "off (DKP) / cash (BEO)",
+   "week": 15,
+   "note": "",
+   "max_cost": 2.5,
+   "exp_cost": 2.5,
+   "max_pay": 339.57,
+   "p_hit": 0.0061,
+   "e_net": -0.43,
+   "cols": {
+    "S2": {
+     "p_hit": 0.47,
+     "e_net": 157.0
+    },
+    "S1b": {
+     "p_hit": 0.001,
+     "e_net": -2.0
+    },
+    "S1a": {
+     "p_hit": 0.002,
+     "e_net": -2.0
+    },
+    "S1c": {
+     "p_hit": 0.001,
+     "e_net": -2.1
+    },
+    "S3": {
+     "p_hit": 0.0,
+     "e_net": -2.5
+    },
+    "fine": {
+     "p_hit": 0.002,
+     "e_net": -1.7
+    }
+   }
+  },
+  {
+   "id": "M6-LAR",
+   "title": "GB no-fault LAR-path ladder (M6 W16 open, only if GB+LAR won W15)",
+   "legs": "W16 GB@CHI,LAR@SEA | W17 GB,LAR@TB | W18 GB v DET,LAR v SEA",
+   "funding": "DKP winnings",
+   "bankroll": "off",
+   "week": 16,
+   "note": "opposite side of LAR@SEA vs M6-A/SEA-lite: M6 conflict",
+   "max_cost": 2.6,
+   "exp_cost": 1.4,
+   "max_pay": 200.97,
+   "p_hit": 0.0065,
+   "e_net": -0.09,
+   "cols": {
+    "S2": {
+     "p_hit": 0.287,
+     "e_net": 55.7
+    },
+    "S1b": {
+     "p_hit": 0.004,
+     "e_net": -0.7
+    },
+    "S1a": {
+     "p_hit": 0.004,
+     "e_net": -0.5
+    },
+    "S1c": {
+     "p_hit": 0.004,
+     "e_net": -0.6
+    },
+    "S3": {
+     "p_hit": 0.0,
+     "e_net": -1.5
+    },
+    "fine": {
+     "p_hit": 0.005,
+     "e_net": -0.4
+    }
+   }
+  },
+  {
+   "id": "M6-SEAlite",
+   "title": "GB no-fault SEA-lite ladder (M6 W16 open, only if Ticket A lost only on DET)",
+   "legs": "W16 GB@CHI,SEA v LAR | W17 GB,SEA@CAR | W18 GB v DET,SEA@LAR",
+   "funding": "DKP winnings",
+   "bankroll": "off",
+   "week": 16,
+   "note": "",
+   "max_cost": 6.5,
+   "exp_cost": 2.5,
+   "max_pay": 248.13,
+   "p_hit": 0.0079,
+   "e_net": -0.54,
+   "cols": {
+    "S2": {
+     "p_hit": 0.169,
+     "e_net": 40.2
+    },
+    "S1b": {
+     "p_hit": 0.007,
+     "e_net": -0.8
+    },
+    "S1a": {
+     "p_hit": 0.008,
+     "e_net": -0.5
+    },
+    "S1c": {
+     "p_hit": 0.006,
+     "e_net": -0.9
+    },
+    "S3": {
+     "p_hit": 0.0,
+     "e_net": -2.1
+    },
+    "fine": {
+     "p_hit": 0.007,
+     "e_net": -0.8
+    }
+   }
+  },
+  {
+   "id": "N1",
+   "title": "BKR open-slot ladder \"DEN path\": DEN ML v BUF 12/25 + 2 OPEN (W17, W18)",
+   "legs": "fixed W16 DEN; F1 (S1 not yet locked): W17 DEN@NE, W18 DEN v LAC | F2 (P(S1)>=85%): GB alive -> SEA@CAR, SEA@LAR; GB dead -> CAR v SEA, LAR v SEA",
+   "funding": "BKR BetPoints (fallback BKR cash)",
+   "bankroll": "off (BetPoints)",
+   "week": 16,
+   "note": "",
+   "max_cost": 20.0,
+   "exp_cost": 16.04,
+   "max_pay": 216.26,
+   "p_hit": 0.1226,
+   "e_net": -2.61,
+   "cols": {
+    "S2": {
+     "p_hit": 0.204,
+     "e_net": 7.0
+    },
+    "S1b": {
+     "p_hit": 0.318,
+     "e_net": 19.7
+    },
+    "S1a": {
+     "p_hit": 0.585,
+     "e_net": 42.1
+    },
+    "S1c": {
+     "p_hit": 0.047,
+     "e_net": -11.2
+    },
+    "S3": {
+     "p_hit": 0.008,
+     "e_net": -13.8
+    },
+    "fine": {
+     "p_hit": 0.006,
+     "e_net": -14.3
+    }
+   }
+  },
+  {
+   "id": "N3",
+   "title": "BKR open-slot \"BUF slips twice\": DEN v BUF 12/25 + OPEN W17 MIA v BUF + OPEN W18 DEN v LAC",
+   "legs": "fixed W16 DEN; W17 MIA ML (BUF@MIA); W18 DEN v LAC (re-aim W18 to NYJ v BUF if DEN lost W17)",
+   "funding": "BKR BetPoints",
+   "bankroll": "off",
+   "week": 16,
+   "note": "",
+   "max_cost": 4.0,
+   "exp_cost": 3.21,
+   "max_pay": 69.74,
+   "p_hit": 0.0352,
+   "e_net": -0.75,
+   "cols": {
+    "S2": {
+     "p_hit": 0.052,
+     "e_net": 0.4
+    },
+    "S1b": {
+     "p_hit": 0.252,
+     "e_net": 13.8
+    },
+    "S1a": {
+     "p_hit": 0.073,
+     "e_net": 1.2
+    },
+    "S1c": {
+     "p_hit": 0.017,
+     "e_net": -2.1
+    },
+    "S3": {
+     "p_hit": 0.0,
+     "e_net": -3.0
+    },
+    "fine": {
+     "p_hit": 0.0,
+     "e_net": -3.0
+    }
+   }
+  },
+  {
+   "id": "N4",
+   "title": "BKR open-slot CARRIER: CIN ML W16 (CIN@IND) + 2 OPEN, re-aimed after 12/25",
+   "legs": "fixed W16 CIN; DEN beat BUF & S1 open -> DEN@NE + DEN v LAC; else GB alive -> SEA@CAR + SEA@LAR; else -> CAR v SEA + LAR v SEA",
+   "funding": "BKR BetPoints",
+   "bankroll": "off",
+   "week": 16,
+   "note": "",
+   "max_cost": 12.0,
+   "exp_cost": 12.0,
+   "max_pay": 67.35,
+   "p_hit": 0.2172,
+   "e_net": -2.46,
+   "cols": {
+    "S2": {
+     "p_hit": 0.47,
+     "e_net": 6.6
+    },
+    "S1b": {
+     "p_hit": 0.304,
+     "e_net": -0.6
+    },
+    "S1a": {
+     "p_hit": 0.444,
+     "e_net": 2.4
+    },
+    "S1c": {
+     "p_hit": 0.146,
+     "e_net": -5.0
+    },
+    "S3": {
+     "p_hit": 0.22,
+     "e_net": 1.7
+    },
+    "fine": {
+     "p_hit": 0.149,
+     "e_net": -4.7
+    }
+   }
+  },
+  {
+   "id": "L-731536472",
+   "title": "Legacy BKR 731536472 SIDE = DEN ML v BUF 12/25 (total spot later, WC/Div)",
+   "legs": "side W16 DEN; total before conf weekend (~50%)",
+   "funding": "legacy equity $77.01",
+   "bankroll": "off (legacy)",
+   "week": 16,
+   "note": "payout shown before the total; x1.909 at ~50% later",
+   "max_cost": 77.01,
+   "exp_cost": 61.76,
+   "max_pay": 178.05,
+   "p_hit": 0.3189,
+   "e_net": -4.98,
+   "cols": {
+    "S2": {
+     "p_hit": 0.337,
+     "e_net": -3.0
+    },
+    "S1b": {
+     "p_hit": 0.867,
+     "e_net": 82.0
+    },
+    "S1a": {
+     "p_hit": 0.958,
+     "e_net": 96.2
+    },
+    "S1c": {
+     "p_hit": 0.305,
+     "e_net": -10.0
+    },
+    "S3": {
+     "p_hit": 0.118,
+     "e_net": -36.6
+    },
+    "fine": {
+     "p_hit": 0.119,
+     "e_net": -36.5
+    }
+   }
+  },
+  {
+   "id": "L-731062665",
+   "title": "Legacy BKR 731062665 SIDE = SEA ML @LAR W18, only if the GB ladder is alive (else hold for playoffs)",
+   "legs": "side W18 SEA (conditional); total later",
+   "funding": "legacy equity $104.32",
+   "bankroll": "off (legacy)",
+   "week": 18,
+   "note": "replaces M6 two-side pair (rule: one side + one total)",
+   "max_cost": 104.32,
+   "exp_cost": 5.83,
+   "max_pay": 195.5,
+   "p_hit": 0.028,
+   "e_net": -0.35,
+   "cols": {
+    "S2": {
+     "p_hit": 0.638,
+     "e_net": 56.2
+    },
+    "S1b": {
+     "p_hit": 0.02,
+     "e_net": -1.2
+    },
+    "S1a": {
+     "p_hit": 0.026,
+     "e_net": -0.6
+    },
+    "S1c": {
+     "p_hit": 0.023,
+     "e_net": -0.8
+    },
+    "S3": {
+     "p_hit": 0.0,
+     "e_net": 0.0
+    },
+    "fine": {
+     "p_hit": 0.026,
+     "e_net": -1.1
+    }
+   }
+  },
+  {
+   "id": "N5",
+   "title": "Re-aim ladder from the reserve (W17, only if GB is dead after 12/25): CAR ML v SEA + LAR ML v SEA (SEA-out hedge)",
+   "legs": "W17 CAR v SEA + W18 LAR v SEA (2-leg DKP/BKR open; place before W17 kickoff)",
+   "funding": "DKP winnings / reserve",
+   "bankroll": "off (DKP)",
+   "week": 17,
+   "note": "",
+   "max_cost": 8.0,
+   "exp_cost": 5.44,
+   "max_pay": 37.41,
+   "p_hit": 0.1291,
+   "e_net": -0.61,
+   "cols": {
+    "S2": {
+     "p_hit": 0.0,
+     "e_net": 0.0
+    },
+    "S1b": {
+     "p_hit": 0.133,
+     "e_net": -0.6
+    },
+    "S1a": {
+     "p_hit": 0.124,
+     "e_net": -0.8
+    },
+    "S1c": {
+     "p_hit": 0.13,
+     "e_net": -0.6
+    },
+    "S3": {
+     "p_hit": 0.329,
+     "e_net": 6.3
+    },
+    "fine": {
+     "p_hit": 0.092,
+     "e_net": -2.0
+    }
+   }
+  }
+ ],
+ "alternatives": [
+  {
+   "id": "ALT-K-DEN16",
+   "title": "Kalshi DEN beats BUF 12/25 YES",
+   "stake": 20,
+   "price": "42c",
+   "payout_if_hit": 45.76,
+   "e_net": -1.82,
+   "cols": {
+    "S2": {
+     "p_hit": 0.401,
+     "e_net": -1.7
+    },
+    "S1b": {
+     "p_hit": 0.925,
+     "e_net": 22.3
+    },
+    "S1a": {
+     "p_hit": 0.993,
+     "e_net": 25.4
+    },
+    "S1c": {
+     "p_hit": 0.445,
+     "e_net": 0.4
+    },
+    "S3": {
+     "p_hit": 0.206,
+     "e_net": -10.6
+    },
+    "fine": {
+     "p_hit": 0.205,
+     "e_net": -10.6
+    }
+   }
+  },
+  {
+   "id": "ALT-K-BUF2-NO",
+   "title": "Kalshi BUF #2 seed or better NO (pays if BUF #3 or lower)",
+   "stake": 10,
+   "price": "13c",
+   "payout_if_hit": 72.51,
+   "e_net": -3.25,
+   "cols": {
+    "S2": {
+     "p_hit": 0.113,
+     "e_net": -1.8
+    },
+    "S1b": {
+     "p_hit": 1.0,
+     "e_net": 62.5
+    },
+    "S1a": {
+     "p_hit": 0.0,
+     "e_net": -10.0
+    },
+    "S1c": {
+     "p_hit": 0.0,
+     "e_net": -10.0
+    },
+    "S3": {
+     "p_hit": 0.0,
+     "e_net": -10.0
+    },
+    "fine": {
+     "p_hit": 0.0,
+     "e_net": -10.0
+    }
+   }
+  },
+  {
+   "id": "ALT-K-DENWEST",
+   "title": "Kalshi DEN wins AFC West YES",
+   "stake": 20,
+   "price": "66c",
+   "payout_if_hit": 29.6,
+   "e_net": -2.57,
+   "cols": {
+    "S2": {
+     "p_hit": 0.58,
+     "e_net": -2.8
+    },
+    "S1b": {
+     "p_hit": 0.843,
+     "e_net": 5.0
+    },
+    "S1a": {
+     "p_hit": 1.0,
+     "e_net": 9.6
+    },
+    "S1c": {
+     "p_hit": 0.31,
+     "e_net": -10.8
+    },
+    "S3": {
+     "p_hit": 0.493,
+     "e_net": -5.4
+    },
+    "fine": {
+     "p_hit": 0.488,
+     "e_net": -5.6
+    }
+   }
+  },
+  {
+   "id": "ALT-K-SEA-NO",
+   "title": "Kalshi SEA makes playoffs NO",
+   "stake": 10,
+   "price": "31c",
+   "payout_if_hit": 30.77,
+   "e_net": -0.25,
+   "cols": {
+    "S2": {
+     "p_hit": 0.287,
+     "e_net": -1.2
+    },
+    "S1b": {
+     "p_hit": 0.321,
+     "e_net": -0.1
+    },
+    "S1a": {
+     "p_hit": 0.312,
+     "e_net": -0.4
+    },
+    "S1c": {
+     "p_hit": 0.333,
+     "e_net": 0.2
+    },
+    "S3": {
+     "p_hit": 1.0,
+     "e_net": 20.8
+    },
+    "fine": {
+     "p_hit": 0.18,
+     "e_net": -4.5
+    }
+   }
+  },
+  {
+   "id": "ALT-K-GB-NO",
+   "title": "Kalshi GB makes playoffs NO (M6: not recommended)",
+   "stake": 20,
+   "price": "81c",
+   "payout_if_hit": 24.37,
+   "e_net": -0.29,
+   "cols": {
+    "S2": {
+     "p_hit": 1.0,
+     "e_net": 4.4
+    },
+    "S1b": {
+     "p_hit": 0.803,
+     "e_net": -0.4
+    },
+    "S1a": {
+     "p_hit": 0.808,
+     "e_net": -0.3
+    },
+    "S1c": {
+     "p_hit": 0.789,
+     "e_net": -0.8
+    },
+    "S3": {
+     "p_hit": 1.0,
+     "e_net": 4.4
+    },
+    "fine": {
+     "p_hit": 0.77,
+     "e_net": -1.2
+    }
+   }
+  },
+  {
+   "id": "ALT-BEO-DEN-AFC",
+   "title": "BEO DEN AFC champion +600 (12/15 capture)",
+   "stake": 10,
+   "price": "+600",
+   "payout_if_hit": 70.0,
+   "e_net": -4.46,
+   "cols": {
+    "S2": {
+     "p_hit": 0.082,
+     "e_net": -4.3
+    },
+    "S1b": {
+     "p_hit": 0.146,
+     "e_net": 0.2
+    },
+    "S1a": {
+     "p_hit": 0.176,
+     "e_net": 2.4
+    },
+    "S1c": {
+     "p_hit": 0.041,
+     "e_net": -7.1
+    },
+    "S3": {
+     "p_hit": 0.053,
+     "e_net": -6.3
+    },
+    "fine": {
+     "p_hit": 0.053,
+     "e_net": -6.3
+    }
+   }
+  }
+ ],
+ "book_before": {
+  "ev": -5.7,
+  "p_neg": 0.5453,
+  "bad_within": 36.5,
+  "e_in_S1": -131.6,
+  "e_fine": 61.2
+ },
+ "book_after_new_pieces": {
+  "ev": -13.2,
+  "p_neg": 0.6908,
+  "bad_within": 32.8,
+  "e_in_S1": -100.9,
+  "e_fine": 34.4
+ },
+ "book_after_incl_legacy": {
+  "ev": -18.5,
+  "p_neg": 0.6281,
+  "bad_within": 41.1,
+  "e_in_S1": -25.4,
+  "e_fine": -3.2
+ },
+ "new_stake_max": 62.6,
+ "new_stake_expected": 43.08,
+ "cash_max_by_week": {
+  "W15": 2.5,
+  "W16": 45.1,
+  "W17": 8.0,
+  "W18": 0.0
+ },
+ "recommended_w16": {
+  "gate": "Skip N1, N3 and the legacy 731536472 side if BUF beat CHI and DEN lost at LV in W15; M6 pieces follow the M6 W15 roll/stop table.",
+  "deadline": "Before each ticket's first leg: DEN-BUF Fri 12/25 1:30 PM PT; CIN@IND Sat 12/26 1:30 PM PT (first W16 game HOU@PHI Thu 12/24 5:15 PM PT).",
+  "tickets": [
+   {
+    "id": "N1",
+    "book": "BKR",
+    "stake": 20.0,
+    "funding": "BKR BetPoints (fallback BKR cash)",
+    "fixed": [
+     "DEN ML v BUF (W16)"
+    ],
+    "open_slots": 2,
+    "fills": {
+     "DEN beat BUF, S1 < 85%": [
+      "DEN ML @NE (W17)",
+      "DEN ML v LAC (W18)"
+     ],
+     "S1 >= 85%, GB alive": [
+      "SEA ML @CAR (W17)",
+      "SEA ML @LAR (W18)"
+     ],
+     "S1 >= 85%, GB dead": [
+      "CAR ML v SEA (W17)",
+      "LAR ML v SEA (W18)"
+     ]
+    },
+    "floor": "+125"
+   },
+   {
+    "id": "N3",
+    "book": "BKR",
+    "stake": 4.0,
+    "funding": "BKR BetPoints",
+    "fixed": [
+     "DEN ML v BUF (W16)"
+    ],
+    "open_slots": 2,
+    "fills": {
+     "DEN beat BUF": [
+      "MIA ML v BUF (W17)",
+      "DEN ML v LAC (W18); NYJ ML v BUF if DEN lost W17"
+     ]
+    },
+    "floor": "+125"
+   },
+   {
+    "id": "N4",
+    "book": "BKR",
+    "stake": 12.0,
+    "funding": "BKR BetPoints",
+    "fixed": [
+     "CIN ML @IND (W16)"
+    ],
+    "open_slots": 2,
+    "fills": {
+     "DEN beat BUF, S1 < 85%": [
+      "DEN ML @NE (W17)",
+      "DEN ML v LAC (W18)"
+     ],
+     "else GB alive": [
+      "SEA ML @CAR (W17)",
+      "SEA ML @LAR (W18)"
+     ],
+     "else GB dead": [
+      "CAR ML v SEA (W17)",
+      "LAR ML v SEA (W18)"
+     ]
+    },
+    "floor": "-549"
+   },
+   {
+    "id": "L-731536472",
+    "book": "BKR legacy",
+    "stake": 0.0,
+    "equity_at_risk": 77.01,
+    "fixed": [
+     "side: DEN ML v BUF (W16)"
+    ],
+    "open_slots": 1,
+    "fills": {
+     "later": [
+      "total, WC/Div or W17-18 model-edge"
+     ]
+    }
+   },
+   {
+    "id": "N5",
+    "book": "DKP/BKR",
+    "stake": 8.0,
+    "funding": "reserve (DKP winnings)",
+    "when": "W17 only if GB is dead after 12/25",
+    "legs": [
+     "CAR ML v SEA (W17)",
+     "LAR ML v SEA (W18)"
+    ]
+   }
+  ],
+  "m6": "Unchanged (Ticket A W15 $2.50; W16 opens LAR $2.60 / SEA-lite $6.50 if alive); its W18 legacy pair moves to 731062665 as one side (SEA ML @LAR) + a total."
+ },
+ "legacy_assignment": {
+  "731536472": "S1: side DEN ML v BUF 12/25; total later",
+  "731062665": "S2: side SEA ML @LAR W18 only if the M6 ladder is alive; else hold for playoffs",
+  "730888303": "playoff layer (postseason-only rule): totals WC/Div, side conference weekend",
+  "730737412": "playoff layer (postseason-only rule); override option MIA ML v BUF W17 (S1b)",
+  "731063264": "TOTAL only; no scenario (model-edge total W16-18 or WC)"
+ },
+ "rule_conflicts": [
+  "M6 W18 legacy pair = two sides (10-28 one-side-one-total rule) -> replaced",
+  "crown tickets 730888303/730737412 postseason-only -> not used W16-18 despite the 12/15 brief",
+  "731062665 mid-season slot meant for a very high-confidence leg; SEA@LAR ~51%",
+  "10-28 plan fills totals first, sides at conference weekend; this plan fills sides first",
+  "M6 can hold both sides of LAR@SEA in W16 (A2 SEA leg + LAR ladder)",
+  "CHI (book hedge side vs GB, $66) not taken: M6 conflict"
+ ]
+}
