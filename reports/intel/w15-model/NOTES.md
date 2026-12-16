@@ -17,6 +17,13 @@ SRS/YPP W1-14; FTN EPA/play from 2026-12-09-ftn-stats-iq; ADJ from nflverse PBP 
 | others | | | <=0.7 | | DEN@LV total +2.1 |
 
 Caveats before any card:
-- JAX@HOU and SF@LAC edges are mostly market-vs-model on QB/injury news the model doesn't see yet (Lawrence listed Q; SF@LAC went from LAC favored at open to SF -10.5 with Herbert not on the ESPN report). Verify news first; don't treat these as edges until then.
+- JAX@HOU edge is mostly market-vs-model on Lawrence (listed Q); verify after the Wed/Thu reports. SF@LAC: CORRECTED pass 3 - 'LAC favored at open' was a mislabeled feed; SF (12-1) opened -12.5/-13.5 at LAC (2-11) and the line FELL to -10.5 (WagerTalk: sharp money on LAC), total 46.5 -> 50.5. Herbert healthy. The SF edge is a genuine model-vs-market disagreement against a move, not hidden news.
 - S14 PLAY needs a 2+ pt edge vs BKR; BKR W15 game lines are not captured yet, so nothing here qualifies yet.
 - ADJ lines tagged NEW (BAL, NYG, PHI, ARI, DET) are first-pass Claude judgment; re-verify after the Wed/Thu practice reports.
+
+## Pass 3 (Claude Team 2, Tue 12/15 ~5:15 PM PT; Andy chose to run it Tuesday instead of Wed PM)
+- AN 16/16 games, 14 picks, 0 props (unchanged). Articles 211 indexed, 0 new saved; classify/primer unchanged (146 trends / 51 systems). No new W15 prop articles -> manual file still 2 props; build-player-props-intel rerun: total_props=2.
+- DK market re-pulled 01:16Z (dk-lines-2026-12-15-1716.json, ESPN WSH->WAS mapped): zero line/total/juice moves vs 1657. Fair lines rerun on it: 0 field diffs (fair-lines-w15-tue1215.json meta now points at 1716).
+- ESPN status re-pulled 01:09Z (source-evidence/espn-status-w15-tue1710.json, not committed): no QB status change. Q: Lawrence, Mahomes, Beck, DeVito; Maye OUT; Herbert not listed. ADJ unchanged. Wednesday practice reports not out yet -> ADJ re-verify still owed Wed/Thu.
+- BKR W15 game lines NOT captured: BKR Chrome (9222) is logged out (diag data/generated/props/diagnostics/bkr-board-timeout-2026-12-16T01-11-50-847Z). Andy must sign in, then rerun.
+- SC week-15 sheet NOT posted: weekly_lines_table.php shows all 16 games at line 0 (raw in scratch/sc-w15-raw.html). TNF = SF@LAC Thu; SEA@PHI and CHI@BUF Sat.
