@@ -12,13 +12,13 @@
   "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. HEDGE: GB miss (CHI beats GB) + BUF-seed continuation. Prices ESTIMATED.",
   "legs": [
    {
-    "game": "GB",
+    "game": "GB @ CHI",
     "kind": "ml",
     "team": "CHI",
     "price": "-209"
    },
    {
-    "game": "LAC",
+    "game": "LAC @ DEN",
     "kind": "ml",
     "team": "DEN",
     "price": "-418"
@@ -38,13 +38,13 @@
   "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. HEDGE: BUF loses the #1 seed (DEN beats BUF, DEN wins W18). Prices ESTIMATED.",
   "legs": [
    {
-    "game": "BUF",
+    "game": "BUF @ DEN",
     "kind": "ml",
     "team": "DEN",
     "price": "+131"
    },
    {
-    "game": "LAC",
+    "game": "LAC @ DEN",
     "kind": "ml",
     "team": "DEN",
     "price": "-418"
@@ -64,7 +64,7 @@
   "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. CARRY: JAX @DAL (hedge side; model .66 vs market .62). Prices ESTIMATED.",
   "legs": [
    {
-    "game": "DAL",
+    "game": "JAX @ DAL",
     "kind": "ml",
     "team": "JAX",
     "price": "-183"
@@ -84,13 +84,13 @@
   "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. CARRY: CIN @IND + SF @KC (both hedge sides). Prices ESTIMATED.",
   "legs": [
    {
-    "game": "IND",
+    "game": "CIN @ IND",
     "kind": "ml",
     "team": "CIN",
     "price": "-500"
    },
    {
-    "game": "KC",
+    "game": "SF @ KC",
     "kind": "ml",
     "team": "SF",
     "price": "-152"
