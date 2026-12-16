@@ -9,20 +9,20 @@ Tiebreaker = CFP final total, currently 48; EDITABLE until Mon 1/25 4:30 PM PT (
 | # | Bowl | Pick | Pts | Result | Earned | Read |
 |---|---|---|---|---|---|---|
 | 1 | Celebration | South Carolina State | 38 | LOST (PVAMU 51-34) | 0 | 12/14 review |
-| 2 | Salute to Veterans | Tulsa | **25 on ESPN** (S4 file says 23) | in progress: Tulsa 21-20, Q4 13:29 | — | 12/15 17:11 PT |
+| 2 | Salute to Veterans | Tulsa | 25 | in progress: Tulsa 21-20, Q4 13:29 | — | 12/15 17:11 PT |
 | 3 | Frisco Classic | North Texas | 43 | kicks 6:00 PM PT 12/15 | — | — |
 Running total: 0 of 38 decided. FBS finals: .../college-football/scoreboard?seasontype=3&week=1&groups=80&limit=200
 
-## CURRENT CARD = S4 — ENTERED ON ESPN by Andy 12/15 (whole card)
-- Files: reports/cfb-bowls/bowl-mania-2026-card-s4.md + data/pickem/cfb-bowl-mania-2026-card-s4.json (12/14 20:39 PT DK lines).
+## CURRENT CARD = S4e (S4 as entered; verified on ESPN 12/15 17:40 PT)
+- Card of record: data/pickem/cfb-bowl-mania-2026-card-s4e.json (= S4 with #2 Tulsa 25, #42 Memphis 23). S4 files (12/14 20:39 PT DK lines) are the basis.
 - Flyers: Baylor 1 (#37), Stanford 2 (#17), Louisiana 14 (#15), Clemson 11 (#29). Hedge bank --pts "45:44,46:4,47:24".
-- !! ESPN entry != S4 (read signed-in 12/15 17:25 PT): built by ESPN "Betting Favorites" autofill, partly edited. 30 open games differ (5 pick flips: #17 #38 #39 #45 #47). Target = S4 with #2 Tulsa 25 + #42 Memphis 23. Change list: reports/cfb-bowls/espn-vs-s4-20261215.md. Andy to edit; re-read ESPN to verify before trusting S4 as entered.
-- Line-driven S4 switches NOT yet news-checked (lock 12/26+): #21 Northwestern 3, #36 USC 5, #42 Memphis 25.
+- VERIFIED 12/15 17:40 PT (ESPN entry API, signed in, read-only): ESPN = S4 on all 47 except #2 Tulsa 25 / #42 Memphis 23 (swapped; Tulsa was locked). Tiebreaker 48. Earlier the entry was ESPN "Betting Favorites" autofill; Andy fixed it 12/15 17:25-17:40 (log: reports/cfb-bowls/espn-vs-s4-20261215.md).
+- Line-driven S4 switches NOT yet news-checked (lock 12/26+): #21 Northwestern 3, #36 USC 5, #42 Memphis 23.
 - Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn data/pickem/odds/monitor/card-input-latest.json --captured "<ts>" --field 27 --force "37:Baylor,15:Louisiana,29:Clemson,17:Stanford" --pts "45:44,46:4,47:24" --locked data/pickem/odds/monitor/locked-latest.json --tag sN
 
 ## LINE MONITOR — FIXED 12/15 (Andy OK'd)
 - cfb-bowl-card.mjs keeps started games (row stamped at kickoff); --locked now works (was silently ignored: lib uppercased keys).
-- Monitor writes data/pickem/odds/monitor/locked-latest.json (started games at card-of-record pick/pts) and passes --locked; default --card = S4.
+- Monitor writes data/pickem/odds/monitor/locked-latest.json (started games at card-of-record pick/pts) and passes --locked; default --card = S4e.
 - Just run: node scripts/pickem/cfb-bowl-line-monitor.mjs  (in the cloud/VM shell prefix NODE_USE_ENV_PROXY=1). Windows schedule unchanged.
 - Run 12/15 17:11 PT: 1 pivot, #42 Memphis 25 -> 35 (Memphis 45% open -> 70% now). Other moves ±1 pt. Report: reports/cfb-bowls/line-monitor-latest.md.
 
