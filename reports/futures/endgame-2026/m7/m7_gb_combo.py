@@ -7,7 +7,8 @@ W = np.load(os.path.join(R, 'scratch/m7-worlds.npz')); V = W['V'].astype(float);
 ch = [np.load(f) for f in sorted(glob.glob(os.path.join(H, 'm2/sim/chunk-[1-4].npz')))]
 S = np.concatenate([c['seeds'] for c in ch]); HS = np.concatenate([c['home_sign'] for c in ch]); N = len(S)
 GP = json.load(open(os.path.join(H, 'm2/game-probs.json')))['games']; HN = json.load(open(os.path.join(M7, 'hedge-network.json'))); LG = HN['legs']
-LP = json.load(open(os.path.join(M7, 'legacy-sides-plan.json')))['plan']; book = json.load(open(os.path.join(M7, 'live-book.json')))['book']
+VAR = os.environ.get('LEGACY_VARIANT', ''); SUF = f'-{VAR}' if VAR else ''
+LP = json.load(open(os.path.join(M7, f'legacy-sides-plan{SUF}.json')))['plan']; book = json.load(open(os.path.join(M7, 'live-book.json')))['book']
 def won(t, wk):
     k = [i for i, g in enumerate(GP) if g['week'] == wk and t in (g['home'], g['away'])][0]; return HS[:, k] == (1 if GP[k]['home'] == t else -1)
 def dec(t, wk):
@@ -50,5 +51,5 @@ for nm, m in ST.items():
 out = dict(gb_stake=round(sgb, 2), rows=rows, fgb=dict(stake=40, equity_into_playoffs=round(fgb_eq, 2), p_alive=round(float(fgb_alive.mean()), 3), p_alive_given_gb_in=round(float(fgb_alive[gbin].mean()), 3),
            p_gb_in_given_alive=round(float(gbin[fgb_alive].mean()), 3), p_placed=round(float(openF.mean()), 3)),
            a_ticket=dict(p_hit_if_gb_loses_to_chi=round(float((per['731536472'] > 0)[lossCHI].mean()), 3), pays=round(float(per['731536472'].max()), 2)))
-json.dump(out, open(os.path.join(M7, 'gb-combo.json'), 'w'), indent=1)
+json.dump(out, open(os.path.join(M7, f'gb-combo{SUF}.json'), 'w'), indent=1)
 print('GB stake', out['gb_stake']); [print(r) for r in rows]; print(out['fgb']); print(out['a_ticket'])

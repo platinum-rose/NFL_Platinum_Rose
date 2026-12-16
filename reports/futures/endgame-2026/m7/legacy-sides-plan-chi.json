@@ -1,0 +1,178 @@
+{
+ "plan": [
+  {
+   "ticket": "731536472",
+   "equity": 77.01,
+   "aim": "HEDGE: GB miss (CHI beats GB) + BUF-seed continuation",
+   "legs": [
+    {
+     "leg": "CHI ML v GB W16",
+     "p": 0.688,
+     "dec": 1.407,
+     "am": "-246",
+     "src": "Kalshi"
+    },
+    {
+     "leg": "DEN ML v LAC W18",
+     "p": 0.784,
+     "dec": 1.239,
+     "am": "-418",
+     "src": "model"
+    }
+   ],
+   "payout_if_hit": 134.25,
+   "p_hit": 0.479,
+   "e_pay": 64.3,
+   "e_pay_given": {
+    "S1": 70.0,
+    "S1b": 70.0,
+    "GB_out": 73.0,
+    "S3": 69.0,
+    "fine": 28.0
+   }
+  },
+  {
+   "ticket": "731062665",
+   "equity": 104.32,
+   "aim": "HEDGE: BUF loses the #1 seed (DEN beats BUF, DEN wins W18)",
+   "legs": [
+    {
+     "leg": "DEN ML v BUF W16",
+     "p": 0.411,
+     "dec": 2.307,
+     "am": "+131",
+     "src": "Kalshi"
+    },
+    {
+     "leg": "DEN ML v LAC W18",
+     "p": 0.784,
+     "dec": 1.239,
+     "am": "-418",
+     "src": "model"
+    }
+   ],
+   "payout_if_hit": 298.19,
+   "p_hit": 0.312,
+   "e_pay": 93.0,
+   "e_pay_given": {
+    "S1": 230.0,
+    "S1b": 230.0,
+    "GB_out": 93.0,
+    "S3": 92.0,
+    "fine": 39.0
+   }
+  },
+  {
+   "ticket": "731063264",
+   "equity": 401.68,
+   "aim": "CARRY: JAX @DAL (hedge side; model .66 vs market .62)",
+   "legs": [
+    {
+     "leg": "JAX ML @ DAL W16",
+     "p": 0.627,
+     "dec": 1.54,
+     "am": "-185",
+     "src": "Kalshi"
+    }
+   ],
+   "payout_if_hit": 618.59,
+   "p_hit": 0.66,
+   "e_pay": 408.0,
+   "e_pay_given": {
+    "S1": 430.0,
+    "S1b": 491.0,
+    "GB_out": 408.0,
+    "S3": 404.0,
+    "fine": 401.0
+   }
+  },
+  {
+   "ticket": "730888303",
+   "equity": 312.64,
+   "aim": "CARRY: DEN @LV W15 + DET v NYG (both hedge sides)",
+   "legs": [
+    {
+     "leg": "DEN ML @ LV W15",
+     "p": 0.732,
+     "dec": 1.325,
+     "am": "-308",
+     "src": "Kalshi"
+    },
+    {
+     "leg": "DET ML v NYG W16",
+     "p": 0.73,
+     "dec": 1.329,
+     "am": "-304",
+     "src": "Kalshi"
+    }
+   ],
+   "payout_if_hit": 550.54,
+   "p_hit": 0.463,
+   "e_pay": 254.9,
+   "e_pay_given": {
+    "S1": 299.0,
+    "S1b": 292.0,
+    "GB_out": 259.0,
+    "S3": 261.0,
+    "fine": 221.0
+   }
+  },
+  {
+   "ticket": "730737412",
+   "equity": 238.9,
+   "aim": "GB-GAP: CHI v GB + CIN @IND",
+   "legs": [
+    {
+     "leg": "CHI ML v GB W16",
+     "p": 0.688,
+     "dec": 1.407,
+     "am": "-246",
+     "src": "Kalshi"
+    },
+    {
+     "leg": "CIN ML @ IND W16",
+     "p": 0.815,
+     "dec": 1.194,
+     "am": "-515",
+     "src": "Kalshi"
+    }
+   ],
+   "payout_if_hit": 401.34,
+   "p_hit": 0.447,
+   "e_pay": 179.3,
+   "e_pay_given": {
+    "S1": 182.0,
+    "S1b": 200.0,
+    "GB_out": 203.0,
+    "S3": 196.0,
+    "fine": 79.0
+   }
+  }
+ ],
+ "summary": {
+  "equity": 1134.55,
+  "e_proceeds_market_prices": 1075.6,
+  "e_proceeds": 999.5,
+  "p_zero": 0.056,
+  "book_alone": {
+   "all": -6.0,
+   "S1": -132.0,
+   "S1b": -168.0,
+   "GB_out": -52.0,
+   "GB_in": 190.0,
+   "fine": 246.0
+  },
+  "book_plus_legacy": {
+   "all": -141.0,
+   "S1": -55.0,
+   "S1b": -20.0,
+   "GB_out": -151.0,
+   "GB_in": -97.0,
+   "fine": -121.0
+  },
+  "sd_alone": 131.0,
+  "sd_with": 469.0,
+  "p_neg_alone": 0.545,
+  "p_neg_with": 0.578
+ }
+}

@@ -28,6 +28,9 @@ PLAN = [('731536472', 77.01, 'HEDGE: GB miss (CHI beats GB) + BUF-seed continuat
         ('731063264', 401.68, 'CARRY: JAX @DAL (hedge side; model .66 vs market .62)', [('JAX', 16)]),
         ('730888303', 312.64, 'CARRY: DEN @LV W15 + DET v NYG (both hedge sides)', [('DEN', 15), ('DET', 16)]),
         ('730737412', 238.90, 'CARRY: CIN @IND + SF @KC (both hedge sides)', [('CIN', 16), ('SF', 16)])]
+VAR = os.environ.get('LEGACY_VARIANT', '')  # 'chi': 730737412 -> CHI ML v GB W16 + CIN ML @IND W16 (decision 1 test)
+if VAR == 'chi': PLAN[4] = ('730737412', 238.90, 'GB-GAP: CHI v GB + CIN @IND', [('CHI', 16), ('CIN', 16)])
+SUF = f'-{VAR}' if VAR else ''
 rows = []; P = np.zeros(N)
 for tk, eq, aim, legs in PLAN:
     pr = [price(t, w) for t, w in legs]; hit = np.ones(N, bool)
@@ -41,6 +44,6 @@ summ = dict(equity=round(tot, 2), e_proceeds_market_prices=round(mk, 1), e_proce
             book_alone={k: round(float(V[m].mean()), 0) for k, m in (('all', np.ones(N, bool)), ('S1', S1), ('S1b', S1b), ('GB_out', GBout), ('GB_in', gbin), ('fine', fine))},
             book_plus_legacy={k: round(float(X[m].mean()), 0) for k, m in (('all', np.ones(N, bool)), ('S1', S1), ('S1b', S1b), ('GB_out', GBout), ('GB_in', gbin), ('fine', fine))},
             sd_alone=round(float(V.std()), 0), sd_with=round(float(X.std()), 0), p_neg_alone=round(float((V < 0).mean()), 3), p_neg_with=round(float((X < 0).mean()), 3))
-json.dump(dict(plan=rows, summary=summ), open(os.path.join(M7, 'legacy-sides-plan.json'), 'w'), indent=1)
+json.dump(dict(plan=rows, summary=summ), open(os.path.join(M7, f'legacy-sides-plan{SUF}.json'), 'w'), indent=1)
 for r in rows: print(r['ticket'], r['equity'], ' + '.join(f"{x['leg']} {x['am']}({x['src']})" for x in r['legs']), '| pays', r['payout_if_hit'], 'p', r['p_hit'], 'E', r['e_pay'], r['e_pay_given'])
 print(summ)

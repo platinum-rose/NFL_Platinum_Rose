@@ -44,5 +44,13 @@ Script m7/m7_legacy_sides.py -> legacy-sides-plan.json (40k worlds, exact for ev
 | GB 3-1, misses | 22.3% | -215 | +162 | -7.1 | -116 | -177 |
 | GB 2-2 or worse, misses | 57.7% | -215 | +164 | -6.0 | -98 | -156 |
 - Only shared game with opposite sides: GB@CHI 12/25 (M6 GB, legacy 731536472 CHI): they pay in opposite GB worlds, never both. DET legs agree (M6 W15 DET @MIN, legacy DET v NYG). SEA/LAR legs are M6-only.
-- Gap: GB 3-1 and misses (22%) is the worst world; M6 needs 4-0 and 731536472 only covers a loss to CHI. Option: move 730737412 to CHI v GB + CIN @IND (~$424 if both win) to recover the GB stake when GB loses at CHI; costs ~$190 of carry in worlds where GB beats CHI.
-- January: in GB-in worlds the legacy fills return ~$962 on average by 12/28 -> that cash is the GB-road hedge fund. An F-GB carrier (GB v DET W18 + 1 OPEN) is not worth it: it is a bet on GB, which the book already holds.
+- Gap: GB 3-1 and misses (22%) is the worst world; M6 needs 4-0 and 731536472 only covers a loss to CHI. The switch below was tested and REJECTED.
+- January: in GB-in worlds the legacy fills return ~$950 (12/16 prices) on average by 12/28 -> that cash is the GB-road hedge fund. An F-GB carrier (GB v DET W18 + 1 OPEN) is not worth it: it is a bet on GB, which the book already holds.
+
+## M7d decision 1 (12/16 1:15 PM PT): 730737412 stays CIN @IND + SF @KC (Andy: keep)
+Tested: 730737412 -> CHI ML v GB 12/25 + CIN @IND (LEGACY_VARIANT=chi -> legacy-sides-plan-chi.json, gb-combo-chi.json). Combined E by GB world, keep vs switch:
+GB makes it +13 vs -88 | GB 4-0 misses +37 vs -142 | GB 3-1 misses -193 vs -244 | GB 2-2 or worse -173 vs -120. All-worlds E equal (-123).
+Why it fails: in GB 3-1-miss worlds GB beat CHI 55% of the time, so the CHI leg dies there; the switch only helps 2-2-or-worse and stacks $316 of equity on GB@CHI.
+Re-priced from Kalshi 20261216-1310 (book = mid + 4.5% hold, ESTIMATED; BKR prices not captured): CHI v GB -246 (was -209; CHI 69/70 from 65/67), SF @KC -168 (was -152),
+CIN @IND -515, JAX @DAL -185, DEN v BUF +131, DET v NYG -304. E back $1,075 (mkt) / $1,002 (model). Combined by GB world now +13 / +37 / -193 / -173.
+FIRST FILL (before Sun 12/20 kickoff): 730888303 spot 1 = DEN ML @ LV. Kalshi DEN 72/73 (fair ~-273); expected BKR ~-300/-310; FLOOR -330 (worse = skip and tell the futures lane).
