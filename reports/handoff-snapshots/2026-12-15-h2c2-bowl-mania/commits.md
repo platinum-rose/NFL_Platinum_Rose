@@ -1,0 +1,93 @@
+# Commits since 2026-12-09 America/Los_Angeles (oldest first; times America/Los_Angeles)
+
+On `claude/w5-prop-cards-2026-10-11`; remote main `a51940d`; HEAD `3109b32d`.
+
+- `b81d13ec` 2026-12-09 07:26:35 -0800 — Antigravity W14 pass 1 prompt: regenerate for Wed 12/9 (lookback to Sat 12/5)
+- `b658ee7a` 2026-12-09 15:40:05 -0800 — W14 lane 3b-Wed: Antigravity pass1/1b post-check, Wed fair lines (ATL/DET ADJ), pickem rebuild on BOL Wed odds, STATE
+- `51578542` 2026-12-09 15:46:23 -0800 — W14 lane 4 TNF MIN@NE: SC dry-run (all 0), BKR login/BOL CDP blocked, TNF roster vet + availability, S14 MIN@NE fail / DET slot on Tue BKR, STATE
+- `edaed2e5` 2026-12-09 18:15:03 -0800 — W14 lane 4 eve: BKR capture via 9223 (15/15), BOL pregate 350 rows, fair lines wed1814 vs live BKR (MIN@NE edge 0; DET -9 edge 2.8; MIA +16 edge 2.1), STATE
+- `827655fb` 2026-12-09 18:29:26 -0800 — STATE: FTN latest capture is through W12; Andy approved W14 FTN pull
+- `7f020e1f` 2026-12-09 18:55:49 -0800 — W14 FTN pull: Stats IQ 39/39 thru W13 (GP 13) via 9223 CDP, FTN context week 14, fair lines wed-ftn14 (MIN@NE -0.2, DET -9 edge 2.9, MIA +16 edge 1.5), STATE
+- `f534d495` 2026-12-09 20:02:22 -0800 — W14 pickem re-run on BKR 12/9 6:10 PM + BOL 6:08 PM (15/15): same sides, 0 flips; conf swaps CAR/SF, KC/LV, BUF/PHI; STATE
+- `004fd439` 2026-12-09 21:26:30 -0800 — BKR 9222 signed in: cron-bkr-scrape 15/15 (9:21 PM PT) gamelines; DET -9/MIA +16/NE +4.5 unchanged, SEA -7.5; STATE
+- `85eddb42` 2026-12-09 22:10:07 -0800 — W14 refresh: team dossiers (FTN thru W13, availability 12/9 23:30Z) + article intel review (202 articles thru 12/9 8:47 PM); STATE
+- `3b8ed35c` 2026-12-09 22:37:09 -0800 — docs(design): betbig.ai teardown report + STATE (Team 2 BETBIG lane)
+- `3bd04f6a` 2026-12-09 22:50:26 -0800 — docs(design): betbig teardown part 2 - gated pages findings + STATE
+- `b4684e2a` 2026-12-09 23:02:27 -0800 — docs(design): betbig teardown part 2b - Cook a parlay + Intel run
+- `b793b976` 2026-12-09 23:07:22 -0800 — docs(design): drop betbig mobile pass per Andy
+- `e3cdf622` 2026-12-09 23:26:03 -0800 — Team dossiers: commit 2026-w09..w11, w13, w14 (w12 never built); STATE push note
+- `0468d2cc` 2026-12-09 23:32:29 -0800 — feat(odds): price movement from our own BKR/BEO/DKP/Kalshi/Polymarket captures
+- `0d3b1c4f` 2026-12-10 00:25:57 -0800 — Pool standings thru W13 (Kenny's 19/54, Duma 23/93, BUK BUK 126 vs 132) + STATE
+- `3dd705f0` 2026-12-10 00:30:19 -0800 — CFB Bowl Mania 2026 S2: ESPN ML/public snapshot, intel report, lane STATE + STATE.md pointer
+- `c8b9f0f5` 2026-12-10 00:53:11 -0800 — feat(intel): price movement in Master Intel + BEO/DKP/Kalshi capture fixes
+- `701576d5` 2026-12-10 00:57:05 -0800 — CFB Bowl Mania 2026 S3: cfb-bowl-card.mjs wrapper, ranked contrarian card, bracket-path CFP probs, line-move notes, lane STATE
+- `d47efa12` 2026-12-10 01:02:21 -0800 — CFB Bowl Mania 2026 S3b: card re-run for a ~27-entry field (near-chalk), lane STATE
+- `dae8b7ec` 2026-12-10 01:24:59 -0800 — CFB Bowl Mania: 2024 group (RIP Super Spreadsheet) picks grid + review, lane STATE
+- `a0a1d4c4` 2026-12-10 01:27:58 -0800 — docs(runbook): commit §3a Props Lab matchup rules + RB1 TD coverage gate
+- `8c858e69` 2026-12-10 01:32:47 -0800 — CFB Bowl Mania: 2025 group picks grid + two-year group review, lane STATE
+- `4bba3553` 2026-12-10 01:45:21 -0800 — CFB Bowl Mania: underdog research notes (Baylor, SDSU, Louisiana)
+- `5bf68c82` 2026-12-10 01:58:07 -0800 — CFB Bowl Mania: S3c card (Baylor/Louisiana low-point flyers, --force), ESPN-API line monitor + Windows task registration, baseline snapshot, lane STATE
+- `de98015c` 2026-12-10 02:11:01 -0800 — feat(intel): Props Lab "what would it take" (A9) + break-even/same-line shop (A10)
+- `1695846b` 2026-12-10 02:12:04 -0800 — STATE: push status (origin 8c858e69; A9/A10 de98015c not pushed)
+- `4d67d21d` 2026-12-10 02:14:24 -0800 — CFB Bowl Mania: lane STATE lists scheduled review check-ins
+- `c979324a` 2026-12-10 02:19:01 -0800 — CFB Bowl Mania: S3d card with endgame hedge bank (--pts), season plan + endgame playbook, monitor defaults to S3d
+- `b2cfa9b6` 2026-12-10 02:19:51 -0800 — fix(intel): Gun to my head props back in their Props Lab categories
+- `f136cce1` 2026-12-10 02:25:47 -0800 — CFB Bowl Mania: lane STATE lists endgame check-ins
+- `58b51033` 2026-12-10 07:28:35 -0800 — STATE: pushed to origin b2cfa9b6
+- `6d0da7a3` 2026-12-10 13:14:13 -0800 — Futures ledger: BEO promo cash 11/20-12/06 (+46.59, 14 txns) as available_futures_funding beo-promos-2026-11-20; STATE
+- `494068b9` 2026-12-10 13:14:40 -0800 — STATE: futures promo cash 46.59 logged (6d0da7a3); deploy in fresh futures session
+- `e26dac32` 2026-12-10 14:38:51 -0800 — Futures deploy: BEO promo pot $49.45 -> SF-KC $35 @+900 + SF-BUF $14.45 @+750 (ticket 1023085078); Kalshi bonus marked spent; m5 analysis; STATE
+- `f4d1c2dc` 2026-12-10 14:46:08 -0800 — Futures: Bills free-bet $17.39 -> SF-KC $17.39 @+900 (BEO 1023086560, bankroll-exempt); all promo funding deployed; STATE
+- `ef98b360` 2026-12-10 15:55:05 -0800 — W14 TNF MIN@NE island ladder proposed (T1/T2/T3 in ai-proposals 2026-w14); lane notes; STATE
+- `542c6592` 2026-12-10 16:53:32 -0800 — W14 TNF: log Andy's DKP 6-pick combo MIN@NE (+20% boost, $9.98 -> $505.60) PENDING; STATE
+- `ff6385ad` 2026-12-10 16:57:09 -0800 — W14 TNF: log Andy's BKR 5-leg SGP #743035144 MIN@NE ($25 @+1972) PENDING; STATE
+- `c47d843b` 2026-12-10 17:04:05 -0800 — W14 TNF: log Andy's BKR 2-leg SGP #743035812 MIN@NE (U41 + MIN ML, $30 @+151) PENDING; STATE
+- `56d88e5d` 2026-12-10 17:06:47 -0800 — W14: log Andy's BKR 8-team open-spot parlay #743036021 ($20 @+5678 locked, 2 open) PENDING; STATE
+- `aef9d8e1` 2026-12-10 17:12:18 -0800 — W14: log Andy's BKR 9-team open-spot parlay #743036757 ($15 @+8804 locked, 2 open) PENDING; STATE
+- `40d133fb` 2026-12-10 17:23:22 -0800 — W14 TNF: log Andy's BEO 8-leg prop parlay #1023118435 MIN@NE ($2.55 to win $313.65) PENDING; STATE
+- `55e7123a` 2026-12-10 18:36:34 -0800 — STATE: TNF lane closed (6 tickets logged); next lane = W14 Sunday+MNF DKP stacks before Andy travels
+- `ad4f42ea` 2026-12-10 20:30:07 -0800 — W14 Sun: log Andy's DKP 8-pick ($10 -> $712) PENDING; DKP stack proposals A-I + notes
+- `ba96b773` 2026-12-10 20:42:35 -0800 — W14 Sun DKP lane: cross-game stacks S1-S5, R1-R4 + weather/def notes; STATE
+- `1f5165dc` 2026-12-10 20:46:16 -0800 — STATE: next lane = W14 data capture (pbp W13, FTN, DKP props, missing captures) before stacks
+- `5c9144ed` 2026-12-10 20:56:20 -0800 — CFB Bowl Mania: S3e card on 12/10 20:55 lines (Louisiana now fav), monitor compares vs S3e, lane STATE
+- `03abea58` 2026-12-10 21:03:39 -0800 — W14 data capture lane: nflverse thru W13, runbook s5 refresh, leg screens, re-scored DKP stacks (T1-T3 new, S1-S5 superseded); STATE
+- `9bc9093e` 2026-12-10 21:04:12 -0800 — STATE: W14 capture lane cleanup (dedupe next step, push status)
+- `b7de1c74` 2026-12-10 21:15:31 -0800 — W14 DKP T1/T3: day windows only (drop SNF BUF@GB); leg_screen --mine-markets
+- `0627023c` 2026-12-11 01:02:33 -0800 — W14 DKP U1-U4: Andy's 7-pick with Hall alternates (Diggs/M. Taylor/J. Williams) on DKP feed prices; leg_screen fixes
+- `201bf05d` 2026-12-11 01:03:05 -0800 — STATE: DKP price source note
+- `bf8ac936` 2026-12-11 02:03:56 -0800 — W14 DKP W1: Andy's 6-pick after DKP maintenance pulls (+Herbert INT, +Hubbard TD)
+- `dd5508c3` 2026-12-11 02:10:05 -0800 — W14 DKP W2: W1 + restored legs (Charbonnet/M. Taylor/Diggs), 9 legs promo
+- `7f4d22c1` 2026-12-11 07:26:38 -0800 — W14 Sun: log Andy's DKP 9-pick ($10 -> $554, 1.7%) PENDING; mobile tracker rebuilt
+- `e947bb53` 2026-12-11 07:29:46 -0800 — W14 DKP X1/X2 follow-up stacks (cash-legal, DKP feed prices)
+- `fa1f7659` 2026-12-11 07:30:19 -0800 — STATE: DKP 9-pick placed + X1/X2
+- `3a127546` 2026-12-11 07:35:27 -0800 — CFB Bowl Mania: S3f card (Clemson/Stanford/Ole Miss), Action Network article intel, Antigravity CFB podcast prompt, monitor -> S3f
+- `98920962` 2026-12-11 07:39:38 -0800 — W14 Sun: log Andy's DKP 6-pick X1 ($10 -> $276, 3.4%) PENDING; mobile tracker rebuilt
+- `31ed7355` 2026-12-11 07:44:20 -0800 — W14 DKP hybrid stacks H1-H5 (~30-1, all categories)
+- `55a091c2` 2026-12-11 08:07:48 -0800 — W14 Sun: log Andy's DKP 6-pick H1 ($9.99 -> $390, 2.4%) PENDING; mobile tracker rebuilt
+- `d38fdbe4` 2026-12-12 10:10:54 -0800 — STATE: close W14 DKP lane; next = Saturday intel + synthesis + card
+- `54a710ed` 2026-12-12 10:44:40 -0800 — W14 Sat intel: BKR/BEO 12/12 captures, SC lines, weather, pull+queues, gate manual rows; Stevenson seed CHI->MIA; BEO Yrads parser fix; STATE
+- `355ed1a6` 2026-12-12 11:39:38 -0800 — W14 Sat intel browser: E2 Grok threads (11 rows, CSV local), E8 local bookmark digest, E9 media queue (0 pending); W14 Grok prompt rebuilt; queues+backfill rebuilt; gate RED 3 (E10, S2, M-qb); STATE
+- `8554a3bc` 2026-12-12 12:08:07 -0800 — STATE: W14 Grok rows loaded (plain insert, 11 rows), pull/queues rebuilt, gate RED 3 (E10, S2, M-qb)
+- `42da469f` 2026-12-12 15:02:51 -0800 — Cleanup: commit pending worktree work (1418 new + 173 modified text files <=1 MB; code, docs, handoffs, reports, curated data)
+- `59cd029c` 2026-12-12 15:07:27 -0800 — STATE: record cleanup commit 42da469f + main-index staged-deletion note
+- `83d0fddc` 2026-12-12 15:09:24 -0800 — W14 Sat synthesis + card: MIA QB closed (McCord; Willis not activated), card proposals BKR+BEO (4 PR singles, Morning/Afternoon, SC five, BEO 4-leg, SNF ladder), roster vet --card PASS, gate RED 2 (E10, S2); STATE
+- `a5745d00` 2026-12-12 15:10:08 -0800 — STATE: W14 Sat synthesis lane closed; note cleanup commits 42da469f/59cd029c and stray index.lock
+- `6cb5c623` 2026-12-12 16:59:10 -0800 — W14 SuperContest intel: AI five + 3 alternates (CLE, JAX, KC) with Pitch/Pushback; W13 review row (official 3-2, AI 3-2); projections-only narratives stub; sc_review trims trend blurbs from expert selections; SC gate FAIL 4 = standings only
+- `c3ca8749` 2026-12-12 16:59:50 -0800 — STATE: W14 SC Intel built; standings capture is the last gate item
+- `bbedbdc6` 2026-12-12 17:23:48 -0800 — W14 card repriced on 5:14 PM BKR re-capture (CHI -17, KC@CIN 48.5); ATD 7-leg + First TD 3-leg added; MIA +17 on SC ticket; Andy waived gate E10/S2; roster vet PASS 15 legs
+- `78e4afa1` 2026-12-12 17:38:16 -0800 — Mobile Live Tracker: live layer re-grades open legs from ESPN CDN box scores via the viewer Firecrawl connector (artifact mcp capability; 4.5-min auto refresh while visible, Live refresh button, 450 reads/day cap, finals cached per device); generator functions serialized so live = baked grading; harness agrees 82/82 settled W13 legs; DOCTYPE + claude:search meta
+- `b3aeb036` 2026-12-12 17:38:54 -0800 — STATE: live-updating mobile tracker + tonight placement plan
+- `0e7d0963` 2026-12-12 17:41:03 -0800 — STATE: rewrite for tonight placement + live tracker load flow (session close)
+- `9f721d55` 2026-12-12 22:07:44 -0800 — Pools W14 Sat re-check: BLEND 70/30 card (reports/pickem/2026-w14-pickem-sat.md), BKR 12/12 + BOL 12/12 10 PM odds, fair-lines-w14-sat (DET ADJ -1.0), plan regen, STATE line
+- `74fc968d` 2026-12-13 01:40:44 -0800 — W14 Sat-night close (Claude Team 2): Master Intel Sat rebuild inputs (late-news narrative blocks TEN@DET/BUF@GB, refreshed starters/props-intel/PM context, price movement), AI proposal record (50: Wong teasers, dog RR, Alejandro BEO stacks, ATD 6/8-leg, BEO boost hybrids), STATE rewrite with 6 placed Sat-night tickets + Sun AM prop-stack lane
+- `b1f03e90` 2026-12-13 10:54:05 -0800 — W14 Sun AM (Claude Team 2): BEO re-capture 17:54Z -> late-window prop stacks w14-sunam-s1..s6 + SC parlay open-fill proposal (60 proposals); STATE: Sun placements (AJ 25a/25b, solo ATD 4-leg, SC-mirror BKR #743163146)
+- `796f1e9f` 2026-12-13 11:04:49 -0800 — W14 Sun 11 AM (Claude Team 2): load 11 placed tickets into user-placed-wagers ledger (Sat-night 6 solo; AJ splits 1023822311/1023823427/1023837232; solo ATD 1023836026; SC-mirror BKR 743163146 Andy+Amanda) + rebuilt Mobile Live Tracker (republished); STATE
+- `d2351145` 2026-12-15 08:31:14 -0800 — W14 closeout prep (Claude Team 2): ledger - 4 new tickets incl. 3 MNF PIT@JAX BKR SGPs + ownership fixes (SNF SGP BEO 1023837232 and SC-mirror BKR 743163146 = SOLO); AI proposal record 2026-w14 (64 proposals); STATE
+- `520a0357` 2026-12-15 08:40:43 -0800 — W14 closeout (Claude Team 2): settle W14 (MNF 0-3; DKP 8/9-pick losses) - Andy +669.48 on 431.32; W14 post-mortem write-up (reports/bets/2026-w14-postmortem.md); postmortem.py Windows cross-drive relpath fix; regenerated Mobile Tracker; STATE
+- `6dc44762` 2026-12-15 08:41:44 -0800 — STATE (Claude Team 2): restore standing decisions/env notes dropped in the W14 closeout rewrite
+- `50204937` 2026-12-15 12:30:53 -0800 — Bowl Mania 12/14 review (Claude Team 2): S4 card (Tulsa 36->23, entered on ESPN 12/15), review-20261215, STATE; note line-monitor card-step bug + workaround
+- `b2a23202` 2026-12-15 12:48:08 -0800 — W14 closeout part 2 (Claude Team 2): W15 team dossiers (2026-w15: 32 dossiers, 16 matchups, 32 team post-mortems + league summary; validate 0 errors/0 warnings), Andy-confirmed w15-slate.json, latest pointer -> w15, team-profile W14 snapshots + power ratings, STATE. ESPN status fetched to espn-status-w15 (not committed).
+- `0c6eed37` 2026-12-15 15:17:44 -0800 — W15 rules (Claude Team 2): accept R14-1 (DKP as proposed) + R14-3 (island $60 precheck), effective wk15; R14-2 declined. STATE.
+- `f999d284` 2026-12-15 15:23:53 -0800 — STATE (Claude Team 2): next lane = W15 intel capture; card waits for intel (Andy 12/15).
+- `e5cf1502` 2026-12-15 15:56:24 -0800 — W15 intel capture pass 1 (Claude Team 2, Tue baseline): AN expert-picks feed (16/16 games, 14 picks), article archive index (208 indexed/205 saved, classified), article player props (manual w15: Undery Allen o249.5 pass yds + ATD; props-intel latest -> W15), STATE.
+- `3109b32d` 2026-12-15 16:02:50 -0800 — STATE (Claude Team 2): article props = Claude hand-extract, Antigravity fallback; no Gemini API calls (Andy 12/15).

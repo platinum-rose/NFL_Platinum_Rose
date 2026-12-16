@@ -1,4 +1,5 @@
 # STATE — CFB Bowl Mania 2026 (Claude Team 2) — rewritten 2026-12-15 (12/14 8 PM PT review)
+HANDED OFF 12/15 ~16:10 PT to Claude Team 2: handoffs/2026-12-15-1610-claude-h2c2-team2-briefing-bowl-mania.md (snapshot reports/handoff-snapshots/2026-12-15-h2c2-bowl-mania/). Results: #1 LOST (PVAMU 51, SC State 34; 0/38).
 
 Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa · URL fantasy.espn.com/games/college-football-bowl-mania-2026/
 Field: ~24-30 (group "RIP Super Spreadsheet"). Run cards with --field 27. 47 games, rolling locks, tiebreaker = CFP final total (48).
