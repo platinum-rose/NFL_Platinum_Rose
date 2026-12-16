@@ -23,8 +23,12 @@ Updated: 2026-12-15 ~7:40 PM PT. Owner: futures-endgame track (separate from Tea
   - Conflicts for Andy (HEDGE-NETWORK.md sec 6): legacy usage/composition rules; M6 LAR@SEA straddle in W16; CHI side vs GB not taken.
   - Prices ESTIMATED: W16 Kalshi mids + 4.5% hold (BKR/DK MLs not captured), W17-18 model; BetPoints value and DKP balance unverified.
 
+- M7b (12/15 ~7:55 PM, AWAITING ANDY): legacy liquidation + fresh postseason open parlays -> m7/LEGACY-PLAN.md (m7_legacy.py, legacy-plan.json). Pot $1,134.55 -> E ~$1,046 back.
+  W15 NOW: all five legacy TOTALS (first game TNF 12/17); W16 DEN side on a small survivor only; big survivors W18 SEA@LAR (GB alive) / LAR v SEA, else edge side; all settled by 1/10.
+  F1 = N1 converted (DEN 12/25 + 2 OPEN kept for playoffs, $30 from 731063264 proceeds); F2 at WC from proceeds; N4 withdrawn in ai_record. Check 2026 BKR open tickets 7427xxxx/7428xxxx.
+
 ## Next
-- Andy: decide M6 Ticket A (by 12/19) and the M7 conflicts/legacy assignment; confirm BetPoints cash value + DKP winnings balance.
+- Andy: pick the five W15 legacy totals with the W15 Wed/Thu intel pass (before TNF 12/17 for any TNF total); decide M6 Ticket A (by 12/19) and the M7 conflicts/legacy assignment; confirm BetPoints cash value + DKP winnings balance.
 - Mon 12/21 after MNF (fresh chat), repo root, foreground: m2_fetch_espn -> m2_check_schedule -> m2_probs -> m2_sim 10000 s 4 (s=1..4)
   -> m6 chain (STAGE=s1,s2m,s2k,final m6_nofault 36 240 4 -> m6_analyze -> m6_hedge -> m6_report)
   -> m7_fetch_kalshi <stamp> -> m7_scenarios -> m7_strata -> m7_design -> m7_report -> m7_check. Read the W15 branch row; finalize W16 (DEN-BUF Fri 12/25 1:30 PM PT; CIN@IND Sat 12/26 1:30 PM PT).
