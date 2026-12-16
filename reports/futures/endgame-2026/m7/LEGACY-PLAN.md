@@ -35,3 +35,14 @@ Script m7/m7_legacy_sides.py -> legacy-sides-plan.json (40k worlds, exact for ev
 - F1 (N1 converted: DEN v BUF 12/25 + 2 OPEN kept for the playoffs), N3 and M6 unchanged; N4 withdrawn. Legacy proceeds (~$1,070 expected, mostly by 12/28) fund F2 at Wild Card weekend (1 WC hedge leg + 1-2 OPEN sides for conference weekend) and conference-weekend hedges.
 - Check first: 2026 BKR open tickets 742743614 / 742857115 / 742857676 / 742857778 (status unknown since W13) may already be fresh open slots for January.
 - The retracted rule still sits in data/futures-imports/andy-portfolio-ledger-2026.json (open_parlays.confirmed_rules) and open-parlays-2026.json; not edited (no ledger writes this lane) pending Andy's OK.
+
+## With the forward GB pieces (M6 ladder + W16 opens), by GB world (m7_gb_combo.py -> gb-combo.json)
+| GB world | P | GB positions | rest of book | M6 net | legacy net | combined |
+|---|---|---|---|---|---|---|
+| GB makes it | 19.1% | +71 | +119 | +8.8 | -172 | +27 |
+| GB 4-0, misses (no-fault) | 0.9% | -215 | +165 | +252.8 | -152 | +51 |
+| GB 3-1, misses | 22.3% | -215 | +162 | -7.1 | -116 | -177 |
+| GB 2-2 or worse, misses | 57.7% | -215 | +164 | -6.0 | -98 | -156 |
+- Only shared game with opposite sides: GB@CHI 12/25 (M6 GB, legacy 731536472 CHI): they pay in opposite GB worlds, never both. DET legs agree (M6 W15 DET @MIN, legacy DET v NYG). SEA/LAR legs are M6-only.
+- Gap: GB 3-1 and misses (22%) is the worst world; M6 needs 4-0 and 731536472 only covers a loss to CHI. Option: move 730737412 to CHI v GB + CIN @IND (~$424 if both win) to recover the GB stake when GB loses at CHI; costs ~$190 of carry in worlds where GB beats CHI.
+- January: in GB-in worlds the legacy fills return ~$962 on average by 12/28 -> that cash is the GB-road hedge fund. An F-GB carrier (GB v DET W18 + 1 OPEN) is not worth it: it is a bet on GB, which the book already holds.
