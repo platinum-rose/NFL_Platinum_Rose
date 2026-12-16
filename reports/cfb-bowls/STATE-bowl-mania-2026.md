@@ -2,20 +2,21 @@
 Taken over 12/15 from handoffs/2026-12-15-1610-claude-h2c2-team2-briefing-bowl-mania.md (snapshot reports/handoff-snapshots/2026-12-15-h2c2-bowl-mania/).
 
 Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa · fantasy.espn.com/games/college-football-bowl-mania-2026/
-Group: "RIP Super Spreadsheet 2026" (Andy confirmed 12/15; his only entry; group id/URL not yet recorded, ask Andy). Run cards with --field 27.
+Group: "RIP Super Spreadsheet 2026" id 890119e5-b05a-414c-aa76-a0d96b60bf79, private, 33 entries (ESPN public entry API 12/15 17:25 PT; Andy rank 3 of group at 0 pts). ESPN entry name shows "Fat Lazy Andy". Field is 33, not 27.
 Tiebreaker = CFP final total, currently 48; EDITABLE until Mon 1/25 4:30 PM PT (Andy 12/15). Set it at the 1/14-1/15 reviews.
 
 ## RESULTS (source: ESPN public scoreboard API; time = when read)
 | # | Bowl | Pick | Pts | Result | Earned | Read |
 |---|---|---|---|---|---|---|
 | 1 | Celebration | South Carolina State | 38 | LOST (PVAMU 51-34) | 0 | 12/14 review |
-| 2 | Salute to Veterans | Tulsa | 23 | in progress: Tulsa 21-20, Q4 13:29 | — | 12/15 17:11 PT |
+| 2 | Salute to Veterans | Tulsa | **25 on ESPN** (S4 file says 23) | in progress: Tulsa 21-20, Q4 13:29 | — | 12/15 17:11 PT |
 | 3 | Frisco Classic | North Texas | 43 | kicks 6:00 PM PT 12/15 | — | — |
 Running total: 0 of 38 decided. FBS finals: .../college-football/scoreboard?seasontype=3&week=1&groups=80&limit=200
 
 ## CURRENT CARD = S4 — ENTERED ON ESPN by Andy 12/15 (whole card)
 - Files: reports/cfb-bowls/bowl-mania-2026-card-s4.md + data/pickem/cfb-bowl-mania-2026-card-s4.json (12/14 20:39 PT DK lines).
 - Flyers: Baylor 1 (#37), Stanford 2 (#17), Louisiana 14 (#15), Clemson 11 (#29). Hedge bank --pts "45:44,46:4,47:24".
+- !! ESPN shows #2 Tulsa at 25, S4 file says 23: the entered card differs from S4 somewhere (all 47 pts used: max 1090 = 1128-38). Verify full entry with Andy before trusting S4 points.
 - Line-driven S4 switches NOT yet news-checked (lock 12/26+): #21 Northwestern 3, #36 USC 5, #42 Memphis 25.
 - Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn data/pickem/odds/monitor/card-input-latest.json --captured "<ts>" --field 27 --force "37:Baylor,15:Louisiana,29:Clemson,17:Stanford" --pts "45:44,46:4,47:24" --locked data/pickem/odds/monitor/locked-latest.json --tag sN
 
