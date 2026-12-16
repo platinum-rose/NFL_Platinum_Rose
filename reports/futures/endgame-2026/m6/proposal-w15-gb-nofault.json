@@ -1,0 +1,34 @@
+[
+ {
+  "id": "w15-gb-nofault-A",
+  "title": "GB no-fault hedge ladder, rung 1: GB ML + SEA ML + DET ML (W15), $2.50, roll weekly through W18 per m6 plan",
+  "family": "game_line_parlay",
+  "funding": "promo",
+  "source_doc": "reports/futures/endgame-2026/m6/GB-NOFAULT-HEDGE.md",
+  "book": "DKP",
+  "price": "+256",
+  "stake": 2.5,
+  "status": "proposed",
+  "note": "Futures hedge (not a weekly card pick). DKP winnings off-bankroll; fallback BEO cash. Roll triggers in the source doc. W16-18 rungs logged when proposed in those weeks.",
+  "legs": [
+   {
+    "game": "MIA @ GB",
+    "kind": "ml",
+    "team": "GB",
+    "price": "-930"
+   },
+   {
+    "game": "SEA @ PHI",
+    "kind": "ml",
+    "team": "SEA",
+    "price": "-660"
+   },
+   {
+    "game": "DET @ MIN",
+    "kind": "ml",
+    "team": "DET",
+    "price": "+179"
+   }
+  ]
+ }
+]

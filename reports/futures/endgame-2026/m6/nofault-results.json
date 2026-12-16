@@ -1,0 +1,1361 @@
+{
+ "p_out_given_4_0": {
+  "model": 0.105,
+  "market": 0.0974
+ },
+ "p_gb_4_0": {
+  "model": 0.0927,
+  "market": 0.0887,
+  "games": [
+   "W15 MIA@GB GB p=0.837/0.867",
+   "W16 GB@CHI GB p=0.387/0.369",
+   "W17 HOU@GB GB p=0.580/0.526",
+   "W18 DET@GB GB p=0.493/0.527"
+  ]
+ },
+ "leverage": [
+  {
+   "game": "W15 DET@MIN",
+   "p_home_model": 0.5676,
+   "p_home_mkt": 0.6557,
+   "mkt_src": "DK ML de-vig 12/15 17:50 PT",
+   "p_out_if_home": 0.051,
+   "p_out_if_away": 0.176,
+   "kill_side": "DET"
+  },
+  {
+   "game": "W17 SEA@CAR",
+   "p_home_model": 0.3957,
+   "p_home_mkt": 0.3638,
+   "mkt_src": "ESTIMATED: market-implied rating",
+   "p_out_if_home": 0.036,
+   "p_out_if_away": 0.15,
+   "kill_side": "SEA"
+  },
+  {
+   "game": "W15 SEA@PHI",
+   "p_home_model": 0.1887,
+   "p_home_mkt": 0.1659,
+   "mkt_src": "DK ML de-vig 12/15 17:50 PT",
+   "p_out_if_home": 0.039,
+   "p_out_if_away": 0.12,
+   "kill_side": "SEA"
+  },
+  {
+   "game": "W18 SEA@LAR",
+   "p_home_model": 0.4888,
+   "p_home_mkt": 0.4517,
+   "mkt_src": "ESTIMATED: market-implied rating",
+   "p_out_if_home": 0.069,
+   "p_out_if_away": 0.14,
+   "kill_side": "SEA"
+  },
+  {
+   "game": "W18 CHI@MIN",
+   "p_home_model": 0.5025,
+   "p_home_mkt": 0.5176,
+   "mkt_src": "ESTIMATED: market-implied rating",
+   "p_out_if_home": 0.077,
+   "p_out_if_away": 0.133,
+   "kill_side": "CHI"
+  },
+  {
+   "game": "W17 LAR@TB",
+   "p_home_model": 0.4138,
+   "p_home_mkt": 0.4343,
+   "mkt_src": "ESTIMATED: market-implied rating",
+   "p_out_if_home": 0.074,
+   "p_out_if_away": 0.127,
+   "kill_side": "LAR"
+  },
+  {
+   "game": "W16 NYG@DET",
+   "p_home_model": 0.6987,
+   "p_home_mkt": 0.6849,
+   "mkt_src": "DK look-ahead spread via ESPN 12/15",
+   "p_out_if_home": 0.12,
+   "p_out_if_away": 0.071,
+   "kill_side": "DET"
+  },
+  {
+   "game": "W15 DAL@LAR",
+   "p_home_model": 0.6478,
+   "p_home_mkt": 0.639,
+   "mkt_src": "DK ML de-vig 12/15 17:50 PT",
+   "p_out_if_home": 0.122,
+   "p_out_if_away": 0.074,
+   "kill_side": "LAR"
+  },
+  {
+   "game": "W15 CHI@BUF",
+   "p_home_model": 0.5988,
+   "p_home_mkt": 0.5714,
+   "mkt_src": "DK ML de-vig 12/15 17:50 PT",
+   "p_out_if_home": 0.088,
+   "p_out_if_away": 0.131,
+   "kill_side": "CHI"
+  },
+  {
+   "game": "W17 DET@CHI",
+   "p_home_model": 0.5446,
+   "p_home_mkt": 0.6034,
+   "mkt_src": "ESTIMATED: market-implied rating",
+   "p_out_if_home": 0.087,
+   "p_out_if_away": 0.126,
+   "kill_side": "DET"
+  },
+  {
+   "game": "W16 LAR@SEA",
+   "p_home_model": 0.6148,
+   "p_home_mkt": 0.6306,
+   "mkt_src": "DK look-ahead spread via ESPN 12/15",
+   "p_out_if_home": 0.118,
+   "p_out_if_away": 0.084,
+   "kill_side": "SEA"
+  },
+  {
+   "game": "W16 WAS@MIN",
+   "p_home_model": 0.6877,
+   "p_home_mkt": 0.6849,
+   "mkt_src": "DK look-ahead spread via ESPN 12/15",
+   "p_out_if_home": 0.106,
+   "p_out_if_away": 0.103,
+   "kill_side": "MIN"
+  },
+  {
+   "game": "W17 MIN@NYJ",
+   "p_home_model": 0.4032,
+   "p_home_mkt": 0.3609,
+   "mkt_src": "ESTIMATED: market-implied rating",
+   "p_out_if_home": 0.106,
+   "p_out_if_away": 0.104,
+   "kill_side": "NYJ"
+  }
+ ],
+ "steps_model": {
+  "head-to-head": 0.0586,
+  "record": 0.0456,
+  "strength of victory": 0.0007,
+  "strength of schedule": 0.0
+ },
+ "top_paths_model": [
+  [
+   "record",
+   0.0456
+  ],
+  [
+   "head-to-head [GB/MIN -> MIN]",
+   0.0375
+  ],
+  [
+   "head-to-head [GB/LAR -> LAR]",
+   0.0211
+  ],
+  [
+   "strength of victory [GB/SEA -> SEA]",
+   0.0007
+  ],
+  [
+   "strength of schedule [GB/SEA -> SEA]",
+   0.0
+  ]
+ ],
+ "kill_sets_certain": [
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> CHI",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0174,
+   "p_market": 0.0179,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0168,
+   "p_market": 0.0165,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0159,
+   "p_market": 0.0143,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> CHI",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0151,
+   "p_market": 0.0167,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0146,
+   "p_market": 0.0154,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0138,
+   "p_market": 0.0133,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> MIN",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0138,
+   "p_market": 0.0158,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0135,
+   "p_market": 0.0146,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0128,
+   "p_market": 0.0127,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> CHI",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0127,
+   "p_market": 0.0135,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0117,
+   "p_market": 0.0137,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DET@MIN -> MIN",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0112,
+   "p_market": 0.014,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0111,
+   "p_market": 0.0119,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0104,
+   "p_market": 0.0083,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0099,
+   "p_market": 0.0111,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 NYG@DET -> DET",
+    "W17 SEA@CAR -> SEA",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0094,
+   "p_market": 0.0096,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W17 MIN@NYJ -> NYJ",
+    "W17 SEA@CAR -> SEA",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0092,
+   "p_market": 0.0075,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.009,
+   "p_market": 0.0077,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0084,
+   "p_market": 0.0074,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> CHI",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.0081,
+   "p_market": 0.0059,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0078,
+   "p_market": 0.0054,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0074,
+   "p_market": 0.0047,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA"
+   ],
+   "n": 8,
+   "p_model": 0.0073,
+   "p_market": 0.0069,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W17 DET@CHI -> CHI",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.007,
+   "p_market": 0.0055,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0068,
+   "p_market": 0.0051,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0064,
+   "p_market": 0.0044,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> MIN",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0064,
+   "p_market": 0.0052,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.0063,
+   "p_market": 0.0048,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W16 WAS@MIN -> WAS",
+    "W17 MIN@NYJ -> MIN",
+    "W17 SEA@CAR -> SEA",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0062,
+   "p_market": 0.0061,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> SEA",
+    "W17 SEA@CAR -> SEA",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> SEA",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0061,
+   "p_market": 0.0056,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.006,
+   "p_market": 0.0042,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> CHI",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0059,
+   "p_market": 0.0044,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.0054,
+   "p_market": 0.0045,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.0052,
+   "p_market": 0.0039,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> MIN",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.0052,
+   "p_market": 0.0046,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0048,
+   "p_market": 0.0027,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0046,
+   "p_market": 0.0036,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 NYG@DET -> DET",
+    "W17 LAR@TB -> LAR",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0044,
+   "p_market": 0.0032,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> NYJ",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0043,
+   "p_market": 0.0025,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0042,
+   "p_market": 0.0025,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> MIN",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.0039,
+   "p_market": 0.0024,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR"
+   ],
+   "n": 8,
+   "p_model": 0.0034,
+   "p_market": 0.0023,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W16 WAS@MIN -> WAS",
+    "W17 LAR@TB -> LAR",
+    "W17 MIN@NYJ -> MIN",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> CHI"
+   ],
+   "n": 8,
+   "p_model": 0.0029,
+   "p_market": 0.002,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  },
+  {
+   "results": [
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET",
+    "W16 LAR@SEA -> LAR",
+    "W17 LAR@TB -> LAR",
+    "W17 DET@CHI -> DET",
+    "W18 SEA@LAR -> LAR",
+    "W18 CHI@MIN -> MIN"
+   ],
+   "n": 8,
+   "p_model": 0.0028,
+   "p_market": 0.0018,
+   "weeks": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "confirmed_after_week": 18
+  }
+ ],
+ "n_kill_sets": 44,
+ "p_covered_by_certain_kill_sets": {
+  "model": 0.0952,
+  "market": 0.0884
+ },
+ "p_out_sov_sos_dependent": {
+  "model": 0.0008,
+  "market": 0.0009
+ },
+ "w15_conditional": [
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.0912,
+   "p_out_model": 0.27,
+   "p_out_market": 0.28
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.1361,
+   "p_out_model": 0.202,
+   "p_out_market": 0.216
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.0496,
+   "p_out_model": 0.178,
+   "p_out_market": 0.203
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.074,
+   "p_out_model": 0.135,
+   "p_out_market": 0.158
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.0212,
+   "p_out_model": 0.108,
+   "p_out_market": 0.096
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.1197,
+   "p_out_model": 0.096,
+   "p_out_market": 0.086
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.0317,
+   "p_out_model": 0.085,
+   "p_out_market": 0.08
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.0651,
+   "p_out_model": 0.06,
+   "p_out_market": 0.06
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.1786,
+   "p_out_model": 0.048,
+   "p_out_market": 0.041
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.0278,
+   "p_out_model": 0.039,
+   "p_out_market": 0.03
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> SEA",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.0971,
+   "p_out_model": 0.03,
+   "p_out_market": 0.029
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> LAR",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.0415,
+   "p_out_model": 0.021,
+   "p_out_market": 0.016
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.0115,
+   "p_out_model": 0.011,
+   "p_out_market": 0.014
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> DET"
+   ],
+   "p_model": 0.0172,
+   "p_out_model": 0.011,
+   "p_out_market": 0.015
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> CHI",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.0151,
+   "p_out_model": 0.001,
+   "p_out_market": 0.001
+  },
+  {
+   "results": [
+    "W15 SEA@PHI -> PHI",
+    "W15 CHI@BUF -> BUF",
+    "W15 DAL@LAR -> DAL",
+    "W15 DET@MIN -> MIN"
+   ],
+   "p_model": 0.0226,
+   "p_out_model": 0.001,
+   "p_out_market": 0.001
+  }
+ ],
+ "sim_crosscheck": {
+  "n": 40000,
+  "p_gb_in": 0.1912,
+  "p_4_0": 0.0909,
+  "p_in_given": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0176,
+   "3": 0.315,
+   "4": 0.9004
+  },
+  "p_wins": {
+   "0": 0.0229,
+   "1": 0.1736,
+   "2": 0.3869,
+   "3": 0.3257,
+   "4": 0.0909
+  },
+  "seed_dist_given_4_0": {
+   "0": 0.0996,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0209,
+   "6": 0.4301,
+   "7": 0.4494
+  },
+  "nfc_po": {
+   "SF": 1.0,
+   "CHI": 0.997,
+   "DET": 0.948,
+   "MIN": 0.996,
+   "SEA": 0.683,
+   "LAR": 0.176,
+   "GB": 0.191,
+   "NYG": 0.733,
+   "CAR": 0.913,
+   "WAS": 0.249
+  }
+ }
+}

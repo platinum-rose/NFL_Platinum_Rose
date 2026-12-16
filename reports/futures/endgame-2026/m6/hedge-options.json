@@ -1,0 +1,662 @@
+{
+ "P_S_model": {
+  "S1_gb_in": 0.1912,
+  "S2_nofault_miss": 0.00905,
+  "S3_loses_and_misses": 0.79975
+ },
+ "targets": {
+  "recover_stake": 235.12,
+  "stake_plus_ev_given_in": 659.31
+ },
+ "ladders": {
+  "NF-SEA (no-fault exact, SEA path)": {
+   "legs": [
+    {
+     "week": 15,
+     "team": "GB",
+     "game": "W15 MIA@GB",
+     "dec": 1.108,
+     "src": "DK ML -930 (12/15 17:50)"
+    },
+    {
+     "week": 15,
+     "team": "SEA",
+     "game": "W15 SEA@PHI",
+     "dec": 1.152,
+     "src": "DK ML -660 (12/15 17:50)"
+    },
+    {
+     "week": 15,
+     "team": "DET",
+     "game": "W15 DET@MIN",
+     "dec": 2.79,
+     "src": "DK ML +179 (12/15 17:50)"
+    },
+    {
+     "week": 16,
+     "team": "GB",
+     "game": "W16 GB@CHI",
+     "dec": 2.811,
+     "src": "Kalshi ask 34c + fee 1.6c"
+    },
+    {
+     "week": 16,
+     "team": "SEA",
+     "game": "W16 LAR@SEA",
+     "dec": 1.48,
+     "src": "Kalshi ask 66c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "GB",
+     "game": "W17 HOU@GB",
+     "dec": 1.819,
+     "src": "ESTIMATED fair 0.526 +4.5% hold"
+    },
+    {
+     "week": 17,
+     "team": "SEA",
+     "game": "W17 SEA@CAR",
+     "dec": 1.504,
+     "src": "ESTIMATED fair 0.636 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "GB",
+     "game": "W18 DET@GB",
+     "dec": 1.817,
+     "src": "ESTIMATED fair 0.527 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "SEA",
+     "game": "W18 SEA@LAR",
+     "dec": 1.745,
+     "src": "ESTIMATED fair 0.548 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "15": 3.561,
+    "16": 4.16,
+    "17": 2.736,
+    "18": 3.171
+   },
+   "total_dec": 128.5,
+   "p_hit_model": 0.0061,
+   "fair_dec_model": 163.9,
+   "ev_per_dollar_model": -0.216,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.0097,
+     "p_joint": 0.00185
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.4696,
+     "p_joint": 0.00425
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.0,
+     "p_joint": 0.0
+    }
+   },
+   "coverage_of_S2": 0.4696,
+   "stake_to_recover_stake": 1.83,
+   "stake_to_protect": 5.13
+  },
+  "NF-SEA lite (no DET leg)": {
+   "legs": [
+    {
+     "week": 15,
+     "team": "GB",
+     "game": "W15 MIA@GB",
+     "dec": 1.108,
+     "src": "DK ML -930 (12/15 17:50)"
+    },
+    {
+     "week": 15,
+     "team": "SEA",
+     "game": "W15 SEA@PHI",
+     "dec": 1.152,
+     "src": "DK ML -660 (12/15 17:50)"
+    },
+    {
+     "week": 16,
+     "team": "GB",
+     "game": "W16 GB@CHI",
+     "dec": 2.811,
+     "src": "Kalshi ask 34c + fee 1.6c"
+    },
+    {
+     "week": 16,
+     "team": "SEA",
+     "game": "W16 LAR@SEA",
+     "dec": 1.48,
+     "src": "Kalshi ask 66c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "GB",
+     "game": "W17 HOU@GB",
+     "dec": 1.819,
+     "src": "ESTIMATED fair 0.526 +4.5% hold"
+    },
+    {
+     "week": 17,
+     "team": "SEA",
+     "game": "W17 SEA@CAR",
+     "dec": 1.504,
+     "src": "ESTIMATED fair 0.636 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "GB",
+     "game": "W18 DET@GB",
+     "dec": 1.817,
+     "src": "ESTIMATED fair 0.527 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "SEA",
+     "game": "W18 SEA@LAR",
+     "dec": 1.745,
+     "src": "ESTIMATED fair 0.548 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "15": 1.276,
+    "16": 4.16,
+    "17": 2.736,
+    "18": 3.171
+   },
+   "total_dec": 46.1,
+   "p_hit_model": 0.014,
+   "fair_dec_model": 71.4,
+   "ev_per_dollar_model": -0.355,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.043,
+     "p_joint": 0.00822
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.6381,
+     "p_joint": 0.00577
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.0,
+     "p_joint": 0.0
+    }
+   },
+   "coverage_of_S2": 0.6381,
+   "stake_to_recover_stake": 5.1,
+   "stake_to_protect": 14.31
+  },
+  "NF-LAR (no-fault exact, LAR path)": {
+   "legs": [
+    {
+     "week": 15,
+     "team": "GB",
+     "game": "W15 MIA@GB",
+     "dec": 1.108,
+     "src": "DK ML -930 (12/15 17:50)"
+    },
+    {
+     "week": 15,
+     "team": "LAR",
+     "game": "W15 DAL@LAR",
+     "dec": 1.503,
+     "src": "DK ML -199 (12/15 17:50)"
+    },
+    {
+     "week": 16,
+     "team": "GB",
+     "game": "W16 GB@CHI",
+     "dec": 2.811,
+     "src": "Kalshi ask 34c + fee 1.6c"
+    },
+    {
+     "week": 16,
+     "team": "LAR",
+     "game": "W16 LAR@SEA",
+     "dec": 2.733,
+     "src": "Kalshi ask 35c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "GB",
+     "game": "W17 HOU@GB",
+     "dec": 1.819,
+     "src": "ESTIMATED fair 0.526 +4.5% hold"
+    },
+    {
+     "week": 17,
+     "team": "LAR",
+     "game": "W17 LAR@TB",
+     "dec": 1.692,
+     "src": "ESTIMATED fair 0.566 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "GB",
+     "game": "W18 DET@GB",
+     "dec": 1.817,
+     "src": "ESTIMATED fair 0.527 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "LAR",
+     "game": "W18 SEA@LAR",
+     "dec": 2.119,
+     "src": "ESTIMATED fair 0.452 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "15": 1.665,
+    "16": 7.682,
+    "17": 3.078,
+    "18": 3.85
+   },
+   "total_dec": 151.6,
+   "p_hit_model": 0.0065,
+   "fair_dec_model": 153.8,
+   "ev_per_dollar_model": -0.015,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.0204,
+     "p_joint": 0.0039
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.2873,
+     "p_joint": 0.0026
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.0,
+     "p_joint": 0.0
+    }
+   },
+   "coverage_of_S2": 0.2873,
+   "stake_to_recover_stake": 1.55,
+   "stake_to_protect": 4.35
+  },
+  "NF-SEA lite from W16": {
+   "legs": [
+    {
+     "week": 16,
+     "team": "GB",
+     "game": "W16 GB@CHI",
+     "dec": 2.811,
+     "src": "Kalshi ask 34c + fee 1.6c"
+    },
+    {
+     "week": 16,
+     "team": "SEA",
+     "game": "W16 LAR@SEA",
+     "dec": 1.48,
+     "src": "Kalshi ask 66c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "GB",
+     "game": "W17 HOU@GB",
+     "dec": 1.819,
+     "src": "ESTIMATED fair 0.526 +4.5% hold"
+    },
+    {
+     "week": 17,
+     "team": "SEA",
+     "game": "W17 SEA@CAR",
+     "dec": 1.504,
+     "src": "ESTIMATED fair 0.636 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "GB",
+     "game": "W18 DET@GB",
+     "dec": 1.817,
+     "src": "ESTIMATED fair 0.527 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "SEA",
+     "game": "W18 SEA@LAR",
+     "dec": 1.745,
+     "src": "ESTIMATED fair 0.548 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "16": 4.16,
+    "17": 2.736,
+    "18": 3.171
+   },
+   "total_dec": 36.1,
+   "p_hit_model": 0.02055,
+   "fair_dec_model": 48.7,
+   "ev_per_dollar_model": -0.258,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.0604,
+     "p_joint": 0.01155
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.6547,
+     "p_joint": 0.00592
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.0038,
+     "p_joint": 0.00308
+    }
+   },
+   "coverage_of_S2": 0.6547,
+   "stake_to_recover_stake": 6.52,
+   "stake_to_protect": 18.27
+  },
+  "NF-LAR from W16": {
+   "legs": [
+    {
+     "week": 16,
+     "team": "GB",
+     "game": "W16 GB@CHI",
+     "dec": 2.811,
+     "src": "Kalshi ask 34c + fee 1.6c"
+    },
+    {
+     "week": 16,
+     "team": "LAR",
+     "game": "W16 LAR@SEA",
+     "dec": 2.733,
+     "src": "Kalshi ask 35c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "GB",
+     "game": "W17 HOU@GB",
+     "dec": 1.819,
+     "src": "ESTIMATED fair 0.526 +4.5% hold"
+    },
+    {
+     "week": 17,
+     "team": "LAR",
+     "game": "W17 LAR@TB",
+     "dec": 1.692,
+     "src": "ESTIMATED fair 0.566 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "GB",
+     "game": "W18 DET@GB",
+     "dec": 1.817,
+     "src": "ESTIMATED fair 0.527 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "LAR",
+     "game": "W18 SEA@LAR",
+     "dec": 2.119,
+     "src": "ESTIMATED fair 0.452 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "16": 7.682,
+    "17": 3.078,
+    "18": 3.85
+   },
+   "total_dec": 91.0,
+   "p_hit_model": 0.01215,
+   "fair_dec_model": 82.3,
+   "ev_per_dollar_model": 0.106,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.0412,
+     "p_joint": 0.00788
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.2873,
+     "p_joint": 0.0026
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.0021,
+     "p_joint": 0.00168
+    }
+   },
+   "coverage_of_S2": 0.2873,
+   "stake_to_recover_stake": 2.58,
+   "stake_to_protect": 7.24
+  },
+  "W18 legacy pair GB+SEA": {
+   "legs": [
+    {
+     "week": 18,
+     "team": "GB",
+     "game": "W18 DET@GB",
+     "dec": 1.817,
+     "src": "ESTIMATED fair 0.527 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "SEA",
+     "game": "W18 SEA@LAR",
+     "dec": 1.745,
+     "src": "ESTIMATED fair 0.548 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "18": 3.171
+   },
+   "total_dec": 3.2,
+   "p_hit_model": 0.24973,
+   "fair_dec_model": 4.0,
+   "ev_per_dollar_model": -0.208,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.3848,
+     "p_joint": 0.07358
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.6934,
+     "p_joint": 0.00628
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.2124,
+     "p_joint": 0.16987
+    }
+   },
+   "coverage_of_S2": 0.6934,
+   "stake_to_recover_stake": 74.15,
+   "stake_to_protect": 207.94
+  },
+  "KILL-SEA4 (no GB legs)": {
+   "legs": [
+    {
+     "week": 15,
+     "team": "SEA",
+     "game": "W15 SEA@PHI",
+     "dec": 1.152,
+     "src": "DK ML -660 (12/15 17:50)"
+    },
+    {
+     "week": 16,
+     "team": "SEA",
+     "game": "W16 LAR@SEA",
+     "dec": 1.48,
+     "src": "Kalshi ask 66c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "SEA",
+     "game": "W17 SEA@CAR",
+     "dec": 1.504,
+     "src": "ESTIMATED fair 0.636 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "SEA",
+     "game": "W18 SEA@LAR",
+     "dec": 1.745,
+     "src": "ESTIMATED fair 0.548 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "15": 1.152,
+    "16": 1.48,
+    "17": 1.504,
+    "18": 1.745
+   },
+   "total_dec": 4.5,
+   "p_hit_model": 0.1533,
+   "fair_dec_model": 6.5,
+   "ev_per_dollar_model": -0.314,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.06,
+     "p_joint": 0.01148
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.6381,
+     "p_joint": 0.00577
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.1701,
+     "p_joint": 0.13605
+    }
+   },
+   "coverage_of_S2": 0.6381,
+   "stake_to_recover_stake": 52.55,
+   "stake_to_protect": 147.34
+  },
+  "KILL-SEA4+DET (no GB legs)": {
+   "legs": [
+    {
+     "week": 15,
+     "team": "SEA",
+     "game": "W15 SEA@PHI",
+     "dec": 1.152,
+     "src": "DK ML -660 (12/15 17:50)"
+    },
+    {
+     "week": 15,
+     "team": "DET",
+     "game": "W15 DET@MIN",
+     "dec": 2.79,
+     "src": "DK ML +179 (12/15 17:50)"
+    },
+    {
+     "week": 16,
+     "team": "SEA",
+     "game": "W16 LAR@SEA",
+     "dec": 1.48,
+     "src": "Kalshi ask 66c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "SEA",
+     "game": "W17 SEA@CAR",
+     "dec": 1.504,
+     "src": "ESTIMATED fair 0.636 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "SEA",
+     "game": "W18 SEA@LAR",
+     "dec": 1.745,
+     "src": "ESTIMATED fair 0.548 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "15": 3.214,
+    "16": 1.48,
+    "17": 1.504,
+    "18": 1.745
+   },
+   "total_dec": 12.5,
+   "p_hit_model": 0.06552,
+   "fair_dec_model": 15.3,
+   "ev_per_dollar_model": -0.182,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.0097,
+     "p_joint": 0.00185
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.4696,
+     "p_joint": 0.00425
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.0743,
+     "p_joint": 0.05942
+    }
+   },
+   "coverage_of_S2": 0.4696,
+   "stake_to_recover_stake": 18.83,
+   "stake_to_protect": 52.81
+  },
+  "KILL-LAR4 (no GB legs)": {
+   "legs": [
+    {
+     "week": 15,
+     "team": "LAR",
+     "game": "W15 DAL@LAR",
+     "dec": 1.503,
+     "src": "DK ML -199 (12/15 17:50)"
+    },
+    {
+     "week": 16,
+     "team": "LAR",
+     "game": "W16 LAR@SEA",
+     "dec": 2.733,
+     "src": "Kalshi ask 35c + fee 1.6c"
+    },
+    {
+     "week": 17,
+     "team": "LAR",
+     "game": "W17 LAR@TB",
+     "dec": 1.692,
+     "src": "ESTIMATED fair 0.566 +4.5% hold"
+    },
+    {
+     "week": 18,
+     "team": "LAR",
+     "game": "W18 SEA@LAR",
+     "dec": 2.119,
+     "src": "ESTIMATED fair 0.452 +4.5% hold"
+    }
+   ],
+   "weekly_dec": {
+    "15": 1.503,
+    "16": 2.733,
+    "17": 1.692,
+    "18": 2.119
+   },
+   "total_dec": 14.7,
+   "p_hit_model": 0.07037,
+   "fair_dec_model": 14.2,
+   "ev_per_dollar_model": 0.036,
+   "by_scenario": {
+    "S1_gb_in": {
+     "p_hit_given": 0.0293,
+     "p_joint": 0.0056
+    },
+    "S2_nofault_miss": {
+     "p_hit_given": 0.2873,
+     "p_joint": 0.0026
+    },
+    "S3_loses_and_misses": {
+     "p_hit_given": 0.0777,
+     "p_joint": 0.06218
+    }
+   },
+   "coverage_of_S2": 0.2873,
+   "stake_to_recover_stake": 15.96,
+   "stake_to_protect": 44.77
+  }
+ },
+ "kalshi_no": {
+  "no_ask": 0.8,
+  "fee": 0.0112,
+  "cost_per_contract": 0.8112,
+  "profit_per_contract": 0.1888,
+  "contracts_to_recover_stake": 1245,
+  "capital_to_recover_stake": 1010.22,
+  "implied_p_miss": 0.8,
+  "model_p_miss": 0.8088,
+  "beo_yes": "+325 (12/15 18:01Z capture; NO side not captured)"
+ }
+}

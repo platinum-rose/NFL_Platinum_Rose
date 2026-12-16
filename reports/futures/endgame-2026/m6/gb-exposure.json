@@ -1,0 +1,439 @@
+{
+ "as_of": "2026-12-15",
+ "prices": "BEO futures capture 2026-12-15 18:01Z (normalized SB/conf; GB playoffs YES +325 raw)",
+ "summary": {
+  "n_rows": 19,
+  "stake_total": 235.12,
+  "stake_cash": 226.0,
+  "stake_promo": 9.12,
+  "face_to_win_total": 26034.59,
+  "face_return_total": 26269.71,
+  "ev_return_mkt": 99.81,
+  "p_gb_in_beo_yes": 0.2353,
+  "ev_return_given_gb_in": 424.19,
+  "by_market": {
+   "playoffs": {
+    "n": 1,
+    "stake": 20.0,
+    "to_win": 16.67
+   },
+   "superbowl": {
+    "n": 4,
+    "stake": 79.12,
+    "to_win": 3201.92
+   },
+   "superbowl_matchup": {
+    "n": 14,
+    "stake": 136.0,
+    "to_win": 22816.0
+   }
+  },
+  "unreconciled": [],
+  "reconciled_gb_rows": 19
+ },
+ "rows": [
+  {
+   "id": "packers_sb",
+   "ticket": "packers_sb#0",
+   "market": "superbowl",
+   "selection": "Green Bay Packers",
+   "stake": 40.0,
+   "price": 2500,
+   "to_win": 1000.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00894,
+   "ev_return_mkt": 9.3,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "packers_sb",
+   "ticket": "packers_sb#1",
+   "market": "superbowl",
+   "selection": "Green Bay Packers",
+   "stake": 20.0,
+   "price": 6600,
+   "to_win": 1320.0,
+   "funding": "cash",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00894,
+   "ev_return_mkt": 11.98,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "packers_sb",
+   "ticket": "packers_sb#2",
+   "market": "superbowl",
+   "selection": "Green Bay Packers",
+   "stake": 9.12,
+   "price": 6600,
+   "to_win": 601.92,
+   "funding": "promo_cash_free_money",
+   "bankroll_exempt": true,
+   "reconciled": true,
+   "p_win_mkt": 0.00894,
+   "ev_return_mkt": 5.46,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "packers_sb",
+   "ticket": "packers_sb#3",
+   "market": "superbowl",
+   "selection": "Green Bay Packers",
+   "stake": 10.0,
+   "price": 2800,
+   "to_win": 280.0,
+   "funding": "cash",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00894,
+   "ev_return_mkt": 2.59,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "bills_packers_exacta",
+   "ticket": "994540980",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Buffalo Bills",
+   "stake": 45.0,
+   "price": 8300,
+   "to_win": 3735.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00534,
+   "ev_return_mkt": 20.19,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_bal_exacta",
+   "ticket": "994658662",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Baltimore Ravens",
+   "stake": 12.0,
+   "price": 10300,
+   "to_win": 1236.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 2e-05,
+   "ev_return_mkt": 0.03,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_kc_exacta",
+   "ticket": "994658662",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Kansas City Chiefs",
+   "stake": 11.0,
+   "price": 10300,
+   "to_win": 1133.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.0032,
+   "ev_return_mkt": 3.67,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_cin_exacta",
+   "ticket": "994658662",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Cincinnati Bengals",
+   "stake": 8.0,
+   "price": 14200,
+   "to_win": 1136.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00259,
+   "ev_return_mkt": 2.96,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_pit_exacta",
+   "ticket": "994658662",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Pittsburgh Steelers",
+   "stake": 6.0,
+   "price": 53200,
+   "to_win": 3192.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00041,
+   "ev_return_mkt": 1.31,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_kc_exacta_1000995658",
+   "ticket": "1000995658",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Kansas City Chiefs",
+   "stake": 1.0,
+   "price": 23300,
+   "to_win": 233.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.0032,
+   "ev_return_mkt": 0.75,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_pit_exacta_1000995587",
+   "ticket": "1000995587",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Pittsburgh Steelers",
+   "stake": 1.0,
+   "price": 147500,
+   "to_win": 1475.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00041,
+   "ev_return_mkt": 0.61,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_den_exacta_1000995399",
+   "ticket": "1000995399",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Denver Broncos",
+   "stake": 5.0,
+   "price": 39500,
+   "to_win": 1975.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.0024,
+   "ev_return_mkt": 4.76,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_cin_exacta_1000995399",
+   "ticket": "1000995399",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Cincinnati Bengals",
+   "stake": 2.0,
+   "price": 32300,
+   "to_win": 646.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00259,
+   "ev_return_mkt": 1.68,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_kc_exacta_1000995399",
+   "ticket": "1000995399",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Kansas City Chiefs",
+   "stake": 8.0,
+   "price": 23300,
+   "to_win": 1864.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.0032,
+   "ev_return_mkt": 6.0,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_bal_exacta_1000995399",
+   "ticket": "1000995399",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Baltimore Ravens",
+   "stake": 8.0,
+   "price": 20600,
+   "to_win": 1648.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 2e-05,
+   "ev_return_mkt": 0.04,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_buf_exacta_1000995399",
+   "ticket": "1000995399",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Buffalo Bills",
+   "stake": 15.0,
+   "price": 16100,
+   "to_win": 2415.0,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.00534,
+   "ev_return_mkt": 12.98,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "gb_kc_exacta_1005659723",
+   "ticket": "1005659723",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Kansas City Chiefs",
+   "stake": 7.0,
+   "price": 15800,
+   "to_win": 1106.0,
+   "funding": "cash",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.0032,
+   "ev_return_mkt": 3.57,
+   "dies_if_gb_in_but_loses_early": true
+  },
+  {
+   "id": "packers_make_playoffs_yes",
+   "ticket": "995676044",
+   "market": "playoffs",
+   "selection": "Green Bay Packers to Make the Playoffs - Yes",
+   "stake": 20.0,
+   "price": -120,
+   "to_win": 16.67,
+   "funding": "cash/unspecified",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.23529,
+   "ev_return_mkt": 8.63,
+   "dies_if_gb_in_but_loses_early": false
+  },
+  {
+   "id": "gb_jax_exacta_1009963278",
+   "ticket": "1009963278",
+   "market": "superbowl_matchup",
+   "selection": "Green Bay Packers vs Jacksonville Jaguars",
+   "stake": 7.0,
+   "price": 14600,
+   "to_win": 1022.0,
+   "funding": "cash",
+   "bankroll_exempt": false,
+   "reconciled": true,
+   "p_win_mkt": 0.0032,
+   "ev_return_mkt": 3.3,
+   "dies_if_gb_in_but_loses_early": true
+  }
+ ],
+ "gb_legs_in_placed_wagers_pending": [],
+ "legacy_open_spots": [
+  {
+   "ticket": "731536472",
+   "open": 2,
+   "locked_value": 77.01,
+   "mult": 3.08,
+   "fills": 0
+  },
+  {
+   "ticket": "731063264",
+   "open": 1,
+   "locked_value": 200.84,
+   "mult": 10.042,
+   "fills": 1
+  },
+  {
+   "ticket": "731062665",
+   "open": 2,
+   "locked_value": 104.32,
+   "mult": 3.477,
+   "fills": 0
+  },
+  {
+   "ticket": "730888303",
+   "open": 2,
+   "locked_value": 312.64,
+   "mult": 10.421,
+   "fills": 0
+  },
+  {
+   "ticket": "730737412",
+   "open": 2,
+   "locked_value": 238.9,
+   "mult": 11.945,
+   "fills": 0
+  }
+ ],
+ "nfc_rival_positions_that_gain_if_gb_out": [
+  {
+   "id": "buf_sea_exacta",
+   "sel": "Seattle Seahawks vs Buffalo Bills",
+   "stake": 7.42,
+   "book": "betonline"
+  },
+  {
+   "id": "buf_det_exacta",
+   "sel": "Detroit Lions vs Buffalo Bills",
+   "stake": 5.0,
+   "book": "betonline"
+  },
+  {
+   "id": "chi_kc_exacta_1003471850",
+   "sel": "Chicago Bears vs Kansas City Chiefs",
+   "stake": 20.0,
+   "book": "betonline"
+  },
+  {
+   "id": "chi_buf_exacta_1003471850",
+   "sel": "Chicago Bears vs Buffalo Bills",
+   "stake": 20.0,
+   "book": "betonline"
+  },
+  {
+   "id": "sea_buf_exacta_1005664263",
+   "sel": "Seattle Seahawks vs Buffalo Bills",
+   "stake": 17.58,
+   "book": "betonline"
+  },
+  {
+   "id": "sea_kc_exacta_1007917596",
+   "sel": "Seattle Seahawks vs Kansas City Chiefs",
+   "stake": 10.0,
+   "book": "betonline"
+  },
+  {
+   "id": "lar_kc_exacta_1007917596",
+   "sel": "Los Angeles Rams vs Kansas City Chiefs",
+   "stake": 10.0,
+   "book": "betonline"
+  },
+  {
+   "id": "lar_buf_exacta_1007917596",
+   "sel": "Los Angeles Rams vs Buffalo Bills",
+   "stake": 10.0,
+   "book": "betonline"
+  },
+  {
+   "id": "sea_cin_exacta_1009963278",
+   "sel": "Seattle Seahawks vs Cincinnati Bengals",
+   "stake": 13.0,
+   "book": "betonline"
+  },
+  {
+   "id": "sea_buf_exacta_1009963278",
+   "sel": "Seattle Seahawks vs Buffalo Bills",
+   "stake": 19.09,
+   "book": "betonline"
+  },
+  {
+   "id": "chi_jax_exacta_1016773387",
+   "sel": "Chicago Bears vs Jacksonville Jaguars",
+   "stake": 34.87,
+   "book": "betonline"
+  },
+  {
+   "id": "kalshi_det_sb",
+   "sel": "Detroit Lions",
+   "stake": 40.0,
+   "book": "kalshi"
+  },
+  {
+   "id": "kalshi_buf_chi_matchup",
+   "sel": "Chicago Bears vs Buffalo Bills",
+   "stake": 30.18,
+   "book": "kalshi"
+  }
+ ]
+}
