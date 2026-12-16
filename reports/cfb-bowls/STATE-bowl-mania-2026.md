@@ -9,9 +9,9 @@ Tiebreaker = CFP final total, currently 48; EDITABLE until Mon 1/25 4:30 PM PT (
 | # | Bowl | Pick | Pts | Result | Earned | Read |
 |---|---|---|---|---|---|---|
 | 1 | Celebration | South Carolina State | 38 | LOST (PVAMU 51-34) | 0 | 12/14 review |
-| 2 | Salute to Veterans | Tulsa | 25 | in progress: Tulsa 21-20, Q4 13:29 | — | 12/15 17:11 PT |
-| 3 | Frisco Classic | North Texas | 43 | kicks 6:00 PM PT 12/15 | — | — |
-Running total: 0 of 38 decided. FBS finals: .../college-football/scoreboard?seasontype=3&week=1&groups=80&limit=200
+| 2 | Salute to Veterans | Tulsa | 25 | WON (Tulsa 29-23) | 25 | 12/15 21:51 PT |
+| 3 | Frisco Classic | North Texas | 43 | WON (North Texas 44-35) | 43 | 12/15 21:51 PT |
+Running total: 68 of 106 decided (2-1). FBS finals: .../college-football/scoreboard?seasontype=3&week=1&groups=80&limit=200
 
 ## CURRENT CARD = S4e (S4 as entered; verified on ESPN 12/15 17:40 PT)
 - Card of record: data/pickem/cfb-bowl-mania-2026-card-s4e.json (= S4 with #2 Tulsa 25, #42 Memphis 23). S4 files (12/14 20:39 PT DK lines) are the basis.
@@ -31,7 +31,7 @@ Running total: 0 of 38 decided. FBS finals: .../college-football/scoreboard?seas
 - Their prompts predate S4/the fix: follow THIS file (S4, full --force/--pts, monitor now runs without the workaround).
 
 ## Open items
-- Tally #2/#3 finals here. Record the 2026 group id when Andy gives it.
+- Tally each final here after games.
 - Antigravity podcast sweep NOT run; prompt refreshed for S4: docs/antigravity/cfb-bowl-podcast-sweep-prompt-2026-12-11.md (Andy to kick off).
 - #42 Memphis pivot + #21/#36 news checks by 12/25. Opt-outs (SBD tracker), weather ~48h before outdoor locks, Miami (OH) QB before 12/22.
 
