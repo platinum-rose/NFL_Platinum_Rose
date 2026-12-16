@@ -8,10 +8,9 @@ Updated: Tue 2026-12-15 ~4:10 PM PT (Claude Team 2, W15 intel capture pass 1). B
 - Primer (Abrams): data/intel/extracted/2026-w15-primer-intel.json (145 trends, 51 systems, 16 games; gitignored, local only).
 - Article props: parser found 0; manual data/research-intel/review/player-props-manual-2026-w15.json = 2 (Undery AN: Allen o249.5 pass yds + ATD, no price). Output docs/player-props-intel/player-props-intel-latest.* now W15. Most W15 prop articles not published yet (Tuesday).
 - Supabase research_intel_notes: scheduled task NFL_Dashboard_Research_Intel_Sync every 30 min, healthy (3:33 PM run +4 notes).
-- Gaps: ESPN "Early bets for Week 15" archived body shows W14 MNF lines (re-run archive with --refetch); gemini-article-picks.mjs NOT run (paid Gemini, needs Andy OK); Antigravity podcast sweep = Andy.
+- Gaps: ESPN "Early bets for Week 15" archived body shows W14 MNF lines (re-run archive with --refetch); gemini-article-picks.mjs NOT used (Andy 12/15: no Gemini API calls for this); Antigravity podcast sweep = Andy.
 - Re-run (Desktop Commander, repo root): node scripts\intel\an-expert-picks-capture.mjs; node scripts\intel\archive_week_articles.mjs --week 15 --max 80; python scripts\intel\classify_week_articles.py --week 15; python scripts\intel\primer_feed.py --week 15; node scripts\build-player-props-intel.js; hand-extract new props into the manual file and re-run the builder.
 ## NEEDS ANDY
-- Approve or skip the paid Gemini article-picks pass for W15.
 - Carried: delete scheduled task trig_01FKuqiwdik6evzGBjZ94Doy; SC standings capture (gate FAIL 4); register-kalshi-cron.ps1; BETBIG; Drive archive of W14 Master Intel; rec-ledger D-numbers for W14; 12/13 hourly runs republished the Tracker 3x despite "do not republish"; R11-2 still proposed since wk13; AJ owed $116.82 pre-W14 -> $126.82 if his $10 W14 split share is handled like prior splits (confirm).
 ## W14 / W15 prep DONE (12/15)
 - W14: 25 tickets settled, 0 open; ledger cash +$659.48 on $441.32; Andy share +$669.48; official bankroll +$719.45 (20 counted); season cash +$336.09, official -$286.82. Mobile Tracker regenerated, NOT republished (last v1797295947-07d7).
@@ -27,7 +26,7 @@ Updated: Tue 2026-12-15 ~4:10 PM PT (Claude Team 2, W15 intel capture pass 1). B
 - Captures on Windows: BEO npm run props:bol:launch + runbolprops.cmd (9223); BKR node scripts/props/cron-bkr-scrape.mjs (9222).
 - Tracker: generate-live-tracker-mobile.mjs --week N -> device_stage_files public/live-tracker-mobile.html -> publish_files index.html; slug bb25b564-71ba-426d-82bf-7ae16b1da5a2.
 ## Standing decisions
-- Podcasts = Antigravity $0 sweep only. Brandon Anderson excluded. Legacy NCAA open spots + fills do NOT count toward the NFL bankroll (unused: 730888303, 730737412, 731062665, 731536472 x2 each; data/official-picks/legacy-open-spot-parlays.json).
+- Podcasts = Antigravity $0 sweep only. Article props/picks = Claude hand-extract into player-props-manual-<season>-wNN.json, Antigravity paste-in prompt as fallback; never Gemini API (Andy 12/15). Brandon Anderson excluded. Legacy NCAA open spots + fills do NOT count toward the NFL bankroll (unused: 730888303, 730737412, 731062665, 731536472 x2 each; data/official-picks/legacy-open-spot-parlays.json).
 - Rules grade OFFICIAL placed tickets only. Max 2 OPEN slots per parlay. R13-1 PR straight first; R13-3 cash legs AI-backed; S14 PLAY needs 2+ pt edge vs BKR (LEAN never a cash parlay leg); R11-1 $60/game single-game cash; R12-1 max two 7+ leg cash at $10. BKR props same-game only; multi-game prop stacks = BEO, <=2 legs/game.
 - Arguments for/against legs = market/intel only, never Andy's own tickets. AJ-ticket legs may be reused. Log tickets SOLO unless Andy names a split partner.
 ## Backlog
