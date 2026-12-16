@@ -21,7 +21,7 @@ const argv = process.argv.slice(2);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] != null && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const has = (k) => argv.includes(`--${k}`);
 const basePath = arg('base', 'data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json');
-const cardPath = arg('card', 'data/pickem/cfb-bowl-mania-2026-card-s3f.json');
+const cardPath = arg('card', 'data/pickem/cfb-bowl-mania-2026-card-s4.json'); // card of record (S4, entered 12/15)
 const field = arg('field', '27');
 const force = arg('force', '37:Baylor,15:Louisiana,29:Clemson,17:Stanford');
 const pts = arg('pts', '45:44,46:4,47:24');
@@ -95,7 +95,13 @@ fs.writeFileSync(mergedPath, JSON.stringify(merged, null, 1));
 // Re-run the card on current lines and diff against the current card.
 const pivots = [];
 if (!has('no-card')) {
-  execFileSync(process.execPath, ['scripts/pickem/cfb-bowl-card.mjs', '--espn', mergedPath, '--captured', `${ptIso} (ESPN API DK)`, '--field', field, '--force', force, '--pts', pts, '--tag', 'monitor'], { stdio: 'pipe' });
+  // Lock picks whose game has started at the card-of-record's pick/points, so the re-run only moves open games. Fix 2026-12-15.
+  const lockedArgs = [];
+  if (fs.existsSync(cardPath)) {
+    const lk = Object.fromEntries(JSON.parse(fs.readFileSync(cardPath, 'utf8')).picks.filter(c => new Date(c.lock_pt) <= now).map(c => [String(c.n), { team: c.pick, confidence: c.pts }]));
+    const lp = path.join(DIR, 'locked-latest.json'); fs.writeFileSync(lp, JSON.stringify(lk, null, 1)); lockedArgs.push('--locked', lp);
+  }
+  execFileSync(process.execPath, ['scripts/pickem/cfb-bowl-card.mjs', '--espn', mergedPath, '--captured', `${ptIso} (ESPN API DK)`, '--field', field, '--force', force, '--pts', pts, '--tag', 'monitor', ...lockedArgs], { stdio: 'pipe' });
   if (fs.existsSync(cardPath)) {
     const cur = JSON.parse(fs.readFileSync(cardPath, 'utf8')).picks, nxt = JSON.parse(fs.readFileSync('data/pickem/cfb-bowl-mania-2026-card-monitor.json', 'utf8')).picks;
     const lockedNow = (iso) => new Date(iso) <= now;

@@ -50,11 +50,14 @@ const toIso = (date, hm) => { // "SAT 12/12", "09:00" → PT ISO; Aug–Dec = 20
 const gid = (n) => `BM${String(n).padStart(2, '0')}`;
 const G = espn.games.map(g => ({ ...g, game_id: gid(g.n), commence: toIso(g.date, g.lock_pt) }));
 const capIso = (String(captured).match(/^\d{4}-\d\d-\d\dT\d\d:\d\d/) ? String(captured).slice(0, 16) + ':00-08:00' : captured);
+// Started games: stamp their row at kickoff so buildGames keeps them (it drops rows captured after kickoff). Fix 2026-12-15.
+const capMs = Date.parse(capIso);
+const capAt = (kick) => (Number.isFinite(capMs) && capMs > Date.parse(kick) ? kick : capIso);
 
 // 1) Set games → moneyline rows → buildGames (team1 = away, team2 = home by convention; neutral sites mostly).
 const rows = G.filter(g => g.ml1 && g.ml2).map(g => ({
   game_id: g.game_id, away_team: `${g.n}|${g.team1}`, home_team: `${g.n}|${g.team2}`,
-  away_price: g.ml1, home_price: g.ml2, book: 'espn-pickpage', captured_at: capIso, commence_time: g.commence, market: 'moneyline',
+  away_price: g.ml1, home_price: g.ml2, book: 'espn-pickpage', captured_at: capAt(g.commence), commence_time: g.commence, market: 'moneyline',
 }));
 const built = buildGames(rows, { staleHours: null });
 const byId = new Map(built.map(b => [b.game_id, b]));
@@ -109,15 +112,23 @@ const games = G.map(g => {
     p_fav: r4(Math.max(pHome, 1 - pHome)), _g: g, _notes: notes, _tbd: !byId.has(g.game_id) };
 });
 const gById = new Map(games.map(x => [x.game_id, x]));
-const lockedMap = Object.fromEntries(Object.entries(locked).map(([n, v]) => [`${n}|${v.team}`, { confidence: v.confidence, status: 'locked' }]));
-const chalk = planPool({ id: 'bowl-mania-2026', format: 'confidence', strategy: 'market' }, games, [], lockedMap);
+// Locked picks are resolved here, like --force (planPool's locked keys go through normTeam, which uppercases "n|Team" and
+// never matches these labels, so --locked was silently ignored before). Fix 2026-12-15.
+const lockedLab = new Map();
+for (const [n, v] of Object.entries(locked)) {
+  const x = games.find(g => String(g._g.n) === String(n)); if (!x) throw new Error(`--locked ${n}: no such game`);
+  const lab = [x.home, x.away].find(l => l.split('|').slice(1).join('|').toLowerCase() === String(v.team).toLowerCase());
+  if (!lab) throw new Error(`--locked ${n}:${v.team} matches neither ${x._g.team1} nor ${x._g.team2}`);
+  lockedLab.set(x.game_id, { label: lab, confidence: v.confidence ?? null });
+}
+const chalk = planPool({ id: 'bowl-mania-2026', format: 'confidence', strategy: 'market' }, games, [], {});
 const chalkPts = new Map(chalk.picks.map(p => [p.game_id, p.confidence]));
 
 // 4) Contrarian layer.
 const pubOf = (x, label) => { const g = x._g; return (label === `${g.n}|${g.team2}` ? g.pub2 : g.pub1) / 100; };
 const pOf = (x, label) => (label === x.home ? x.p_home : 1 - x.p_home);
 const key = (x, label) => pOf(x, label) - alpha * pubOf(x, label);
-const lockedIds = new Set(chalk.picks.filter(p => p.source === 'locked').map(p => p.game_id));
+const lockedIds = new Set(lockedLab.keys());
 const cands = games.filter(x => !lockedIds.has(x.game_id) && pOf(x, x.dog) >= minDogP && key(x, x.dog) > key(x, x.fav))
   .map(x => ({ x, gain: key(x, x.dog) - key(x, x.fav), cost: x.p_fav - (1 - x.p_fav) }))
   .sort((a, b) => b.gain - a.gain).slice(0, maxFlips);
@@ -128,8 +139,8 @@ for (const x of games) { const want = forced[x._g.n]; if (!want || lockedIds.has
   if (!lab) throw new Error(`--force ${x._g.n}:${want} matches neither ${x._g.team1} nor ${x._g.team2}`);
   forcedLabel.set(x.game_id, lab); if (lab !== x.fav) flipIds.add(x.game_id); else flipIds.delete(x.game_id); }
 const picks = games.map(x => {
-  const lp = chalk.picks.find(p => p.game_id === x.game_id && p.source === 'locked');
-  const team = lp ? lp.team : forcedLabel.get(x.game_id) || (flipIds.has(x.game_id) ? x.dog : x.fav);
+  const lp = lockedLab.get(x.game_id);
+  const team = lp ? lp.label : forcedLabel.get(x.game_id) || (flipIds.has(x.game_id) ? x.dog : x.fav);
   return { game_id: x.game_id, team, p_true: r4(pOf(x, team)), pub: r4(pubOf(x, team)), k: r4(key(x, team)),
     confidence: lp ? lp.confidence : (pinPts[x._g.n] ?? null), flip: flipIds.has(x.game_id), locked: !!lp };
 });

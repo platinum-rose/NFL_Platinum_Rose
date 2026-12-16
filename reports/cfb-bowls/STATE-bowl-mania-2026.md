@@ -1,29 +1,38 @@
-# STATE — CFB Bowl Mania 2026 (Claude Team 2) — rewritten 2026-12-15 (12/14 8 PM PT review)
-HANDED OFF 12/15 ~16:10 PT to Claude Team 2: handoffs/2026-12-15-1610-claude-h2c2-team2-briefing-bowl-mania.md (snapshot reports/handoff-snapshots/2026-12-15-h2c2-bowl-mania/). Results: #1 LOST (PVAMU 51, SC State 34; 0/38).
+# STATE — CFB Bowl Mania 2026 (Claude Team 2) — rewritten 2026-12-15 17:20 PT
+Taken over 12/15 from handoffs/2026-12-15-1610-claude-h2c2-team2-briefing-bowl-mania.md (snapshot reports/handoff-snapshots/2026-12-15-h2c2-bowl-mania/).
 
-Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa · URL fantasy.espn.com/games/college-football-bowl-mania-2026/
-Field: ~24-30 (group "RIP Super Spreadsheet"). Run cards with --field 27. 47 games, rolling locks, tiebreaker = CFP final total (48).
+Entry: Andrew's 1st Entry · Confidence 1–47 · id 75add5f0-f46f-11f1-a17c-2bbbf58149aa · fantasy.espn.com/games/college-football-bowl-mania-2026/
+Group: "RIP Super Spreadsheet 2026" (Andy confirmed 12/15; his only entry; group id/URL not yet recorded, ask Andy). Run cards with --field 27.
+Tiebreaker = CFP final total, currently 48; EDITABLE until Mon 1/25 4:30 PM PT (Andy 12/15). Set it at the 1/14-1/15 reviews.
+
+## RESULTS (source: ESPN public scoreboard API; time = when read)
+| # | Bowl | Pick | Pts | Result | Earned | Read |
+|---|---|---|---|---|---|---|
+| 1 | Celebration | South Carolina State | 38 | LOST (PVAMU 51-34) | 0 | 12/14 review |
+| 2 | Salute to Veterans | Tulsa | 23 | in progress: Tulsa 21-20, Q4 13:29 | — | 12/15 17:11 PT |
+| 3 | Frisco Classic | North Texas | 43 | kicks 6:00 PM PT 12/15 | — | — |
+Running total: 0 of 38 decided. FBS finals: .../college-football/scoreboard?seasontype=3&week=1&groups=80&limit=200
 
 ## CURRENT CARD = S4 — ENTERED ON ESPN by Andy 12/15 (whole card)
-- Files: reports/cfb-bowls/bowl-mania-2026-card-s4.md (+ data/pickem/cfb-bowl-mania-2026-card-s4.json) = monitor re-run on 12/14 20:39 PT DK lines.
-- Locked: #1 South Carolina State 38 (Andy confirmed). Today: #2 Tulsa 23, #3 North Texas 43.
-- vs S3f: Tulsa 36->23; flips #21 Northwestern 3, #36 USC 5, #42 Memphis 25 (line-driven, NOT yet news-checked; lock 12/26+, check 12/20 & 12/25).
-- Flyers kept: Baylor 1 (#37), Stanford 2 (#17), Louisiana 14 (#15), Clemson 11 (#29). Hedge bank --pts "45:44,46:4,47:24".
-- Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn data/pickem/odds/monitor/card-input-latest.json --captured "<YYYY-MM-DD HH:MM PT (ESPN API DK)>" --field 27 --force "37:Baylor,15:Louisiana,29:Clemson,17:Stanford" --pts "45:44,46:4,47:24" --tag sN
-- Review: reports/cfb-bowls/review-20261215.md. Older: S3f + intel reports/cfb-bowls/bowl-mania-2026-intel-articles-20261211.md; plan/endgame: bowl-mania-2026-season-plan.md.
+- Files: reports/cfb-bowls/bowl-mania-2026-card-s4.md + data/pickem/cfb-bowl-mania-2026-card-s4.json (12/14 20:39 PT DK lines).
+- Flyers: Baylor 1 (#37), Stanford 2 (#17), Louisiana 14 (#15), Clemson 11 (#29). Hedge bank --pts "45:44,46:4,47:24".
+- Line-driven S4 switches NOT yet news-checked (lock 12/26+): #21 Northwestern 3, #36 USC 5, #42 Memphis 25.
+- Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn data/pickem/odds/monitor/card-input-latest.json --captured "<ts>" --field 27 --force "37:Baylor,15:Louisiana,29:Clemson,17:Stanford" --pts "45:44,46:4,47:24" --locked data/pickem/odds/monitor/locked-latest.json --tag sN
 
-## LINE MONITOR — BROKEN since 12/12 09:00 (card step)
-- Card re-run throws "no probability for game 1": started games are dropped when --captured is a valid ISO time. Scheduled runs write snapshots but no diff/report.
-- Workaround each review: node scripts/pickem/cfb-bowl-line-monitor.mjs --card data/pickem/cfb-bowl-mania-2026-card-s4.json --no-card ; then the card re-run above with a NON-ISO --captured string (space, not T) and tag monitor; diff data/pickem/cfb-bowl-mania-2026-card-monitor.json vs s4 for games not yet locked.
-- Fix TODO (Andy OK needed): keep started/finished games in cfb-bowl-card.mjs (or feed them via --locked).
-- Card --card path is data/pickem/... (not reports/...). Crashed-run snapshots moved to data/pickem/odds/monitor/_aside-failed-runs-20261214/.
+## LINE MONITOR — FIXED 12/15 (Andy OK'd)
+- cfb-bowl-card.mjs keeps started games (row stamped at kickoff); --locked now works (was silently ignored: lib uppercased keys).
+- Monitor writes data/pickem/odds/monitor/locked-latest.json (started games at card-of-record pick/pts) and passes --locked; default --card = S4.
+- Just run: node scripts/pickem/cfb-bowl-line-monitor.mjs  (in the cloud/VM shell prefix NODE_USE_ENV_PROXY=1). Windows schedule unchanged.
+- Run 12/15 17:11 PT: 1 pivot, #42 Memphis 25 -> 35 (Memphis 45% open -> 70% now). Other moves ±1 pt. Report: reports/cfb-bowls/line-monitor-latest.md.
 
-## Check-ins (scheduled, 8 PM PT, no ESPN edits)
-- 12/17 (locks 12/18-19: Boca, Gasparilla, CFP R1 x4; check Indiana QB Hoover), 12/20, 12/25, 12/28, 12/31; endgame 1/2 8 AM, 1/14 9 AM, 1/15 9 AM.
+## CHECK-INS — scheduled tasks KEPT (Andy 12/15); they do the reviews, Team 2 does not duplicate
+- 12/17 8 PM (locks 12/18-19: Boca, Gasparilla, CFP R1 x4; Indiana QB Hoover), 12/20, 12/25, 12/28, 12/31; 1/2 8 AM, 1/14 9 AM, 1/15 9 AM.
+- Their prompts predate S4/the fix: follow THIS file (S4, full --force/--pts, monitor now runs without the workaround).
 
 ## Open items
-- Opt-outs (SBD tracker) each session; weather ~48h before outdoor locks; Miami (OH) QB before 12/22; tiebreaker when QF/SF totals post.
-- Group history: reports/cfb-bowls/bowl-mania-group-review-2024-2025.md (winners keep differences few and LOW-points).
+- Tally #2/#3 finals here. Record the 2026 group id when Andy gives it.
+- Antigravity podcast sweep NOT run; prompt refreshed for S4: docs/antigravity/cfb-bowl-podcast-sweep-prompt-2026-12-11.md (Andy to kick off).
+- #42 Memphis pivot + #21/#36 news checks by 12/25. Opt-outs (SBD tracker), weather ~48h before outdoor locks, Miami (OH) QB before 12/22.
 
 ## Lane rules
-No ESPN submissions (Andy enters picks) · no paid calls · no ledger/Supabase writes · free sources, log source + timestamp · commit named paths only · rewrite this file each session.
+No ESPN submissions (Andy enters picks) · no paid calls · no ledger/Supabase writes · free sources, log source + timestamp · commit named paths only (temp index) · rewrite this file each session.
