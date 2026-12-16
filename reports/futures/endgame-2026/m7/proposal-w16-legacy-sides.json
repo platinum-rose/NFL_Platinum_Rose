@@ -1,0 +1,100 @@
+[
+ {
+  "id": "w16-m7-legacy-731536472",
+  "title": "M7c legacy BKR 731536472 open-spot fill (sides only): CHI ML v GB W16 + DEN ML v LAC W18",
+  "family": "game_line_parlay",
+  "funding": "promo",
+  "source_doc": "reports/futures/endgame-2026/m7/LEGACY-PLAN.md",
+  "book": "BKR",
+  "price": "-209 / -418",
+  "stake": 77.01,
+  "status": "proposed",
+  "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. HEDGE: GB miss (CHI beats GB) + BUF-seed continuation. Prices ESTIMATED.",
+  "legs": [
+   {
+    "game": "GB",
+    "kind": "ml",
+    "team": "CHI",
+    "price": "-209"
+   },
+   {
+    "game": "LAC",
+    "kind": "ml",
+    "team": "DEN",
+    "price": "-418"
+   }
+  ]
+ },
+ {
+  "id": "w16-m7-legacy-731062665",
+  "title": "M7c legacy BKR 731062665 open-spot fill (sides only): DEN ML v BUF W16 + DEN ML v LAC W18",
+  "family": "game_line_parlay",
+  "funding": "promo",
+  "source_doc": "reports/futures/endgame-2026/m7/LEGACY-PLAN.md",
+  "book": "BKR",
+  "price": "+131 / -418",
+  "stake": 104.32,
+  "status": "proposed",
+  "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. HEDGE: BUF loses the #1 seed (DEN beats BUF, DEN wins W18). Prices ESTIMATED.",
+  "legs": [
+   {
+    "game": "BUF",
+    "kind": "ml",
+    "team": "DEN",
+    "price": "+131"
+   },
+   {
+    "game": "LAC",
+    "kind": "ml",
+    "team": "DEN",
+    "price": "-418"
+   }
+  ]
+ },
+ {
+  "id": "w16-m7-legacy-731063264",
+  "title": "M7c legacy BKR 731063264 open-spot fill (sides only): JAX ML @ DAL W16",
+  "family": "single",
+  "funding": "promo",
+  "source_doc": "reports/futures/endgame-2026/m7/LEGACY-PLAN.md",
+  "book": "BKR",
+  "price": "-183",
+  "stake": 401.68,
+  "status": "proposed",
+  "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. CARRY: JAX @DAL (hedge side; model .66 vs market .62). Prices ESTIMATED.",
+  "legs": [
+   {
+    "game": "DAL",
+    "kind": "ml",
+    "team": "JAX",
+    "price": "-183"
+   }
+  ]
+ },
+ {
+  "id": "w16-m7-legacy-730737412",
+  "title": "M7c legacy BKR 730737412 open-spot fill (sides only): CIN ML @ IND W16 + SF ML @ KC W16",
+  "family": "game_line_parlay",
+  "funding": "promo",
+  "source_doc": "reports/futures/endgame-2026/m7/LEGACY-PLAN.md",
+  "book": "BKR",
+  "price": "-500 / -152",
+  "stake": 238.9,
+  "status": "proposed",
+  "note": "Legacy open spot (off-bankroll; not new stake). Stake = locked equity at risk. CARRY: CIN @IND + SF @KC (both hedge sides). Prices ESTIMATED.",
+  "legs": [
+   {
+    "game": "IND",
+    "kind": "ml",
+    "team": "CIN",
+    "price": "-500"
+   },
+   {
+    "game": "KC",
+    "kind": "ml",
+    "team": "SF",
+    "price": "-152"
+   }
+  ]
+ }
+]

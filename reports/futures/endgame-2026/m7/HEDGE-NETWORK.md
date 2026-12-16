@@ -126,7 +126,7 @@ Fill / re-aim rules after 12/25-12/28 (rerun first; "S1 locked" = P(S1 | results
 - BUF beat DEN (S1 mostly dead; N1/N3/legacy side lost) -> N4 carrier: GB alive -> SEA@CAR + SEA@LAR; GB dead -> CAR v SEA + LAR v SEA. If GB is dead, open N5 from the reserve ($8, W17).
 - Stop: any lost leg kills its ticket (no re-buy). Never fill the opposite side of a game another live piece holds in the same branch.
 Overlap with the M6 GB ladder: shared games W16 GB@CHI (GB), W17 HOU@GB (GB), W18 DET@GB (GB), W17 SEA@CAR and W18 SEA@LAR (SEA while GB is alive; M7 takes CAR/LAR only after GB is dead, when every M6 ladder is already dead), W16 LAR@SEA (M6 only). No M7 piece takes CHI, HOU, DET or MIA against GB.
-Legacy assignment (one side + one total per two-spot ticket, Andy 10-28):
+Legacy assignment: SUPERSEDED 12/16 by m7/LEGACY-PLAN.md (sides only; the one-side+one-total rule was not Andy's). Original 12/15 text:
 - 731536472 ($77.01 x2, "most flexible") -> **S1**: side DEN ML v BUF 12/25; total later (WC/Div or a W17-18 model-edge total). Replaces its M6 W18 use.
 - 731062665 ($104.32 x2, "one mid-season slot") -> **S2**: side SEA ML @LAR W18 only if the M6 ladder is alive and P(miss | GB+SEA win W18) >= 50% on the rerun; otherwise hold both spots for the playoffs. This replaces M6's GB ML + SEA ML pair, which is two sides (not allowed).
 - 730888303 ($312.64 x2) and 730737412 ($238.90 x2) ("postseason only", crown tickets) -> **playoff layer**: S1's tail (if BUF is a #2-#4 seed, hedge its AFC road) and GB-in payout protection. Totals at WC/Div, sides on conference weekend. Not used in W16-W18 (rule). Override option: 730737412 side = MIA ML v BUF W17 in the DEN-won branch (~$1,450 if it hits; S1b).
@@ -160,7 +160,7 @@ Rerun (repo root, foreground; background jobs die when a bridge call ends): pyth
 then the M6 chain (STAGE=s1, s2m, s2k, final for m6/m6_nofault.py 36 240 4 -> m6_analyze -> m6_hedge -> m6_report); then m7/m7_fetch_kalshi.py <stamp> -> m7_scenarios.py -> m7_strata.py -> m7_design.py -> m7_report.py.
 
 ## 6. Rule conflicts for Andy, and price flags
-- Legacy composition (10-28: one side + one total): M6's W18 pair GB ML + SEA ML on 731536472 breaks it -> replaced (S2 side moves to 731062665; 731536472 backs S1).
+- RETRACTED 12/16: the "one side + one total" legacy rule was not Andy's. Legacy plan now in m7/LEGACY-PLAN.md.
 - Legacy usage rules (open-parlays-2026.json): 730888303/730737412 are postseason-only, so they are not used in W16-W18 even though the 12/15 brief listed them; 731062665's mid-season slot is meant for a "very high-confidence" leg and SEA@LAR is ~51%. The 10-28 plan fills totals first and keeps sides for conference weekend; this plan fills sides first on 731536472/731062665.
 - One side per game: the network is branch-consistent, but M6 itself can hold both sides of LAR@SEA in W16 (A2 SEA leg and the LAR ladder) if GB, SEA, DET and LAR all win W15. Keep (mutually exclusive no-fault paths, $5.10) or drop one.
 - CHI is the book's W16 hedge side vs GB (delta $66) but is not taken (M6 conflict; GB-loses worlds are unhedged by design).
