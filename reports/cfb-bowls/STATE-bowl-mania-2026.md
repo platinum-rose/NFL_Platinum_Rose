@@ -16,7 +16,7 @@ Running total: 0 of 38 decided. FBS finals: .../college-football/scoreboard?seas
 ## CURRENT CARD = S4 — ENTERED ON ESPN by Andy 12/15 (whole card)
 - Files: reports/cfb-bowls/bowl-mania-2026-card-s4.md + data/pickem/cfb-bowl-mania-2026-card-s4.json (12/14 20:39 PT DK lines).
 - Flyers: Baylor 1 (#37), Stanford 2 (#17), Louisiana 14 (#15), Clemson 11 (#29). Hedge bank --pts "45:44,46:4,47:24".
-- !! ESPN shows #2 Tulsa at 25, S4 file says 23: the entered card differs from S4 somewhere (all 47 pts used: max 1090 = 1128-38). Verify full entry with Andy before trusting S4 points.
+- !! ESPN entry != S4 (read signed-in 12/15 17:25 PT): built by ESPN "Betting Favorites" autofill, partly edited. 30 open games differ (5 pick flips: #17 #38 #39 #45 #47). Target = S4 with #2 Tulsa 25 + #42 Memphis 23. Change list: reports/cfb-bowls/espn-vs-s4-20261215.md. Andy to edit; re-read ESPN to verify before trusting S4 as entered.
 - Line-driven S4 switches NOT yet news-checked (lock 12/26+): #21 Northwestern 3, #36 USC 5, #42 Memphis 25.
 - Re-run: node scripts/pickem/cfb-bowl-card.mjs --espn data/pickem/odds/monitor/card-input-latest.json --captured "<ts>" --field 27 --force "37:Baylor,15:Louisiana,29:Clemson,17:Stanford" --pts "45:44,46:4,47:24" --locked data/pickem/odds/monitor/locked-latest.json --tag sN
 
