@@ -398,6 +398,19 @@ function runCmd(cmd, args) {
   });
 }
 
+// Fail fast when the 9222 profile is signed out, before spending minutes waiting for the board.
+export async function assertLoggedIn(page) {
+  await page.goto('https://be.bookmaker.eu/sportsbook', { waitUntil: 'domcontentloaded' }).catch(() => {});
+  await page.waitForTimeout(3000);
+  const url = page.url();
+  const hasPassword = await page.evaluate(() => !!document.querySelector('input[type="password"]')).catch(() => false);
+  if (/\/front\/login/i.test(url) || hasPassword) {
+    const err = new Error(`BKR logged out: sign in on port 9222 (Bookmaker Chrome profile .chrome-bkr), then rerun. Landed on ${url}`);
+    err.code = 'BKR_LOGGED_OUT';
+    throw err;
+  }
+}
+
 async function run() {
   const dateStr = ptDate();
   const weekNum = calculateNflWeek();
@@ -416,6 +429,8 @@ async function run() {
     let capture;
     try {
       console.log('Opening an isolated Bookmaker capture tab...');
+      console.log('🔐 Checking the Bookmaker sign-in...');
+      await assertLoggedIn(page);
       console.log('⏳ Opening the NFL board...');
       if (!(await openNflBoard(page, scheduleFor(weekNum)))) {
         const info = await saveDiag(page, 'board-timeout');
@@ -507,5 +522,5 @@ async function run() {
 
 run().then(() => process.exit(0)).catch(err => {   // explicit exit: the CDP connection would keep node alive
   console.error('\n❌ Cron execution error:', err.message);
-  process.exit(1);
+  process.exit(err && err.code === 'BKR_LOGGED_OUT' ? 2 : 1);   // 2 = signed out (watchers can key on it)
 });

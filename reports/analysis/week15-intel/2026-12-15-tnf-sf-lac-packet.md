@@ -38,6 +38,7 @@ On every season measure this is the best team in the league against one of the w
 - Simulation at the market number: SF covers 60%, mean margin SF by 14.9, under 55.2%. No-vig market: LAC cover 49.1%; blend LAC cover 44.6%, over 47.4%.
 - Line history: SF opened -12.5/-13.5 and fell to -10.5 with reported sharp money on LAC (WagerTalk, pass 3); total opened 46.5 and is 50.5. Pass 3 found no injury or news to explain it, so the 3.4-pt spread edge is a model-vs-market disagreement **against** the move.
 - S14 threshold: 3.4 pts clears the 2-pt PLAY bar vs BKR on Tuesday's numbers. The total edge (1.7) does not. Points against acting on it: the sharp move, unpriced SF injuries, and big-favorite cover variance; re-check after Wednesday's reports and BKR re-scrape.
+- FTN sensitivity (Team 2, fair-lines-w15-tue-ftn-preMNF.json, 7:30 PM PT): fair +13.8, edge 3.3, total unchanged at 48.8; the read does not depend on the stale FTN inputs.
 
 **BKR derivative lines (Tue 6:17 PM PT).** 1H Los Angeles Chargers 7 (-108); 1H San Francisco 49ers -7 (-108); 1H Over 24.5 (-108); 1H Under 24.5 (-108); 49ers Team Total Over 30.5 (-123); 49ers Team Total Under 30.5 (107); Chargers Team Total Over 19.5 (-116); Chargers Team Total Under 19.5 (101); 49ers 1H Team Total Over 16.5 (-106); 49ers 1H Team Total Under 16.5 (-107); Chargers 1H Team Total Over 8.5 (-111); Chargers 1H Team Total Under 8.5 (-103).
 

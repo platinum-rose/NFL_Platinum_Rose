@@ -34,6 +34,7 @@ ap.add_argument('--week', type=int, required=True); ap.add_argument('--date', re
 ap.add_argument('--season', type=int, default=2026); ap.add_argument('--strict', action='store_true'); ap.add_argument('--fetch', action='store_true')
 ap.add_argument('--max-age-h', type=float, default=24)
 ap.add_argument('--narratives'); ap.add_argument('--card'); ap.add_argument('--digest'); ap.add_argument('--quiet', action='store_true')
+ap.add_argument('--out', help='write the vet JSON here instead of data/generated/master-intel/wNN-roster-vet.json (use for --card/--digest/test runs)')
 a = ap.parse_args()
 WW = f'{a.week:02d}'
 EP = ROOT / 'data/nfl-rosters/espn-full-rosters-latest.json'
@@ -86,7 +87,19 @@ def team_from_full(s):
         if k in (s or ''): return v
     return fx((s or '').strip())
 FULLNAMES = sorted({r['name'] for v in R.values() for r in v if len(r['name'].split()) >= 2}, key=len, reverse=True)
-NAME_RE = re.compile(r"\b(" + '|'.join(re.escape(n) for n in FULLNAMES) + r")\b")
+# Match roster names in free text. Suffix-tolerant: "Deebo Samuel Sr." also matches "Deebo Samuel" (norm() drops the
+# suffix on lookup), and the boundaries are lookarounds because \b never matches after a trailing "Jr."/"Sr." period.
+_SUFFIX = re.compile(r",?\s+(?:Jr|Sr|II|III|IV|V)\.?$")
+_VARIANTS = sorted(set(FULLNAMES) | {_SUFFIX.sub('', n) for n in FULLNAMES if len(_SUFFIX.sub('', n).split()) >= 2}, key=len, reverse=True)
+NAME_RE = re.compile(r"(?<![\w'’])(" + '|'.join(re.escape(n) for n in _VARIANTS) + r")(?![\w'’])")
+TEAM_CODES = set(BY_TEAM)
+def row_teams(text):
+    """Teams a row names explicitly (codes like TEN or nicknames like Titans). A player named in a row's rationale
+    is team-checked against the game's teams plus these, so "Cam Ward (Titans)" on a HOU@WAS row is not a mismatch,
+    while a player named with no supporting team still blocks."""
+    found = {fx(c) for c in re.findall(r'\b([A-Z]{2,3})\b', text or '') if fx(c) in TEAM_CODES}
+    found |= {v for k, v in NICK.items() if re.search(r'\b' + re.escape(k) + r'\b', text or '')}
+    return found
 GAME_RE = re.compile(r'\b([A-Z]{2,3})@([A-Z]{2,3})\b')
 
 out = collections.defaultdict(list)          # section -> [(level, name, claimed, roster, ctx)]
@@ -156,7 +169,7 @@ if card_p.exists():
         p = leg_player(c[1])
         if p and (p, tuple(sorted(teams))) not in seen:
             seen.add((p, tuple(sorted(teams)))); check_leg('card', p, teams, ln[:140])
-        for n in NAME_RE.findall(ln): chk('card', n, teams, ln[:140])
+        for n in NAME_RE.findall(ln): chk('card', n, teams | row_teams(ln), ln[:140])
 else: add('card', 'INFO', '(no card file yet)', [], None, str(card_p))
 # 2. synthesis digest legs
 dg = [pathlib.Path(a.digest)] if a.digest else [ROOT / f'scratch/w{WW}-synthesis-digest-sat.md', ROOT / f'scratch/w{WW}-synthesis-digest.md']
@@ -165,7 +178,7 @@ if dg:
     for teams, c, ln in table_rows(dg.read_text(encoding='utf-8')):
         p = leg_player(c[1])
         if p: check_leg('digest', p, teams, ln[:140])
-        for n in NAME_RE.findall(ln): chk('digest', n, teams, ln[:140])
+        for n in NAME_RE.findall(ln): chk('digest', n, teams | row_teams(ln), ln[:140])
 # 3. narratives: every capitalized name is either a 2026 roster player (then team-checked), a listed
 #    non-player (data/nfl-rosters/non-player-names.json + this week's expert/source names), or it BLOCKS.
 NP = J('data/nfl-rosters/non-player-names.json', {}) or {}
@@ -236,6 +249,6 @@ if not a.quiet:
         for r in bad[:60]: print(f'  {r[0]:14s} {r[1]:26s} claimed {r[2]}  roster {r[3]}  {r[4][:150]}')
 status = 'BLOCK' if block else 'PASS'
 json.dump({'week': a.week, 'status': status, 'roster_source': E['generated_at'], 'roster_age_h': round(AGE, 1), 'totals': tot,
-           'blocking': block, 'sections': out}, open(ROOT / f'data/generated/master-intel/w{WW}-roster-vet.json', 'w'), indent=1, default=list)
+           'blocking': block, 'sections': out}, open(pathlib.Path(a.out) if a.out else ROOT / f'data/generated/master-intel/w{WW}-roster-vet.json', 'w'), indent=1, default=list)
 print(f"\nROSTER VET: {status} - {len(block)} blocking issue(s); player legs resolved: card {LEGS['card']}, digest {LEGS['digest']}; ESPN rosters {E['generated_at'][:16]}Z ({AGE:.1f}h old, {E['player_count']} players)")
 if a.strict and block: sys.exit(1)
