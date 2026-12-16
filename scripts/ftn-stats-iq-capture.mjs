@@ -29,7 +29,7 @@
 // Flags: --out-dir DIR (default data/research-intel/source-evidence/<PT date>-ftn-stats-iq)
 //        --ref-dir DIR (default newest source-evidence/<date>-ftn-stats-iq/raw)  --port 9223  --tab <id prefix>
 //        --through-week N  --context-out FILE  --allow-incomplete  --season 2026
-// Exit: 0 ok, 1 error, 2 usage, 3 GP check failed.
+// Exit: 0 ok, 1 error (incl. 5-row preview tables = expired FTN token: reload the tab), 2 usage, 3 GP check failed.
 // ==============================================================================
 
 import crypto from 'node:crypto';
@@ -144,6 +144,10 @@ export function validateBundle(B) {
     else if (t.err) problems.push(`${k}: ${t.err}`);
     else if (!t.totalRows || !t.rows?.length) problems.push(`${k}: 0 rows`);
   }
+  // An expired FTN access token makes the API serve the anonymous preview (5 rows per table, no lock flags):
+  // the team tables must cover the whole league.
+  const short = GP_KEYS.map(([k]) => [k, B?.tables?.[k]?.rows?.length ?? 0]).filter(([, n]) => n < 32);
+  if (short.length) problems.unshift(`preview tables (${short.map(([k, n]) => `${k} ${n}/32 rows`).join(', ')}): FTN session token likely expired - reload the stats.ftnfantasy.com tab in the 9223 Chrome and rerun`);
   return problems;
 }
 export function dropLockedKeys(B) {
