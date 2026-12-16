@@ -2,20 +2,20 @@
 
 Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `scripts/intel/archive_week_articles.mjs`; classified by `scripts/intel/classify_week_articles.py`. Window starts Mon 2026-12-14 04:00 UTC. "SB chars" is what Supabase holds; 20,000 means the stored body was cut off. Only Week 15 previews and team news feed the report; recaps, general and out-of-window articles are kept for reference.
 
-**208 articles:** Week 15 preview / picks 50 · Team news 49 · Week 14 recap 74 · General / evergreen 31 · Out of window 4
+**211 articles:** Week 15 preview / picks 51 · Team news 51 · Week 14 recap 75 · General / evergreen 30 · Out of window 4
 
 | Source | Week 15 preview / picks | Team news | Week 14 recap | General / evergreen | Out of window | Total |
 |---|---|---|---|---|---|---|
-| ESPN NFL | 21 | 18 | 28 | 20 | 0 | 87 |
-| Pro Football Talk | 14 | 18 | 2 | 3 | 0 | 37 |
+| ESPN NFL | 21 | 19 | 28 | 20 | 0 | 88 |
+| Pro Football Talk | 14 | 19 | 3 | 2 | 0 | 38 |
 | Rotowire NFL | 5 | 10 | 19 | 2 | 0 | 36 |
 | Action Network | 4 | 1 | 9 | 5 | 4 | 23 |
-| PFF | 0 | 2 | 11 | 1 | 0 | 14 |
+| PFF | 1 | 2 | 11 | 1 | 0 | 15 |
 | BettingPros | 0 | 0 | 5 | 0 | 0 | 5 |
 | Sharp Football | 4 | 0 | 0 | 0 | 0 | 4 |
 | VSiN | 2 | 0 | 0 | 0 | 0 | 2 |
 
-## Week 15 preview / picks (50)
+## Week 15 preview / picks (51)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -44,6 +44,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-15 | [NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions](https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15) |  | 4694 | 4694 | supabase body | title names Week 15 |
 | ESPN NFL | 2026-12-15 | [How Creed is taking over the Cincinnati Bengals' locker room](https://www.espn.com/nfl/story/_/id/50792345/cincinnati-bengals-creed-locker-room-anthem) |  | 8376 | 8376 | supabase body | text mentions Week 15 5x vs Week 14 1x |
 | ESPN NFL | 2026-12-15 | [Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph](https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph) |  | 7123 | 7123 | supabase body | text mentions Week 15 5x vs Week 14 0x |
+| PFF | 2026-12-15 | [Fantasy Football Week 15: Fantasy-friendly offenses to target](https://www.pff.com/news/fantasy-football-week-15-fantasy-friendly-offenses-to-target/) |  | 6945 | 0 | r.jina.ai markdown | title names Week 15 |
 | Pro Football Talk | 2026-12-14 | [Giants to talk about kicking options after Dominic Zvada's eighth missed field goal](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-to-talk-about-kicking-options-after-dominic-zvadas-eighth-missed-field-goal) |  | 3907 | 3907 | supabase body | text mentions Week 15 1x vs Week 14 0x |
 | Pro Football Talk | 2026-12-14 | [Panthers LB Devin Lloyd won't play in Week 15](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lb-devin-lloyd-wont-play-in-week-15) |  | 3507 | 3507 | supabase body | title names Week 15 |
 | Pro Football Talk | 2026-12-14 | [Saints rule out Tyler Shough for Week 15](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15) |  | 3827 | 3827 | supabase body | title names Week 15 |
@@ -70,7 +71,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | VSiN | 2026-12-14 | [NFL Odds Week 15: Schedule, Line Moves, and Matchups](https://vsin.com/nfl/nfl-odds-week-15-schedule-line-moves-and-matchups/) | The Books | 19926 | 21224 | r.jina.ai markdown | title names Week 15 |
 | VSiN | 2026-12-14 | [NFL Week 15 Betting Hub: Picks, Odds, and Previews](https://vsin.com/nfl/nfl-week-15-betting-hub-picks-odds-and-previews/) | The Books | 11511 | 12087 | r.jina.ai markdown | title names Week 15 |
 
-## Team news (49)
+## Team news (51)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -84,6 +85,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-14 | [Sources: Colts CB Sauce Gardner's neck injury to end his season](https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season) |  | 4845 | 4845 | supabase body | IND news |
 | ESPN NFL | 2026-12-14 | [Ravens not ruling QB Lamar Jackson out despite long playoff odds](https://www.espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds) |  | 5620 | 5620 | supabase body | BAL news |
 | ESPN NFL | 2026-12-14 | [Rams RT Warren McClendon Jr. out for season with ruptured triceps](https://www.espn.com/nfl/story/_/id/50783651/rams-warren-mcclendon-jr-season-ruptured-triceps) |  | 6040 | 6040 | supabase body | LAR news |
+| ESPN NFL | 2026-12-15 | [For Liam Coen coaching is teaching](https://www.espn.com/video/clip/_/id/50782601/for-liam-coen-coaching-teaching) |  | 2126 | 2126 | supabase body | JAX story |
 | ESPN NFL | 2026-12-15 | [Is Quinnen Williams having a DPOY season for Cowboys?](https://www.espn.com/nfl/story/_/id/50781282/dallas-cowboys-quinnen-williams-dpoy) |  | 6783 | 6783 | supabase body | DAL story |
 | ESPN NFL | 2026-12-15 | [He's not WR1, but Bengals star Tee Higgins is a vital X factor](https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense) |  | 7543 | 7543 | supabase body | CIN story |
 | ESPN NFL | 2026-12-15 | [Are the Steelers worse without Aaron Rodgers?](https://www.espn.com/video/clip/_/id/50788949/are-steelers-worse-aaron-rodgers) |  | 2167 | 2167 | supabase body | PIT story |
@@ -101,6 +103,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | Pro Football Talk | 2026-12-14 | [Packers are 11-4 when up by 10 in final seven minutes the last two seasons, rest of NFL is](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-are-11-4-when-up-by-10-in-final-seven-minutes-the-last-two-seasons-rest-of-nfl-is-289-6) |  | 4150 | 4150 | supabase body | GB story |
 | Pro Football Talk | 2026-12-14 | [Bills have 9 wins in last 2 years when allowing 30+ points, unprecedented in NFL history](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-have-9-wins-in-last-2-years-when-allowing-30-points-unprecedented-in-nfl-history) |  | 3891 | 3891 | supabase body | BUF story |
 | Pro Football Talk | 2026-12-14 | [Jim Harbaugh on whether Chargers waited too long to fire Mike McDaniel: Hindsight's always](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-on-whether-chargers-waited-too-long-to-fire-mike-mcdaniel-hindsights-always-20-20) |  | 4227 | 4227 | supabase body | LAC story |
+| Pro Football Talk | 2026-12-14 | [Nick Sirianni on first losing season: I put my chest up and go to work](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-first-losing-season-i-put-my-chest-up-and-go-to-work) |  | 4774 | 4774 | supabase body | PHI story |
 | Pro Football Talk | 2026-12-14 | [Matthew Stafford: I'm not getting into hypotheticals about my elbow](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-im-not-getting-into-hypotheticals-about-my-elbow) |  | 3986 | 3986 | supabase body | LAR story |
 | Pro Football Talk | 2026-12-14 | [49ers have the current betting favorites for MVP, DPOY, coach of the year](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-have-the-current-betting-favorites-for-mvp-dpoy-coach-of-the-year) |  | 4312 | 4312 | supabase body | SF story |
 | Pro Football Talk | 2026-12-14 | [Mike Vrabel on Tommy DeVito: I would imagine he'll be out there](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-tommy-devito-i-would-imagine-hell-be-out-there) |  | 3719 | 3719 | supabase body | NE news |
@@ -124,7 +127,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | Rotowire NFL | 2026-12-15 | [A.J. Brown: Could be ready for playoffs](https://www.rotowire.com//football/player/aj-brown-13432) |  | 19139 | 19139 | supabase body | NE story |
 | Rotowire NFL | 2026-12-15 | [Mike Evans: Set for limited session Tuesday](https://www.rotowire.com//football/player/mike-evans-9253) |  | 25811 | 25811 | supabase body (TRUNCATED at 20,000) | SF story |
 
-## Week 14 recap (74)
+## Week 14 recap (75)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -183,6 +186,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | PFF | 2026-12-15 | [NFL Week 14 statistical review: Pittsburgh Steelers vs. Jacksonville Jaguars](https://www.pff.com/news/nfl-week-14-statistical-review-pittsburgh-steelers-vs-jacksonville-jaguars/) |  | 8513 | 1793 | r.jina.ai markdown | title names Week 14 |
 | Pro Football Talk | 2026-12-14 | [Jordan Love throws third TD pass, Packers lead Bills 37-27](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-throws-third-td-pass-packers-lead-bills-37-27) |  | 3711 | 3711 | supabase body | title names a Week 14 matchup |
 | Pro Football Talk | 2026-12-15 | [Despite Fox having Chiefs-Bengals, CBS's Week 14 1:00 p.m. ET window averaged 15.27 millio](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/despite-fox-having-chiefs-bengals-cbs-s-week-14-1-00-p-m-et-window-averaged-15-27-million) |  | 3952 | 3952 | supabase body | title names Week 14 |
+| Pro Football Talk | 2026-12-16 | [Fox's Week 14 early window, led by Chiefs-Bengals, barely beats CBS's Week 14 early window](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/foxs-week-14-early-window-led-by-chiefs-bengals-barely-beats-cbss-week-14-early-window) |  | 4144 | 4144 | supabase body | title names Week 14 |
 | Rotowire NFL | 2026-12-14 | [Brock Purdy: Efficient in two-TD performance](https://www.rotowire.com//football/player/brock-purdy-15834) |  | 12225 | 12225 | supabase body | text mentions Week 14 10x vs Week 15 0x |
 | Rotowire NFL | 2026-12-14 | [George Kittle: Records TD grab in win](https://www.rotowire.com//football/player/george-kittle-11892) |  | 21379 | 21379 | supabase body (TRUNCATED at 20,000) | recap wording in the title |
 | Rotowire NFL | 2026-12-14 | [Kyren Williams: Limited to six touches in loss](https://www.rotowire.com//football/player/kyren-williams-15807) |  | 14468 | 14468 | supabase body | recap wording in the title |
@@ -203,7 +207,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | Rotowire NFL | 2026-12-15 | [Joe Milton: Hanging on to starting gig](https://www.rotowire.com//football/player/joe-milton-17830) |  | 8469 | 8469 | supabase body | text mentions Week 14 10x vs Week 15 1x |
 | Rotowire NFL | 2026-12-15 | [De'Zhaun Stribling: Still poised to resume practicing Week 16](https://www.rotowire.com//football/player/dezhaun-stribling-19330) |  | 7334 | 7334 | supabase body | text mentions Week 14 2x vs Week 15 0x |
 
-## General / evergreen (31)
+## General / evergreen (30)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -219,7 +223,6 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-14 | [Stephen A. calls out McVay and Rams for disappointing season](https://www.espn.com/video/clip/_/id/50781407/stephen-calls-mcvay-rams-disappointing-season) |  | 2359 | 2359 | supabase body | TV/talk-show commentary |
 | ESPN NFL | 2026-12-14 | [Fantasy football pickups: Take some chances on Tampa Bay's top trio](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50779013/fantasy-football-waivers-free-agent-pickups-nfl-week-15) |  | 12404 | 12404 | supabase body | fantasy/general topic |
 | ESPN NFL | 2026-12-14 | [Play fantasy in the NFL playoffs. Be the last team standing.](https://www.espn.com/video/clip/_/id/50782322/play-fantasy-nfl-playoffs-last-team-standing) |  | 2424 | 2424 | supabase body | fantasy/general topic |
-| ESPN NFL | 2026-12-15 | [For Liam Coen coaching is teaching](https://www.espn.com/video/clip/_/id/50782601/for-liam-coen-coaching-teaching) |  | 2126 | 2126 | supabase body | no Week 15 game named |
 | ESPN NFL | 2026-12-15 | [James Harrison trolls Peyton Manning's form in the weight room](https://www.espn.com/video/clip/_/id/50785706/james-harrison-trolls-peyton-manning-form-weight-room) |  | 2219 | 2219 | supabase body | no Week 15 game named |
 | ESPN NFL | 2026-12-15 | [Travis Hunter addresses on-field exchange with DK Metcalf](https://www.espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf) |  | 2204 | 2204 | supabase body | no Week 15 game named |
 | ESPN NFL | 2026-12-15 | [Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL](https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu) |  | 16027 | 16027 | supabase body | no Week 15 game named |
@@ -232,8 +235,8 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-15 | [Is Ted Hurst III a good fantasy candidate down the stretch?](https://www.espn.com/video/clip/_/id/50789710/is-ted-hurst-iii-good-fantasy-candidate-stretch) |  | 2267 | 2267 | supabase body | fantasy/general topic |
 | ESPN NFL | 2026-12-15 | [Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win](https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win) |  | 5994 | 5994 | supabase body | fantasy/general topic |
 | ESPN NFL | 2026-12-15 | [Texans claim former Patriots DL Christian Barmore off waivers](https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers) |  | 4897 | 4897 | supabase body | fantasy/general topic |
+| ESPN NFL | 2026-12-16 | [Jaxon Smith-Njigba is the most common player on fantasy football playoff teams](https://www.espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams) |  | 10046 | 10046 | supabase body | fantasy/general topic |
 | PFF | 2026-12-14 | [2027 NFL Mock Draft: Dolphins land Drew Mestemaker, five QBs go in Round 1](https://www.pff.com/news/draft-mock-draft-dolphins-land-drew-mestemaker-five-qbs-go-in-round-1/) | Daire Carragher | 35538 | 21130 | r.jina.ai markdown | fantasy/general topic |
-| Pro Football Talk | 2026-12-14 | [Nick Sirianni on first losing season: I put my chest up and go to work](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-first-losing-season-i-put-my-chest-up-and-go-to-work) |  | 4774 | 4774 | supabase body | no Week 15 game named |
 | Pro Football Talk | 2026-12-14 | [NFL announces Commanders-Vikings, Colts-Bengals will be played on Saturday in Week 16](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-announces-commanders-vikings-colts-bengals-will-be-played-on-saturday-in-week-16) |  | 4019 | 4019 | supabase body | no Week 15 game named |
 | Pro Football Talk | 2026-12-14 | [USC OT Elijah Paige declares for NFL draft](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft) |  | 3602 | 3602 | supabase body | fantasy/general topic |
 | Rotowire NFL | 2026-12-14 | [Bhayshul Tuten: Active versus Steelers on Monday](https://www.rotowire.com//football/player/bhayshul-tuten-18524) |  | 10536 | 10536 | supabase body | no Week 15 game named |

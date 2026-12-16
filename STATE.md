@@ -1,17 +1,15 @@
 # STATE - NFL_Dashboard (single current-state file; rewrite, don't append; max 40 lines)
-NEXT LANE: W15 INTEL CAPTURE pass 2 (fresh chat, Wed 12/16+): re-run capture as prop articles + AN expert picks land (Wed-Sat), hand-extract article props, then fair lines (reports/intel/w15-model) -> card. Card waits for intel (Andy 12/15).
+NEXT LANE: W15 INTEL pass 3 (fresh chat, Wed 12/16 PM+): re-run capture as prop articles + AN expert picks land; hand-extract props; capture BKR W15 game lines; re-verify ADJ vs Wed practice report; rerun fair lines. Card waits for intel (Andy 12/15).
 H2C2: full W14/W15 cross-team briefing for Claude Team 2 - handoffs/2026-12-15-1620-claude-h2c2-team2-briefing-w14w15.md (written 12/15 ~4:20 PM PT; replaces 12/3 w13 briefing).
-Updated: Tue 2026-12-15 ~4:10 PM PT (Claude Team 2, W15 intel capture pass 1). Branch claude/w5-prop-cards-2026-10-11; origin = see git log -1.
+Updated: Tue 2026-12-15 ~5:10 PM PT (Claude Team 2, W15 intel pass 2 + fair lines v0). Branch claude/w5-prop-cards-2026-10-11; origin = see git log -1.
 SIDE LANE (Bowl Mania CFB pool): handed to Claude Team 2 12/15 - briefing handoffs/2026-12-15-1610-claude-h2c2-team2-briefing-bowl-mania.md; live state reports/cfb-bowls/STATE-bowl-mania-2026.md.
-## W15 INTEL (pass 1 = Tuesday baseline, done 12/15 ~3:45-4:05 PM)
-- Already in before pass 1: BEO + DKP props 12/15 ~1 PM, espn-status-w15, w15-roster-vet 8:38 AM, W15 dossiers, W15 rules.
-- AN expert-picks feed: 16/16 games, 14 picks (all sides/totals, 0 props) -> data/research-intel/action-network-picks/an-expert-picks-2026-week15.json.
-- Articles: archive_week_articles --week 15 -> 208 indexed / 205 saved (3 unfetchable); classified preview 50 / news 49 / recap 74 / general 31 / out 4. Index reports/intel/article-archive-2026-w15.md + data/intel/articles/2026-w15/index.json (full text local-only, gitignored).
-- Primer (Abrams): data/intel/extracted/2026-w15-primer-intel.json (145 trends, 51 systems, 16 games; gitignored, local only).
-- Article props: parser found 0; manual data/research-intel/review/player-props-manual-2026-w15.json = 2 (Undery AN: Allen o249.5 pass yds + ATD, no price). Output docs/player-props-intel/player-props-intel-latest.* now W15. Most W15 prop articles not published yet (Tuesday).
-- Supabase research_intel_notes: scheduled task NFL_Dashboard_Research_Intel_Sync every 30 min, healthy (3:33 PM run +4 notes).
-- Gaps: ESPN "Early bets for Week 15" archived body shows W14 MNF lines (re-run archive with --refetch); gemini-article-picks.mjs NOT used (Andy 12/15: no Gemini API calls for this); Antigravity podcast sweep = Andy.
-- Re-run (Desktop Commander, repo root): node scripts\intel\an-expert-picks-capture.mjs; node scripts\intel\archive_week_articles.mjs --week 15 --max 80; python scripts\intel\classify_week_articles.py --week 15; python scripts\intel\primer_feed.py --week 15; node scripts\build-player-props-intel.js; hand-extract new props into the manual file and re-run the builder.
+## W15 INTEL (pass 1 Tue 12/15 ~4 PM; pass 2 Tue 12/15 ~5 PM, Claude Team 2)
+- Pass 2 re-run (Windows DC, log scratch/w15-intel-pass2.log): AN 16/16 games, still 14 picks, 0 props; articles 211 indexed (+3 = Sharp Football fantasy worksheets CHI@BUF, SEA@PHI, SF@LAC, no prop prices); classify preview 51/news 51/recap 75/general 30/out 4; primer 146 trends / 51 systems.
+- Article props: no new W15 prop articles yet -> manual file unchanged at 2 (Undery: Allen o249.5 pass yds + ATD). ESPN "Early bets W15" gap CLOSED: body is real W15 (CLE +2.5, CAR +3.5, WAS -6, MIN -3.5); the MNF line was only a mention. No refetch needed.
+- FAIR LINES v0 DONE: reports/intel/w15-model/ (fair_lines_w15.py, dk-lines-2026-12-15-1657.json, fair-lines-w15-tue1215.json, NOTES.md). Largest: JAX +4.1 (Lawrence Q), SF -3.4 vs +10.5 (LAC was the open favorite; verify news), DET +2.2, KC -1.8, LAR -1.6; totals CHI@BUF u3.4, BAL@PIT o2.4, DEN@LV o2.1. NEW ADJ: BAL Brissett -1.0, NYG McCarthy -0.5, PHI Milton -0.5, ARI Beck(Q) -1.5, DET OL -1.0; scenarios KC Mahomes / JAX Lawrence OUT.
+- Not yet: BKR W15 game lines (node scripts/props/cron-bkr-scrape.mjs) + SC week-15 sheet -> rerun fair lines to fill edge_vs_bkr/SC; Antigravity podcast sweep (Andy); Wed/Thu practice-report ADJ re-verify.
+- Re-run (Desktop Commander, repo root): node scripts\intel\an-expert-picks-capture.mjs; node scripts\intel\archive_week_articles.mjs --week 15 --max 80; python scripts\intel\classify_week_articles.py --week 15; python scripts\intel\primer_feed.py --week 15; node scripts\build-player-props-intel.js; fair lines: MKT_FILE=<new dk/bol json> python3 reports/intel/w15-model/fair_lines_w15.py (market file via ESPN scoreboard device curl, builder snippet = same shape as dk-lines-2026-12-15-1657.json).
+- Supabase sync task NFL_Dashboard_Research_Intel_Sync (30 min) healthy at pass 1. Gemini API never for article props (Andy 12/15).
 ## NEEDS ANDY
 - Carried: delete scheduled task trig_01FKuqiwdik6evzGBjZ94Doy; SC standings capture (gate FAIL 4); register-kalshi-cron.ps1; BETBIG; Drive archive of W14 Master Intel; rec-ledger D-numbers for W14; 12/13 hourly runs republished the Tracker 3x despite "do not republish"; R11-2 still proposed since wk13; AJ owed $116.82 pre-W14 -> $126.82 if his $10 W14 split share is handled like prior splits (confirm).
 ## W14 / W15 prep DONE (12/15)
