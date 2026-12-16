@@ -92,3 +92,26 @@ describe('defensive tab chips', () => {
     expect(def[1]).toEqual(['Tackles + Assists', 'Tackles', 'Assists']);
   });
 });
+
+describe('scorebug slider markets from other events (2026-12-15 fix)', () => {
+  // Every event page also loads controldata/event/scorebugSlider with the main lines of ~20 other
+  // events. They used to be filed under the page's game (GB +194 from GB@CHI showed up as MIA@GB GB).
+  const slider = {
+    url: 'https://sportsbook-nash.draftkings.com/sites/PREDICT/api/sportscontent/controldata/event/scorebugSlider/v1/markets',
+    status: 200,
+    body: JSON.stringify({
+      markets: [{ id: 'm-other', eventId: '99999999', name: 'To Win', marketType: { name: 'Moneyline' } }],
+      selections: [
+        { id: 's-other-a', marketId: 'm-other', label: 'GB Packers', outcomeType: 'Away', displayOdds: { american: '+194', percentage: '34%' } },
+        { id: 's-other-h', marketId: 'm-other', label: 'CHI Bears', outcomeType: 'Home', displayOdds: { american: '−233', percentage: '70%' } },
+      ],
+    }),
+  };
+  const withSlider = decodeFeedResponses([...fixture.responses, slider], '34118185');
+  it('drops markets that belong to another event and keeps the page event intact', () => {
+    expect(withSlider.rows.some(r => r.marketId === 'm-other')).toBe(false);
+    expect(withSlider.foreignSelections).toBe(2);
+    expect(withSlider.rows.length).toBe(decoded.rows.length);
+    expect(validateEventCapture(withSlider, { expectTeams: ['DAL', 'GB'] }).pass).toBe(true);
+  });
+});

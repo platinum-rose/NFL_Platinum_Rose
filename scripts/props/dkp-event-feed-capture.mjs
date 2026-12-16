@@ -23,6 +23,7 @@
 //   draftkings-predictions-feed-<date>-<away>-at-<home>.json   per game (always written, gate result inside)
 //   draftkings-predictions-feed-<date>-week<N>.json            master (only games that pass the gate)
 //   raw/dkp-feed-<date>-<eventId>.network.json                 with --keep-raw
+//   Re-decode saved raw captures after a decoder fix: node scripts/props/dkp-feed-redecode.mjs --date <date>
 // These are NEW files; the legacy draftkings-predictions-live-* masters are untouched.
 // ==============================================================================
 
@@ -136,10 +137,17 @@ export function decodeFeedResponses(responses, fallbackEventId = null) {
     start: eventMeta?.startEventDate || null,
     away: teams.away, home: teams.home, awayName: teams.awayName, homeName: teams.homeName,
   };
+  // Keep only this event's own markets. Every event page also loads the scorebug slider
+  // (controldata/event/scorebugSlider): the main moneyline/spread/total markets of ~20 OTHER events.
+  // Until 2026-12-15 those were filed under the page's game, so e.g. GB +194 (GB@CHI) and CHI -233
+  // showed up as MIA@GB / CHI@BUF moneyline "moves" in scripts/odds/price_movement.py.
+  const ownEventId = event.eventId != null ? String(event.eventId) : null;
+  let foreignSelections = 0;
   const rows = [];
   for (const s of selections.values()) {
     const m = markets.get(s.marketId);
     if (!m) continue;
+    if (ownEventId && m.eventId != null && String(m.eventId) !== ownEventId) { foreignSelections++; continue; }
     const typeName = m.marketType?.name || '';
     const market = classifyMarket(typeName, m.name);
     const p0 = (s.participants || [])[0] || null;
@@ -173,7 +181,7 @@ export function decodeFeedResponses(responses, fallbackEventId = null) {
     });
   }
   rows.sort((a, b) => (a.market + (a.player || '')).localeCompare(b.market + (b.player || '')) || (a.lineEquiv ?? 0) - (b.lineEquiv ?? 0));
-  return { event, rows };
+  return { event, rows, foreignSelections };
 }
 
 export function summarizeRows(rows) {
@@ -280,7 +288,7 @@ async function captureEvent(browser, idOrSlug, { keepRaw, dateStr, tabs = null }
     await page.close().catch(() => {});
   }
   const decoded = decodeFeedResponses(responses, eventIdFromInput(idOrSlug));
-  decoded.diagnostics = diagnostics;
+  decoded.diagnostics = { ...diagnostics, foreignSelectionsDropped: decoded.foreignSelections };
   if (keepRaw) {
     const rawDir = path.join(OUT_DIR, 'raw');
     fs.mkdirSync(rawDir, { recursive: true });
