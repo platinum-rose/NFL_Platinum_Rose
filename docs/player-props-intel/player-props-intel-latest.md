@@ -1,8 +1,8 @@
 # NFL Week 15 Player Prop & Parlay Intelligence Dossier
 
-> **Generated**: 2026-12-17T22:46:46.232Z  
-> **Scope**: Dedicated player prop extraction pass from recent intelligence articles (340 articles scanned).  
-> **Actionable Props Extracted**: **87 player props** across **12 games**.  
+> **Generated**: 2026-12-17T23:03:51.736Z  
+> **Scope**: Dedicated player prop extraction pass from recent intelligence articles (351 articles scanned).  
+> **Actionable Props Extracted**: **107 player props** across **14 games**.  
 > **Curated Pre-Built Parlay Stacks**: **2 correlated parlay cards** ready for execution.
 
 ---
@@ -13,11 +13,11 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Metric | Value | Meaning |
 | :--- | :--- | :--- |
-| **Total Player Props** | **87** | Verified player prop recommendations with lines and odds |
+| **Total Player Props** | **107** | Verified player prop recommendations with lines and odds |
 | **Tier 1 Best Bet Props** | **41** | Official analyst recommended best bets (Weight: 1.00) |
-| **Anytime / First TD Scorers** | **15** | High-leverage end-zone targets for multiplier legs |
+| **Anytime / First TD Scorers** | **20** | High-leverage end-zone targets for multiplier legs |
 | **Curated Parlay Cards** | **2** | Positively correlated SGP & cross-game cards (+645 to +810) |
-| **Games With Extracted Props** | **12** | SF @ LAC, SEA @ PHI, CHI @ BUF, CIN @ CAR, ATL @ WAS, NO @ TB |
+| **Games With Extracted Props** | **14** | SF @ LAC, SEA @ PHI, CHI @ BUF, BAL @ PIT, NYJ @ ARI, IND @ TEN |
 
 ---
 
@@ -56,6 +56,7 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Jacory Croskey-Merritt** | WAS | First TD | `0.5 OVER` | **+425** | null | 🟡 Tier 3 | VSiN First TD predictions (The Books) | *Hand-extracted* | VSiN FTD pick (also Rachaad White +3000 longshot) |
 | **Bijan Robinson** | ATL | Rushing Yards | `79.5 OVER` | **-110** | n/a (Action Network expert feed) | 🟢 Tier 1 | Kyle Murray (Action Network expert feed) | *Expert feed* | Kyle Murray: B.Robinson o79.5 Rush Yds (-110, 1.1u; last-month +7.9u) |
 | **Jacory Croskey-Merritt** | WAS | Rushing Yards | `57.5 OVER` | **-113** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: J.Croskey-Merritt o57.5 Rush Yds (-113, 1.13u; last-month +7.0u) |
 
@@ -63,6 +64,9 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Pat Freiermuth** | PIT | Receiving Yards | `24.5 OVER` | **-114** | null | 🔵 Tier 2 | Zachary Cohen (VSiN) | *Hand-extracted* | 1.5u; BAL bottom-10 vs TEs (PropsMadness); also alt 40+ +217 (0.5u) |
+| **Pat Freiermuth** | PIT | Receiving Yards (alt 40+) | `39.5 OVER` | **+217** | null | 🟡 Tier 3 | Zachary Cohen (VSiN) | *Hand-extracted* | 0.5u alt ladder off the 24.5 main |
+| **Jaylen Warren** | PIT | Rushing Yards | `73.5 UNDER` | **-115** | Underdog | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | +EV; also Underdog +250 leg |
 | **Derrick Henry** | BAL | Rushing Yards | `62.5 UNDER` | **-109** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: D.Henry u62.5 Rush Yds (-109, 1.09u; last-month +7.0u) |
 | **Jacoby Brissett** | BAL | Passing Yards | `239.5 UNDER` | **+102** | n/a (Action Network expert feed) | 🔵 Tier 2 | Kyle Murray (Action Network expert feed) | *Expert feed* | Kyle Murray: J.Brissett u239.5 Pass Yds (+102, 0.98u; last-month +7.9u) |
 
@@ -72,6 +76,7 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
 | **Josh Allen** | BUF | Passing Yards | `249.5 OVER` | **null** | null | 🔵 Tier 2 | Ian Undery (Action Network) | *Hand-extracted* | Undery: Allen to showcase vs a surprisingly vulnerable CHI defense; pairs with o56.5 game total |
 | **Josh Allen** | BUF | Anytime TD | `0.5 OVER` | **null** | null | 🔵 Tier 2 | Ian Undery (Action Network) | *Hand-extracted* | Undery: Allen 1+ anytime TD (rushing TD) alongside 249.5+ pass yards |
+| **Caleb Williams** | CHI | Pass Completions | `22.5 UNDER` | **null** | Underdog | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | pick'em (+250 slip) |
 | **Rome Odunze** | CHI | Receiving Yards | `66.5 OVER` | **-112** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: R.Odunze o66.5 Rec Yds (-112, 1.12u; last-month +7.0u) |
 | **DJ Moore** | BUF | Receiving Yards | `60.5 OVER` | **-114** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: D.Moore o60.5 Rec Yds (-114, 1.14u; last-month +7.0u) |
 | **Caleb Williams** | CHI | Passing Yards | `255.5 OVER` | **-112** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: C.Williams o255.5 Pass Yds (-112, 1.12u; last-month +7.0u) |
@@ -80,6 +85,8 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Chase Brown** | CIN | Rushing Yards | `59.5 OVER` | **null** | Courtside | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | leg of Courtside +788 boost (w/ McMillan o59.5, CIN -3.5) |
+| **Tetairoa McMillan** | CAR | Receiving Yards | `59.5 OVER` | **null** | Courtside | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | leg of Courtside +788 boost |
 | **Jalen Coker** | CAR | Receptions | `3.5 OVER` | **-136** | n/a (Action Network expert feed) | 🟢 Tier 1 | Kyle Murray (Action Network expert feed) | *Expert feed* | Kyle Murray: J.Coker o3.5 Recs (-136, 1.36u; last-month +7.9u) |
 | **Tee Higgins** | CIN | Receiving Yards | `72.5 OVER` | **-111** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: T.Higgins o72.5 Rec Yds (-111, 1.11u; last-month +7.0u) |
 | **Jonathon Brooks** | CAR | Longest Play | `7.5 UNDER` | **-103** | n/a (Action Network expert feed) | 🟢 Tier 1 | Kyle Murray (Action Network expert feed) | *Expert feed* | Kyle Murray: J.Brooks u7.5 Longest Rush (-103, 1.03u; last-month +7.9u) |
@@ -90,10 +97,17 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
 | **Blake Corum** | LAR | Rushing Yards | `99.5 OVER` | **-110** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: B.Corum o99.5 Rush Yds (-110, 1.1u; last-month +7.0u) |
 
+### 🏈 Matchup: DEN @ LV (Sunday Late Window)
+
+| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
+| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Jonah Coleman** | DEN | Rushing Yards | `70.5 OVER` | **null** | Underdog | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | leg of Underdog +250 2-pick with Warren u73.5 |
+
 ### 🏈 Matchup: IND @ TEN (Sunday Early Window)
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Cam Ward** | TEN | Pass Completions | `22.5 UNDER` | **-112** | Onyx | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | +EV market pick |
 | **Laquon Treadwell** | IND | Receiving Yards | `30.5 OVER` | **-114** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: L.Treadwell o30.5 Rec Yds (-114, 1.14u; last-month +7.0u) |
 | **Anthony Richardson Sr.** | IND | Passing Yards | `195.5 OVER` | **-113** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: A.Richardson o195.5 Pass Yds (-113, 1.13u; last-month +7.0u) |
 
@@ -104,10 +118,18 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 | **Nico Collins** | HOU | Receiving Yards | `65.5 OVER` | **-110** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: N.Collins o65.5 Rec Yds (-110, 1.1u; last-month +7.0u) |
 | **J.K. Dobbins** | JAX | Rushing Yards | `24.5 UNDER` | **+100** | n/a (Action Network expert feed) | 🟢 Tier 1 | Derek Carty (Action Network expert feed) | *Expert feed* | Derek Carty: J.Dobbins u24.5 Rush Yds (+100, 1u; last-month +2.6u) |
 
+### 🏈 Matchup: MIA @ GB (Sunday Early Window)
+
+| Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
+| :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Savion Williams** | GB | Receptions | `2.5 UNDER` | **-125** | Fanatics | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | +EV market pick |
+| **Josh Jacobs** | GB | First TD | `0.5 OVER` | **+310** | null | 🟡 Tier 3 | VSiN First TD predictions (The Books) | *Hand-extracted* | 17 rec on 20 tgts in 5 games; MIA most rec TDs allowed to RBs |
+
 ### 🏈 Matchup: NE @ KC (Monday Night Football)
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Rhamondre Stevenson** | NE | Rush Attempts | `14.5 UNDER` | **-129** | Courtside | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | +EV market pick |
 | **Patrick Mahomes** | KC | Passing Yards | `235.5 OVER` | **-112** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: P.Mahomes o235.5 Pass Yds (-112, 1.12u; last-month +7.0u) |
 | **Cyrus Allen** | KC | Receiving Yards | `20.5 OVER` | **-109** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: C.Allen o20.5 Rec Yds (-109, 1.09u; last-month +7.0u) |
 
@@ -115,6 +137,7 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Sean Tucker** | TB | First TD | `0.5 OVER` | **+550** | null | 🟡 Tier 3 | VSiN First TD predictions (The Books) | *Hand-extracted* | VSiN FTD pick (Irving away from team; Mayfield +1800 longshot) |
 | **Baker Mayfield** | TB | Passing Yards | `238.5 OVER` | **-112** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: B.Mayfield o238.5 Pass Yds (-112, 1.12u; last-month +7.0u) |
 | **Sean Tucker** | TB | Anytime Touchdown Scorer | `null YES` | **-100** | n/a (Action Network expert feed) | 🟢 Tier 1 | Brandon Kravitz (Action Network expert feed) | *Expert feed* | Brandon Kravitz: S.Tucker Anytime TD Scorer Yes (-100, 1u; last-month +18.0u) |
 | **Sean Tucker** | TB | Rushing Yards | `68.5 OVER` | **+140** | n/a (Action Network expert feed) | 🔵 Tier 2 | Brandon Kravitz (Action Network expert feed) | *Expert feed* | Brandon Kravitz: S.Tucker o68.5 Rush Yds (+140, 0.5u; last-month +18.0u) |
@@ -123,6 +146,8 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 
 | Player | Pos/Team | Prop Category | Line & Side | Odds | Sportsbook | Tier | Analyst / Source | Parlay Synergy / Role | Rationale Snippet |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **Kedon Slovis** | ARI | Passing TDs | `1.5 OVER` | **+162** | null | 🟡 Tier 3 | Zachary Cohen (VSiN) | *Hand-extracted* | 309 yds / 3 TD last start vs PHI; plus-money |
+| **Braelon Allen** | NYJ | Receptions | `1.5 UNDER` | **-115** | Underdog | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | +EV pick'em |
 | **Trey McBride** | ARI | Receiving Yards | `66.5 OVER` | **-111** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: T.McBride o66.5 Rec Yds (-111, 1.11u; last-month +7.0u) |
 | **Harrison Wallace III** | ARI | Receptions | `4.5 OVER` | **+134** | n/a (Action Network expert feed) | 🔵 Tier 2 | Kyle Murray (Action Network expert feed) | *Expert feed* | Kyle Murray: H.Wallace o4.5 Recs (+134, 0.75u; last-month +7.9u) |
 
@@ -178,6 +203,11 @@ This dossier isolates pure player prop intelligence to build high-ROI Same Game 
 | **Christian McCaffrey** | SF | Rushing Yards | `59.5 OVER` | **null** | null | 🟡 Tier 3 | Reekopicks (X, Polymarket promo) | *Hand-extracted (X bookmark)* | 60+; 95 and 69 last 2; 75% of SF RB carries L3 |
 | **Justin Herbert** | LAC | Rushing Yards | `26.5 OVER` | **null** | null | 🟡 Tier 3 | Reekopicks (X, Polymarket promo) | *Hand-extracted (X bookmark)* | 27+; 154 rush yds L4, 9 keeps last game |
 | **George Kittle** | SF | Anytime TD | `0.5 OVER` | **null** | null | 🟡 Tier 3 | Reekopicks (X, Polymarket promo) | *Hand-extracted (X bookmark)* | TD in each of last 4 (5 TDs); 11 inside-10 tgts |
+| **Keenan Allen** | SF | Receptions | `2.5 OVER` | **null** | null | 🟡 Tier 3 | Erickson (BettingPros TNF primer) | *Hand-extracted* | <3 catches only twice this season; 10/12 slot tgts since SF debut; LV slot WRs 100+ yds vs LAC last week; revenge spot; healthiest of SF top-3 WR |
+| **George Kittle** | SF | Receiving Yards | `53.5 OVER` | **null** | null | 🟡 Tier 3 | Erickson (BettingPros TNF primer) | *Hand-extracted* | 53+ in 9 of 13; LAC allows 9.4 yds/tgt to TEs (most in NFL, NGS); 30/36 for 418 over the middle |
+| **Justin Herbert** | LAC | Passing Yards | `222.5 OVER` | **null** | DraftKings | 🟡 Tier 3 | VSiN Daily (Opta AI projection) | *Hand-extracted* | Opta AI projects 253.3 pass yds vs DK 222.5 (+31); projection, not a tout pick |
+| **Christian McCaffrey** | SF | Anytime TD | `0.5 OVER` | **null** | Polymarket | 🟡 Tier 3 | Pablo Planovsky (Action Network, Polymarket) | *Hand-extracted* | Framed as the direct way to play an SF-led script (SF ~137 rush yds/g); starters may sit in a blowout |
+| **Omarion Hampton** | LAC | Receptions | `1.5 UNDER` | **+100** | Fanatics | 🟡 Tier 3 | BettingPros W15 Best Bets column | *Hand-extracted* | +EV; note conflicts with Kyle Murray Hampton o7.5 rec yds |
 | **Ladd McConkey** | LAC | Receiving Yards | `62.5 OVER` | **-110** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: L.McConkey o62.5 Rec Yds (-110, 1.1u; last-month +7.0u) |
 | **Keenan Allen** | SF | Receiving Yards | `30.5 OVER` | **-110** | n/a (Action Network expert feed) | 🟢 Tier 1 | Frank Ammirante (Action Network expert feed) | *Expert feed* | Frank Ammirante: K.Allen o30.5 Rec Yds (-110, 1.1u; last-month +7.0u) |
 | **Justin Herbert** | LAC | Longest Play | `11.5 OVER` | **-110** | n/a (Action Network expert feed) | 🔵 Tier 2 | Doug Ziefel (Action Network expert feed) | *Expert feed* | Doug Ziefel: J.Herbert o11.5 Longest Rush (-110, 0.55u; last-month +9.4u) |
