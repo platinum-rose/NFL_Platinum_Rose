@@ -61,6 +61,33 @@
     }
    ],
    "created_at": "2026-12-16T20:21:00+00:00"
+  },
+  {
+   "id": "w15-m7-D1",
+   "title": "M7 W15 futures-defense: CHI ML @ BUF + JAX ML @ HOU 2-leg",
+   "family": "game_line_parlay",
+   "funding": "promo",
+   "source_doc": "reports/futures/endgame-2026/m7/LEGACY-PLAN.md",
+   "book": "BKR",
+   "price": "+411",
+   "stake": 9,
+   "status": "proposed",
+   "note": "Futures hedge (book swing CHI@BUF $35 -> BUF #1-seed scenario; JAX@HOU $19). E[book] if hit -43 / miss +4; P(hit) model .21. Floor +380 (model breakeven +376). Funding BKR BetPoints / DKP winnings (off-bankroll); cash fallback counts. Do not double JAX with Team 2's W15 JAX +3.5. Price ESTIMATED (Kalshi 20261216-1310 mid + 4.5% hold).",
+   "legs": [
+    {
+     "game": "CHI @ BUF",
+     "kind": "ml",
+     "team": "CHI",
+     "price": "+129"
+    },
+    {
+     "game": "JAX @ HOU",
+     "kind": "ml",
+     "team": "JAX",
+     "price": "+123"
+    }
+   ],
+   "created_at": "2026-12-17T00:09:13+00:00"
   }
  ]
 }

@@ -21,8 +21,11 @@ Updated: 2026-12-16 ~1:25 PM PT. Owner: futures-endgame track (separate from Tea
   Kalshi moves since 12/15: CHI 69/70 (was 65/67), SF @KC 60/61 (57/59), DEN @LV 72/73 flat.
 - Kalshi 12/15 SB matchups: SF-CIN 6/7c (model 5.8%), CHI-CIN 2/3c (model 1.2%, skip). Raw m7/raw/kalshi-kxnflmatchup-27sb-20261216-0340.json.
 
+- M7e (12/16 PM): W15 futures-defense build D1 = CHI ML @BUF + JAX ML @HOU $9, est +411, floor +380 (ai-proposals w15-m7-D1; LEGACY-PLAN.md M7e).
+
 ## Next
 - FIRST FILL before Sun 12/20 kickoff: 730888303 spot 1 = DEN ML @ LV. Kalshi 72/73 (fair ~-273); expect BKR ~-300/-310; FLOOR -330 (worse = skip, tell this lane).
+- W15 places (Andy): Ticket A by Sat 12/19; D1 before CHI@BUF kickoff (floor +380); DEN @LV fill floor -330.
 - Andy open: (2) M6 Ticket A go/no-go by Sat 12/19; (3) SF-CIN exacta on Kalshi at <= 6c?; (4) fresh open parlays funded 100% by legacy proceeds = off-bankroll?;
   BKR 2026 open tickets 742743614 / 742857115 / 742857676 / 742857778 still alive? (unknown since W13; if alive = free January slots); BetPoints cash value + DKP balance.
 - ai_record entries unchanged (plan unchanged; prices in records are the 12/16 AM estimates; floors live in LEGACY-PLAN.md).

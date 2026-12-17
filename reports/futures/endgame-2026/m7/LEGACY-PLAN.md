@@ -54,3 +54,10 @@ Why it fails: in GB 3-1-miss worlds GB beat CHI 55% of the time, so the CHI leg 
 Re-priced from Kalshi 20261216-1310 (book = mid + 4.5% hold, ESTIMATED; BKR prices not captured): CHI v GB -246 (was -209; CHI 69/70 from 65/67), SF @KC -168 (was -152),
 CIN @IND -515, JAX @DAL -185, DEN v BUF +131, DET v NYG -304. E back $1,075 (mkt) / $1,002 (model). Combined by GB world now +13 / +37 / -193 / -173.
 FIRST FILL (before Sun 12/20 kickoff): 730888303 spot 1 = DEN ML @ LV. Kalshi DEN 72/73 (fair ~-273); expected BKR ~-300/-310; FLOOR -330 (worse = skip and tell the futures lane).
+
+## M7e W15 futures-defense build (12/16 4:10 PM PT; Andy: add as proposal) -> ai-proposals w15-m7-D1
+Scripts m7/m7_w15_leverage.py (book swing per W15 game) + m7/m7_w15_builds.py (candidate builds; 12/15 worlds, Kalshi 20261216-1310 + 4.5% hold, ESTIMATED).
+W15 swings: MIA@GB $43 (MIA; GB-out unhedged by design), CHI@BUF $35 (CHI), DEN@LV $30 (DEN, legacy 730888303), JAX@HOU $19 (JAX), SEA@PHI $18 + DET@MIN $9 (M6 Ticket A), DAL@LAR $13 (LAR).
+D1 = CHI ML @ BUF + JAX ML @ HOU, $9, est +411, FLOOR +380; P(hit) .21 model; E[book] if hit -43 / miss +4; model EV +$0.63 per $10. BKR BetPoints / DKP winnings (off-bankroll).
+Rejected: CHI single (-EV at +129), CHI+DEN (doubles DEN @LV legacy), MIA (anti-design, kills Ticket A). JAX single = model edge, Team 2's call (don't double JAX).
+W15 new stake now M6 $2.50 + D1 $9 = $11.50; planned total through W17 ~$65 + $15 reserve (cap < $100).
