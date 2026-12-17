@@ -1,6 +1,6 @@
 # Week 15 matchup intelligence staging
 
-Generated Tue, 12/15, 6:44 PM PT by scripts/analysis/build-weekly-matchup-intel.mjs. Schedule source is public/schedule.json (16 games). Season baselines come from the Week 15 team dossiers (completed data through Week 14). Each pair is away / home. Data only: no picks, no card. Market numbers are non-executable until the exact row is freshly verified.
+Generated Thu, 12/17, 1:39 PM PT by scripts/analysis/build-weekly-matchup-intel.mjs. Schedule source is public/schedule.json (16 games). Season baselines come from the Week 15 team dossiers (completed data through Week 14). Each pair is away / home. Data only: no picks, no card. Market numbers are non-executable until the exact row is freshly verified.
 
 ## Season baselines
 
@@ -76,7 +76,7 @@ ESPN starter per team dossier; AMBIGUOUS = ESPN status unresolved (re-verify aft
 
 ## Market win probabilities (de-vigged)
 
-From plan-2026-w15.json (odds as of 2026-12-16T02:17:27.588Z; file:data/pickem/odds/odds-2026-w15-bkr-bol-1215-1820.json). Favorite probability only; pick'em confidence assignments live in the plan file and are not reproduced here.
+From plan-2026-w15.json (odds as of 2026-12-16T04:56:19.416Z; file:data/pickem/odds/odds-2026-w15-bkr-bol-1215-2058.json). Favorite probability only; pick'em confidence assignments live in the plan file and are not reproduced here.
 
 | Matchup | Favorite | P(fav) | Books |
 | --- | --- | --- | --- |
@@ -84,18 +84,18 @@ From plan-2026-w15.json (odds as of 2026-12-16T02:17:27.588Z; file:data/pickem/o
 | SF@LAC | SF | 84.3% | betonline, bookmaker |
 | SEA@PHI | SEA | 83.8% | betonline, bookmaker |
 | NE@KC | KC | 82.4% | betonline, bookmaker |
-| NO@TB | TB | 72.2% | betonline, bookmaker |
-| DEN@LV | DEN | 71.4% | betonline, bookmaker |
+| NO@TB | TB | 71.9% | betonline, bookmaker |
+| DEN@LV | DEN | 71.5% | betonline, bookmaker |
 | ATL@WSH | WSH | 68.5% | betonline, bookmaker |
 | DET@MIN | MIN | 66.5% | betonline, bookmaker |
 | NYJ@ARI | NYJ | 65.6% | betonline, bookmaker |
 | CIN@CAR | CIN | 64.0% | betonline, bookmaker |
-| DAL@LAR | LAR | 63.3% | betonline, bookmaker |
-| JAX@HOU | HOU | 62.6% | betonline, bookmaker |
-| CLE@NYG | NYG | 58.9% | betonline, bookmaker |
-| CHI@BUF | BUF | 57.4% | betonline, bookmaker |
-| BAL@PIT | PIT | 56.4% | betonline, bookmaker |
-| IND@TEN | IND | 51.0% | bookmaker |
+| DAL@LAR | LAR | 63.6% | betonline, bookmaker |
+| JAX@HOU | HOU | 62.3% | betonline, bookmaker |
+| CLE@NYG | NYG | 58.8% | betonline, bookmaker |
+| CHI@BUF | BUF | 57.7% | betonline, bookmaker |
+| BAL@PIT | PIT | 56.5% | betonline, bookmaker |
+| IND@TEN | IND | 51.6% | bookmaker |
 
 ## Freshness and gates
 
