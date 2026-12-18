@@ -88,6 +88,137 @@
     }
    ],
    "created_at": "2026-12-17T00:09:13+00:00"
+  },
+  {
+   "id": "w15-tnf-bkr-A",
+   "title": "BKR SGP A: SF controls, LAC run game stalls (SF -10 / K. Mitchell u7.5 rush / Purdy o18.5 rush)",
+   "family": "sgp",
+   "funding": "cash",
+   "source_doc": "reports/analysis/week15-intel/2026-12-17-tnf-stack-proposals.md",
+   "book": "BKR",
+   "price": "+560 indep est",
+   "stake": 10,
+   "status": "proposed",
+   "note": "S14 PLAY SF -10 (3.5 vs BKR). Contested: sharp/expert money LAC. Prices BKR 10:11 AM; re-verify. R11-1: with Andy's BKR 743313788 ($30) -> $40 of $60.",
+   "legs": [
+    {
+     "game": "SF @ LAC",
+     "kind": "spread",
+     "team": "SF",
+     "line": -10,
+     "price": "-109"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Keaton Mitchell",
+     "key": "rush_yds",
+     "line": 7.5,
+     "dir": "under",
+     "price": "-127"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Brock Purdy",
+     "key": "rush_yds",
+     "line": 18.5,
+     "dir": "over",
+     "price": "-108"
+    }
+   ],
+   "created_at": "2026-12-18T00:05:14+00:00"
+  },
+  {
+   "id": "w15-tnf-bkr-B",
+   "title": "BKR SGP B: Herbert capped (Herbert u220.5 pass yds / u1.5 pass TD / Under 51)",
+   "family": "sgp",
+   "funding": "cash",
+   "source_doc": "reports/analysis/week15-intel/2026-12-17-tnf-stack-proposals.md",
+   "book": "BKR",
+   "price": "+500 indep est",
+   "stake": 10,
+   "status": "proposed",
+   "note": "History-backed (3/12, 2/12) + fair total 48.8; contested by 3 expert Herbert overs and SF-lead volume. Optional second cash ticket. R11-1/R14-3: third SF@LAC cash ticket -> $50 of $60 if A also placed; adds more UNDER exposure on top of 743313788 (Under 51.5).",
+   "legs": [
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Justin Herbert",
+     "key": "pass_yds",
+     "line": 220.5,
+     "dir": "under",
+     "price": "-102"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Justin Herbert",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "under",
+     "price": "-170"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "total",
+     "line": 51,
+     "dir": "under",
+     "price": "-109"
+    }
+   ],
+   "created_at": "2026-12-18T00:05:14+00:00"
+  },
+  {
+   "id": "w15-tnf-dkp-C",
+   "title": "DKP C: expert consensus (Purdy u30.5 att / K. Allen o30.5 rec yds / Kittle o53.5 rec yds / K. Mitchell u8.5 rush)",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/analysis/week15-intel/2026-12-17-tnf-stack-proposals.md",
+   "book": "DKP",
+   "price": "~+1000 est (verify in app)",
+   "stake": 5,
+   "status": "proposed",
+   "note": "DKP off-bankroll. Lines are expert/AN references; DKP lines not captured. Drop Mitchell if A placed.",
+   "legs": [
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Brock Purdy",
+     "key": "pass_att",
+     "line": 30.5,
+     "dir": "under",
+     "price": "AN +100"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Keenan Allen",
+     "key": "rec_yds",
+     "line": 30.5,
+     "dir": "over",
+     "price": "AN -113"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "George Kittle",
+     "key": "rec_yds",
+     "line": 53.5,
+     "dir": "over",
+     "price": "VSiN -114"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Keaton Mitchell",
+     "key": "rush_yds",
+     "line": 8.5,
+     "dir": "under",
+     "price": "AN -118"
+    }
+   ],
+   "created_at": "2026-12-18T00:05:14+00:00"
   }
  ]
 }
