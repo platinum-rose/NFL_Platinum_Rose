@@ -66879,8 +66879,7 @@
     "odds_american": "+1817",
     "odds_source": "BKR display: wager $20, returns $383.42 (remaining open spot assumed -110)",
     "potential_payout_usd": 383.42,
-    "status": "SETTLED",
-    "result": "win",
+    "status": "PENDING",
     "bankroll_exempt": true,
     "bankroll_exempt_reason": "Legacy NCAA open-spot parlay and its fills are off the 2026 bankroll (Andy rule).",
     "legacy_open_spot": true,
@@ -66888,7 +66887,7 @@
       "solo assumed"
     ],
     "card_section": "Legacy open-spot fills",
-    "progress_notes": "Fill logged 5:33 PM PT (live, 1Q 9:01). Also logged in legacy-open-spot-parlays.json. Remaining spot must be a total. | Locked legs all WON; open spot(s) remain, ticket stays PENDING. leg grades 2026-11-30T04:30Z: Las Vegas Raiders +6 (EV, live) [legacy open-spot fill]: WON (LV 16-13) | LV +6 WON (LV 16-13 final). Legacy ticket alive: $200.84 locked, 1 open spot (must be a total). | Settled 2026-12-01 by Claude Team 2 from ESPN final box score. | REOPENED 2026-12-01 6:50 PM PT (Claude, per Andy's Bookmaker screen): 5/6 won, 1 open spot still pending; 12/1 auto-settle was wrong (open spot was not modeled as a leg). Wager $20, returns $383.42 if filled spot wins. | Settled 2026-12-03 by Claude Team 2 from ESPN final box score.",
+    "progress_notes": "Fill logged 5:33 PM PT (live, 1Q 9:01). Also logged in legacy-open-spot-parlays.json. Remaining spot must be a total. | Locked legs all WON; open spot(s) remain, ticket stays PENDING. leg grades 2026-11-30T04:30Z: Las Vegas Raiders +6 (EV, live) [legacy open-spot fill]: WON (LV 16-13) | LV +6 WON (LV 16-13 final). Legacy ticket alive: $200.84 locked, 1 open spot (must be a total). | Settled 2026-12-01 by Claude Team 2 from ESPN final box score. | REOPENED 2026-12-01 6:50 PM PT (Claude, per Andy's Bookmaker screen): 5/6 won, 1 open spot still pending; 12/1 auto-settle was wrong (open spot was not modeled as a leg). Wager $20, returns $383.42 if filled spot wins. | Settled 2026-12-03 by Claude Team 2 from ESPN final box score. | REOPENED 2026-12-17 (check-open-spot-settles.py): open spot still unfilled at the book; bad auto-settle reverted (result=win payout=383.42 profit=363.42 graded_at=2026-12-03T15:29:40Z).",
     "legs": [
       {
         "leg_num": 1,
@@ -66922,10 +66921,7 @@
         "source": "Bookmaker",
         "key": "leg_bet_20261129_bkr_731063264_legacy_open_fill_lv6_snf_2"
       }
-    ],
-    "settled_payout_usd": 383.42,
-    "profit_usd": 363.42,
-    "graded_at": "2026-12-03T15:29:40Z"
+    ]
   },
   {
     "id": "bet_20261129_bkr_5team_open2_min65_sea35_nyj25_sc",
@@ -77303,10 +77299,9 @@
     "open_spot_rule": "Fill the open spot with a TNF (W14) leg; ticket stays open after MNF if the live leg wins",
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "SETTLED",
+    "status": "PENDING",
     "needs_confirmation": [],
     "card_section": "W13 MNF live open-spot parlay for TNF (Andy 5:43 PM PT)",
-    "result": "win",
     "legs": [
       {
         "game": "DAL @ SEA",
@@ -77341,10 +77336,7 @@
         "key": "leg_bet_20261207_bkr_742945715_2leg_open1_live_u63_open1"
       }
     ],
-    "settled_payout_usd": 82.31,
-    "profit_usd": 57.31,
-    "graded_at": "2026-12-10T14:00:20Z",
-    "progress_notes": "Settled 2026-12-10 by Claude Team 2 from ESPN final box score."
+    "progress_notes": "Settled 2026-12-10 by Claude Team 2 from ESPN final box score. | REOPENED 2026-12-17 (check-open-spot-settles.py): open spot still unfilled at the book; bad auto-settle reverted (result=win payout=82.31 profit=57.31 graded_at=2026-12-10T14:00:20Z)."
   },
   {
     "id": "bet_20261210_dkp_6pick_tnf_minne_boost20_stevtd_devito1int_hollins3rec_jjtd_stev15car_mason40",

@@ -2,20 +2,193 @@
   "source": "BKR open-bets screen pasted by Andy, 2026-12-17 ~6:15 PM PT (Claude Team 2). All six confirmed still live and fillable at BKR despite the legacy tickets' nominal expiry.",
   "verified_at": "2026-12-17T18:15:00-08:00",
   "tickets": [
-    {"ticket_number": "742945715", "placed": "2026-12-07T17:41:00-08:00", "family": "nfl_2026_open_spot", "counts_toward_bankroll": "2026", "stake_usd": 25.0, "book_odds": "+229", "book_displayed_returns_usd": 82.31, "total_legs": 2, "open_spots": 1,
-     "locked_legs": [{"selection": "DAL@SEA Under 63 (W13)", "price": -138, "status": "WON", "result": "DAL 10 @ SEA 36"}],
-     "ledger_note": "ledger bet_20261207_bkr_742945715_2leg_open1_live_u63 is status SETTLED/win, but the ticket is still OPEN with 1 spot: fix (should be PENDING, no settled profit)"},
-    {"ticket_number": "731536472", "placed": "2026-04-04T16:27:00-07:00", "family": "legacy_ncaa_open_spot", "counts_toward_bankroll": false, "stake_usd": 25.0, "book_odds": "+1023", "book_displayed_returns_usd": 280.68, "total_legs": 4, "open_spots": 2,
-     "locked_legs": [{"selection": "Michigan/Arizona Over 156 (Final Four)", "price": -129, "status": "WON"}, {"selection": "Michigan +2 vs Arizona (Final Four)", "price": -136, "status": "WON"}]},
-    {"ticket_number": "731063264", "placed": "2026-03-26T14:44:00-07:00", "family": "legacy_ncaa_open_spot", "counts_toward_bankroll": false, "stake_usd": 20.0, "book_odds": "+1817", "book_displayed_returns_usd": 383.42, "total_legs": 6, "open_spots": 1,
-     "locked_legs": [{"selection": "Texas +9 vs Purdue", "price": -115, "status": "WON"}, {"selection": "Arizona ML vs Arkansas", "price": -394, "status": "WON"}, {"selection": "Michigan ML vs Alabama", "price": -484, "status": "WON"}, {"selection": "Iowa +3 vs Nebraska", "price": -129, "status": "WON"}, {"selection": "LV +6 @ CLE (NFL W12 SNF 11/29, fill)", "price": 100, "status": "WON", "result": "LV 16 @ CLE 13"}],
-     "ledger_note": "fill logged as bet_20261129_bkr_731063264_legacy_open_fill_lv6_snf (SETTLED/win); the ticket itself is still OPEN with 1 spot"},
-    {"ticket_number": "731062665", "placed": "2026-03-26T14:36:00-07:00", "family": "legacy_ncaa_open_spot", "counts_toward_bankroll": false, "stake_usd": 30.0, "book_odds": "+1167", "book_displayed_returns_usd": 380.21, "total_legs": 6, "open_spots": 2,
-     "locked_legs": [{"selection": "Iowa +2 vs Nebraska", "price": -112, "status": "WON"}, {"selection": "Arizona ML vs Arkansas", "price": -413, "status": "WON"}, {"selection": "Michigan ML vs Alabama", "price": -484, "status": "WON"}, {"selection": "Purdue ML vs Texas", "price": -443, "status": "WON"}]},
-    {"ticket_number": "730888303", "placed": "2026-03-22T10:54:00-07:00", "family": "legacy_ncaa_open_spot", "counts_toward_bankroll": false, "stake_usd": 30.0, "book_odds": "+3698", "book_displayed_returns_usd": 1139.46, "total_legs": 6, "open_spots": 2,
-     "locked_legs": [{"selection": "Tennessee/Virginia Over 136.5", "price": -115, "status": "WON"}, {"selection": "Utah State +12.5 vs Arizona", "price": -124, "status": "WON"}, {"selection": "Iowa +10.5 vs Florida", "price": -125, "status": "WON"}, {"selection": "Kentucky/Iowa State Over 142", "price": -140, "status": "WON"}]},
-    {"ticket_number": "730737412", "placed": "2026-03-20T10:53:00-07:00", "family": "legacy_ncaa_open_spot", "counts_toward_bankroll": false, "stake_usd": 20.0, "book_odds": "+4254", "book_displayed_returns_usd": 870.71, "total_legs": 7, "open_spots": 2,
-     "locked_legs": [{"selection": "Hofstra/Alabama Under 160.5", "price": -128, "status": "WON"}, {"selection": "California Baptist +15 vs Kansas", "price": -131, "status": "WON"}, {"selection": "Iowa -1 vs Clemson", "price": -108, "status": "WON"}, {"selection": "Central Florida +7 vs UCLA", "price": -141, "status": "WON"}, {"selection": "Alabama ML vs Hofstra", "price": -644, "status": "WON"}]}
+    {
+      "ticket_number": "742945715",
+      "placed": "2026-12-07T17:41:00-08:00",
+      "family": "nfl_2026_open_spot",
+      "counts_toward_bankroll": "2026",
+      "stake_usd": 25.0,
+      "book_odds": "+229",
+      "book_displayed_returns_usd": 82.31,
+      "total_legs": 2,
+      "open_spots": 1,
+      "locked_legs": [
+        {
+          "selection": "DAL@SEA Under 63 (W13)",
+          "price": -138,
+          "status": "WON",
+          "result": "DAL 10 @ SEA 36"
+        }
+      ],
+      "ledger_note": "FIXED 2026-12-17: ledger entry reopened to PENDING (bad auto-settle reverted by scripts/check-open-spot-settles.py --fix)"
+    },
+    {
+      "ticket_number": "731536472",
+      "placed": "2026-04-04T16:27:00-07:00",
+      "family": "legacy_ncaa_open_spot",
+      "counts_toward_bankroll": false,
+      "stake_usd": 25.0,
+      "book_odds": "+1023",
+      "book_displayed_returns_usd": 280.68,
+      "total_legs": 4,
+      "open_spots": 2,
+      "locked_legs": [
+        {
+          "selection": "Michigan/Arizona Over 156 (Final Four)",
+          "price": -129,
+          "status": "WON"
+        },
+        {
+          "selection": "Michigan +2 vs Arizona (Final Four)",
+          "price": -136,
+          "status": "WON"
+        }
+      ]
+    },
+    {
+      "ticket_number": "731063264",
+      "placed": "2026-03-26T14:44:00-07:00",
+      "family": "legacy_ncaa_open_spot",
+      "counts_toward_bankroll": false,
+      "stake_usd": 20.0,
+      "book_odds": "+1817",
+      "book_displayed_returns_usd": 383.42,
+      "total_legs": 6,
+      "open_spots": 1,
+      "locked_legs": [
+        {
+          "selection": "Texas +9 vs Purdue",
+          "price": -115,
+          "status": "WON"
+        },
+        {
+          "selection": "Arizona ML vs Arkansas",
+          "price": -394,
+          "status": "WON"
+        },
+        {
+          "selection": "Michigan ML vs Alabama",
+          "price": -484,
+          "status": "WON"
+        },
+        {
+          "selection": "Iowa +3 vs Nebraska",
+          "price": -129,
+          "status": "WON"
+        },
+        {
+          "selection": "LV +6 @ CLE (NFL W12 SNF 11/29, fill)",
+          "price": 100,
+          "status": "WON",
+          "result": "LV 16 @ CLE 13"
+        }
+      ],
+      "ledger_note": "FIXED 2026-12-17: ledger entry reopened to PENDING (bad auto-settle reverted by scripts/check-open-spot-settles.py --fix)"
+    },
+    {
+      "ticket_number": "731062665",
+      "placed": "2026-03-26T14:36:00-07:00",
+      "family": "legacy_ncaa_open_spot",
+      "counts_toward_bankroll": false,
+      "stake_usd": 30.0,
+      "book_odds": "+1167",
+      "book_displayed_returns_usd": 380.21,
+      "total_legs": 6,
+      "open_spots": 2,
+      "locked_legs": [
+        {
+          "selection": "Iowa +2 vs Nebraska",
+          "price": -112,
+          "status": "WON"
+        },
+        {
+          "selection": "Arizona ML vs Arkansas",
+          "price": -413,
+          "status": "WON"
+        },
+        {
+          "selection": "Michigan ML vs Alabama",
+          "price": -484,
+          "status": "WON"
+        },
+        {
+          "selection": "Purdue ML vs Texas",
+          "price": -443,
+          "status": "WON"
+        }
+      ]
+    },
+    {
+      "ticket_number": "730888303",
+      "placed": "2026-03-22T10:54:00-07:00",
+      "family": "legacy_ncaa_open_spot",
+      "counts_toward_bankroll": false,
+      "stake_usd": 30.0,
+      "book_odds": "+3698",
+      "book_displayed_returns_usd": 1139.46,
+      "total_legs": 6,
+      "open_spots": 2,
+      "locked_legs": [
+        {
+          "selection": "Tennessee/Virginia Over 136.5",
+          "price": -115,
+          "status": "WON"
+        },
+        {
+          "selection": "Utah State +12.5 vs Arizona",
+          "price": -124,
+          "status": "WON"
+        },
+        {
+          "selection": "Iowa +10.5 vs Florida",
+          "price": -125,
+          "status": "WON"
+        },
+        {
+          "selection": "Kentucky/Iowa State Over 142",
+          "price": -140,
+          "status": "WON"
+        }
+      ]
+    },
+    {
+      "ticket_number": "730737412",
+      "placed": "2026-03-20T10:53:00-07:00",
+      "family": "legacy_ncaa_open_spot",
+      "counts_toward_bankroll": false,
+      "stake_usd": 20.0,
+      "book_odds": "+4254",
+      "book_displayed_returns_usd": 870.71,
+      "total_legs": 7,
+      "open_spots": 2,
+      "locked_legs": [
+        {
+          "selection": "Hofstra/Alabama Under 160.5",
+          "price": -128,
+          "status": "WON"
+        },
+        {
+          "selection": "California Baptist +15 vs Kansas",
+          "price": -131,
+          "status": "WON"
+        },
+        {
+          "selection": "Iowa -1 vs Clemson",
+          "price": -108,
+          "status": "WON"
+        },
+        {
+          "selection": "Central Florida +7 vs UCLA",
+          "price": -141,
+          "status": "WON"
+        },
+        {
+          "selection": "Alabama ML vs Hofstra",
+          "price": -644,
+          "status": "WON"
+        }
+      ]
+    }
   ],
   "not_on_screen": "730846806 (filled W10 PIT/CIN o45.5, settled) and the other nfl_2026_open_spot_tickets (742743614, 742857115, 742857676, 742857778, 9-team) were not in Andy's 12/17 list -> treat as closed unless Andy says otherwise."
 }
