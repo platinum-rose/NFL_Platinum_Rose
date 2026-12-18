@@ -11,7 +11,7 @@
  * --card. Alerts (since previous snapshot / since open): favorite flip, no-vig move ≥ 4 pp (prev) or ≥ 8 pp (open),
  * spread move ≥ 1.5, and PIVOT when a current card pick drops below 50% or the re-run card changes a pick / moves its
  * points by ≥ 3. Writes reports/cfb-bowls/line-monitor-latest.md and appends data/pickem/odds/monitor/alerts.jsonl.
- * No submissions, no paid calls, no ledger/Supabase writes, no git.
+ * No submissions, no paid calls, no ledger/Supabase writes, no git. Ends with the CFB bets lane NWS weather step (--no-weather to skip).
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -124,3 +124,9 @@ L.push('## All matched games (team1 win %: open → prev → now; pick page 12/1
 for (const r of rows) L.push(`| ${r.n} | ${r.lock} | ${r.team1} vs ${r.team2} | ${pc(r.p1_open)} | ${pc(r.p1_prev)} | ${pc(r.p1_now)} | ${pc(r.p1_pickpage)} | ${r.home} ${r.spread_home_now ?? '—'} | ${r.total_now ?? '—'} |`);
 fs.writeFileSync('reports/cfb-bowls/line-monitor-latest.md', L.join('\n') + '\n');
 console.log(JSON.stringify({ snapshot: snapFile, matched: rows.length, alerts: other.length, pivots: pivots.map(p => `#${p.n} ${p.why}`) }));
+// CFB bets lane weather step (added 2026-12-17; other lane's output above is unchanged). Non-fatal; skip with --no-weather.
+// The scheduled 22:05 / 07:05 runs double as the night-before and morning NWS checks -> reports/cfb-bets/weather-latest.md.
+if (!has('no-weather') && fs.existsSync('scripts/cfb-bets/cfb-weather.mjs')) {
+  try { execFileSync(process.execPath, ['scripts/cfb-bets/cfb-weather.mjs', '--snap', snapFile, '--hours', '48'], { stdio: 'pipe', timeout: 150000 }); console.log('weather: reports/cfb-bets/weather-latest.md'); }
+  catch (e) { console.log(`weather step failed (non-fatal): ${String(e.message).split('\n')[0]}`); }
+}

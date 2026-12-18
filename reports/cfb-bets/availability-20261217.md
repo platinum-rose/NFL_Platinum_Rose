@@ -1,0 +1,303 @@
+## Availability run 2026-12-17T21:52 PT
+### SBD opt-out tracker (page updated December 18, 2026 at 12:30 am EST; 239 entries; vs no prior snapshot)
+- First snapshot; nothing to diff yet.
+- NEW [San Juan Bowl: South Alabama vs. Fresno State (Dec. 16, 7:30 p.m. ET)] **Fresno State:** Fresno State: Offensive lineman Edward Fonua and running back Brandon Ramirez will miss the San Juan Bowl. Both have been out since fall camp with season-ending injuries. Neither is a new bowl opt-out.
+- NEW [San Juan Bowl: South Alabama vs. Fresno State (Dec. 16, 7:30 p.m. ET)] **South Alabama:** South Alabama: As of Dec. 16, we haven't confirmed a player will sit out against Fresno State. See the San Juan Bowl team entries for individual updates.
+- NEW [San Juan Bowl: South Alabama vs. Fresno State (Dec. 16, 7:30 p.m. ET)] The first big bowl opt-outs of 2026 came from opposite sides of the same rivalry. Ohio State's win over Michigan turned out to be the final game for both teams. The Buckeyes withdrew Friday, and Michigan followed on Selection Sunday.
+- NEW [San Juan Bowl: South Alabama vs. Fresno State (Dec. 16, 7:30 p.m. ET)] Our 2026 college football bowl opt-out tracker breaks down who's sitting out each game and why. Look up your bowl alphabetically below for player opt-outs, transfers and injury updates. We'll add names as players and coaches announce their plans.
+- NEW [Teams Opting Out of Bowl Games] **Michigan:** Michigan: The 6-6 Wolverines withdrew from bowl consideration on Dec. 6 after firing Kyle Whittingham. Michigan said it had no coordinator on either side of the ball to prepare the team for a bowl.
+- NEW [Teams Opting Out of Bowl Games] **Ohio State:** Ohio State: The Buckeyes withdrew from bowl consideration Dec. 4 . Ohio State cited upcoming surgeries and a shortage of available players at several positions.
+- NEW [2026 Bowl Opt-Outs and Injuries by Game] CFP title game CFP National Championship
+- NEW [2026 Bowl Opt-Outs and Injuries by Game] Frisco Football Classic
+- NEW [68 Ventures Bowl (Dec. 26)] **Central Michigan:** No confirmed player updates yet.
+- NEW [68 Ventures Bowl (Dec. 26)] **Marshall:** No confirmed player updates yet.
+- NEW [Alamo Bowl (Dec. 29)] **Houston:** Conner Weigman, QB (shoulder injury, status open). He missed Houston's last two regular-season games. Willie Fritz said Weigman wants to play against Oregon if healthy.
+- NEW [Alamo Bowl (Dec. 29)] **Oregon:** Trent Ferguson, OL (season-ending injury). Ferguson started at Oklahoma State in Week 2 and will miss the Alamo Bowl.
+- NEW [Alamo Bowl (Dec. 29)] **Oregon:** Dante Moore, QB (out, concussion). Dan Lanning confirmed on Dec. 15 that Moore won't be cleared for the Alamo Bowl. Dylan Raiola will start against Houston on Dec. 29.
+- NEW [Alamo Bowl (Dec. 29)] **Oregon:** Teitum Tuioti, OLB (out, knee injury). Tuioti had nine tackles for loss before he hurt his knee at Ohio State. Dan Lanning ruled him out for the season .
+- NEW [Arizona Bowl (Jan. 2)] **North Dakota State:** No confirmed player updates yet.
+- NEW [Arizona Bowl (Jan. 2)] **Ohio:** No confirmed player updates yet.
+- NEW [Armed Forces Bowl (Dec. 23)] **Air Force:** Rocco Conti (RB) missed the regular-season finale with an ankle injury. Air Force listed him as its projected starter against UTSA on its Dec. 11 depth chart .
+- NEW [Armed Forces Bowl (Dec. 23)] **Air Force:** Blake Fletcher (LB) is still uncertain with a knee injury. Coach Troy Calhoun left the door open for a return on Dec. 7, but Fletcher was absent from the bowl depth chart.
+- NEW [Armed Forces Bowl (Dec. 23)] **Air Force:** Kemper Hodges (QB) missed the regular-season finale with a foot injury. Calhoun said Hodges could return for the bowl, though he was also absent from the Dec. 11 depth chart.
+- NEW [Armed Forces Bowl (Dec. 23)] **Air Force:** Liam Szarka (QB) will miss the Armed Forces Bowl with a lower-leg injury. Troy Calhoun ruled him out for the season on Oct. 5 after he was hurt against Navy.
+- NEW [Armed Forces Bowl (Dec. 23)] **UTSA:** Jess Loepp (interim head coach) will lead UTSA against Air Force. The Roadrunners turned to their defensive coordinator for the Armed Forces Bowl after Jeff Traylor left for Baylor.
+- NEW [Birmingham Bowl (Dec. 29)] **East Carolina:** Hunter MacKay (tight ends coach) will take the lead calling plays against South Carolina after ECU fired offensive coordinator Jordan Davis. At his bowl press conference, head coach Blake Harrell said no players had told him they planned to sit out.
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** Matt Fuller, RB (unlikely to play). Shane Beamer said at his Dec. 7 bowl press conference that he doesn't expect Fuller to play against East Carolina.
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** Mike Furrey, WR coach (plans to coach). Beamer said Furrey plans to coach South Carolina's receivers against East Carolina before taking over as Gardner-Webb's head coach .
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** Nyck Harbor, WR (out after surgery). Beamer said Harbor had surgery last week and will miss the Birmingham Bowl.
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** Fred Johnson, LB (opted out, NFL Draft). Shane Beamer confirmed on Dec. 15 that Johnson, Jacarrius Peak and Vicari Swain will skip the Birmingham Bowl to prepare for the draft.
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** Jacarrius Peak, OT (opted out, NFL Draft).
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** LaNorris Sellers, QB (plans to play). Asked if he'd suit up for the bowl, Sellers told reporters after the Clemson game , "I'll finish with this team."
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** Dylan Stewart, EDGE (opted out). Shane Beamer said Stewart told him on Dec. 10 that he'll skip the Birmingham Bowl against East Carolina and enter the NFL Draft.
+- NEW [Birmingham Bowl (Dec. 29)] **South Carolina:** Vicari Swain, CB (opted out, NFL Draft).
+- NEW [Boca Raton Bowl (Dec. 18)] **Florida Atlantic:** Brett Dewhurst (interim head coach) is leading Florida Atlantic into its Boca Raton Bowl matchup with UConn after Zach Kittley left for UTSA.
+- NEW [Boca Raton Bowl (Dec. 18)] **UConn:** No confirmed player updates yet.
+- NEW [Cactus Bowl (Dec. 26)] **Minnesota:** Drake Lindsey, QB (transfer portal). Minnesota's quarterback announced Nov. 30 that he plans to enter the portal.
+- NEW [Cactus Bowl (Dec. 26)] **UCF:** Antione Jackson, CB (out, transfer portal). Scott Frost confirmed Jackson won't play against Minnesota after the cornerback announced plans to transfer.
+- NEW [Cactus Bowl (Dec. 26)] **UCF:** Isaiah Nixon, EDGE (out). Frost said Nixon won't practice with the team or play in the Cactus Bowl.
+- NEW [Celebration Bowl (Dec. 12)] Prairie View A&M repeated as SWAC champion to earn a rematch with South Carolina State. Kickoff is noon ET on ABC.
+- NEW [Celebration Bowl (Dec. 12)] **Prairie View A&M Panthers:** Tevin Carter, QB (expected to play). Coach Tremaine Jackson said Friday he plans to play both Carter and Kaeden Smith against South Carolina State. Smith relieved Carter in the fourth quarter of the SWAC title game after Carter was hurt. Jackson had previously said Carter would play if healthy .
+- NEW [Celebration Bowl (Dec. 12)] **South Carolina State Bulldogs:** No confirmed player updates yet.
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Boise State:** Josiah Alanis, S (out).
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Boise State:** Mikaio Edward, DL (out).
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Boise State:** Demetrius Freeney, CB (questionable).
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Boise State:** Carson Rasmussen, OL (out).
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Texas:** Kobe Black, S (out, knee). Black hurt his knee against Arkansas. He started five of the Longhorns' first six games.
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Texas:** Trevor Goosby, LT (out, knee). Texas lost its starting left tackle against Ole Miss. Melvin Siani moved over to protect Arch Manning's blind side.
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Texas:** Hero Kanu, DT (listed out for season, arm). Steve Sarkisian left the door open for a playoff return on Nov. 23. Texas still listed Kanu's injury as season-ending in its Dec. 2 game notes .
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Texas:** Laurence Seymore III, OL (out).
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Texas:** Hollywood Smothers, RB (out, knee). Smothers hurt his knee against Mississippi State and missed the last four games of the regular season.
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Texas:** Nick Townsend, TE (out, knee). The Longhorns also lost Townsend for the season in the Mississippi State game.
+- NEW [CFP First Round - Boise State at Texas (Dec. 19)] **Texas:** Both teams submitted their CFP availability reports on Dec. 16. The final update is due 90 minutes before kickoff.
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **BYU:** Sione Moa, RB (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **BYU:** Roger Saleapaga II, TE (questionable).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **BYU:** Bodie Schoonover, DE (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **BYU:** Vincent Tautua, DE (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **BYU:** Will Zundel, TE (questionable).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **Indiana:** Joe Brunner, OL (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **Indiana:** Drew Clausen, LS (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **Indiana:** Parker Elmore, TE (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **Indiana:** A.J. Harris, DB (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **Indiana:** Bray Lynch, OL (out).
+- NEW [CFP First Round - Indiana at BYU (Dec. 18)] **Indiana:** Both schools listed these statuses in the updated CFP availability report on Dec. 16. The final report is due 90 minutes before kickoff.
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Iowa:** Tyler Brown, DB (out). Kirk Ferentz said on Dec. 2 that Iowa would give Brown time to get fully healthy before putting him back on the field.
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Iowa:** Kamari Moulton, RB (out, upper-body injury). Moulton ran for 541 yards and four touchdowns before he got hurt at Minnesota. Ferentz ruled him out for the season in October.
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Iowa:** KJ Parker, WR (out).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Iowa:** Brody Schaffer, WR (questionable).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Iowa:** Jacob Wallace, DB (probable).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Justin Baker, RB (questionable).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Faizon Brandon, QB (out, knee injury). Brandon needs surgery after the Vanderbilt game and will miss the playoff.
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Ethan Davis, TE (out).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Edrees Farooq, S (out, knee injury). Tennessee ruled him out for the season after a preseason injury.
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Mike Matthews, WR (out).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Wendell Moe Jr., OL (out).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Nic Moore, OL (out).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Daune Morris, RB (out).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Tyree Weathersby, DL (out).
+- NEW [CFP First Round - Iowa at Tennessee (Dec. 19)] **Tennessee:** Both teams submitted their CFP availability reports on Dec. 16. The final update is due 90 minutes before kickoff.
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Miami:** CharMar Brown, RB (out).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Miami:** R. "OJ" Frederique Jr., DB (out).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Miami:** Luka Gilbert, TE (probable).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Miami:** Joshua Moore, WR (out).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Texas Tech:** Kaegan Ash, LB (out).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Texas Tech:** Thomas Castellanos, QB (currently ineligible). Texas Tech lists Castellanos as questionable on its availability report. The CFP confirmed on Dec. 16 that Castellanos cannot play at Miami unless his eligibility is restored. Texas Tech would forfeit the Dec. 19 game if it knowingly lets him take a snap while ineligible. A Kentucky appeals court lifted the order that allowed him to play a fifth seaso
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Texas Tech:** Jalen Jones, WR (out).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Texas Tech:** Donte Lee Jr., WR (out).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Texas Tech:** Malcolm Simmons, WR (questionable).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Texas Tech:** Hunter Zambrano, OL (out).
+- NEW [CFP First Round - Texas Tech at Miami (Dec. 19)] **Texas Tech:** Both teams submitted their CFP availability reports on Dec. 16. The final update is due 90 minutes before kickoff.
+- NEW [CFP National Championship (Jan. 25)] The Orange Bowl and Sugar Bowl winners meet in Las Vegas. Follow both sides of the printable CFP bracket to see who advances.
+- NEW [Citrus Bowl (Jan. 2)] **Oklahoma:** No confirmed player updates yet.
+- NEW [Citrus Bowl (Jan. 2)] **Wisconsin:** Sebastian Cheeks, OLB (opted out). Wisconsin coach Luke Fickell confirmed on Dec. 16 that Cheeks will skip the Citrus Bowl against Oklahoma.
+- NEW [Citrus Bowl (Jan. 2)] **Wisconsin:** Kevin Heywood, LT (out, knee). Wisconsin confirmed that Heywood's knee injury ended his season. He started the first eight games, four at right tackle and four at left tackle.
+- NEW [Citrus Bowl (Jan. 2)] **Wisconsin:** Matt Jung, S (out, ankle). Coach Luke Fickell said Jung needed season-ending ankle surgery after he was hurt against Maryland.
+- NEW [Cotton Bowl Classic - CFP Quarterfinal (Jan. 1)] **Notre Dame:** Will Black, OT (concussion, expected back).
+- NEW [Cotton Bowl Classic - CFP Quarterfinal (Jan. 1)] **Notre Dame:** Drayk Bowen, LB (ankle, expected back).
+- NEW [Cotton Bowl Classic - CFP Quarterfinal (Jan. 1)] **Notre Dame:** Jaden Greathouse, WR (hand/wrist, expected back).
+- NEW [Cotton Bowl Classic - CFP Quarterfinal (Jan. 1)] **Notre Dame:** DJ McKinney, CB (ankle, expected back).
+- NEW [Cotton Bowl Classic - CFP Quarterfinal (Jan. 1)] **Notre Dame:** Kyngstonn Viliamu-Asa, LB (knee, expected back).
+- NEW [Cotton Bowl Classic - CFP Quarterfinal (Jan. 1)] **Notre Dame:** Bryce Young, DL (quad, expected back).
+- NEW [Cotton Bowl Classic - CFP Quarterfinal (Jan. 1)] **Notre Dame:** Marcus Freeman said on Selection Sunday that all six should be available for the Jan. 1 Cotton Bowl. Notre Dame will play the winner of Iowa and Tennessee.
+- NEW [Cure Bowl (Dec. 22)] **Georgia Southern:** No confirmed player updates yet.
+- NEW [Cure Bowl (Dec. 22)] **Toledo:** John Alan Richter, QB (out, transfer). Toledo confirmed to The Blade that Richter will miss the Dec. 22 Cure Bowl against Georgia Southern. He plans to enter the transfer portal Jan. 4.
+- NEW [Duke's Mayo Bowl (Dec. 26)] **Illinois:** Matthew Bailey, DB (out). Bret Bielema confirmed on Dec. 9 that Bailey won't play against North Carolina.
+- NEW [Duke's Mayo Bowl (Dec. 26)] **Illinois:** Hudson Clement, WR (out for the season). Illinois confirmed Clement injured his shoulder at UCLA on Nov. 13. He finished with 36 catches for 454 yards and three touchdowns.
+- NEW [Duke's Mayo Bowl (Dec. 26)] **Illinois:** Kaden Feagin, TE (out after surgery). Bret Bielema ruled Feagin out for the Duke's Mayo Bowl against North Carolina.
+- NEW [Duke's Mayo Bowl (Dec. 26)] **Illinois:** Katin Houser, QB (out, hand injury). Houser said he reinjured his hand and needs six weeks to recover.
+- NEW [Duke's Mayo Bowl (Dec. 26)] **Illinois:** Xavier Scott, DB (out). Scott plans to travel with the Illini but won't play in the Duke's Mayo Bowl.
+- NEW [Duke's Mayo Bowl (Dec. 26)] **North Carolina:** Derek McDonald, LB (plans to play). The first-team All-ACC linebacker said only an injury would keep him out against Illinois.
+- NEW [Duke's Mayo Bowl (Dec. 26)] **North Carolina:** Jordan Shipp, WR (plans to play). Shipp said he'll suit up for the Tar Heels in Charlotte on Dec. 26.
+- NEW [Famous Idaho Potato Bowl (Dec. 21)] **Texas State:** No confirmed player updates yet.
+- NEW [Famous Idaho Potato Bowl (Dec. 21)] **Western Michigan:** Walt Bell (interim head coach) was promoted from offensive coordinator after Lance Taylor took the Maryland job. The Broncos face Texas State on Dec. 21.
+- NEW [Fenway Bowl (Dec. 26)] **James Madison:** No confirmed player updates yet.
+- NEW [Fenway Bowl (Dec. 26)] **Pitt:** Mason Heintschel, QB (out, torn ACL). Heintschel will miss the Fenway Bowl against James Madison. Pitt coach Pat Narduzzi ruled him out for the season after he hurt his knee at Virginia Tech in October.
+- NEW [Fiesta Bowl - CFP Quarterfinal (Dec. 30)] **Utah:** No confirmed player updates yet.
+- NEW [Fiesta Bowl - CFP Quarterfinal (Dec. 30)] **Utah:** Opponent to be decided. Utah will play the winner of Texas Tech and Miami.
+- NEW [First Responder Bowl (Jan. 2)] **Louisiana Tech:** Dan Sharp will coach Louisiana Tech against Memphis in the First Responder Bowl. The Bulldogs named Sharp interim head coach after Sonny Cumbie took the New Mexico job.
+- NEW [First Responder Bowl (Jan. 2)] **Louisiana Tech:** No confirmed player updates yet.
+- NEW [First Responder Bowl (Jan. 2)] **Memphis:** No confirmed player updates yet.
+- NEW [Frisco Bowl (Dec. 23)] **Liberty:** No confirmed player updates yet.
+- NEW [Frisco Bowl (Dec. 23)] **New Mexico:** Zach Lujan (tight ends coach) will call offensive plays against Liberty after offensive coordinator Luke Schleusner left for Minnesota. Interim coach Spence Nowinsky confirmed the change on Dec. 12.
+- NEW [Frisco Bowl (Dec. 23)] **New Mexico:** Spence Nowinsky (interim head coach) will coach New Mexico against Liberty in the Frisco Bowl. The Lobos' defensive coordinator takes over from Jason Eck, who is leaving for TCU.
+- NEW [Gasparilla Bowl (Dec. 18)] **Alabama:** Alabama will face Cincinnati without offensive coordinator Ryan Grubb. Kalen DeBoer announced Grubb's departure on Dec. 7.
+- NEW [Gasparilla Bowl (Dec. 18)] **Alabama:** EJ Crowell, RB (out, injury). Kalen DeBoer ruled Crowell out against Cincinnati after Wednesday's practice in Tampa.
+- NEW [Gasparilla Bowl (Dec. 18)] **Alabama:** Josh Ford, TE (season-ending injury). Ford will miss the Gasparilla Bowl after getting hurt in Alabama's Nov. 7 win at LSU. Kalen DeBoer confirmed his season was over two days later.
+- NEW [Gasparilla Bowl (Dec. 18)] **Alabama:** Bray Hubbard, S (plans to play). Alabama's captain told reporters in Tampa he wants to finish the season with his teammates against Cincinnati.
+- NEW [Gasparilla Bowl (Dec. 18)] **Alabama:** Jayvin James, RT (out). Tyrell Miller will start at right tackle in his place.
+- NEW [Gasparilla Bowl (Dec. 18)] **Alabama:** William Sanders, LG (out). DeBoer confirmed that both starting linemen will miss the Gasparilla Bowl .
+- NEW [Gasparilla Bowl (Dec. 18)] **Alabama:** Caleb Woodson, LB (opted out). Fellow Alabama linebacker Luke Metz told reporters Woodson will skip the Gasparilla Bowl to prepare for the NFL Draft.
+- NEW [Gasparilla Bowl (Dec. 18)] **Cincinnati:** Nic Cardwell (interim head coach) will lead the Bearcats against Alabama. New head coach Jay Hill will observe the Gasparilla Bowl.
+- NEW [Gasparilla Bowl (Dec. 18)] **Cincinnati:** Malachi Henry, WR (season-ending injury). Henry will miss the Gasparilla Bowl against Alabama. Cincinnati ruled him out for the season in its game notes before the BYU game.
+- NEW [Gator Bowl (Dec. 30)] **Auburn:** Auburn coach Alex Golesh said on Dec. 10 that everyone on the roster planned to play against Louisville. Some players were dealing with postseason surgeries, but Golesh didn't name anyone who would miss the Gator Bowl.
+- NEW [Gator Bowl (Dec. 30)] **Auburn:** Connor Gibbs, K (out). Auburn's kickoff specialist will miss the Gator Bowl. Alex Golesh said on Dec. 15 that Alex McPherson will handle kickoffs against Louisville.
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Coach Jeff Brohm confirmed four opt-outs for the Gator Bowl against Auburn.
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Isaac Brown, RB (out, injury). Brown was hurt on the opening kickoff against Kentucky. Jeff Brohm said Brown needs surgery and will miss the Gator Bowl against Auburn.
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Eryx Daugherty, OG (opt-out).
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Tayon Holloway, DB (opt-out).
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Lincoln Kienholz, QB (out, injury). Louisville Athletics confirmed to WLKY that its starting quarterback will miss the Gator Bowl with an undisclosed injury.
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Clev Lubin, DE (opt-out).
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Ben Perry, LB (opt-out).
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Tre Richardson, WR (out, NFL Draft). The starting slot receiver has left the team to enter the draft.
+- NEW [Gator Bowl (Dec. 30)] **Louisville:** Jaleel Skinner, TE (out, injury). Louisville's starting tight end will miss the Gator Bowl against Auburn after getting hurt late in the season.
+- NEW [Hawaiʻi Bowl (Dec. 24)] **San Diego State:** Kalan Ellis, LG (expected to miss). San Diego State lists Ellis among the offensive players it expects to face UNLV without in its Dec. 16 Hawaiʻi Bowl notes .
+- NEW [Hawaiʻi Bowl (Dec. 24)] **San Diego State:** Jackson Ford, TE (expected to miss). Ford caught 10 passes for 90 yards and two touchdowns this season.
+- NEW [Hawaiʻi Bowl (Dec. 24)] **San Diego State:** Jaylon Hawkins, WR/KR (out, transfer portal). San Diego State confirmed Hawkins will miss the Hawaiʻi Bowl against UNLV. He returned three kickoffs for touchdowns this season.
+- NEW [Hawaiʻi Bowl (Dec. 24)] **San Diego State:** Josh Hunter, S (out, upper-body injury). Coach Sean Lewis ruled Hunter out for the season in November.
+- NEW [Hawaiʻi Bowl (Dec. 24)] **San Diego State:** Jordan Napier, WR (expected to miss). Napier finished the regular season with 24 catches for 213 yards and two touchdowns.
+- NEW [Hawaiʻi Bowl (Dec. 24)] **UNLV:** Elias Rudolph, LB (opt-out). UNLV coach Dan Mullen confirmed Rudolph will skip the Hawaiʻi Bowl against San Diego State and plans to transfer.
+- NEW [Holiday Bowl (Dec. 28)] **Arizona:** Jay'Vion Cole, CB (plans to play). Cole told reporters he plans to face Duke in the Holiday Bowl.
+- NEW [Holiday Bowl (Dec. 28)] **Arizona:** Noah Fifita, QB (plans to play). Arizona's starting quarterback also said he'll play against Duke.
+- NEW [Holiday Bowl (Dec. 28)] **Duke:** No confirmed player updates yet.
+- NEW [Independence Bowl (Dec. 22)] **Arizona State:** Arizona State will face Washington without offensive coordinator Marcus Arroyo. Kenny Dillingham confirmed his departure after the regular season. The Sun Devils hired Sean Brophy from Oklahoma State.
+- NEW [Independence Bowl (Dec. 22)] **Arizona State:** Rodney Bimage Jr., CB (out, season-ending injury). Kenny Dillingham ruled Bimage out for the season after he was hurt against Colorado on Nov. 7.
+- NEW [Independence Bowl (Dec. 22)] **Arizona State:** Omarion Miller, WR (out). Kenny Dillingham confirmed Miller will miss the Independence Bowl against Washington. Miller caught 49 passes for 525 yards and three touchdowns this season.
+- NEW [Independence Bowl (Dec. 22)] **Washington:** Jedd Fisch told reporters on Selection Sunday he doesn't expect any Huskies to opt out of the Independence Bowl against Arizona State.
+- NEW [Independence Bowl (Dec. 22)] **Washington:** Quaid Carr, RB (out, wrist injury). Carr ran for 28 yards on five carries in the Apple Cup before injuring his wrist. He's back at practice in a non-contact jersey, but Jedd Fisch ruled him out against Arizona State on Dec. 14.
+- NEW [Independence Bowl (Dec. 22)] **Washington:** Derek Colman-Brusa, DT (out, ankle injury). Jedd Fisch ruled Colman-Brusa out for the bowl after surgery on the ankle he injured against Oregon.
+- NEW [Independence Bowl (Dec. 22)] **Washington:** Trey Cooley, RB (out, injury). Jedd Fisch ruled Cooley out against Arizona State after the running back suffered a concussion against Penn State.
+- NEW [Independence Bowl (Dec. 22)] **Washington:** Julian McMahan, RB (out, foot injury). McMahan hurt his foot in practice before the Minnesota game in September. Fisch ruled him out for the season .
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Offensive coordinator John David Baker will call plays against USC before he leaves for Baylor, Pete Golding told reporters on Dec. 14 .
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Deuce Alexander, WR (plans to play). Alexander told reporters after the Wofford game that he plans to play in the bowl.
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Trinidad Chambliss, QB (plans to play). Chambliss said on Nov. 21 that he wanted one more game in an Ole Miss uniform. The Las Vegas Bowl against USC will be his college finale.
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Will Echoles, DT (awaiting medical clearance). Echoles told coach Pete Golding he wants to play against USC. Golding said on Dec. 14 that his availability depends on his health.
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Makhi Frazier, RB (out, transfer). Golding confirmed Frazier will miss the Las Vegas Bowl after announcing plans to transfer.
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Edwin Joseph, DB (awaiting medical clearance). Joseph is rehabbing in hopes of playing in the Las Vegas Bowl.
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Traylon Ray, WR (out, knee injury). Golding said Ray's knee will keep him out against USC.
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Keaton Thomas, LB (awaiting medical clearance). Golding said Thomas is also working to get healthy enough to face USC.
+- NEW [Las Vegas Bowl (Dec. 31)] **Ole Miss:** Enoch Wangoy, OL (out, transfer). Wangoy also plans to transfer. Golding confirmed he will miss the bowl.
+- NEW [Las Vegas Bowl (Dec. 31)] **USC:** No confirmed player updates yet.
+- NEW [Liberty Bowl (Jan. 2)] **Iowa State:** Cody Jackson, WR (out, injury). Jimmy Rogers ruled the senior out for the season after the Baylor game.
+- NEW [Liberty Bowl (Jan. 2)] **Iowa State:** Dominic Overby, WR (out, injury). Rogers confirmed his season ended after he was hurt against BYU.
+- NEW [Liberty Bowl (Jan. 2)] **LSU:** LSU tight ends coach Joe Cox will call plays against Iowa State in the Liberty Bowl after offensive coordinator Charlie Weis Jr. left for Alabama.
+- NEW [Liberty Bowl (Jan. 2)] **LSU:** Aidan Anding, CB (out, Achilles injury).
+- NEW [Liberty Bowl (Jan. 2)] **LSU:** Sam Leavitt, QB (expected to play). Lane Kiffin confirmed on Dec. 17 that Leavitt is practicing with the Tigers.
+- NEW [Liberty Bowl (Jan. 2)] **LSU:** Charles Ross, LB (out, torn ACL).
+- NEW [Liberty Bowl (Jan. 2)] **LSU:** Phillip Wright III, WR (out, leg injury). Lane Kiffin ruled him out after the Louisiana Tech game.
+- NEW [Military Bowl (Dec. 28)] Army and Virginia Tech play at 2 p.m. ET in Annapolis.
+- NEW [Military Bowl (Dec. 28)] **Army:** No confirmed player updates yet.
+- NEW [Military Bowl (Dec. 28)] **Virginia Tech:** Safeties coach Anthony Midget will call Virginia Tech's defense against Army. James Franklin confirmed the assignment on Dec. 15 and said new defensive coordinator Scott Symons will evaluate the roster and staff.
+- NEW [Military Bowl (Dec. 28)] **Virginia Tech:** Kemari Copeland, DT (out, NFL draft preparation). James Franklin confirmed Copeland won't play against Army . He started all 12 regular-season games for the Hokies.
+- NEW [Military Bowl (Dec. 28)] **Virginia Tech:** Luke Reynolds, TE (plans to play). The Mackey Award winner told reporters on Dec. 15 he plans to face Army in the Military Bowl.
+- NEW [Music City Bowl (Dec. 30)] **Kentucky:** Will Stein initially expected Kentucky's full team to play, as he said on his Nov. 30 radio show . On Dec. 7, he said he still expects key players to face Penn State and that some players are still weighing their decisions.
+- NEW [Music City Bowl (Dec. 30)] **Penn State:** Rocco Becht, QB (plans to play). The senior told reporters Nov. 24 he wanted one more game in a Penn State uniform, regardless of which bowl the Nittany Lions drew.
+- NEW [Music City Bowl (Dec. 30)] **Penn State:** Andrew Rappleyea, TE (opted out). Rappleyea announced Dec. 7 that he'll skip the Music City Bowl to prepare for the NFL Draft. He was recovering from an injury against Maryland .
+- NEW [Myrtle Beach Bowl (Dec. 21)] **Appalachian State:** Devon Manuel, LT (out, season-ending injury). App State ruled Manuel out for the season . Big Al Oliver made his first start at left tackle against Georgia Southern in his place.
+- NEW [Myrtle Beach Bowl (Dec. 21)] **Middle Tennessee:** Roman Gagliano, QB (opted out, transfer portal). Middle Tennessee confirmed Gagliano will skip the Myrtle Beach Bowl against Appalachian State and enter the transfer portal.
+- NEW [New Mexico Bowl (Dec. 24)] **Tulane:** No confirmed player updates yet.
+- NEW [New Mexico Bowl (Dec. 24)] **Wyoming:** Tyler Hughes, QB (arm injury, on track to return). Hughes missed the final three regular-season games. Wyoming reported on Dec. 7 that he had returned to practice and was on track to face Tulane on Dec. 24.
+- NEW [New Orleans Bowl (Dec. 23)] **Jacksonville State:** No confirmed player updates yet.
+- NEW [New Orleans Bowl (Dec. 23)] **Louisiana:** Louisiana will have defensive coordinator Jim Salgado and linebackers coach Scott Stoker on the sideline against Jacksonville State. On Sunday, Michael Desormeaux confirmed both will coach the bowl . Northwestern State named Stoker its head coach on Dec. 3.
+- NEW [New Orleans Bowl (Dec. 23)] **Louisiana:** No confirmed player updates yet.
+- NEW [Orange Bowl - CFP Semifinal (Jan. 14)] The Peach Bowl and Rose Bowl winners meet in this semifinal.
+- NEW [Peach Bowl - CFP Quarterfinal (Jan. 1)] **Georgia:** Dante Dowdell, RB (retired). Dowdell missed the entire season after an offseason ATV accident. He announced his retirement on Dec. 7.
+- NEW [Peach Bowl - CFP Quarterfinal (Jan. 1)] **Georgia:** Opponent to be decided. Georgia will play the winner of Indiana and BYU.
+- NEW [Pinstripe Bowl (Dec. 26)] **Northwestern:** No confirmed player updates yet.
+- NEW [Pinstripe Bowl (Dec. 26)] **Virginia:** Fisher Camac, DE (plans to play). Camac plans to face Northwestern in the Pinstripe Bowl.
+- NEW [Pinstripe Bowl (Dec. 26)] **Virginia:** Noah Josey, OL (plans to play). Josey expects to make his 44th straight start after playing through a back injury against Virginia Tech.
+- NEW [Poinsettia Bowl (Dec. 23)] **Oregon State:** Braden Atkinson, QB (expected to play). Atkinson missed the final three regular-season games with a right hand injury. Offensive coordinator Mitch Dahlen said on Dec. 15 that Oregon State plans to play both Atkinson and Maalik Murphy against Stanford. He did not name a starter.
+- NEW [Poinsettia Bowl (Dec. 23)] **Oregon State:** Dylan Layne, LB (shoulder, awaiting clearance). Layne is out of his sling. Shephard said the senior still needs clearance to play in the Poinsettia Bowl.
+- NEW [Poinsettia Bowl (Dec. 23)] **Oregon State:** Sailasa Vadrawale III, S (foot, status uncertain). Vadrawale ran at practice Sunday and wants to play against Stanford. His bowl availability is still open.
+- NEW [Poinsettia Bowl (Dec. 23)] **Stanford:** Linebackers coach Andy Thompson and safeties coach Kodi Whitfield will share defensive coordinator duties against Oregon State. Stanford parted ways with defensive coordinator Kris Richard and cornerbacks coach Cory Robinson. Thompson called Stanford's defense in 2025.
+- NEW [Poinsettia Bowl (Dec. 23)] **Stanford:** No confirmed player updates yet.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** Dabo Swinney said after the South Carolina game that he hoped to get more of his receivers back for the bowl.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** Tyler Brown, WR (ankle, status uncertain). Brown tried to return against South Carolina after missing three games, but he left on the opening drive.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** Corian Gipson, DB (out, knee). Swinney ruled his starting nickelback out for the season after he hurt his knee against Miami.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** T.J. Moore, WR (concussion, status uncertain). Moore missed the South Carolina game after taking a hit on his last catch at Duke.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** Tait Reynolds, QB (out, knee). The Tigers ruled Reynolds out for the season after surgery on his left meniscus. Trent Pearman started Clemson's last two games.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** Donovan Starr, CB (ankle, status uncertain). Swinney said in November that Starr could return for the postseason. The corner missed the regular-season finale.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** Champ Thompson, DT (out, shoulder). Dabo Swinney ruled Thompson out for the season in November and said he needed shoulder surgery.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Clemson:** Christopher Vizzina, QB (concussion, status uncertain). Dabo Swinney said Vizzina hasn't opted out of the Pop-Tarts Bowl despite his transfer plans. He's back in pads, but it's unclear whether he'll play against Oklahoma State.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Oklahoma State:** Head coach Eric Morris will serve as offensive coordinator against Clemson after Sean Brophy left for Arizona State. Kevin Kilmer takes over as quarterbacks coach.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Oklahoma State:** Caleb Hawkins, RB (hand, status uncertain). Hawkins missed the second half and both overtimes against Kansas. Eric Morris said on Dec. 2 he thought Hawkins would be OK, but gave no return date.
+- NEW [Pop-Tarts Bowl (Dec. 29)] **Oklahoma State:** Drew Mestemaker, QB (opted out, NFL Draft). Mestemaker told ESPN he'll skip the Dec. 29 Pop-Tarts Bowl against Clemson to enter the 2027 NFL Draft. He said freshman Brodie Vehrs will start for Oklahoma State.
+- NEW [Puerto Rico Bowl (Dec. 22)] Delaware and Miami (Ohio) meet at 1:30 p.m. ET on ESPN.
+- NEW [Puerto Rico Bowl (Dec. 22)] **Delaware:** No confirmed player updates yet.
+- NEW [Puerto Rico Bowl (Dec. 22)] **Miami (Ohio):** David McComb, QB (out, season-ending injury). Miami confirmed McComb's season ended against UConn in Week 4. Drew Bellisari started the last two games and is expected to lead the RedHawks against Delaware.
+- NEW [ReliaQuest Bowl (Dec. 31)] **Florida:** No confirmed player updates yet.
+- NEW [ReliaQuest Bowl (Dec. 31)] **Nebraska:** Dylan Berymon, DL (suspended indefinitely). Nebraska Athletics confirmed the suspension on Dec. 11. His status for the ReliaQuest Bowl against Florida remains open.
+- NEW [ReliaQuest Bowl (Dec. 31)] **Nebraska:** Justin Evans, C (plans to play). Evans said he'll play against Florida at Nebraska's Dec. 11 press conference .
+- NEW [ReliaQuest Bowl (Dec. 31)] **Nebraska:** Luke Lindenmeyer, TE (plans to play). The senior tight end also confirmed he'll face the Gators on Dec. 31.
+- NEW [ReliaQuest Bowl (Dec. 31)] **Nebraska:** Andrew Marshall, CB (out, lower-body injury). Marshall started Nebraska's first nine games and broke up six passes before the Huskers ruled him out for the season .
+- NEW [ReliaQuest Bowl (Dec. 31)] **Nebraska:** Jahsear Whittington, DT (out, knee injury). Whittington had 5.5 sacks before his season ended at Rutgers in November.
+- NEW [Rose Bowl - CFP Quarterfinal (Jan. 1)] **Wake Forest:** Ty Clark III, RB (out for the season). Jake Dickert ruled out Wake Forest's leading rusher for the rest of the season after he was injured against Georgia Tech.
+- NEW [Rose Bowl - CFP Quarterfinal (Jan. 1)] **Wake Forest:** Jake Dickert, head coach (left for Michigan). Wake Forest athletic director John Currie named Justin Kramer interim head coach for the Rose Bowl and the rest of the playoff run.
+- NEW [Rose Bowl - CFP Quarterfinal (Jan. 1)] **Wake Forest:** Opponent to be decided. Wake Forest will play the winner of Boise State and Texas.
+- NEW [Salute to Veterans Bowl (Dec. 15)] **Kennesaw State:** No confirmed player updates yet.
+- NEW [Salute to Veterans Bowl (Dec. 15)] **Tulsa:** Baylor Hayes, QB (out). Tulsa coach Tre Lamb said Hayes won't play in the Salute to Veterans Bowl. Dexter Williams II will start against his former team, Kennesaw State.
+- NEW [San Juan Bowl (Dec. 16)] **Fresno State:** Josh Davis, offensive coordinator (departed). Fresno State confirmed to KSEE that it would not renew Davis's contract. The Bulldogs will face South Alabama without their offensive coordinator of the past two seasons.
+- NEW [San Juan Bowl (Dec. 16)] **Fresno State:** Edward Fonua, OL (out, injury). Coach Matt Entz ruled Fonua out for the season at the start of fall camp.
+- NEW [San Juan Bowl (Dec. 16)] **Fresno State:** Brandon Ramirez, RB (out, leg injury). Entz also ruled Ramirez out for the season. He'll miss the San Juan Bowl against South Alabama.
+- NEW [San Juan Bowl (Dec. 16)] **South Alabama:** No confirmed player updates yet.
+- NEW [Sugar Bowl - CFP Semifinal (Jan. 15)] The Fiesta Bowl and Cotton Bowl winners meet in this semifinal.
+- NEW [Sun Bowl (Dec. 31)] **SMU:** Kevin Jennings, QB (undecided, ankle injury). Coach Rhett Lashlee told reporter David Hale that Jennings wants to play against UCLA. His decision depends on how his ankle heals.
+- NEW [Sun Bowl (Dec. 31)] **UCLA:** Nico Iamaleava, QB (out, knee injury). Iamaleava confirmed his season ended after he hurt his knee against Oregon.
+- NEW [Sun Bowl (Dec. 31)] **UCLA:** Mikey Matthews, WR (out, season-ending injury). UCLA's punt returner got hurt against San Diego State in Week 2.
+- NEW [Texas Bowl (Dec. 31)] **Baylor:** Joe Klanderman (interim head coach) remains in charge as Baylor prepares for Missouri. Klanderman coached the last five regular-season games. The Bears hired UTSA's Jeff Traylor as their next head coach.
+- NEW [Texas Bowl (Dec. 31)] **Baylor:** DJ Lagway, QB (transfer). Baylor will start a new quarterback against Missouri after Lagway decided to transfer. Interim coach Joe Klanderman said Nate Bennett and the other quarterbacks will compete for the Texas Bowl start.
+- NEW [Texas Bowl (Dec. 31)] **Missouri:** Austin Simmons, QB (opted out). Simmons will skip the Texas Bowl to prepare for the NFL Draft. Eli Drinkwitz confirmed Tuesday that Matt Zollers will start against Baylor.
+- NEW [Texas Bowl (Dec. 31)] **Missouri:** Sign Up for SBD's Newsletter Now
+- NEW [Texas Bowl (Dec. 31)] **Missouri:** Did you want the latest sports betting news, analysis, picks, betting trends, and relevant data straight to your inbox? If so, you'll want to subscribe to SBD's newsletter now!
+- NEW [Texas Bowl (Dec. 31)] **Missouri:** Lead NHL & NCAAF Editor
+- NEW [Texas Bowl (Dec. 31)] **Missouri:** Brady is the lead NHL and College Football editor at Sports Betting Dime, where he specializes in betting odds and data-driven analysis. Brady has over 10 years experience working in sports media, with work published by outlets such as ESPN, CBS Sports, Yahoo! Sports and Fox Sports.
+### CFP availability report (4 games; vs no prior snapshot)
+- Indiana @ BYU: Update 2 (2026-12-17 19:10:00 CT)
+- Iowa @ Tennessee: Update 1 (2026-12-17 19:10:00 CT)
+- Boise State @ Texas: Update 1 (2026-12-17 19:10:00 CT)
+- Texas Tech @ Miami: Update 1 (2026-12-17 19:10:00 CT)
+  - Indiana: DB #4 A.J. Harris (Out); TE #18 Parker Elmore (Out); LS #49 Drew Clausen (Out); OL #56 Joe Brunner (Out); OL #74 Bray Lynch (Out)
+  - BYU: TE #2 Roger Saleapaga II (Questionable); RB #30 Sione Moa (Out); DE #48 Bodie Schoonover (Out); DE #52 Vincent Tautua (Out); TE #83 Will Zundel (Probable)
+  - Iowa: WR #1 KJ Parker (Out); DB #2 Tyler Brown (Out); DB #11 Jacob Wallace (Probable); WR #11 Brody Schaffer (Questionable); RB #28 Kamari Moulton (Out)
+  - Tennessee: TE #0 Ethan Davis (Out); RB #2 Justin Baker (Questionable); WR #4 Mike Matthews (Out); QB #11 Faizon Brandon (Out); RB #17 Daune Morris (Out); DL #18 Tyree Weathersby (Out); OL #58 Nic Moore (Out); OL #75 Wendell Moe Jr. (Out)
+  - Boise State: CB #14 Demetrius Freeney (Probable); S #33 Josiah Alanis (Out); OL #64 Carson Rasmussen (Out); DL #97 Mikaio Edward (Out)
+  - Texas: RB #2 Hollywood Smothers (Out); DB #6 Kobe Black (Out); OL #50 Laurence Seymore III (Out); OL #74 Trevor Goosby (Out); TE #81 Nick Townsend (Out); DL #93 Hero Kanu (Out)
+  - Texas Tech: QB #4 Thomas Castellanos (Questionable); WR #6 Jalen Jones (Out); WR #9 Donte Lee Jr. (Out); WR #11 Malcolm Simmons (Questionable); LB #34 Kaegan Ash (Out); OL #57 Hunter Zambrano (Out)
+  - Miami: WR #3 Joshua Moore (Out); RB #6 CharMar Brown (Out); DB #29 Romanas "OJ" Frederique Jr. (Out); TE #88 Luka Gilbert (Probable)
+**Changes:**
+- NEW  Indiana: DB #4 A.J. Harris — Out
+- NEW  Indiana: TE #18 Parker Elmore — Out
+- NEW  Indiana: LS #49 Drew Clausen — Out
+- NEW  Indiana: OL #56 Joe Brunner — Out
+- NEW  Indiana: OL #74 Bray Lynch — Out
+- NEW  BYU: TE #2 Roger Saleapaga II — Questionable
+- NEW  BYU: RB #30 Sione Moa — Out
+- NEW  BYU: DE #48 Bodie Schoonover — Out
+- NEW  BYU: DE #52 Vincent Tautua — Out
+- NEW  BYU: TE #83 Will Zundel — Probable
+- NEW  Iowa: WR #1 KJ Parker — Out
+- NEW  Iowa: DB #2 Tyler Brown — Out
+- NEW  Iowa: DB #11 Jacob Wallace — Probable
+- NEW  Iowa: WR #11 Brody Schaffer — Questionable
+- NEW  Iowa: RB #28 Kamari Moulton — Out
+- NEW  Tennessee: TE #0 Ethan Davis — Out
+- NEW  Tennessee: RB #2 Justin Baker — Questionable
+- NEW  Tennessee: WR #4 Mike Matthews — Out
+- NEW  Tennessee: QB #11 Faizon Brandon — Out
+- NEW  Tennessee: RB #17 Daune Morris — Out
+- NEW  Tennessee: DL #18 Tyree Weathersby — Out
+- NEW  Tennessee: OL #58 Nic Moore — Out
+- NEW  Tennessee: OL #75 Wendell Moe Jr. — Out
+- NEW  Boise State: CB #14 Demetrius Freeney — Probable
+- NEW  Boise State: S #33 Josiah Alanis — Out
+- NEW  Boise State: OL #64 Carson Rasmussen — Out
+- NEW  Boise State: DL #97 Mikaio Edward — Out
+- NEW  Texas: RB #2 Hollywood Smothers — Out
+- NEW  Texas: DB #6 Kobe Black — Out
+- NEW  Texas: OL #50 Laurence Seymore III — Out
+- NEW  Texas: OL #74 Trevor Goosby — Out
+- NEW  Texas: TE #81 Nick Townsend — Out
+- NEW  Texas: DL #93 Hero Kanu — Out
+- NEW  Texas Tech: QB #4 Thomas Castellanos — Questionable
+- NEW  Texas Tech: WR #6 Jalen Jones — Out
+- NEW  Texas Tech: WR #9 Donte Lee Jr. — Out
+- NEW  Texas Tech: WR #11 Malcolm Simmons — Questionable
+- NEW  Texas Tech: LB #34 Kaegan Ash — Out
+- NEW  Texas Tech: OL #57 Hunter Zambrano — Out
+- NEW  Miami: WR #3 Joshua Moore — Out
+- NEW  Miami: RB #6 CharMar Brown — Out
+- NEW  Miami: DB #29 Romanas "OJ" Frederique Jr. — Out
+- NEW  Miami: TE #88 Luka Gilbert — Probable
+### Watch list (decides proposals)
+- **Thomas Castellanos** (QB, Texas Tech) — Questionable on "Update 1" posted 2026-12-17 19:10:00 CT. CFB-2 conditional: Questionable -> undecided; wait for the final (~90 min pre-kick)
+- **Faizon Brandon** (QB, Tennessee) — Out on "Update 1" posted 2026-12-17 19:10:00 CT. Iowa side / total leans (S22 named QB downgrade; C4 shaky-QB totals): OUT -> QB downgrade confirmed
+

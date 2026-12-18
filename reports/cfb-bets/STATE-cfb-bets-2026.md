@@ -1,40 +1,37 @@
-# STATE — CFB bets lane 2026 (Claude Team 2) — rewritten 2026-12-17 18:40 PT
+# STATE — CFB bets lane 2026 (Claude Team 2) — rewritten 2026-12-18 ~01:00 PT
 Separate from Bowl Mania (reports/cfb-bowls/STATE-bowl-mania-2026.md): never edit that card or STATE from here.
-Repo branch claude/w5-prop-cards-2026-10-11 (shared). Commit named files with a temp index; never push.
+Repo branch claude/w5-prop-cards-2026-10-11 (shared). Commit named files with a temp index; never push. The real .git/index is stale vs HEAD (every lane commits through a temp index) — leave it alone.
 
-## Settings (Andy 12/17 18:05 PT)
-- 1u = $10, flat straight bets. Sides + totals only (no props, no parlays for now).
-- Books: BKR, BEO, DK, Kalshi (DKP/FDP only if they list CFB).
-- Bankroll (CONFIRMED 12/17 18:24 PT): BKR/BEO/DK/Kalshi count against the official 2026 bankroll; DKP/FDP do not.
-- Rules ported: S14 (side PLAY = 2+ pt edge vs BKR), S22 (Under = wind 15+ km/h or named QB downgrade), C4 (no totals on shaky-QB game until final availability report), R11-1 ($60/game), S6 (experts/splits context only). Lane add: both ratings (FPI, Massey) must sit on the play's side of the line.
+## Settings
+- 1u = $10, flat straight bets first. Sides + totals; **parlays back in play under NFL card rules (Andy 12/18 ~01:00 PT): R13-1 straights first, S1 max 4 cash legs, S14 no LEAN cash legs.** No props.
+- Books: BKR, BEO, DK, Kalshi (DKP/FDP only if they list CFB). BKR/BEO/DK/Kalshi count against the official 2026 bankroll; DKP/FDP do not (CONFIRMED 12/17 18:24 PT).
+- Rules ported: S14 (side PLAY = 2+ pt edge vs BKR), S22 (Under = wind 15+ km/h or named QB downgrade), C4 (no totals on shaky-QB game until final availability report), R11-1 ($60/game), S6 (experts/splits context only). Lane add: FPI and Massey on the play's side of the line (`gate`); `gate4` (adds SP+, Elo) reported alongside.
 
 ## Process
-reports/cfb-bets/PROCESS-cfb-bets.md (monitor -> Massey json -> scripts/cfb-bets/cfb-fair-lines.mjs -> news -> NWS -> gates -> proposals file).
+reports/cfb-bets/PROCESS-cfb-bets.md (monitor+weather -> CFBD -> Kalshi -> BKR/BEO text -> Massey -> fair lines (gate/gate4) -> best number -> availability (SBD diff + CFP JSON + watch list) -> experts -> gates -> proposals).
 
-## Window 1: 12/18-12/19 — reports/cfb-bets/2026-12-18-19-cfb-proposals.md (DK lines 12/17 18:04 PT)
-- PLAY: Boca Raton UNDER 69.5 (1u; 69+; wind gate; re-check NWS ~7 AM PT Fri).
-- CONDITIONAL TTU@MIA at the ~3:00 PM PT Sat availability report: Castellanos out -> UNDER 61.5 (60.5+); Castellanos in -> TTU +8.5 or better.
-- LEANS: FAU +1.5 · CIN +16.5 / U54.5 · BYU +1.5 / U43.5 · IOWA +4 / O36.5 · BOISE +18.5 / O51.5.
-- Placed: NONE reported yet. Ledger: LOGGED as CFB-1 (Boca Under), CFB-2 (TTU-MIA conditional), CFB-3 (leans) in project doc claude/recommendation-ledger-2026.md + repo mirror docs/claude-project-dev/recommendation-ledger-2026.md (Andy OK 12/17). Future windows: log there without asking again.
+## Capture build — DONE 12/17-18 (Andy approved "all of it" 12/17 21:18 PT)
+1. scripts/cfb-bets/cfb-book-prices.mjs (+ test-cfb-book-prices.mjs, fixtures pass): BKR/BEO page-text parser, per-game best number across DK/CFBD books/Kalshi/BKR/BEO, S14 edge vs BKR (else DK, labelled). **No live BKR capture yet**: BKR needs Andy's sign-in in the built-in browser (card expired 12/17 ~21:45 unanswered); BetOnline is blocked in the built-in browser. Verify the first live capture of each book against the page.
+2. scripts/cfb-bets/lib/cfbd.mjs + cfbd-pull.mjs: CFBD (apinext) SP+, Elo, multi-book lines/openers, pace (est. plays), returning production; 7 calls/window. cfb-fair-lines.mjs takes --cfbd (gate4). Windows only. Key read from .env, trimmed (CRLF fix), never printed.
+3. scripts/cfb-bets/cfb-availability.mjs + config/cfb-availability-watch.json: SBD tracker snapshot/diff (baseline 12/17 21:52, 239 entries) + CFP availability report via app.hdintelligence.com /api/get-publish-public (public JSON) + watch list verdicts; `--cfp --watch --until ... --every 5` for game-day finals. Windows (SBD); CFP JSON works anywhere.
+4. scripts/cfb-bets/cfb-weather.mjs + config/cfb-venues.json: ESPN venue/indoor -> NWS hourly kickoff..+3h, WIND-FLAG >= 15 km/h. Hooked (non-fatal, --no-weather) at the end of scripts/pickem/cfb-bowl-line-monitor.mjs, so the scheduled 22:05/07:05 monitor runs are the night-before/morning checks. Windows only.
+5. scripts/cfb-bets/cfb-kalshi.mjs: KXNCAAFGAME/SPREAD/TOTAL, ask prices, net-of-fee American -> reports/cfb-bets/kalshi-latest.md. All 6 FBS window games listed.
+6. scripts/cfb-bets/cfb-expert-registry.mjs: Antigravity table -> data/cfb-bets/expert-picks-2026.json (124 rows from the 12/18 report), --grade from ESPN finals, reports/cfb-bets/expert-registry-latest.md. Context only (S6).
+7. Parlays: confirmed (above); PROCESS step 6 has the rule.
+Scratch/test leftovers (deletes are blocked in the VM shell): data/cfb-bets/_scratch/ — not committed; Andy can delete.
 
-## Intel ingestion (set up 12/17 19:15 PT)
-- Podcasts: scripts/cfb-bets/cfb-podcast-sweep.mjs + config/cfb-podcast-sources.json (BBOC via Omny RSS + VTT transcripts; TCFE via Apple id, no transcripts -> Antigravity). Data data/podcasts-cfb/; report reports/cfb-bets/podcast-intel-20261217.md (run offline from firecrawl captures; Windows run needs network).
-- Antigravity: docs/antigravity/cfb-bowl-podcast-sweep-prompt-2026-12-17.md — NOT started; Andy kicks it off.
-- 12/18-19 context added to the proposals file: experts agree on BYU/Under and Iowa side; flag = Iowa-Tenn experts Under vs our model Over lean.
-
-## APPROVED BUILD — Andy 12/17 21:18 PT ("all of it"); do in a FRESH chat (Lean Rule 1)
-1. BKR + BEO CFB price capture (port the NFL capture scripts; text extraction, no screenshots) -> per-game best number; S14 edge vs BKR.
-2. CollegeFootballData.com: multi-book lines + openers, SP+/Elo as 3rd/4th rating in cfb-fair-lines.mjs, pace/plays for totals, returning production. Key SAVED by Andy 12/17 21:22 PT in repo .env as CFBD_API_KEY (gitignored; never print or commit).
-3. Availability: SBD opt-out tracker diff per window + CFP availability reports (~90 min pre-kick) auto-capture.
-4. Weather: NWS step (api.weather.gov from Windows) in the monitor; flag outdoor games with wind >= 15 km/h; night-before + morning runs.
-5. Kalshi public API: CFP/bowl game markets if listed (free price point; counts against bankroll).
-6. CFB expert-pick registry from podcast-intel + Antigravity output (context only, graded over the season).
-7. Parlays: read "all of it" as CFB parlays back in play under NFL card rules (S1 max 4 cash legs; S14 LEAN never a cash leg; R13-1 straight first). Confirm with Andy at the start of the fresh chat.
-Antigravity sweep started 12/17 ~20:50 PT, still running at 21:22 -> expect reports/cfb-bowls/antigravity-cfb-intel-20261218.md; check it before the 12/19 calls.
+## Window 1: 12/18-12/19 — reports/cfb-bets/2026-12-18-19-cfb-proposals.md (see "12/19 DECISION UPDATE" 12/17 ~22:10 PT)
+- PLAY: Boca Raton UNDER 69.5 (1u; 69+; wind gate; NWS hourly 21:54 = NE 24 km/h at kick; re-check ~7 AM PT Fri).
+- TTU@MIA (CFB-2): Castellanos cleared by Lubbock TRO Thu night (AP/ESPN); CFP Update 1 (pre-ruling) still says Questionable. DK moved MIA -8.5 -> -7 / total 61.5 -> 63.5, so "TTU +8.5 or better" is gone (Kalshi +7.5) -> side = LEAN unless BKR shows +8.5. Under 61.5 branch effectively off. Total: no bet proposed (QB-in Over lean vs 16 km/h wind at the S22 line); final call at the ~3:00 PM PT Sat final report.
+- Iowa-Tenn: IOWA +4 LEAN stays; **Over 36.5 lean withdrawn -> no total lean** (unanimous expert Under + slowest pace; Brandon out but MacIntyre is QB1, so no S22 gate).
+- Boise-Texas: BOISE +18.5 / OVER 51.5 LEANs unchanged (gate4 edge 2.7 Boise but Massey on Texas's side).
+- Other LEANs unchanged: FAU +1.5 · CIN +16.5 / U54.5 · BYU +1.5 / U43.5. No parlay this window (only one PLAY).
+- Ledger: CFB-1/2/3 logged 12/17 in claude/recommendation-ledger-2026.md + repo mirror. **Not updated for the Iowa-Tenn Over withdrawal or the TTU line move — needs Andy's OK (no ledger writes without it this session).**
+- Placed: NONE reported yet.
 
 ## Open items
-- Andy: say what he places (then update CFB-n status).
-- Optional: schedule the podcast sweep on Windows (like register-bowl-monitor.ps1) — needs Andy's OK.
-- Grade 12/18-19 from ESPN finals next session; then window 2 (12/20-12/23 bowls) via PROCESS.
-- BKR prices not captured (browser lane); Andy checks BKR vs the thresholds in the proposals file.
-- api.weather.gov / open-meteo blocked in VM and cloud shells; NWS pages read via firecrawl.
+- Andy: say what he places (then update CFB-n status); OK to note the CFB-3 Iowa Over withdrawal in the ledger?
+- Sat ~3:00 PM PT: run `node scripts/cfb-bets/cfb-availability.mjs --cfp` (or --watch from ~2:30) and resolve CFB-2 against BKR/DK/Kalshi.
+- BKR sign-in in the built-in browser to make the first live capture and verify the parser. BEO: no route (blocked) — Andy's Chrome with Claude in Chrome would work.
+- Optional (needs Andy's OK): Windows scheduled task for the CFP watch on game days; podcast sweep schedule.
+- Grade 12/18-19 from ESPN finals next session (`cfb-expert-registry.mjs --grade` too); then window 2 (12/20-12/23) via PROCESS.

@@ -1,0 +1,9 @@
+{
+  "_note": "CFB bets lane watch list for scripts/cfb-bets/cfb-availability.mjs. Players whose status decides a proposal. Edit per window.",
+  "players": [
+    { "team": "Texas Tech", "name": "Thomas Castellanos", "pos": "QB", "game": "Texas Tech @ Miami",
+      "decides": "CFB-2 conditional", "if_out": "UNDER 61.5 (playable 60.5+)", "if_in": "TTU +8.5 or better (check BKR)" },
+    { "team": "Tennessee", "name": "Faizon Brandon", "pos": "QB", "game": "Iowa @ Tennessee",
+      "decides": "Iowa side / total leans (S22 named QB downgrade; C4 shaky-QB totals)", "if_out": "QB downgrade confirmed", "if_in": "revert to model leans" }
+  ]
+}

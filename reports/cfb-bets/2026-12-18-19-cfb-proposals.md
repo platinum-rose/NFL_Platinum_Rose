@@ -59,3 +59,30 @@ Source: Big Bets On Campus (Action Network: Stuckey, Collin Wilson, Calabrese, N
 | Iowa @ Tennessee | Hosts love the Under / 1H Under (field position, FGs); one plays Iowa ML, one leans Iowa +points. | Side agrees (Iowa). **Total flag: experts Under vs our model-only Over 36.5 lean** (S6: expert totals are a flag; lean stays a no-bet LEAN) |
 | Boise St @ Texas | One plays Texas 1H; one passes on Boise; Boise RB health (exited two games injured) raised. | Our Boise +18.5 lean is against the only stated side |
 | Texas Tech @ Miami | One played Miami −6.5 pre-ruling ("Miami wins big"); one held TTU tickets from before the ruling; one picks TTU outright *assuming Castellanos plays*. Hosts disagree on the Castellanos-vs-Hammond spread gap. | Conditionals unchanged |
+
+## 12/19 DECISION UPDATE — 2026-12-17 ~22:10 PT (Antigravity intel + new capture tools; proposals only)
+New inputs: reports/cfb-bowls/antigravity-cfb-intel-20261218.md (generated 21:20 PT) · CFP availability report "Update 1" posted 12/17 7:10 PM CT (scripts/cfb-bets/cfb-availability.mjs -> reports/cfb-bets/availability-20261217.md) · DK via ESPN 21:54 PT · CFBD SP+/Elo (fair-20261217-2154.json, gate4) · Kalshi 21:57 PT (kalshi-latest.md) · NWS hourly 21:54 PT (weather-latest.md) · expert registry (expert-registry-latest.md).
+
+### Texas Tech @ Miami (Sat 16:30 PT) — CFB-2 conditional
+- **News:** Lubbock County Judge John Grace granted Castellanos a TRO Thursday night 12/17 (AP via CBS Texas 9:46 PM CST; ESPN), clearing him to play. The CFP "Update 1" (7:10 PM CT, before the ruling) still lists him **Questionable** — expect Friday/Saturday updates to move him; the conditional is still decided at the final report (~3:00 PM PT Sat).
+- **Market moved first:** DK MIA -8.5 / 61.5 (18:04) -> **-7 / 63.5** (21:54). Kalshi TTU +7.5 = 54c (-126 net of fee); Bovada -7 / 64.
+- **Castellanos-in branch:** "TTU +8.5 or better" is not available (DK +7, Kalshi +7.5). At -7 the 2-rating edge is 1.26 (FPI -8.5 sits on Miami's side) -> **LEAN only, no side play** unless BKR shows +8.5 at check time. Experts split (Calabrese, Dant, McIntyre, Tuley on TTU; Stuckey, Sullivan on Miami) — context only.
+- **Castellanos-out branch (UNDER 61.5):** effectively off — the TRO makes an "out" listing unlikely, and the total has moved to 63.5 anyway. Kept only as a fallback if the final report lists him out (then Under 63.5 or 62.5+, named QB downgrade).
+- **Total (C4 — still no total before the final report):** QB-in branch = LEAN Over (Sullivan Over 52-31; Antigravity notes sharp Over money). **Conflict:** NWS hourly shows N wind 16 km/h at kick — technically over the S22 15 km/h Under gate (borderline; the 18:08 read was N ~10 mph G21 at night). My proposal: **no total bet** unless the 3:00 PM NWS/availability picture is one-sided (wind ≥ 15 km/h holding AND a QB problem -> Under; wind dropping AND Castellanos available -> stays a LEAN Over, not a play).
+
+### Iowa @ Tennessee (Sat 09:00 PT)
+- **News:** CFP report: Tennessee QB Faizon Brandon OUT (knee surgery), but George MacIntyre stays QB1 -> still **no S22 QB-downgrade gate** (Brandon's wildcat/rush package is lost). Also out for TENN: OL Moe Jr., OL Moore, TE Davis, WR Matthews, RB Morris, DL Weathersby (RB Baker Q). Iowa out: RB Moulton, WR Parker, DB Brown (WR Schaffer Q).
+- **Side:** IOWA +4 LEAN unchanged. Gate4 (FPI/Massey/SP+/Elo): comp4 TENN -3.5, edge 0.5 IOWA -> LEAN. Best number DK +4 (Kalshi Iowa +4.5 = 54c, -126 net; +3.5 = 49c).
+- **Total: OVER 36.5 lean -> withdrawn to NO LEAN (conflicted).** Model-only Over (Massey 43.4) now faces (a) a unanimous expert Under (Wilson, Nunn, Stuckey lean, Dant, Chewning #1 CFP bet, Sullivan/McIntyre 17-10/23-10, Burke 21-13) — S6 flag — and (b) CFBD pace: est. 117.6 plays, slowest game in the window. No total bet either way (an Under has no S22 gate: calm, 0% precip, MacIntyre starts).
+
+### Boise St @ Texas (Sat 12:30 PT)
+- **News:** Texas out LT Goosby, S Black, RB Smothers, TE Townsend, OL Seymore III, DT Kanu. Boise out S Alanis, DL Edward, OL Rasmussen (CB Freeney probable); BBOC: Boise RB Dylan Riley exited two games injured (watch the final report).
+- **Side:** BOISE +18.5 LEAN unchanged. Gate4: SP+ TEX +10.8, Elo TEX +15.7, comp4 TEX -15.8 -> edge 2.7 Boise, but Massey TEX -21 sits on Texas's side -> fails same-side -> LEAN (no play). Best number DK +18.5 (Bovada +17.5; Kalshi +17.5 = 51c). Experts: everyone on Texas except Dant (his least-confident play) — context only.
+- **Total:** OVER 51.5 LEAN unchanged (Massey 55; CFBD est. 127 plays, fastest in window; Nunn on Texas team-total Over; calm, sunny).
+
+### Friday carry-over (tools only, no change to calls)
+- Boca UNDER 69.5 (CFB-1): NWS hourly 21:54 PT = NE 24 km/h (15 mph) at kick, 25% showers -> wind gate still holds; still re-check ~7 AM PT. Best Under number DK 69.5 (Kalshi Under 69.5 = 51c, -112 net). CFBD Boca est. 123.8 plays.
+- Gate4 agrees with the 2-rating gate on all six games.
+
+### Exposure / status
+- Unchanged: 1 play live (Boca Under, $10). TTU conditional now most likely resolves to NO side play. Iowa-Tenn total lean withdrawn. Nothing placed or logged by Claude.
