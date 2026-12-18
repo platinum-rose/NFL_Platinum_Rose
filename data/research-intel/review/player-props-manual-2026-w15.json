@@ -13,7 +13,15 @@
   "Game picks SF@LAC (not props)": "Billy Ward SF -10 (-107), John Lanfranca o50.5 (-120) [AN props article]; Erickson SF -10.5 [BettingPros primer]; VSiN Zach Cohen passes side/total",
   "Game picks (not props), other games": "Cohen: MIN -4.5 (-105), IND/TEN o47.5 (+100), ARI +8.5 & o37.5 SGT (+100). BettingPros column: CIN -3.5 (parlay), LAR ML -177, SF 2H -4.5 (+110)",
   "AN NFL Week 15 First Touchdown Model": "model table, not extracted this pass (next pass)",
-  "VSiN Tuley's Takes W15": "sides only (already in STATE from X pass)"
+  "VSiN Tuley's Takes W15": "sides only (already in STATE from X pass)",
+  "x:JimmySportPicks:2133901037648122025": "ATD projection table is an image (no vision extraction; Gemini off)",
+  "x:thepropdealer:2132947907255103771": "promo tweet, no picks",
+  "x:RotoWireNFL:2133714284215423026": "practice-report news; covered by player-availability pipeline",
+  "x:PatrickE_Vegas:2133683886836355294": "sharp-action report (Caesars): LAC +11.5..+10.5, BUF -2.5, MIN -3.5, CLE +3, CIN@CAR o53 - market context only (S6), not props",
+  "x:SharpFootball:2133678825892401447": "matchup podcast video ZPsxXnbMzp8 -> Antigravity Friday prompt",
+  "art:pff-atd-w15": "PFF W15 anytime TD bets: body not captured (only page chrome) - 3 picks unread",
+  "art:an-kolodziej-sat": "AN NFL Saturday +440 ATD (SEA@PHI) player hidden behind PRO",
+  "art:espn-clay-atd": "ESPN Clay top ATD table not parsed (table image/format)"
  },
  "props": [
   {
@@ -1580,12 +1588,634 @@
     ],
     "positive_correlations": []
    }
+  },
+  {
+   "id": "prop__manual_x_w15__chase_brown__2plus_td__salbets",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "category": "anytime_td_2plus",
+   "category_label": "2+ TDs",
+   "stat_type": "scoring",
+   "line": "1.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "Sal Bets (@salbets_) X bookmark",
+   "source_url": "https://x.com/salbets_/status/2133924503352672493",
+   "rationale": "Leg #4 of his 'official' W15 TD parlay: Brown's role grew vs KC (21 touches, 110 yds, goal-line TD). Price not given.",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "CIN_offense",
+     "CIN@CAR"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__dj_moore__receiving_yards_over__sharp",
+   "player": "D.J. Moore",
+   "team": "CHI",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "59.5",
+   "side": "over",
+   "price": "-115",
+   "book": null,
+   "analyst": "Sharp Football (Week 15 best prop bets)",
+   "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+   "rationale": "Listed as a Week 15 best prop bet",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "CHI_offense",
+     "CHI@BUF"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__jalen_coker__receiving_yards_over__sharp",
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "59.5",
+   "side": "over",
+   "price": "-111",
+   "book": null,
+   "analyst": "Sharp Football (Week 15 best prop bets)",
+   "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+   "rationale": "Listed as a Week 15 best prop bet",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "CAR_offense",
+     "CIN@CAR"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__sam_laporta__receiving_yards_under__sharp",
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "38.5",
+   "side": "under",
+   "price": "-113",
+   "book": null,
+   "analyst": "Sharp Football (Week 15 best prop bets)",
+   "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+   "rationale": "Under 38.5 in back-to-back games and 6 of 8 since the bye",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "DET_offense",
+     "DET@MIN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__laquon_treadwell__receiving_yards_over__vsin_burke",
+   "player": "Laquon Treadwell",
+   "team": "IND",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "30.5",
+   "side": "over",
+   "price": "-111",
+   "book": null,
+   "analyst": "Adam Burke (VSiN)",
+   "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+   "rationale": "VSiN Burke W15 prop",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "IND_offense",
+     "IND@TEN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__bo_nix__pass_attempts_under__vsin_burke",
+   "player": "Bo Nix",
+   "team": "DEN",
+   "category": "pass_attempts",
+   "category_label": "Pass Attempts",
+   "stat_type": "passing",
+   "line": "33.5",
+   "side": "under",
+   "price": "-116",
+   "book": null,
+   "analyst": "Adam Burke (VSiN)",
+   "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+   "rationale": "DEN 7-pt fav vs LV run D (23rd rush EPA, 31st rush success); Nix over 33.5 att in 6/13",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "pass_attempts",
+     "DEN_offense",
+     "DEN@LV"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__austin_ekeler__longest_reception_over__vsin_burke",
+   "player": "Austin Ekeler",
+   "team": "WAS",
+   "category": "longest_reception",
+   "category_label": "Longest Reception",
+   "stat_type": "receiving",
+   "line": "7.5",
+   "side": "over",
+   "price": "-129",
+   "book": null,
+   "analyst": "Adam Burke (VSiN)",
+   "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+   "rationale": "VSiN Burke W15 prop",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "longest_reception",
+     "WAS_offense",
+     "ATL@WAS"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__blake_corum__rushing_yards_over__espn_bet",
+   "player": "Blake Corum",
+   "team": "LAR",
+   "category": "rushing_yards",
+   "category_label": "Rushing Yards",
+   "stat_type": "rushing",
+   "line": "99.5",
+   "side": "over",
+   "price": "-100",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "100+ rush yds in 3 of last 4; Kyren Williams turf toe; LAR run-heavy",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "rushing_yards",
+     "LAR_offense",
+     "DAL@LAR"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__xavier_restrepo__receptions_over__espn_bet",
+   "player": "Xavier Restrepo",
+   "team": "TEN",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "3.5",
+   "side": "over",
+   "price": "-138",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "ESPN W15 betting preview prop",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "TEN_offense",
+     "IND@TEN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__ashton_jeanty__receiving_yards_over__espn_bet",
+   "player": "Ashton Jeanty",
+   "team": "LV",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "29.5",
+   "side": "over",
+   "price": "+104",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "LV 7-pt dog -> pass-happy; also Jeanty 40+ rec yds +197 (half unit)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "LV_offense",
+     "DEN@LV"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__jonathon_brooks__receptions_over__espn_bet",
+   "player": "Jonathon Brooks",
+   "team": "CAR",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "1.5",
+   "side": "over",
+   "price": "+142",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "2+ receptions",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "CAR_offense",
+     "CIN@CAR"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__anthony_richardson_sr__passing_yards_over__espn_bet",
+   "player": "Anthony Richardson Sr.",
+   "team": "IND",
+   "category": "passing_yards",
+   "category_label": "Passing Yards",
+   "stat_type": "passing",
+   "line": "209.5",
+   "side": "over",
+   "price": "+116",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "210+ passing yards",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "passing_yards",
+     "IND_offense",
+     "IND@TEN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__jj_mccarthy__passing_yards_under__espn_bet",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "category": "passing_yards",
+   "category_label": "Passing Yards",
+   "stat_type": "passing",
+   "line": "213.5",
+   "side": "under",
+   "price": "-111",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "CLE man-heavy D; Ward/Campbell corners",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "passing_yards",
+     "NYG_offense",
+     "CLE@NYG"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__justice_hill__receptions_over__espn_bet",
+   "player": "Justice Hill",
+   "team": "BAL",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "2.5",
+   "side": "over",
+   "price": "-155",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "ESPN W15 betting preview prop",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "BAL_offense",
+     "BAL@PIT"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__andy_dalton__pass_attempts_under__espn_bet",
+   "player": "Andy Dalton",
+   "team": "ATL",
+   "category": "pass_attempts",
+   "category_label": "Pass Attempts",
+   "stat_type": "passing",
+   "line": "33.5",
+   "side": "under",
+   "price": "-113",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "ESPN W15 betting preview prop",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "pass_attempts",
+     "ATL_offense",
+     "ATL@WAS"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__jordyn_tyson__receptions_over__espn_bet",
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "3.5",
+   "side": "over",
+   "price": "+103",
+   "book": null,
+   "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+   "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+   "rationale": "ESPN W15 betting preview prop",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "NO_offense",
+     "NO@TB"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__malik_nabers__receiving_yards_under__espn_walder",
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "29.5",
+   "side": "under",
+   "price": null,
+   "book": null,
+   "analyst": "Seth Walder bold prediction (ESPN)",
+   "source_url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+   "rationale": "Bold prediction: Nabers held under 30 rec yds by Ward/Campbell (no price)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "NYG_offense",
+     "CLE@NYG"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__tyrell_shavers__receiving_yards_over__vsin_cohen",
+   "player": "Tyrell Shavers",
+   "team": "BUF",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "1.5",
+   "side": "over",
+   "price": "-112",
+   "book": null,
+   "analyst": "Zach Cohen (VSiN)",
+   "source_url": "https://vsin.com/nfl/bears-vs-bills-predictions-week-15-odds-picks-and-player-props/",
+   "rationale": "0.5u, paired with Bills -3",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "BUF_offense",
+     "CHI@BUF"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__spencer_rattler__passing_yards_over__pff_sgp",
+   "player": "Spencer Rattler",
+   "team": "NO",
+   "category": "passing_yards",
+   "category_label": "Passing Yards",
+   "stat_type": "passing",
+   "line": "249.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "PFF same-game parlays",
+   "source_url": "https://www.pff.com/news/nfl-week-15-same-game-parlays/",
+   "rationale": "SGP leg 250+ pass yds; PFF matchups piece also leans Rattler overs + NO longest receptions",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "passing_yards",
+     "NO_offense",
+     "NO@TB"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_art_w15fri__jordyn_tyson__receiving_yards_over__pff_sgp",
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "79.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "PFF same-game parlays",
+   "source_url": "https://www.pff.com/news/nfl-week-15-same-game-parlays/",
+   "rationale": "SGP leg 80+ rec yds (NO@TB SGP)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "NO_offense",
+     "NO@TB"
+    ],
+    "positive_correlations": []
+   }
   }
  ],
  "updates": [
   "2026-12-17 Thu ~10:30 AM PT Claude Team 2: +10 SF@LAC props hand-read from BettingPros/ESPN/VSiN TNF articles (AN Ziefel props come via the AN feed, not duplicated)",
   "2026-12-17 Thu ~3:20 PM PT Claude Team 2 (X bookmarks pass): +19 SF@LAC props from X bookmarks (CodyBrownBets QJ 1Q ladder = tier 2; xamSportsHQ, AnalyticsPicks, thepropguru_, reekopicks promo touts = tier 3)",
   "2026-12-17 Thu ~3:15 PM PT Claude Team 2 (article-intel pass): archive refresh +62 (452 indexed); +4 SF@LAC props from BettingPros TNF primer, VSiN Daily Opta, AN Polymarket (all tier 3). AN props article (Carty/Ziefel/Koerner) and Gilles Gallant ATDs already present via AN feed.",
-  "2026-12-17 Thu ~3:25 PM PT Claude Team 2 (article-intel pass): +16 other-game props from VSiN Zach Cohen best bets (Freiermuth tier 2), BettingPros W15 Best Bets column, VSiN First TD predictions"
+  "2026-12-17 Thu ~3:25 PM PT Claude Team 2 (article-intel pass): +16 other-game props from VSiN Zach Cohen best bets (Freiermuth tier 2), BettingPros W15 Best Bets column, VSiN First TD predictions",
+  "2026-12-18 Fri ~3:45 PM PT Claude Team 2 (X bookmarks pass 5y): 6 new bookmarks ingested by twitter:bookmarks (Gemini blanked); +1 prop (Chase Brown 2+ TD, Sal Bets); Everson sharp-action list = context; Sharp Football video queued to Antigravity",
+  "2026-12-18 Fri ~4:15 PM PT Claude Team 2 (article pass 6, 108 new articles): +19 props from Sharp Football props (3, tier 2), VSiN Burke (3), ESPN betting preview (10 incl. Walder bold Nabers u30), VSiN Cohen (Shavers), PFF SGP (Rattler 250+, Tyson 80+)"
  ]
 }

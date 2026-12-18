@@ -31,8 +31,9 @@ ADJ = {  # W15 TUESDAY v0 (Claude Team 2, 12/15). Re-verify Wed/Thu practice rep
     'NYG': (-0.5, 'NEW 12/15: Dart IR -> McCarthy (regressed 0.00 vs team +0.05 = -1.1; started W12-14, partial)'),
     'PHI': (-0.5, 'NEW 12/15: Hurts out -> Milton (regressed -0.13 vs team -0.09 = -0.8; started W12-14, partial)'),
     'ARI': (-1.5, 'NEW 12/15: Beck listed starter but Q (23 db -0.59); Slovis W13; partial'),
+    'JAX': (-5.0, 'NEW 12/18 FRI: Lawrence OUT (ESPN 12/18 15:28 PT) -> Quinn Ewers starts; same -5.0 as the Tue scenario'),
 }
-SCEN = {'KC': [(-6.0, 'Mahomes OUT (listed Q 12/15)')], 'JAX': [(-5.0, 'Lawrence OUT (listed Q 12/15)')], 'ARI': [(-0.5, 'Slovis/Minshew start instead of Beck')]}
+SCEN = {'KC': [(-6.0, 'Mahomes OUT (listed Q 12/15)')], 'ARI': [(-0.5, 'Slovis/Minshew start instead of Beck')]}
 
 R = os.path.dirname(os.path.abspath(__file__))
 fix = {'LA': 'LAR', 'WSH': 'WAS', 'JAC': 'JAX'}

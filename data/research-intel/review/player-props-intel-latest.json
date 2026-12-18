@@ -1,43 +1,74 @@
 {
   "schema": "player_props_intel_v1",
-  "generated_at": "2026-12-17T23:03:51.736Z",
+  "generated_at": "2026-12-18T23:31:51.772Z",
   "week": 15,
   "season": 2026,
   "summary": {
-    "articles_scanned": 351,
-    "total_props": 107,
-    "tier_1_props": 41,
-    "touchdown_props": 20,
+    "articles_scanned": 492,
+    "total_props": 71,
+    "tier_1_props": 30,
+    "touchdown_props": 7,
     "curated_parlays": 2,
-    "games_covered": 14
+    "games_covered": 15
   },
   "parlayCards": [
     {
-      "id": "parlay__SF_at_LAC__sf_stack",
-      "title": "SF Prop Stack SGP (SF @ LAC)",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
+      "id": "parlay__DEN_at_LV__den/lv_stack",
+      "title": "DEN/LV Prop Stack SGP (DEN @ LV)",
+      "game": "DEN @ LV",
+      "game_slate": "Sunday Late Window",
       "type": "same_game_parlay",
       "book": "DraftKings / FanDuel",
-      "leg_count": 3,
+      "leg_count": 2,
       "legs": [
         {
-          "id": "prop__17208__keenan_allen__receiving_yards",
-          "player": "Keenan Allen",
-          "team": "SF",
-          "game": "SF @ LAC",
-          "game_slate": "Thursday Night Football",
+          "id": "prop__17367__bo_nix__pass_attempts",
+          "player": "Bo Nix",
+          "team": "DEN",
+          "game": "DEN @ LV",
+          "game_slate": "Sunday Late Window",
+          "category": "pass_attempts",
+          "category_label": "Pass Attempts",
+          "stat_type": "passing",
+          "line": "33.5",
+          "side": "under",
+          "price": "-116",
+          "book": "DraftKings/FanDuel (per source article)",
+          "analyst": "Adam Burke (VSiN)",
+          "source_article_id": 17367,
+          "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+          "rationale": "The Broncos head to Las Vegas as a touchdown favorite and take on one of the league’s worst run-stopping units. Vegas is 23rd in Rush EPA on defense and 31st in Rushing Success Rate against.",
+          "week": 15,
+          "tier": 1,
+          "tier_label": "Tier 1: Featured Pick",
+          "weight": 1,
+          "parlay_utility": {
+            "role": "Passing Volume Anchor",
+            "synergy_tags": [
+              "pass_attempts",
+              "DEN_offense"
+            ],
+            "positive_correlations": []
+          },
+          "selection": "Under 33.5 Pass Attempts"
+        },
+        {
+          "id": "prop__17330__ashton_jeanty__receiving_yards",
+          "player": "Ashton Jeanty",
+          "team": "LV",
+          "game": "DEN @ LV",
+          "game_slate": "Sunday Late Window",
           "category": "receiving_yards",
           "category_label": "Receiving Yards",
           "stat_type": "receiving",
-          "line": "30.5",
+          "line": "30+",
           "side": "over",
-          "price": "-113",
+          "price": "+104",
           "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Frank Ammirante (Action Network)",
-          "source_article_id": 17208,
-          "source_url": "https://www.actionnetwork.com/nfl/chargers-vs-49ers-odds-picks-parlay-for-thursday-night-football",
-          "rationale": "Ladd McConkey Over 66.5 Receiving Yards (-111) Parlay Odds: +800 ( DraftKings ) Odds via DraftKings are subject to change* Chargers vs 49ers Odds Thursday, Dec 17 8:15 p.m. ET Amazon Prime Video 49ers Odds Spread Total Moneyline -10 -107 50.5 -114o / -106u -588 Chargers Odds Spread Total Moneyline +10 -112 50.5 -114o / -106u +431 Odds via DraftKings .",
+          "analyst": "Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)",
+          "source_article_id": 17330,
+          "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+          "rationale": "We were on Jeanty's receiving yards against the Denver Broncos the last time these two teams played, and he paid off with his best day for receiving yards (90) all season. Denver continues to be a gettable defense for receiving backs at 1.4 yards per route run allowed, seventh highest among all defenses, and Jeanty has been a target hog in Fernando Mendoza 's starts.",
           "week": 15,
           "tier": 1,
           "tier_label": "Tier 1: Featured Pick",
@@ -46,93 +77,19 @@
             "role": "Pass-Catching Piece",
             "synergy_tags": [
               "receiving_yards",
-              "SF_offense"
+              "LV_offense"
             ],
-            "positive_correlations": [
-              "Brock Purdy Passing Yards",
-              "Brock Purdy Passing TDs",
-              "Mike Evans First Touchdown Scorer"
-            ]
+            "positive_correlations": []
           },
-          "selection": "Over 30.5 Receiving Yards"
-        },
-        {
-          "id": "prop__17139__brock_purdy__passing_yards",
-          "player": "Brock Purdy",
-          "team": "SF",
-          "game": "SF @ LAC",
-          "game_slate": "Thursday Night Football",
-          "category": "passing_yards",
-          "category_label": "Passing Yards",
-          "stat_type": "passing",
-          "line": "150+",
-          "side": "over",
-          "price": "+105",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Steve Krebs (BettingPros)",
-          "source_article_id": 17139,
-          "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-49ers-vs-chargers-week-15-2026/",
-          "rationale": "Purdy has thrown for more than 1,700 first-half yards in 12 games this season. He's completed more than 70% of his first-half attempts and has 22 completions of at least 20 yards before halftime.",
-          "week": 15,
-          "tier": 1,
-          "tier_label": "Tier 1: Featured Pick",
-          "weight": 1,
-          "parlay_utility": {
-            "role": "Passing Volume Anchor",
-            "synergy_tags": [
-              "passing_yards",
-              "SF_offense"
-            ],
-            "positive_correlations": [
-              "Keenan Allen Receiving Yards",
-              "Brock Purdy Passing TDs",
-              "Mike Evans First Touchdown Scorer"
-            ]
-          },
-          "selection": "Over 150+ Passing Yards"
-        },
-        {
-          "id": "prop__17127__mike_evans__first_td",
-          "player": "Mike Evans",
-          "team": "SF",
-          "game": "SF @ LAC",
-          "game_slate": "Thursday Night Football",
-          "category": "first_td",
-          "category_label": "First Touchdown Scorer",
-          "stat_type": "touchdown",
-          "line": "Yes",
-          "side": "anytime",
-          "price": "+900",
-          "book": "DraftKings/FanDuel (per source article)",
-          "analyst": "Mike Spector (BettingPros)",
-          "source_article_id": 17127,
-          "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorer-picks-49ers-vs-chargers/",
-          "rationale": "Entering last week's game against the Raiders, the Chargers defense had a league-low 18 sacks, and their 19 passing touchdowns allowed were 12th-most in the league . Giving Brock Purdy all day to throw in this matchup is playing with fire, as the MVP favorite leads the NFL in completion percentage, yards per attempt and Total QBR.",
-          "week": 15,
-          "tier": 1,
-          "tier_label": "Tier 1: Featured Pick",
-          "weight": 1,
-          "parlay_utility": {
-            "role": "End-Zone Target",
-            "synergy_tags": [
-              "first_td",
-              "SF_offense"
-            ],
-            "positive_correlations": [
-              "Keenan Allen Receiving Yards",
-              "Brock Purdy Passing Yards",
-              "Brock Purdy Passing TDs"
-            ]
-          },
-          "selection": "First Touchdown Scorer"
+          "selection": "Over 30+ Receiving Yards"
         }
       ],
-      "estimated_odds": "+3764",
-      "payout_multiplier": "38.64x",
-      "payout_on_10": "$386.42",
-      "payout_on_25": "$966.05",
-      "correlation_rating": "Same-Team Stack",
-      "synergy_rationale": "Combines 3 real props extracted this week from Frank Ammirante (Action Network), Steve Krebs (BettingPros), Mike Spector (BettingPros) for SF @ LAC."
+      "estimated_odds": "+280",
+      "payout_multiplier": "3.80x",
+      "payout_on_10": "$37.99",
+      "payout_on_25": "$94.97",
+      "correlation_rating": "Cross-Team Game Stack",
+      "synergy_rationale": "Combines 2 real props extracted this week from Adam Burke (VSiN), Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL) for DEN @ LV."
     },
     {
       "id": "parlay__SEA_at_PHI__sea_stack",
@@ -220,22 +177,112 @@
   ],
   "props": [
     {
-      "id": "prop__17208__keenan_allen__receiving_yards",
-      "player": "Keenan Allen",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
+      "id": "prop__17368__jalen_coker__receiving_yards",
+      "player": "Jalen Coker",
+      "team": "CAR",
+      "game": "CIN @ CAR",
+      "game_slate": "Sunday Early Window",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "59.5",
+      "side": "over",
+      "price": "-111",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Josh Shepardson (Sharp Football)",
+      "source_article_id": 17368,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+      "rationale": "Sam LaPorta Under 38.5 Receiving Yards (-113) Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 15 Best Prop Bet: D.J. Moore Over 59.5 Receiving Yards (-115) Moore opened the year with an eye-catching performance in Houston against the Texans, hauling in 5 receptions on 7 targets for 100 yards.",
+      "week": 15,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "Pass-Catching Piece",
+        "synergy_tags": [
+          "receiving_yards",
+          "CAR_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__17368__sam_laporta__receiving_yards",
+      "player": "Sam LaPorta",
+      "team": "DET",
+      "game": "DET @ MIN",
+      "game_slate": "Sunday Night Football",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "38.5",
+      "side": "under",
+      "price": "-113",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Josh Shepardson (Sharp Football)",
+      "source_article_id": 17368,
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+      "rationale": "Sharp Betting Tools: NFL Props: Lines & Odds NFL Spreads, Totals, & Moneylines NFL Weather Forecast & Potential Impact NFL Implied Team Totals NFL Week 15 Best Prop Bet: D.J. Moore Over 59.5 Receiving Yards (-115) Moore opened the year with an eye-catching performance in Houston against the Texans, hauling in 5 receptions on 7 targets for 100 yards.",
+      "week": 15,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "Pass-Catching Piece",
+        "synergy_tags": [
+          "receiving_yards",
+          "DET_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__17364__d_andre_swift__longest_play",
+      "player": "D'Andre Swift",
+      "team": "CHI",
+      "game": "CHI @ BUF",
+      "game_slate": "Saturday Football",
+      "category": "longest_play",
+      "category_label": "Longest Play",
+      "stat_type": "other",
+      "line": "13.5",
+      "side": "under",
+      "price": "-118",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Nick Giffen (Action Network)",
+      "source_article_id": 17364,
+      "source_url": "https://www.actionnetwork.com/nfl/player-props-nfl-week-15-dandre-swift-emanuel-wilson-more",
+      "rationale": "Everything is pointing toward the under for D'Andre Swift's longest rush market. Adjusted for opponent, Swift is below average in explosive runs of 14+ yards (outside the 14-yard line), hitting that mark on just 3.7% of carries compared to the 5.2% league average for RBs.",
+      "week": 15,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "Complementary Piece",
+        "synergy_tags": [
+          "longest_play",
+          "CHI_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__17367__laquon_treadwell__receiving_yards",
+      "player": "Laquon Treadwell",
+      "team": "IND",
+      "game": "IND @ TEN",
+      "game_slate": "Sunday Early Window",
       "category": "receiving_yards",
       "category_label": "Receiving Yards",
       "stat_type": "receiving",
       "line": "30.5",
       "side": "over",
-      "price": "-113",
+      "price": "-111",
       "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Frank Ammirante (Action Network)",
-      "source_article_id": 17208,
-      "source_url": "https://www.actionnetwork.com/nfl/chargers-vs-49ers-odds-picks-parlay-for-thursday-night-football",
-      "rationale": "Ladd McConkey Over 66.5 Receiving Yards (-111) Parlay Odds: +800 ( DraftKings ) Odds via DraftKings are subject to change* Chargers vs 49ers Odds Thursday, Dec 17 8:15 p.m. ET Amazon Prime Video 49ers Odds Spread Total Moneyline -10 -107 50.5 -114o / -106u -588 Chargers Odds Spread Total Moneyline +10 -112 50.5 -114o / -106u +431 Odds via DraftKings .",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 17367,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+      "rationale": "Treadwell was targeted seven times last week by Anthony Richardson and hauled in five of those passes for 56 yards. The 31-year-old has actually gotten some pretty consistent playing time this season, playing an average of 77.8% of the snaps.",
       "week": 15,
       "tier": 1,
       "tier_label": "Tier 1: Featured Pick",
@@ -244,32 +291,88 @@
         "role": "Pass-Catching Piece",
         "synergy_tags": [
           "receiving_yards",
-          "SF_offense"
+          "IND_offense"
         ],
-        "positive_correlations": [
-          "Brock Purdy Passing Yards",
-          "Brock Purdy Passing TDs",
-          "Mike Evans First Touchdown Scorer"
-        ]
+        "positive_correlations": []
       }
     },
     {
-      "id": "prop__17208__ladd_mcconkey__receiving_yards",
-      "player": "Ladd McConkey",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
+      "id": "prop__17367__bo_nix__pass_attempts",
+      "player": "Bo Nix",
+      "team": "DEN",
+      "game": "DEN @ LV",
+      "game_slate": "Sunday Late Window",
+      "category": "pass_attempts",
+      "category_label": "Pass Attempts",
+      "stat_type": "passing",
+      "line": "33.5",
+      "side": "under",
+      "price": "-116",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 17367,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+      "rationale": "The Broncos head to Las Vegas as a touchdown favorite and take on one of the league’s worst run-stopping units. Vegas is 23rd in Rush EPA on defense and 31st in Rushing Success Rate against.",
+      "week": 15,
+      "tier": 1,
+      "tier_label": "Tier 1: Featured Pick",
+      "weight": 1,
+      "parlay_utility": {
+        "role": "Passing Volume Anchor",
+        "synergy_tags": [
+          "pass_attempts",
+          "DEN_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__17367__austin_ekeler__longest_play",
+      "player": "Austin Ekeler",
+      "team": "WSH",
+      "game": "ATL @ WAS",
+      "game_slate": "Sunday Early Window",
+      "category": "longest_play",
+      "category_label": "Longest Play",
+      "stat_type": "other",
+      "line": "7.5",
+      "side": "over",
+      "price": "-129",
+      "book": "DraftKings/FanDuel (per source article)",
+      "analyst": "Adam Burke (VSiN)",
+      "source_article_id": 17367,
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+      "rationale": "Dylan Sampson had a massive game for the Browns last week, racking up a total of 101 all-purpose yards. He picked up 56 yards on six catches and, while a lot of people are criticizing Shedeur Sanders and his low aDOT, I think it was just part of the plan.",
+      "week": 15,
+      "tier": 2,
+      "tier_label": "Tier 2: Secondary Pick",
+      "weight": 0.7,
+      "parlay_utility": {
+        "role": "Complementary Piece",
+        "synergy_tags": [
+          "longest_play",
+          "WSH_offense"
+        ],
+        "positive_correlations": []
+      }
+    },
+    {
+      "id": "prop__17330__ashton_jeanty__receiving_yards",
+      "player": "Ashton Jeanty",
+      "team": "LV",
+      "game": "DEN @ LV",
+      "game_slate": "Sunday Late Window",
       "category": "receiving_yards",
       "category_label": "Receiving Yards",
       "stat_type": "receiving",
-      "line": "66.5",
+      "line": "30+",
       "side": "over",
-      "price": "-111",
+      "price": "+104",
       "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Frank Ammirante (Action Network)",
-      "source_article_id": 17208,
-      "source_url": "https://www.actionnetwork.com/nfl/chargers-vs-49ers-odds-picks-parlay-for-thursday-night-football",
-      "rationale": "Parlay Odds: +800 ( DraftKings ) Odds via DraftKings are subject to change* Chargers vs 49ers Odds Thursday, Dec 17 8:15 p.m. ET Amazon Prime Video 49ers Odds Spread Total Moneyline -10 -107 50.5 -114o / -106u -588 Chargers Odds Spread Total Moneyline +10 -112 50.5 -114o / -106u +431 Odds via DraftKings .",
+      "analyst": "Ben Solak and Matt Bowen and Seth Walder and Mike Clay (ESPN NFL)",
+      "source_article_id": 17330,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "We were on Jeanty's receiving yards against the Denver Broncos the last time these two teams played, and he paid off with his best day for receiving yards (90) all season. Denver continues to be a gettable defense for receiving backs at 1.4 yards per route run allowed, seventh highest among all defenses, and Jeanty has been a target hog in Fernando Mendoza 's starts.",
       "week": 15,
       "tier": 1,
       "tier_label": "Tier 1: Featured Pick",
@@ -278,13 +381,9 @@
         "role": "Pass-Catching Piece",
         "synergy_tags": [
           "receiving_yards",
-          "LAC_offense"
+          "LV_offense"
         ],
-        "positive_correlations": [
-          "Justin Herbert Passing Yards",
-          "Justin Herbert Anytime Touchdown Scorer",
-          "Justin Herbert Longest Play"
-        ]
+        "positive_correlations": []
       }
     },
     {
@@ -348,244 +447,6 @@
         ],
         "positive_correlations": [
           "Zach Charbonnet Rushing Yards"
-        ]
-      }
-    },
-    {
-      "id": "prop__17139__brock_purdy__passing_yards",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "passing_yards",
-      "category_label": "Passing Yards",
-      "stat_type": "passing",
-      "line": "150+",
-      "side": "over",
-      "price": "+105",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Steve Krebs (BettingPros)",
-      "source_article_id": 17139,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-49ers-vs-chargers-week-15-2026/",
-      "rationale": "Purdy has thrown for more than 1,700 first-half yards in 12 games this season. He's completed more than 70% of his first-half attempts and has 22 completions of at least 20 yards before halftime.",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "Passing Volume Anchor",
-        "synergy_tags": [
-          "passing_yards",
-          "SF_offense"
-        ],
-        "positive_correlations": [
-          "Keenan Allen Receiving Yards",
-          "Brock Purdy Passing TDs",
-          "Mike Evans First Touchdown Scorer"
-        ]
-      }
-    },
-    {
-      "id": "prop__17126__justin_herbert__passing_yards",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "passing_yards",
-      "category_label": "Passing Yards",
-      "stat_type": "passing",
-      "line": "220+",
-      "side": "over",
-      "price": "-109",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Richard Janvrin (BettingPros)",
-      "source_article_id": 17126,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-chargers-vs-49ers-week-15-2026/",
-      "rationale": ", and Brock Purdy over 2.5 passing touchdowns (+131) at +675 on DraftKings Sportsbook. Herbert threw for a season-high 272 yards last week, and Purdy has thrown at least three touchdown passes in three of his last four games.",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "Passing Volume Anchor",
-        "synergy_tags": [
-          "passing_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": [
-          "Ladd McConkey Receiving Yards",
-          "Justin Herbert Anytime Touchdown Scorer",
-          "Justin Herbert Longest Play"
-        ]
-      }
-    },
-    {
-      "id": "prop__17126__brock_purdy__passing_tds",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "passing_tds",
-      "category_label": "Passing TDs",
-      "stat_type": "passing",
-      "line": "2.5",
-      "side": "over",
-      "price": "+131",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Richard Janvrin (BettingPros)",
-      "source_article_id": 17126,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-chargers-vs-49ers-week-15-2026/",
-      "rationale": "Parlay Odds: +675 Why bet the Chargers +10.5? The Chargers scored 41 points against the Raiders in their first game without Mike McDaniel.",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "Passing Volume Anchor",
-        "synergy_tags": [
-          "passing_tds",
-          "SF_offense"
-        ],
-        "positive_correlations": [
-          "Keenan Allen Receiving Yards",
-          "Brock Purdy Passing Yards",
-          "Mike Evans First Touchdown Scorer"
-        ]
-      }
-    },
-    {
-      "id": "prop__17127__mike_evans__first_td",
-      "player": "Mike Evans",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "first_td",
-      "category_label": "First Touchdown Scorer",
-      "stat_type": "touchdown",
-      "line": "Yes",
-      "side": "anytime",
-      "price": "+900",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Mike Spector (BettingPros)",
-      "source_article_id": 17127,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorer-picks-49ers-vs-chargers/",
-      "rationale": "Entering last week's game against the Raiders, the Chargers defense had a league-low 18 sacks, and their 19 passing touchdowns allowed were 12th-most in the league . Giving Brock Purdy all day to throw in this matchup is playing with fire, as the MVP favorite leads the NFL in completion percentage, yards per attempt and Total QBR.",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "End-Zone Target",
-        "synergy_tags": [
-          "first_td",
-          "SF_offense"
-        ],
-        "positive_correlations": [
-          "Keenan Allen Receiving Yards",
-          "Brock Purdy Passing Yards",
-          "Brock Purdy Passing TDs"
-        ]
-      }
-    },
-    {
-      "id": "prop__17127__george_kittle__anytime_td",
-      "player": "George Kittle",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "anytime_td",
-      "category_label": "Anytime Touchdown Scorer",
-      "stat_type": "touchdown",
-      "line": "Yes",
-      "side": "anytime",
-      "price": "+135",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Mike Spector (BettingPros)",
-      "source_article_id": 17127,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorer-picks-49ers-vs-chargers/",
-      "rationale": "For much of the same reasons as Evans with Brock Purdy being red-hot are why I like George Kittle to score an anytime touchdown. The Chargers are coming off a game in which it allowed Las Vegas' tight end tandem of Brock Bowers and Michael Mayer to catch a combined six catches for 82 receiving yards.",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "End-Zone Target",
-        "synergy_tags": [
-          "anytime_td",
-          "SF_offense"
-        ],
-        "positive_correlations": [
-          "Keenan Allen Receiving Yards",
-          "Brock Purdy Passing Yards",
-          "Brock Purdy Passing TDs"
-        ]
-      }
-    },
-    {
-      "id": "prop__17127__justin_herbert__anytime_td",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "anytime_td",
-      "category_label": "Anytime Touchdown Scorer",
-      "stat_type": "touchdown",
-      "line": "Yes",
-      "side": "anytime",
-      "price": "+600",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Mike Spector (BettingPros)",
-      "source_article_id": 17127,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorer-picks-49ers-vs-chargers/",
-      "rationale": "Prior to firing offensive coordinator Mike McDaniel, the Chargers were arguably the worst passing offense in the league. They entered Week 14 with a 37.4% passing success rate and 166.4 passing yards per game).",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "parlay_utility": {
-        "role": "End-Zone Target",
-        "synergy_tags": [
-          "anytime_td",
-          "LAC_offense"
-        ],
-        "positive_correlations": [
-          "Ladd McConkey Receiving Yards",
-          "Justin Herbert Passing Yards",
-          "Justin Herbert Longest Play"
-        ]
-      }
-    },
-    {
-      "id": "prop__17102__justin_herbert__longest_play",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "longest_play",
-      "category_label": "Longest Play",
-      "stat_type": "other",
-      "line": "11.5",
-      "side": "over",
-      "price": "-110",
-      "book": "DraftKings/FanDuel (per source article)",
-      "analyst": "Doug Ziefel (Action Network)",
-      "source_article_id": 17102,
-      "source_url": "https://www.actionnetwork.com/nfl/49ers-vs-chargers-player-props-for-brock-purdy-justin-herbert-marlowe-wax",
-      "rationale": "On the other sideline, I'm betting that Justin Herbert runs freely again. Last season was the most he ever used his legs: Herbert rushed for a career-high 498 yards (31.1 per game).",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "parlay_utility": {
-        "role": "Complementary Piece",
-        "synergy_tags": [
-          "longest_play",
-          "LAC_offense"
-        ],
-        "positive_correlations": [
-          "Ladd McConkey Receiving Yards",
-          "Justin Herbert Passing Yards",
-          "Justin Herbert Anytime Touchdown Scorer"
         ]
       }
     },
@@ -654,1095 +515,6 @@
       },
       "game": "CHI @ BUF",
       "game_slate": "Saturday Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__brock_purdy__passing_tds_1q__bettingpro",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "category": "passing_tds_1q",
-      "category_label": "1Q Passing TDs",
-      "stat_type": "passing",
-      "line": "0.5",
-      "side": "over",
-      "price": 115,
-      "book": null,
-      "analyst": "BettingPros",
-      "source_article_id": null,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-49ers-vs-chargers-week-15-2026/",
-      "rationale": "BP TNF props: 1+ first-quarter passing TD",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "passing_tds_1q",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__brock_purdy__passing_yards_1h__bettingpro",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "category": "passing_yards_1h",
-      "category_label": "1H Passing Yards",
-      "stat_type": "passing",
-      "line": "149.5",
-      "side": "over",
-      "price": 105,
-      "book": null,
-      "analyst": "BettingPros",
-      "source_article_id": null,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-49ers-vs-chargers-week-15-2026/",
-      "rationale": "BP TNF props: 150+ first-half passing yards",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "passing_yards_1h",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__keenan_allen__receiving_yards__bettingpro",
-      "player": "Keenan Allen",
-      "team": "LAC",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "29.5",
-      "side": "over",
-      "price": -150,
-      "book": null,
-      "analyst": "BettingPros",
-      "source_article_id": null,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-49ers-vs-chargers-week-15-2026/",
-      "rationale": "BP TNF props: 30+ receiving yards",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "receiving_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__oronde_gadsden_ii__receptions__bettingpro",
-      "player": "Oronde Gadsden II",
-      "team": "LAC",
-      "category": "receptions",
-      "category_label": "Receptions",
-      "stat_type": "receiving",
-      "line": "1.5",
-      "side": "over",
-      "price": 129,
-      "book": null,
-      "analyst": "BettingPros",
-      "source_article_id": null,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-49ers-vs-chargers-week-15-2026/",
-      "rationale": "BP TNF props: 2+ receptions",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "receptions",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__justin_herbert__rushing_yards__espn",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "25.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "ESPN",
-      "source_article_id": null,
-      "source_url": "https://www.espn.com/espn/betting/story/_/id/50444105/nfl-week-15-odds-49ers-chargers-betting-preview-props",
-      "rationale": "ESPN top prop plays: Herbert running more under new playcaller; note AN Topper has u26.5 (conflict)",
-      "flag": "no price in article",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "rushing_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__christian_mccaffrey__receiving_yards__espn",
-      "player": "Christian McCaffrey",
-      "team": "SF",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "32.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "ESPN",
-      "source_article_id": null,
-      "source_url": "https://www.espn.com/espn/betting/story/_/id/50444105/nfl-week-15-odds-49ers-chargers-betting-preview-props",
-      "rationale": "ESPN top prop plays: CMC receiving role",
-      "flag": "no price in article",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "receiving_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__mike_evans__first_td__mikespecto",
-      "player": "Mike Evans",
-      "team": "SF",
-      "category": "first_td",
-      "category_label": "First TD",
-      "stat_type": "scoring",
-      "line": "0.5",
-      "side": "over",
-      "price": 900,
-      "book": null,
-      "analyst": "Mike Spector (BettingPros)",
-      "source_article_id": null,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorer-picks-49ers-vs-chargers/",
-      "rationale": "BP TD scorers: Evans first TD; Evans Q (Achilles) as of Thu 10 AM",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "first_td",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__george_kittle__anytime_td__mikespecto",
-      "player": "George Kittle",
-      "team": "SF",
-      "category": "anytime_td",
-      "category_label": "Anytime TD",
-      "stat_type": "scoring",
-      "line": "0.5",
-      "side": "over",
-      "price": 135,
-      "book": null,
-      "analyst": "Mike Spector (BettingPros)",
-      "source_article_id": null,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorer-picks-49ers-vs-chargers/",
-      "rationale": "BP TD scorers: Purdy red-hot; Kittle red-zone role (also VSiN 0.5u)",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "anytime_td",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__justin_herbert__anytime_td__mikespecto",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "category": "anytime_td",
-      "category_label": "Anytime TD",
-      "stat_type": "scoring",
-      "line": "0.5",
-      "side": "over",
-      "price": 600,
-      "book": null,
-      "analyst": "Mike Spector (BettingPros)",
-      "source_article_id": null,
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorer-picks-49ers-vs-chargers/",
-      "rationale": "BP TD scorers: Herbert rushing usage up",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "anytime_td",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_thu_w15__george_kittle__receiving_yards__vsintheboo",
-      "player": "George Kittle",
-      "team": "SF",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "53.5",
-      "side": "over",
-      "price": -114,
-      "book": null,
-      "analyst": "VSiN (The Books)",
-      "source_article_id": null,
-      "source_url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/",
-      "rationale": "VSiN TNF: paired with Kittle ATD +135 0.5u; AN Hinton has o51.5",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Supporting Pick",
-      "weight": 0.75,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "receiving_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__quentin_johnston__receiving_yards_1q__0p5__cody",
-      "player": "Quentin Johnston",
-      "team": "LAC",
-      "category": "receiving_yards_1q",
-      "category_label": "1Q Receiving Yards",
-      "stat_type": "receiving",
-      "line": "0.5",
-      "side": "over",
-      "price": -102,
-      "book": null,
-      "analyst": "Cody Brown Bets (X)",
-      "source_article_id": null,
-      "source_url": "https://x.com/CodyBrownBets/status/2133580426706849925",
-      "rationale": "1Q rec yds o0.5; OC change -> big-slot 55%, W14 8 tgt/136 yds (3 1Q tgt/80 yds); Lenoir OUT -> Hobbs/Stout",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards_1q",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__quentin_johnston__receiving_yards_1q__9p5__cody",
-      "player": "Quentin Johnston",
-      "team": "LAC",
-      "category": "receiving_yards_1q",
-      "category_label": "1Q Receiving Yards",
-      "stat_type": "receiving",
-      "line": "9.5",
-      "side": "over",
-      "price": 164,
-      "book": null,
-      "analyst": "Cody Brown Bets (X)",
-      "source_article_id": null,
-      "source_url": "https://x.com/CodyBrownBets/status/2133580426706849925",
-      "rationale": "ladder 10+ 1Q rec yds",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards_1q",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__quentin_johnston__receiving_yards_1q__19p5__cody",
-      "player": "Quentin Johnston",
-      "team": "LAC",
-      "category": "receiving_yards_1q",
-      "category_label": "1Q Receiving Yards",
-      "stat_type": "receiving",
-      "line": "19.5",
-      "side": "over",
-      "price": 320,
-      "book": null,
-      "analyst": "Cody Brown Bets (X)",
-      "source_article_id": null,
-      "source_url": "https://x.com/CodyBrownBets/status/2133580426706849925",
-      "rationale": "ladder 20+ 1Q rec yds",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards_1q",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__quentin_johnston__receiving_yards__99p5__cody",
-      "player": "Quentin Johnston",
-      "team": "LAC",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "99.5",
-      "side": "over",
-      "price": 630,
-      "book": null,
-      "analyst": "Cody Brown Bets (X)",
-      "source_article_id": null,
-      "source_url": "https://x.com/CodyBrownBets/status/2133580426706849925",
-      "rationale": "ladder 100+ rec yds; SF allowed 6 WR 70+ yd games in last 5",
-      "flag": null,
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__justin_herbert__passing_yards__218p5__xam",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "category": "passing_yards",
-      "category_label": "Passing Yards",
-      "stat_type": "passing",
-      "line": "218.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "XamSportsConsulting (X, \"$1,000 play\")",
-      "source_article_id": null,
-      "source_url": "https://x.com/xamSportsHQ/status/2133444580800401514",
-      "rationale": "LAC +10 pass-heavy script; 272/3TD vs LV post-McDaniel",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "passing_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__brock_purdy__passing_yards__264p5__xam",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "category": "passing_yards",
-      "category_label": "Passing Yards",
-      "stat_type": "passing",
-      "line": "264.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "XamSportsConsulting (X, \"$1,000 play\")",
-      "source_article_id": null,
-      "source_url": "https://x.com/xamSportsHQ/status/2133444580800401514",
-      "rationale": "LAC 20th vs pass (227.1/g)",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "passing_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__christian_mccaffrey__rush_rec_yards__100p5__xam",
-      "player": "Christian McCaffrey",
-      "team": "SF",
-      "category": "rush_rec_yards",
-      "category_label": "Rush + Rec Yards",
-      "stat_type": "rushing",
-      "line": "100.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "XamSportsConsulting (X, \"$1,000 play\")",
-      "source_article_id": null,
-      "source_url": "https://x.com/xamSportsHQ/status/2133444580800401514",
-      "rationale": "over in 2 straight",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "rush_rec_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__ladd_mcconkey__receiving_yards__63p5__xam",
-      "player": "Ladd McConkey",
-      "team": "LAC",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "63.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "XamSportsConsulting (X, \"$1,000 play\")",
-      "source_article_id": null,
-      "source_url": "https://x.com/xamSportsHQ/status/2133444580800401514",
-      "rationale": "112 and 60 yds last 2; Lenoir OUT, Greenlaw Q",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__brock_purdy__pass_attempts__30p5__anl",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "category": "pass_attempts",
-      "category_label": "Pass Attempts",
-      "stat_type": "passing",
-      "line": "30.5",
-      "side": "under",
-      "price": null,
-      "book": null,
-      "analyst": "Exclusive Analytics (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/AnalyticsPicks/status/2133389813411971222",
-      "rationale": "LAC 8th-fewest PA allowed; SF blowout script",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "pass_attempts",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__ladd_mcconkey__receiving_yards__59p5__anl",
-      "player": "Ladd McConkey",
-      "team": "LAC",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "59.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Exclusive Analytics (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/AnalyticsPicks/status/2133389813411971222",
-      "rationale": "60+; 7.5 tgt/g L4; SF allow most WR targets",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__christian_mccaffrey__rush_attempts__14p5__anl",
-      "player": "Christian McCaffrey",
-      "team": "SF",
-      "category": "rush_attempts",
-      "category_label": "Rush Attempts",
-      "stat_type": "rushing",
-      "line": "14.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Exclusive Analytics (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/AnalyticsPicks/status/2133389813411971222",
-      "rationale": "LAC 3rd-most RB rush att allowed; 15/16 last 2",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "rush_attempts",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__keenan_allen__receiving_yards__29p5__tpg",
-      "player": "Keenan Allen",
-      "team": "SF",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "29.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "The Prop Guru (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/thepropguru_/status/2133298622171357629",
-      "rationale": "covered 69% of games; 45.5/g, 20% TS; Deebo/Evans Q",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__ladd_mcconkey__receptions__4p5__tpg",
-      "player": "Ladd McConkey",
-      "team": "LAC",
-      "category": "receptions",
-      "category_label": "Receptions",
-      "stat_type": "receiving",
-      "line": "4.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "The Prop Guru (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/thepropguru_/status/2133298622171357629",
-      "rationale": "SF allow 23.5 WR rec/g (5th-most); 6/g last 2",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receptions",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__christian_mccaffrey__rushing_yards__63p5__tpg",
-      "player": "Christian McCaffrey",
-      "team": "SF",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "63.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "The Prop Guru (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/thepropguru_/status/2133298622171357629",
-      "rationale": "LAC 104.2 RB rush yds/g; 82/g last 2",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "rushing_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__keenan_allen__receptions__1p5__reeko",
-      "player": "Keenan Allen",
-      "team": "SF",
-      "category": "receptions",
-      "category_label": "Receptions",
-      "stat_type": "receiving",
-      "line": "1.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Reekopicks (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/reekopicks/status/2133400743323582577",
-      "rationale": "2+ catches in all 5 SF games; 20/24 caught",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receptions",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__ladd_mcconkey__receiving_yards__49p5__reeko",
-      "player": "Ladd McConkey",
-      "team": "LAC",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "49.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Reekopicks (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/reekopicks/status/2133400743323582577",
-      "rationale": "50+; 16 tgt/172 yds last 2",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "receiving_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__christian_mccaffrey__rushing_yards__59p5__reeko",
-      "player": "Christian McCaffrey",
-      "team": "SF",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "59.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Reekopicks (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/reekopicks/status/2133400743323582577",
-      "rationale": "60+; 95 and 69 last 2; 75% of SF RB carries L3",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "rushing_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__justin_herbert__rushing_yards__26p5__reeko",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "26.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Reekopicks (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/reekopicks/status/2133400743323582577",
-      "rationale": "27+; 154 rush yds L4, 9 keeps last game",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "rushing_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_xbm_w15__george_kittle__anytime_td__0p5__reeko",
-      "player": "George Kittle",
-      "team": "SF",
-      "category": "anytime_td",
-      "category_label": "Anytime TD",
-      "stat_type": "scoring",
-      "line": "0.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Reekopicks (X, Polymarket promo)",
-      "source_article_id": null,
-      "source_url": "https://x.com/reekopicks/status/2133400743323582577",
-      "rationale": "TD in each of last 4 (5 TDs); 11 inside-10 tgts",
-      "flag": null,
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract_x_bookmarks",
-      "parlay_utility": {
-        "role": "Hand-extracted (X bookmark)",
-        "synergy_tags": [
-          "anytime_td",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_art_w15__keenan_allen__receptions__2p5__bp_erickson",
-      "player": "Keenan Allen",
-      "team": "SF",
-      "category": "receptions",
-      "category_label": "Receptions",
-      "stat_type": "receiving",
-      "line": "2.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Erickson (BettingPros TNF primer)",
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-49ers-versus-chargers/",
-      "rationale": "<3 catches only twice this season; 10/12 slot tgts since SF debut; LV slot WRs 100+ yds vs LAC last week; revenge spot; healthiest of SF top-3 WR",
-      "flag": "no price in article",
-      "tier": 3,
-      "week": 15,
-      "source_article_id": null,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "receptions",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_art_w15__george_kittle__receiving_yards__53p5__bp_erickson",
-      "player": "George Kittle",
-      "team": "SF",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "53.5",
-      "side": "over",
-      "price": null,
-      "book": null,
-      "analyst": "Erickson (BettingPros TNF primer)",
-      "source_url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-49ers-versus-chargers/",
-      "rationale": "53+ in 9 of 13; LAC allows 9.4 yds/tgt to TEs (most in NFL, NGS); 30/36 for 418 over the middle",
-      "flag": "no price in article",
-      "tier": 3,
-      "week": 15,
-      "source_article_id": null,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "receiving_yards",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_art_w15__justin_herbert__passing_yards__222p5__vsin_opta",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "category": "passing_yards",
-      "category_label": "Passing Yards",
-      "stat_type": "passing",
-      "line": "222.5",
-      "side": "over",
-      "price": null,
-      "book": "DraftKings",
-      "analyst": "VSiN Daily (Opta AI projection)",
-      "source_url": "https://vsin.com/the-vsin-daily/49ers-vs-chargers-tnf-picks-odds-and-justin-herbert-player-props/",
-      "rationale": "Opta AI projects 253.3 pass yds vs DK 222.5 (+31); projection, not a tout pick",
-      "flag": "projection edge, no price",
-      "tier": 3,
-      "week": 15,
-      "source_article_id": null,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "passing_yards",
-          "LAC_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
-      "id": "prop__manual_art_w15__christian_mccaffrey__anytime_td__an_polymarket",
-      "player": "Christian McCaffrey",
-      "team": "SF",
-      "category": "anytime_td",
-      "category_label": "Anytime TD",
-      "stat_type": "scoring",
-      "line": "0.5",
-      "side": "over",
-      "price": null,
-      "book": "Polymarket",
-      "analyst": "Pablo Planovsky (Action Network, Polymarket)",
-      "source_url": "https://www.actionnetwork.com/nfl/49ers-vs-chargers-last-minute-polymarket-picks",
-      "rationale": "Framed as the direct way to play an SF-led script (SF ~137 rush yds/g); starters may sit in a blowout",
-      "flag": "lean framing, no price",
-      "tier": 3,
-      "week": 15,
-      "source_article_id": null,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "anytime_td",
-          "SF_offense",
-          "SF@LAC"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
     },
     {
       "id": "prop__manual_art_w15__pat_freiermuth__receiving_yards__24p5__cohen",
@@ -2097,38 +869,6 @@
       "game_slate": "Sunday Early Window"
     },
     {
-      "id": "prop__manual_art_w15__omarion_hampton__receptions__1p5__bp",
-      "player": "Omarion Hampton",
-      "team": "LAC",
-      "category": "receptions",
-      "category_label": "Receptions",
-      "stat_type": "receiving",
-      "line": "1.5",
-      "side": "under",
-      "price": "+100",
-      "book": "Fanatics",
-      "analyst": "BettingPros W15 Best Bets column",
-      "source_url": "https://www.bettingpros.com/articles/nfl-week-15-picks-predictions-and-parlays/",
-      "rationale": "+EV; note conflicts with Kyle Murray Hampton o7.5 rec yds",
-      "flag": null,
-      "tier": 3,
-      "week": 15,
-      "source_article_id": null,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "claude_hand_extract",
-      "parlay_utility": {
-        "role": "Hand-extracted",
-        "synergy_tags": [
-          "receptions",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      },
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football"
-    },
-    {
       "id": "prop__manual_art_w15__savion_williams__receptions__2p5__bp",
       "player": "Savion Williams",
       "team": "GB",
@@ -2257,66 +997,664 @@
       "game_slate": "Sunday Early Window"
     },
     {
-      "id": "prop__an573782507__ladd_mcconkey__receiving_yards",
-      "player": "Ladd McConkey",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
+      "id": "prop__manual_x_w15__chase_brown__2plus_td__salbets",
+      "player": "Chase Brown",
+      "team": "CIN",
+      "category": "anytime_td_2plus",
+      "category_label": "2+ TDs",
+      "stat_type": "scoring",
+      "line": "1.5",
+      "side": "over",
+      "price": null,
+      "book": null,
+      "analyst": "Sal Bets (@salbets_) X bookmark",
+      "source_url": "https://x.com/salbets_/status/2133924503352672493",
+      "rationale": "Leg #4 of his 'official' W15 TD parlay: Brown's role grew vs KC (21 touches, 110 yds, goal-line TD). Price not given.",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "anytime_td",
+          "CIN_offense",
+          "CIN@CAR"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CIN @ CAR",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__dj_moore__receiving_yards_over__sharp",
+      "player": "D.J. Moore",
+      "team": "CHI",
       "category": "receiving_yards",
       "category_label": "Receiving Yards",
       "stat_type": "receiving",
-      "line": "62.5",
+      "line": "59.5",
       "side": "over",
-      "price": "-110",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Frank Ammirante (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Frank Ammirante: L.McConkey o62.5 Rec Yds (-110, 1.1u; last-month +7.0u)",
+      "price": "-115",
+      "book": null,
+      "analyst": "Sharp Football (Week 15 best prop bets)",
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+      "rationale": "Listed as a Week 15 best prop bet",
+      "tier": 2,
       "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 2: Supporting Pick",
+      "weight": 0.75,
+      "source_lane": "claude_hand_extract",
       "parlay_utility": {
-        "role": "Expert feed",
+        "role": "Hand-extracted",
         "synergy_tags": [
           "receiving_yards",
-          "LAC_offense"
+          "CHI_offense",
+          "CHI@BUF"
         ],
         "positive_correlations": []
-      }
+      },
+      "game": "CHI @ BUF",
+      "game_slate": "Saturday Football"
     },
     {
-      "id": "prop__an573782682__keenan_allen__receiving_yards",
-      "player": "Keenan Allen",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
+      "id": "prop__manual_art_w15fri__jalen_coker__receiving_yards_over__sharp",
+      "player": "Jalen Coker",
+      "team": "CAR",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "59.5",
+      "side": "over",
+      "price": "-111",
+      "book": null,
+      "analyst": "Sharp Football (Week 15 best prop bets)",
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+      "rationale": "Listed as a Week 15 best prop bet",
+      "tier": 2,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 2: Supporting Pick",
+      "weight": 0.75,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "CAR_offense",
+          "CIN@CAR"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CIN @ CAR",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__sam_laporta__receiving_yards_under__sharp",
+      "player": "Sam LaPorta",
+      "team": "DET",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "38.5",
+      "side": "under",
+      "price": "-113",
+      "book": null,
+      "analyst": "Sharp Football (Week 15 best prop bets)",
+      "source_url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-15-2026/",
+      "rationale": "Under 38.5 in back-to-back games and 6 of 8 since the bye",
+      "tier": 2,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 2: Supporting Pick",
+      "weight": 0.75,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "DET_offense",
+          "DET@MIN"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DET @ MIN",
+      "game_slate": "Sunday Night Football"
+    },
+    {
+      "id": "prop__manual_art_w15fri__laquon_treadwell__receiving_yards_over__vsin_burke",
+      "player": "Laquon Treadwell",
+      "team": "IND",
       "category": "receiving_yards",
       "category_label": "Receiving Yards",
       "stat_type": "receiving",
       "line": "30.5",
       "side": "over",
-      "price": "-110",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Frank Ammirante (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Frank Ammirante: K.Allen o30.5 Rec Yds (-110, 1.1u; last-month +7.0u)",
+      "price": "-111",
+      "book": null,
+      "analyst": "Adam Burke (VSiN)",
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+      "rationale": "VSiN Burke W15 prop",
+      "tier": 3,
       "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
       "parlay_utility": {
-        "role": "Expert feed",
+        "role": "Hand-extracted",
         "synergy_tags": [
           "receiving_yards",
-          "SF_offense"
+          "IND_offense",
+          "IND@TEN"
         ],
         "positive_correlations": []
-      }
+      },
+      "game": "IND @ TEN",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__bo_nix__pass_attempts_under__vsin_burke",
+      "player": "Bo Nix",
+      "team": "DEN",
+      "category": "pass_attempts",
+      "category_label": "Pass Attempts",
+      "stat_type": "passing",
+      "line": "33.5",
+      "side": "under",
+      "price": "-116",
+      "book": null,
+      "analyst": "Adam Burke (VSiN)",
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+      "rationale": "DEN 7-pt fav vs LV run D (23rd rush EPA, 31st rush success); Nix over 33.5 att in 6/13",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "pass_attempts",
+          "DEN_offense",
+          "DEN@LV"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DEN @ LV",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__austin_ekeler__longest_reception_over__vsin_burke",
+      "player": "Austin Ekeler",
+      "team": "WAS",
+      "category": "longest_reception",
+      "category_label": "Longest Reception",
+      "stat_type": "receiving",
+      "line": "7.5",
+      "side": "over",
+      "price": "-129",
+      "book": null,
+      "analyst": "Adam Burke (VSiN)",
+      "source_url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/",
+      "rationale": "VSiN Burke W15 prop",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "longest_reception",
+          "WAS_offense",
+          "ATL@WAS"
+        ],
+        "positive_correlations": []
+      },
+      "game": "ATL @ WAS",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__blake_corum__rushing_yards_over__espn_bet",
+      "player": "Blake Corum",
+      "team": "LAR",
+      "category": "rushing_yards",
+      "category_label": "Rushing Yards",
+      "stat_type": "rushing",
+      "line": "99.5",
+      "side": "over",
+      "price": "-100",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "100+ rush yds in 3 of last 4; Kyren Williams turf toe; LAR run-heavy",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "rushing_yards",
+          "LAR_offense",
+          "DAL@LAR"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DAL @ LAR",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__xavier_restrepo__receptions_over__espn_bet",
+      "player": "Xavier Restrepo",
+      "team": "TEN",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "3.5",
+      "side": "over",
+      "price": "-138",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "ESPN W15 betting preview prop",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "TEN_offense",
+          "IND@TEN"
+        ],
+        "positive_correlations": []
+      },
+      "game": "IND @ TEN",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__ashton_jeanty__receiving_yards_over__espn_bet",
+      "player": "Ashton Jeanty",
+      "team": "LV",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "29.5",
+      "side": "over",
+      "price": "+104",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "LV 7-pt dog -> pass-happy; also Jeanty 40+ rec yds +197 (half unit)",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "LV_offense",
+          "DEN@LV"
+        ],
+        "positive_correlations": []
+      },
+      "game": "DEN @ LV",
+      "game_slate": "Sunday Late Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__jonathon_brooks__receptions_over__espn_bet",
+      "player": "Jonathon Brooks",
+      "team": "CAR",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "1.5",
+      "side": "over",
+      "price": "+142",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "2+ receptions",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "CAR_offense",
+          "CIN@CAR"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CIN @ CAR",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__anthony_richardson_sr__passing_yards_over__espn_bet",
+      "player": "Anthony Richardson Sr.",
+      "team": "IND",
+      "category": "passing_yards",
+      "category_label": "Passing Yards",
+      "stat_type": "passing",
+      "line": "209.5",
+      "side": "over",
+      "price": "+116",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "210+ passing yards",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "passing_yards",
+          "IND_offense",
+          "IND@TEN"
+        ],
+        "positive_correlations": []
+      },
+      "game": "IND @ TEN",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__jj_mccarthy__passing_yards_under__espn_bet",
+      "player": "J.J. McCarthy",
+      "team": "NYG",
+      "category": "passing_yards",
+      "category_label": "Passing Yards",
+      "stat_type": "passing",
+      "line": "213.5",
+      "side": "under",
+      "price": "-111",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "CLE man-heavy D; Ward/Campbell corners",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "passing_yards",
+          "NYG_offense",
+          "CLE@NYG"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CLE @ NYG",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__justice_hill__receptions_over__espn_bet",
+      "player": "Justice Hill",
+      "team": "BAL",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "2.5",
+      "side": "over",
+      "price": "-155",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "ESPN W15 betting preview prop",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "BAL_offense",
+          "BAL@PIT"
+        ],
+        "positive_correlations": []
+      },
+      "game": "BAL @ PIT",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__andy_dalton__pass_attempts_under__espn_bet",
+      "player": "Andy Dalton",
+      "team": "ATL",
+      "category": "pass_attempts",
+      "category_label": "Pass Attempts",
+      "stat_type": "passing",
+      "line": "33.5",
+      "side": "under",
+      "price": "-113",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "ESPN W15 betting preview prop",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "pass_attempts",
+          "ATL_offense",
+          "ATL@WAS"
+        ],
+        "positive_correlations": []
+      },
+      "game": "ATL @ WAS",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__jordyn_tyson__receptions_over__espn_bet",
+      "player": "Jordyn Tyson",
+      "team": "NO",
+      "category": "receptions",
+      "category_label": "Receptions",
+      "stat_type": "receiving",
+      "line": "3.5",
+      "side": "over",
+      "price": "+103",
+      "book": null,
+      "analyst": "ESPN betting preview (Solak/Walder/Bowen)",
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "rationale": "ESPN W15 betting preview prop",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receptions",
+          "NO_offense",
+          "NO@TB"
+        ],
+        "positive_correlations": []
+      },
+      "game": "NO @ TB",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__malik_nabers__receiving_yards_under__espn_walder",
+      "player": "Malik Nabers",
+      "team": "NYG",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "29.5",
+      "side": "under",
+      "price": null,
+      "book": null,
+      "analyst": "Seth Walder bold prediction (ESPN)",
+      "source_url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+      "rationale": "Bold prediction: Nabers held under 30 rec yds by Ward/Campbell (no price)",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "NYG_offense",
+          "CLE@NYG"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CLE @ NYG",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__tyrell_shavers__receiving_yards_over__vsin_cohen",
+      "player": "Tyrell Shavers",
+      "team": "BUF",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "1.5",
+      "side": "over",
+      "price": "-112",
+      "book": null,
+      "analyst": "Zach Cohen (VSiN)",
+      "source_url": "https://vsin.com/nfl/bears-vs-bills-predictions-week-15-odds-picks-and-player-props/",
+      "rationale": "0.5u, paired with Bills -3",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "BUF_offense",
+          "CHI@BUF"
+        ],
+        "positive_correlations": []
+      },
+      "game": "CHI @ BUF",
+      "game_slate": "Saturday Football"
+    },
+    {
+      "id": "prop__manual_art_w15fri__spencer_rattler__passing_yards_over__pff_sgp",
+      "player": "Spencer Rattler",
+      "team": "NO",
+      "category": "passing_yards",
+      "category_label": "Passing Yards",
+      "stat_type": "passing",
+      "line": "249.5",
+      "side": "over",
+      "price": null,
+      "book": null,
+      "analyst": "PFF same-game parlays",
+      "source_url": "https://www.pff.com/news/nfl-week-15-same-game-parlays/",
+      "rationale": "SGP leg 250+ pass yds; PFF matchups piece also leans Rattler overs + NO longest receptions",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "passing_yards",
+          "NO_offense",
+          "NO@TB"
+        ],
+        "positive_correlations": []
+      },
+      "game": "NO @ TB",
+      "game_slate": "Sunday Early Window"
+    },
+    {
+      "id": "prop__manual_art_w15fri__jordyn_tyson__receiving_yards_over__pff_sgp",
+      "player": "Jordyn Tyson",
+      "team": "NO",
+      "category": "receiving_yards",
+      "category_label": "Receiving Yards",
+      "stat_type": "receiving",
+      "line": "79.5",
+      "side": "over",
+      "price": null,
+      "book": null,
+      "analyst": "PFF same-game parlays",
+      "source_url": "https://www.pff.com/news/nfl-week-15-same-game-parlays/",
+      "rationale": "SGP leg 80+ rec yds (NO@TB SGP)",
+      "tier": 3,
+      "week": 15,
+      "source_article_id": null,
+      "flag": null,
+      "tier_label": "Tier 3: Depth Pick",
+      "weight": 0.4,
+      "source_lane": "claude_hand_extract",
+      "parlay_utility": {
+        "role": "Hand-extracted",
+        "synergy_tags": [
+          "receiving_yards",
+          "NO_offense",
+          "NO@TB"
+        ],
+        "positive_correlations": []
+      },
+      "game": "NO @ TB",
+      "game_slate": "Sunday Early Window"
     },
     {
       "id": "prop__an573787910__jalen_coker__receptions",
@@ -2407,161 +1745,6 @@
         "synergy_tags": [
           "passing_yards",
           "SEA_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573829680__justin_herbert__longest_play",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "longest_play",
-      "category_label": "Longest Play",
-      "stat_type": "other",
-      "line": "11.5",
-      "side": "over",
-      "price": "-110",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Doug Ziefel (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Doug Ziefel: J.Herbert o11.5 Longest Rush (-110, 0.55u; last-month +9.4u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "longest_play",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573829780__brock_purdy__interceptions",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "interceptions",
-      "category_label": "Interceptions",
-      "stat_type": "passing",
-      "line": "0.5",
-      "side": "under",
-      "price": "-130",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Doug Ziefel (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Doug Ziefel: B.Purdy u0.5 Int (-130, 0.65u; last-month +9.4u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "interceptions",
-          "SF_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573829968__brock_purdy__pass_attempts",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "pass_attempts",
-      "category_label": "Pass Attempts",
-      "stat_type": "passing",
-      "line": "30.5",
-      "side": "under",
-      "price": "+100",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Doug Ziefel (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Doug Ziefel: B.Purdy u30.5 Pass Att (+100, 0.5u; last-month +9.4u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "pass_attempts",
-          "SF_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573851789__deebo_samuel_sr___anytime_td",
-      "player": "Deebo Samuel Sr.",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "anytime_td",
-      "category_label": "Anytime Touchdown Scorer",
-      "stat_type": "touchdown",
-      "line": null,
-      "side": "yes",
-      "price": "+220",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Gilles Gallant (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Gilles Gallant: D.Samuel Anytime TD Scorer Yes (+220, 0.5u; last-month +2.1u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "anytime_td",
-          "SF_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573851791__quentin_johnston__anytime_td",
-      "player": "Quentin Johnston",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "anytime_td",
-      "category_label": "Anytime Touchdown Scorer",
-      "stat_type": "touchdown",
-      "line": null,
-      "side": "yes",
-      "price": "+350",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Gilles Gallant (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Gilles Gallant: Q.Johnston Anytime TD Scorer Yes (+350, 0.5u; last-month +2.1u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "anytime_td",
-          "LAC_offense"
         ],
         "positive_correlations": []
       }
@@ -3156,161 +2339,6 @@
       }
     },
     {
-      "id": "prop__an573907929__omarion_hampton__receiving_yards",
-      "player": "Omarion Hampton",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "7.5",
-      "side": "over",
-      "price": "-109",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Kyle Murray (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Kyle Murray: O.Hampton o7.5 Rec Yds (-109, 1.09u; last-month +7.9u)",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "receiving_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573907935__quentin_johnston__receiving_yards",
-      "player": "Quentin Johnston",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "42.5",
-      "side": "under",
-      "price": "-113",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Kyle Murray (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Kyle Murray: Q.Johnston u42.5 Rec Yds (-113, 1.13u; last-month +7.9u)",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "receiving_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573907975__david_njoku__receptions",
-      "player": "David Njoku",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "receptions",
-      "category_label": "Receptions",
-      "stat_type": "receiving",
-      "line": "2.5",
-      "side": "over",
-      "price": "-120",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Kyle Murray (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Kyle Murray: D.Njoku o2.5 Recs (-120, 1.2u; last-month +7.9u)",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "receptions",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573909837__justin_herbert__interceptions",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "interceptions",
-      "category_label": "Interceptions",
-      "stat_type": "passing",
-      "line": "0.5",
-      "side": "over",
-      "price": "-138",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Alex Hinton (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Alex Hinton: J.Herbert o0.5 Int (-138, 1u; last-month -17.9u)",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "interceptions",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573909843__george_kittle__receiving_yards",
-      "player": "George Kittle",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "receiving_yards",
-      "category_label": "Receiving Yards",
-      "stat_type": "receiving",
-      "line": "51.5",
-      "side": "over",
-      "price": "-114",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Alex Hinton (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Alex Hinton: G.Kittle o51.5 Rec Yds (-114, 1u; last-month -17.9u)",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "receiving_yards",
-          "SF_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
       "id": "prop__an573919585__sean_tucker__anytime_td",
       "player": "Sean Tucker",
       "team": "TB",
@@ -3402,263 +2430,9 @@
         ],
         "positive_correlations": []
       }
-    },
-    {
-      "id": "prop__an573920932__oronde_gadsden__anytime_td",
-      "player": "Oronde Gadsden",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "anytime_td",
-      "category_label": "Anytime Touchdown Scorer",
-      "stat_type": "touchdown",
-      "line": null,
-      "side": "yes",
-      "price": "+1300",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Derek Carty (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Derek Carty: O.Gadsden Anytime TD Scorer Yes (+1300, 0.25u; last-month +2.6u)",
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "anytime_td",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573927305__justin_herbert__rushing_yards",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "26.5",
-      "side": "under",
-      "price": "-121",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Topper (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Topper: J.Herbert u26.5 Rush Yds (-121, 1.25u; last-month -1.3u)",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "rushing_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573927309__omarion_hampton__rush_attempts",
-      "player": "Omarion Hampton",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "rush_attempts",
-      "category_label": "Rush Attempts",
-      "stat_type": "rushing",
-      "line": "15.5",
-      "side": "under",
-      "price": "-142",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Topper (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Topper: O.Hampton u15.5 Rush Att (-142, 1.25u; last-month -1.3u)",
-      "week": 15,
-      "tier": 1,
-      "tier_label": "Tier 1: Featured Pick",
-      "weight": 1,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "rush_attempts",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573930398__oronde_gadsden__anytime_td",
-      "player": "Oronde Gadsden",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "anytime_td",
-      "category_label": "Anytime Touchdown Scorer",
-      "stat_type": "touchdown",
-      "line": null,
-      "side": "yes",
-      "price": "+1150",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Grant Neiffer (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Grant Neiffer: O.Gadsden Anytime TD Scorer Yes (+1150, 0.1u; last-month -2.6u)",
-      "week": 15,
-      "tier": 3,
-      "tier_label": "Tier 3: Depth Pick",
-      "weight": 0.4,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "anytime_td",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573936228__keaton_mitchell__rushing_yards",
-      "player": "Keaton Mitchell",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "8.5",
-      "side": "under",
-      "price": "-118",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Sean Koerner🔮 (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Sean Koerner🔮: K.Mitchell u8.5 Rush Yds (-118, 0.59u; last-month +4.8u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "rushing_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573936299__keaton_mitchell__rushing_yards",
-      "player": "Keaton Mitchell",
-      "team": "LAC",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "rushing_yards",
-      "category_label": "Rushing Yards",
-      "stat_type": "rushing",
-      "line": "8.5",
-      "side": "under",
-      "price": "-118",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Collin Whitchurch (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Collin Whitchurch: K.Mitchell u8.5 Rush Yds (-118, 0.59u; last-month +6.0u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "rushing_yards",
-          "LAC_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573937346__brock_purdy__pass_attempts",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "pass_attempts",
-      "category_label": "Pass Attempts",
-      "stat_type": "passing",
-      "line": "29.5",
-      "side": "under",
-      "price": "-106",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Sean Koerner🔮 (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Sean Koerner🔮: B.Purdy u29.5 Pass Att (-106, 0.53u; last-month +4.8u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "pass_attempts",
-          "SF_offense"
-        ],
-        "positive_correlations": []
-      }
-    },
-    {
-      "id": "prop__an573937568__brock_purdy__pass_attempts",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "game": "SF @ LAC",
-      "game_slate": "Thursday Night Football",
-      "category": "pass_attempts",
-      "category_label": "Pass Attempts",
-      "stat_type": "passing",
-      "line": "30.5",
-      "side": "under",
-      "price": "-135",
-      "book": "n/a (Action Network expert feed)",
-      "analyst": "Collin Whitchurch (Action Network expert feed)",
-      "source_article_id": null,
-      "source_url": null,
-      "rationale": "Collin Whitchurch: B.Purdy u30.5 Pass Att (-135, 0.68u; last-month +6.0u)",
-      "week": 15,
-      "tier": 2,
-      "tier_label": "Tier 2: Secondary Pick",
-      "weight": 0.7,
-      "source_lane": "action_network_expert_feed",
-      "parlay_utility": {
-        "role": "Expert feed",
-        "synergy_tags": [
-          "pass_attempts",
-          "SF_offense"
-        ],
-        "positive_correlations": []
-      }
     }
   ],
   "an_feed_unresolved": [
-    {
-      "expert": "Doug Ziefel",
-      "game": "SF@LAC",
-      "play": "M.Wax o4.5 Tackles + Ast",
-      "reason": "not on roster map for this game"
-    },
     {
       "expert": "Frank Ammirante",
       "game": "MIA@GB",
@@ -3670,12 +2444,6 @@
       "game": "ATL@WAS",
       "play": "J.Daniels u21.5 Pass Comp",
       "reason": "unknown stat \"Pass Comp\""
-    },
-    {
-      "expert": "Kyle Murray",
-      "game": "SF@LAC",
-      "play": "C.Dicker o5.5 Kicking Pts",
-      "reason": "not on roster map for this game"
     }
   ]
 }

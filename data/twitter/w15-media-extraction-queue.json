@@ -1,0 +1,165 @@
+{
+ "schema": "twitter_media_queue_v1",
+ "season": 2026,
+ "week": 15,
+ "built_at": "2026-12-18T23:37:05+00:00",
+ "sources": [
+  ".nfl/reports/twitter-bookmarks (twitter:bookmarks Thu 12/17 + Fri 12/18, Gemini off)",
+  "data/research-intel/twitter-video-queue.json"
+ ],
+ "note": "Built Fri 12/18 by Claude Team 2, text-only (as W13/W14). No Grok thread packet this week yet (E2 open). 1 pending: Sharp Football video routed to Antigravity.",
+ "counts": {
+  "thread_text:done": 8,
+  "linked_article:done": 1,
+  "image_or_chart:skipped": 1,
+  "video:skipped": 1,
+  "video:pending": 1,
+  "thread_text:skipped": 3
+ },
+ "items": [
+  {
+   "kind": "thread_text",
+   "author": "CodyBrownBets",
+   "tweet_url": "https://x.com/CodyBrownBets/status/2133580426706849925",
+   "target_game": "SF@LAC",
+   "status": "done",
+   "method": "hand-read tweet text (Thu pass 5x)",
+   "processed_at": "2026-12-17",
+   "result": "QJ 1Q rec ladder -> player-props-manual (tier 2)"
+  },
+  {
+   "kind": "thread_text",
+   "author": "AnalyticsPicks",
+   "tweet_url": "https://x.com/AnalyticsPicks/status/2133389813411971222",
+   "target_game": "SF@LAC",
+   "status": "done",
+   "method": "hand-read tweet text",
+   "processed_at": "2026-12-17",
+   "result": "Purdy u30.5 PA, McConkey 60+"
+  },
+  {
+   "kind": "thread_text",
+   "author": "xamSportsHQ",
+   "tweet_url": "https://x.com/xamSportsHQ/status/2133444580800401514",
+   "target_game": "SF@LAC",
+   "status": "done",
+   "method": "hand-read tweet text",
+   "processed_at": "2026-12-17",
+   "result": "4 tier-3 promo props"
+  },
+  {
+   "kind": "thread_text",
+   "author": "thepropguru_",
+   "tweet_url": "https://x.com/thepropguru_/status/2133298622171357629",
+   "target_game": "SF@LAC",
+   "status": "done",
+   "method": "hand-read tweet text",
+   "processed_at": "2026-12-18",
+   "result": "Allen o29.5 rec yds, McConkey o4.5 rec (TNF final; recorded for grading)"
+  },
+  {
+   "kind": "thread_text",
+   "author": "reekopicks",
+   "tweet_url": "https://x.com/reekopicks/status/2133400743323582577",
+   "target_game": "SF@LAC",
+   "status": "done",
+   "method": "hand-read tweet text",
+   "processed_at": "2026-12-17",
+   "result": "Allen 2+ rec, McConkey 50+"
+  },
+  {
+   "kind": "thread_text",
+   "author": "salbets_",
+   "tweet_url": "https://x.com/salbets_/status/2133924503352672493",
+   "target_game": "CIN@CAR",
+   "status": "done",
+   "method": "hand-read tweet text (Fri pass 5y)",
+   "processed_at": "2026-12-18",
+   "result": "Chase Brown 2+ TD -> player-props-manual (tier 3); other parlay legs not in bookmarked text"
+  },
+  {
+   "kind": "linked_article",
+   "author": "VSiNLive",
+   "tweet_url": "https://x.com/VSiNLive/status/2133384121150009845",
+   "target_game": "multi",
+   "status": "done",
+   "method": "article read (vsin.com tuleys-takes-for-nfl-week-15)",
+   "processed_at": "2026-12-17",
+   "result": "Tuley dog-or-pass sides (context)"
+  },
+  {
+   "kind": "thread_text",
+   "author": "PatrickE_Vegas",
+   "tweet_url": "https://x.com/PatrickE_Vegas/status/2133683886836355294",
+   "target_game": "multi",
+   "status": "done",
+   "method": "hand-read tweet text",
+   "processed_at": "2026-12-18",
+   "result": "Caesars sharp action list (context only)"
+  },
+  {
+   "kind": "thread_text",
+   "author": "RotoWireNFL",
+   "tweet_url": "https://x.com/RotoWireNFL/status/2133714284215423026",
+   "target_game": "multi",
+   "status": "done",
+   "method": "hand-read tweet text",
+   "processed_at": "2026-12-18",
+   "result": "practice-report news; superseded by official 12/18 designations"
+  },
+  {
+   "kind": "image_or_chart",
+   "author": "JimmySportPicks",
+   "tweet_url": "https://x.com/JimmySportPicks/status/2133901037648122025",
+   "target_game": "multi",
+   "status": "skipped",
+   "reason": "ATD projection table is an image; no vision extraction (Gemini off)",
+   "processed_at": "2026-12-18"
+  },
+  {
+   "kind": "video",
+   "author": "salbets_",
+   "tweet_url": "https://x.com/salbets_/status/2133254075693089258",
+   "target_game": "multi",
+   "status": "skipped",
+   "reason": "X-hosted video only; no transcription lane (Gemini/AssemblyAI retired)",
+   "processed_at": "2026-12-18"
+  },
+  {
+   "kind": "video",
+   "author": "SharpFootball",
+   "tweet_url": "https://x.com/SharpFootball/status/2133678825892401447",
+   "target_game": "CHI@BUF, CIN@CAR, CLE@NYG, DET@MIN",
+   "status": "pending",
+   "relevance": "routed to Antigravity (YouTube ZPsxXnbMzp8) in the Fri paste-in prompt; Andy runs Antigravity",
+   "processed_at": null
+  },
+  {
+   "kind": "thread_text",
+   "author": "C0llins_Billy",
+   "tweet_url": "https://x.com/C0llins_Billy/status/2133268876624605208",
+   "target_game": "none",
+   "status": "skipped",
+   "reason": "method thread, no picks",
+   "processed_at": "2026-12-17"
+  },
+  {
+   "kind": "thread_text",
+   "author": "Rusty_Bill",
+   "tweet_url": "https://x.com/Rusty_Bill/status/2133634853371621790",
+   "target_game": "none",
+   "status": "skipped",
+   "reason": "tools thread, no picks",
+   "processed_at": "2026-12-17"
+  },
+  {
+   "kind": "thread_text",
+   "author": "thepropdealer",
+   "tweet_url": "https://x.com/thepropdealer/status/2132947907255103771",
+   "target_game": "none",
+   "status": "skipped",
+   "reason": "promo, no picks",
+   "processed_at": "2026-12-18"
+  }
+ ]
+}
