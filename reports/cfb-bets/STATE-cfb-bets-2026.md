@@ -22,6 +22,16 @@ reports/cfb-bets/PROCESS-cfb-bets.md (monitor -> Massey json -> scripts/cfb-bets
 - Antigravity: docs/antigravity/cfb-bowl-podcast-sweep-prompt-2026-12-17.md — NOT started; Andy kicks it off.
 - 12/18-19 context added to the proposals file: experts agree on BYU/Under and Iowa side; flag = Iowa-Tenn experts Under vs our model Over lean.
 
+## APPROVED BUILD — Andy 12/17 21:18 PT ("all of it"); do in a FRESH chat (Lean Rule 1)
+1. BKR + BEO CFB price capture (port the NFL capture scripts; text extraction, no screenshots) -> per-game best number; S14 edge vs BKR.
+2. CollegeFootballData.com: multi-book lines + openers, SP+/Elo as 3rd/4th rating in cfb-fair-lines.mjs, pace/plays for totals, returning production. Free key: Andy registers, key in .env (never commit).
+3. Availability: SBD opt-out tracker diff per window + CFP availability reports (~90 min pre-kick) auto-capture.
+4. Weather: NWS step (api.weather.gov from Windows) in the monitor; flag outdoor games with wind >= 15 km/h; night-before + morning runs.
+5. Kalshi public API: CFP/bowl game markets if listed (free price point; counts against bankroll).
+6. CFB expert-pick registry from podcast-intel + Antigravity output (context only, graded over the season).
+7. Parlays: read "all of it" as CFB parlays back in play under NFL card rules (S1 max 4 cash legs; S14 LEAN never a cash leg; R13-1 straight first). Confirm with Andy at the start of the fresh chat.
+Antigravity sweep running 12/17 ~20:50 PT -> expect reports/cfb-bowls/antigravity-cfb-intel-20261218.md.
+
 ## Open items
 - Andy: say what he places (then update CFB-n status).
 - Optional: schedule the podcast sweep on Windows (like register-bowl-monitor.ps1) — needs Andy's OK.
