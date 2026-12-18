@@ -83387,7 +83387,7 @@
     "open_spot_rule": "Fill the open spot before its game (Andy; fill TBD)",
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
+    "status": "SETTLED",
     "needs_confirmation": [
       "ownership assumed solo (Andy)",
       "placed_at approximate (before the 8:00 AM PT Boca Raton Bowl kickoff; slip pasted 7:35 AM)",
@@ -83457,12 +83457,13 @@
         "line": -14,
         "selection": "Alabama -14",
         "price": "-130",
-        "status": "PENDING",
+        "status": "LOST",
         "source": "Bookmaker",
         "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_3",
-        "actual_stat": null,
+        "actual_stat": "ALA +10",
         "sport": "CFB",
-        "event": "Gasparilla Bowl"
+        "event": "Gasparilla Bowl",
+        "grading_note": "ALA 37, CIN 27 (ALA by 10). ESPN 401874406 Gasparilla Bowl, final 12/18; graded 2026-12-18 15:15 PT (Claude Team 2)"
       },
       {
         "leg_num": 4,
@@ -83539,7 +83540,11 @@
         "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_7"
       }
     ],
-    "progress_notes": "| 2026-12-18 13:05 PT: UConn@FAU u70 WON (59); 4 CFB legs + SEA ML + 1 open spot still live."
+    "progress_notes": "| 2026-12-18 13:05 PT: UConn@FAU u70 WON (59); 4 CFB legs + SEA ML + 1 open spot still live. | SETTLED LOSS 2026-12-18 15:15 PT: lost leg Alabama -14 (won by 10); BYU/TTU/Boise/SEA legs + open spot moot",
+    "result": "loss",
+    "profit_usd": -10.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T23:15:00Z"
   },
   {
     "id": "bet_20261218_dkp_3pick_cfb_conn_fau_u72p5_alam13p5_byup3p5_boost20",
@@ -83582,7 +83587,7 @@
     "promotion": "20% All Sport Profit Boost",
     "boost_pct": 20,
     "boost_included_in_payout": true,
-    "status": "PENDING",
+    "status": "SETTLED",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -83638,9 +83643,10 @@
         "game_start": "12/18/2026 @ 11:30 AM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null,
-        "sport": "CFB"
+        "status": "LOST",
+        "actual_stat": "ALA +10",
+        "sport": "CFB",
+        "grading_note": "ALA 37, CIN 27 (ALA by 10). ESPN 401874406 Gasparilla Bowl, final 12/18; graded 2026-12-18 15:15 PT (Claude Team 2)"
       },
       {
         "player": null,
@@ -83664,6 +83670,90 @@
         "sport": "CFB"
       }
     ],
-    "progress_notes": "| 2026-12-18 13:05 PT: UConn@FAU u72.5 WON (59); ALA -13.5 (in progress) + BYU +3.5 pending."
+    "progress_notes": "| 2026-12-18 13:05 PT: UConn@FAU u72.5 WON (59); ALA -13.5 (in progress) + BYU +3.5 pending. | SETTLED LOSS 2026-12-18 15:15 PT: lost leg Alabama -13.5 (won by 10); BYU +3.5 moot",
+    "result": "loss",
+    "profit_usd": -9.87,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T23:15:00Z"
+  },
+  {
+    "id": "bet_20261218_tbd_cfb_live_cin_p14_hedge_743331813",
+    "ticket_number": null,
+    "book_ticket_number": null,
+    "placed_at": "2026-12-18T14:55:00-08:00",
+    "date": "2026-12-18",
+    "recorded_at": "2026-12-18T23:05:00Z",
+    "season": 2026,
+    "week": 15,
+    "game": "Cincinnati @ Alabama (CFB)",
+    "game_title": "Live hedge: Cincinnati +14 (+185) vs Alabama -14 leg on BKR 743331813",
+    "book": "TBD",
+    "book_source": "Slip text pasted by Andy (chat 2026-12-18 2:59 PM PT, Claude Team 2); book name not on the pasted slip",
+    "ticket_type": "Straight (live spread)",
+    "category": "Straight",
+    "funding_type": "cash",
+    "is_promo_credit": false,
+    "owner": "Andy",
+    "ownership_type": "solo",
+    "bankroll_owner": "Andy",
+    "ownership_shares": {
+      "Andy": 1,
+      "Amanda": 0,
+      "Alejandro": 0
+    },
+    "is_split": false,
+    "split_partner": null,
+    "cash_risk_usd": 10.0,
+    "andy_cash_risk_usd": 10.0,
+    "stake_usd": 10.0,
+    "units": 1.0,
+    "odds_american": "+185",
+    "odds_decimal": 2.85,
+    "odds_source": "slip: Cincinnati +14 +185, wager $10.00",
+    "promotion": null,
+    "potential_payout_usd": 28.5,
+    "potential_profit_usd": 18.5,
+    "bankroll_exempt": false,
+    "bankroll_exempt_reason": null,
+    "status": "SETTLED",
+    "hedge_of": [
+      "743331813 leg 3 (Alabama -14)"
+    ],
+    "needs_confirmation": [
+      "book not shown on pasted slip (logged as TBD; assumed cash, counts against official bankroll)",
+      "placed_at approximate (live, 4th quarter; slip pasted 2:59 PM PT)",
+      "ticket number not on pasted slip",
+      "ownership assumed solo (Andy)"
+    ],
+    "card_section": "W15 CFB - live hedge (Andy)",
+    "legs": [
+      {
+        "leg_num": 1,
+        "game": "Cincinnati @ Alabama (CFB)",
+        "game_id": "cfb_2026_401874406",
+        "kickoff_utc": "2026-12-18T19:30:00.000Z",
+        "player": null,
+        "team": "Cincinnati",
+        "opponent": "Alabama",
+        "market": "spread",
+        "target_stat": "spread",
+        "direction": "cover",
+        "line": 14,
+        "selection": "Cincinnati +14 (live)",
+        "price": "+185",
+        "status": "WON",
+        "source": "TBD",
+        "key": "leg_bet_20261218_tbd_cfb_live_cin_p14_hedge_743331813_1",
+        "actual_stat": "CIN -10",
+        "sport": "CFB",
+        "event": "Gasparilla Bowl",
+        "grading_note": "ALA 37, CIN 27 (ALA by 10). ESPN 401874406 Gasparilla Bowl, final 12/18; graded 2026-12-18 15:15 PT (Claude Team 2)"
+      }
+    ],
+    "progress_notes": "Logged 2026-12-18 3:05 PM PT; slip showed ALA 37 CIN 27, 4Q 1:00. | SETTLED WIN 2026-12-18 15:15 PT: Cincinnati +14 covered (lost by 10)",
+    "result": "win",
+    "profit_usd": 18.5,
+    "settled_payout_usd": 28.5,
+    "graded_at": "2026-12-18T23:15:00Z"
   }
 ]
