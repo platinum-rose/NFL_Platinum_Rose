@@ -30,3 +30,19 @@ Built Thu 2026-12-17 ~10:05 AM PT (Claude Team 2, intel pass 5). Kickoff 5:15 PM
 - Total: 2 overs (o47.5 Anders, o50.5 Ammirante), 0 unders (model leans under 1.7).
 - Prop clusters: Purdy UNDER pass attempts x3 (u29.5 / u30.5; Koerner, Ziefel, Whitchurch), consistent with an SF-lead, run-heavy script; K.Mitchell u8.5 rush yds x2; Gadsden ATD longshot x2 (+1150/+1300). Single picks: Njoku o2.5 rec (he is off the injury report), McConkey o62.5, Q.Johnston u42.5, Kittle o51.5, Hampton o7.5 rec yds / u15.5 rush att.
 - Tiebreaker note: Dabbundo has PHI team total u13.5 (supports the fewest-points shortlist).
+
+## Close-out (Thu 3:51 PM PT, post-SF-inactives; Claude Team 2)
+Sources: ESPN `data/research-intel/source-evidence/espn-status-w15-thu1551.json`; DK `reports/intel/w15-model/dk-lines-2026-12-17-1551.json` (diff vs 1339).
+- **SF inactives (posted):** QB Kurtis Rourke, DE Khalid Kareem, CB Deommodore Lenoir, WR Brandin Cooks, WR Jacob Cowing, OT Enrique Cruz Jr. **Deebo Samuel and Mike Evans are ACTIVE** (not on the inactive list; no longer on the ESPN report). Stribling stays on IR (W16 return).
+- **LAC:** ESPN at 3:51 still shows the Wed/Thu report, inactives not yet posted: Henley OUT, Vidal OUT; Derwin James (activated from IR) Q; Tre' Harris Q ("hopes and expects to play", Fowler); Travis Burke Q. Re-check LAC inactives in the card chat.
+- **DK moves since 1:39 PM:** SF -10 -> **SF -9.5** (LAC -112 -> -108), ML SF -583 -> -543 / LAC +436 -> +411; total 50.5 unchanged (o -114 -> -117). Elsewhere: JAX@HOU total 42.5 -> 41.5; small juice/ML moves only on SEA@PHI, MIA@GB, IND@TEN, CLE@NYG, NO@TB, CIN@CAR, NYJ@ARI, DEN@LV, NE@KC.
+- **Read:** the market keeps going toward LAC (-10.5 Tue -> -10 -> -9.5) with the 6-0 AN expert split on LAC. Fair SF -13.5 now shows a 4.0-pt edge vs DK, but with Deebo/Evans active the model input is unchanged and Lenoir (OUT) is still unmodeled. Still a contested edge, not a clean S14 play.
+- **BKR props:** no re-pull needed (Deebo and Evans both active, trigger not hit).
+- **Tiebreaker 2 (DK 1551 implied, re-checked 3:51 PM):** MOST = **SF 30.0** (down from 30.25; fair 31.3), BUF 29.75 [fair 28.4], CIN 29.5, GB 28.0, LAR 27.5. SF leads by only 0.25 on DK now but by ~3 on the model, so **keep SF**. FEWEST = **NE 13.5** tied with PHI 13.5 on DK (MIA 14.5); fair NE 13.3 vs PHI 14.2, so **keep NE**. Locks 5:10 PM.
+- **Pick'em SF vs SEA confidence:** DK no-vig now SEA 83.2% (SEA -11.5 / 38.5, -650/+473) vs SF 81.2% (SF -9.5). The market gap grew from 0.3 to 2.0 pts after the SF move. Fair: SF -13.5 vs SEA -12.6 (model +0.9 to SF). A 50/50 market/model blend still puts SEA higher (SEA ~-12.1 vs SF ~-11.5). **Recommendation: keep the card as is, SEA 15 / SF 14** (duma 2 runs the market strategy). Flip to SF 15 only if you want to follow the model over the market. The SF slot locks at 5:15 PM kickoff.
+
+## Inactives + tiebreaker re-check (Thu 4:40 PM PT; espn-status-w15-thu1640.json, dk-lines-2026-12-17-1640.json)
+- Deebo Samuel and Mike Evans no longer on the ESPN injury list -> ACTIVE (Andy also saw active reports 4:00 PM). OUT: SF CB Deommodore Lenoir; LAC RB Kimani Vidal, LB Daiyan Henley, CB Isas Waxter.
+- DK SF -10 -> -9.5 (some books still -10), total 50.5 (over juice -114 -> -117). Fair SF -13.5 / 48.8 -> edge 4.0 vs DK -9.5.
+- Tiebreaker 2 FINAL: MOST = SF 30.0 implied (BUF 29.75, CIN 29.5; fair SF 31.3 vs BUF/CIN ~28.3). FEWEST = NE 13.5 (tie with PHI 13.5; fair NE 13.3 vs PHI 13.8; MIA 14.5 next).
+- Placed on TNF (ledger): BKR 743313788 SF -8 / U51.5 $30; BEO 1024925807 8-leg $10; DKP 8-pick $10 (off-bankroll). SF@LAC single-game cash $40 of $60. Proposals A-F: 2026-12-17-tnf-stack-proposals.md.
