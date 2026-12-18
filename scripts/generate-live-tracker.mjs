@@ -17,7 +17,7 @@
  *  node scripts/generate-live-tracker.mjs [--week <num>] [--out <path>]
  */
 
-import { readFile as fsReadFile, writeFile, mkdir, readdir } from 'node:fs/promises';
+import { readFile as fsReadFile, writeFile, mkdir } from 'node:fs/promises';
 const readFile = fsReadFile;
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -38,7 +38,8 @@ const WAGERS_PATH = path.join(ROOT, 'data', 'official-picks', 'user-placed-wager
 const PAPER_WAGERS_PATH = path.join(ROOT, 'data', 'official-picks', 'paper-wagers-2026.json');
 const FUTURES_LEDGER_PATH = path.join(ROOT, 'data', 'futures-imports', 'andy-portfolio-ledger-2026.json');
 const FUTURES_IMPORTS_DIR = path.join(ROOT, 'data', 'futures-imports');
-const PRICE_WATCH_LIST_PATH = path.join(FUTURES_IMPORTS_DIR, 'price-watch-list-2026.json');
+const LEGACY_OPEN_PARLAYS_PATH = path.join(FUTURES_IMPORTS_DIR, 'bkr-open-parlays-verified-2026-12-17.json');
+const LEGACY_PLAN_PATH = path.join(ROOT, 'reports', 'futures', 'endgame-2026', 'm7', 'LEGACY-PLAN.md');
 const SCHEDULE_PATH = path.join(ROOT, 'public', 'schedule.json');
 const DEFAULT_OUT_PUBLIC = path.join(ROOT, 'public', 'live-tracker-sunday.html');
 const DEFAULT_OUT_DOCS = path.join(ROOT, 'docs', 'tracked-wagers', 'live-tracker-sunday.html');
@@ -1375,11 +1376,57 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
   const futuresStakedTotal = futuresGroups.reduce((sum, g) => sum + g.activeStake, 0);
   const futuresPotentialTotal = futuresGroups.reduce((sum, g) => sum + g.activeToWin, 0);
 
-  let futuresPriceWatchList = [];
-  try {
-    futuresPriceWatchList = await buildFuturesPriceWatch();
-  } catch (err) {
-    console.warn(`\u26a0\ufe0f Warning: could not build futures price watch: ${err.message}`);
+  // Price Watch (monitor-only teams we did NOT hold) retired 2026-12-17 (Andy): the Futures tab
+  // shows actual positions only. data/futures-imports/price-watch-list-2026.json is no longer read.
+
+  // ── LEGACY OPEN PARLAYS (BKR open-spot tickets Andy verified live 2026-12-17) ─────────────
+  // Locked legs, open spots, BKR displayed returns and bankroll treatment come from
+  // data/futures-imports/bkr-open-parlays-verified-2026-12-17.json. Planned fills are parsed
+  // from the fills table in reports/futures/endgame-2026/m7/LEGACY-PLAN.md so the cards follow
+  // the plan doc. Ledger status is shown for tickets that live in user-placed-wagers-2026.json.
+  let legacyOpenParlays = { tickets: [], verifiedAt: null, source: '', planOrder: null };
+  if (!partner) {
+    try {
+      const raw = JSON.parse(await readFile(LEGACY_OPEN_PARLAYS_PATH, 'utf8'));
+      const planFills = new Map();
+      let planOrder = null;
+      try {
+        const md = await readFile(LEGACY_PLAN_PATH, 'utf8');
+        for (const line of md.split(/\r?\n/)) {
+          if (!planOrder && /^- Order:/.test(line)) planOrder = line.replace(/^- Order:\s*/, '').trim();
+          const m = line.match(/^\|\s*(\d{9})\s*\|\s*\$([\d.,]+)\s*\|([^|]*)\|([^|]*)\|\s*\$([\d.,]+)\s*\|\s*(\d+)%\s*\|/);
+          if (!m) continue;
+          planFills.set(m[1], {
+            equity: Number(m[2].replace(/,/g, '')),
+            role: m[3].trim(),
+            legs: m[4].split(' + ').map(x => x.trim()).filter(Boolean),
+            paysIfHit: Number(m[5].replace(/,/g, '')),
+            pHit: Number(m[6]),
+          });
+        }
+      } catch { /* plan doc missing -> cards show open spots without planned fills */ }
+      const ledgerByTicket = new Map();
+      for (const w of allWagers) {
+        const tn = String(w.book_ticket_number || w.ticket_number || '');
+        if (tn) ledgerByTicket.set(tn, w);
+      }
+      legacyOpenParlays = {
+        verifiedAt: raw.verified_at || null,
+        source: raw.source || '',
+        planOrder,
+        tickets: (Array.isArray(raw.tickets) ? raw.tickets : []).map(t => {
+          const lw = ledgerByTicket.get(String(t.ticket_number));
+          return {
+            ...t,
+            onBankroll: !!t.counts_toward_bankroll,
+            plan: planFills.get(String(t.ticket_number)) || null,
+            ledgerStatus: lw ? `${lw.status}${lw.result ? ` / ${lw.result}` : ''}` : null,
+          };
+        }),
+      };
+    } catch (err) {
+      console.warn(`\u26a0\ufe0f Warning: could not load legacy open parlays: ${err.message}`);
+    }
   }
 
   // Full team names for the Futures Portfolio "group by team" collapsible sections.
@@ -1446,243 +1493,70 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
     return result;
   }
 
-  // ── FUTURES PRICE WATCH (monitor-only -- teams Andy is NOT buying yet, watched for a
-  // price dip before entering) ───────────────────────────────────────────────────────────
-  // Reads data/futures-imports/price-watch-list-2026.json for which teams/markets to
-  // watch, then reconstructs a price history for each from every dated per-book snapshot
-  // file already sitting in data/futures-imports/ (bookmaker-YYYY-MM-DD.json,
-  // betonline-YYYY-MM-DD.json, betus-YYYY-MM-DD.json -- the same files the rest of the
-  // futures pipeline already produces). No new data source or credentials needed: this is
-  // pure re-derivation from history that's already being captured. It refreshes every time
-  // the tracker is regenerated, the same way the rest of the board does.
-  async function buildFuturesPriceWatch() {
-    let watchConfig;
-    try {
-      const raw = await readFile(PRICE_WATCH_LIST_PATH, 'utf8');
-      watchConfig = JSON.parse(raw);
-    } catch {
-      return [];
-    }
-    const items = Array.isArray(watchConfig.items) ? watchConfig.items : [];
-    if (items.length === 0) return [];
-
-    const bookPolicy = watchConfig.book_policy || {};
-
-    let dirEntries = [];
-    try {
-      dirEntries = await readdir(FUTURES_IMPORTS_DIR);
-    } catch {
-      return [];
-    }
-    const SNAPSHOT_FILE_RE = /^(bookmaker|betonline|betus)-(\d{4}-\d{2}-\d{2})\.json$/;
-    const snapshotFiles = dirEntries
-      .map(name => {
-        const m = name.match(SNAPSHOT_FILE_RE);
-        return m ? { name, book: m[1], date: m[2] } : null;
-      })
-      .filter(Boolean)
-      .sort((a, b) => a.date.localeCompare(b.date));
-
-    // rowsByBookMarket[book][market_type] = [{ date, team, odds, impliedProb }, ...]
-    const rowsByBookMarket = {};
-    for (const sf of snapshotFiles) {
-      let parsed;
-      try {
-        parsed = JSON.parse(await readFile(path.join(FUTURES_IMPORTS_DIR, sf.name), 'utf8'));
-      } catch {
-        continue;
-      }
-      if (!Array.isArray(parsed)) continue;
-      for (const row of parsed) {
-        if (!row || !row.market_type || !row.team) continue;
-        const bookKey = row.book || sf.book;
-        if (!rowsByBookMarket[bookKey]) rowsByBookMarket[bookKey] = {};
-        if (!rowsByBookMarket[bookKey][row.market_type]) rowsByBookMarket[bookKey][row.market_type] = [];
-        const oddsNum = typeof row.odds === 'number' ? row.odds : parseFloat(row.odds);
-        let probNum = typeof row.implied_prob === 'number' ? row.implied_prob : parseFloat(row.implied_prob);
-        // OCR-era imports (e.g. BetOnline 9/7, 9/9, 10/7) carry implied_prob=null; derive the vig-inclusive
-        // probability from the American odds instead of silently dropping the row.
-        if (isNaN(probNum) && Number.isFinite(oddsNum) && oddsNum !== 0) {
-          probNum = oddsNum > 0 ? 100 / (oddsNum + 100) : -oddsNum / (-oddsNum + 100);
-        }
-        if (isNaN(oddsNum) || isNaN(probNum)) continue;
-        // Exacta pairings are unordered and books list them in different orientations
-        // ("A vs B" vs "B vs A"); canonicalize so one pairing = one history across books.
-        const teamKey = row.market_type === 'superbowl_matchup'
-          ? String(row.team).split(/\s+vs\.?\s+/i).map(x => x.trim()).sort().join(' vs ')
-          : row.team;
-        rowsByBookMarket[bookKey][row.market_type].push({ date: sf.date, team: teamKey, odds: oddsNum, impliedProb: probNum });
-      }
-    }
-
-    // One team-in-a-market's history within a single book: first tracked vs. most recent,
-    // and the relative drop in implied probability between them -- the actual "price dip"
-    // (a falling implied probability means the payout for the same $1 has gotten bigger,
-    // i.e. the price has gotten cheaper to buy into). Returns null if that book has no
-    // snapshots at all for this team/market.
-    function buildTrend(book, marketType, teamMatch) {
-      const rows = (rowsByBookMarket[book]?.[marketType] || [])
-        .filter(r => teamMatch(r.team))
-        .sort((a, b) => a.date.localeCompare(b.date));
-      if (rows.length === 0) return null;
-      const first = rows[0];
-      const last = rows[rows.length - 1];
-      const dipPct = first.impliedProb > 0 ? ((first.impliedProb - last.impliedProb) / first.impliedProb) * 100 : 0;
-      return {
-        book,
-        snapshotCount: rows.length,
-        firstDate: first.date,
-        firstOdds: first.odds,
-        firstProb: first.impliedProb,
-        lastDate: last.date,
-        lastOdds: last.odds,
-        lastProb: last.impliedProb,
-        dipPct,
-      };
-    }
-
-    const teamNameLc = (name) => String(name || '').toLowerCase();
-
-    return items.map(item => {
-      const teamLc = teamNameLc(item.team);
-      const threshold = item.dipThresholdPct || 25;
-      const markets = Array.isArray(item.markets) ? item.markets : [];
-
-      const sbWinBooks = bookPolicy.superbowl || ['bookmaker', 'betonline'];
-      const exactaBooks = bookPolicy.superbowl_matchup || ['betus', 'bookmaker'];
-
-      let sbWinTrends = [];
-      if (markets.includes('superbowl')) {
-        sbWinTrends = sbWinBooks
-          .map(book => buildTrend(book, 'superbowl', t => teamNameLc(t) === teamLc))
-          .filter(Boolean);
-      }
-
-      let exactaRows = [];
-      if (markets.includes('superbowl_matchup')) {
-        const pairingSet = new Set();
-        for (const book of exactaBooks) {
-          for (const r of (rowsByBookMarket[book]?.superbowl_matchup || [])) {
-            if (teamNameLc(r.team).includes(teamLc)) pairingSet.add(r.team);
-          }
-        }
-        exactaRows = Array.from(pairingSet).map(matchupTeam => {
-          const opponent = matchupTeam.replace(item.team, '').replace(/\bvs\b/i, '').trim();
-          // Headline = the book with the FRESHEST snapshot for this pairing (most recent lastDate);
-          // ties break toward the longer history (earlier firstDate). Other books ride alongside.
-          const trendsByBook = exactaBooks
-            .map(book => buildTrend(book, 'superbowl_matchup', t => t === matchupTeam))
-            .filter(Boolean)
-            .sort((a, b) => b.lastDate.localeCompare(a.lastDate) || a.firstDate.localeCompare(b.firstDate));
-          const primary = trendsByBook[0] || null;
-          return { matchup: matchupTeam, opponent, primary, allBooks: trendsByBook };
-        }).filter(row => row.primary)
-          .sort((a, b) => (b.primary.dipPct ?? -Infinity) - (a.primary.dipPct ?? -Infinity));
-      }
-
-      return {
-        id: item.id,
-        team: item.team,
-        teamAbbr: item.teamAbbr,
-        note: item.note || '',
-        dipThresholdPct: threshold,
-        sbWinTrends,
-        exactaRows,
-      };
-    });
-  }
-
-  function formatAmericanOdds(n) {
-    if (n === null || n === undefined || isNaN(n)) return '\u2014';
-    return n > 0 ? `+${Math.round(n)}` : `${Math.round(n)}`;
-  }
-
-  const BOOK_DISPLAY_NAME = { bookmaker: 'Bookmaker.eu', betonline: 'BetOnline', betus: 'BetUS' };
-
-  function renderPriceWatchTrendRow(trend, label) {
-    if (!trend) {
-      return `<div style="display:flex; justify-content:space-between; align-items:center; font-size:0.72rem; color:#64748B; padding:4px 0;"><span>${label}</span><span>No history yet</span></div>`;
-    }
-    const isDip = trend.dipPct >= 0;
-    const color = trend.dipPct >= 20 ? '#10B981' : (isDip ? '#6EE7B7' : '#F87171');
-    const arrow = isDip ? '\u25BC' : '\u25B2';
-    return `
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:0.72rem; color:#CBD5E1; padding:4px 0; border-bottom:1px solid rgba(148,163,184,0.08); flex-wrap:wrap;">
-        <span style="color:#94A3B8;">${label}</span>
-        <span style="white-space:nowrap;">
-          ${formatAmericanOdds(trend.firstOdds)} <span style="color:#64748B;">(${trend.firstDate})</span>
-          &rarr; ${formatAmericanOdds(trend.lastOdds)} <span style="color:#64748B;">(${trend.lastDate})</span>
-          <strong style="color:${color}; margin-left:6px;">${arrow} ${Math.abs(trend.dipPct).toFixed(1)}%</strong>
-        </span>
-      </div>
-    `;
-  }
-
-  function renderFuturesPriceWatchTeam(watch) {
-    const threshold = watch.dipThresholdPct;
-    const biggestDip = Math.max(
-      0,
-      ...watch.sbWinTrends.map(t => t.dipPct),
-      ...watch.exactaRows.map(r => r.primary?.dipPct ?? -Infinity)
-    );
-    const hasDipAlert = biggestDip >= threshold;
-    const dipBadge = hasDipAlert
-      ? `<span style="background:rgba(16,185,129,0.2); color:#10B981; border:1px solid rgba(16,185,129,0.4); font-weight:800; font-size:0.65rem; padding:3px 8px; border-radius:4px; text-transform:uppercase;">\ud83d\udce9 Dip Alert &ge; ${threshold}%</span>`
-      : `<span style="background:rgba(148,163,184,0.12); color:#94A3B8; border:1px solid rgba(148,163,184,0.25); font-weight:700; font-size:0.65rem; padding:3px 8px; border-radius:4px; text-transform:uppercase;">Watching</span>`;
-
-    const exactaRowsHtml = watch.exactaRows.map(row => {
-      const p = row.primary;
-      const bookLabel = `${row.opponent} \u2022 ${BOOK_DISPLAY_NAME[p.book] || p.book}`;
-      const others = (row.allBooks || []).filter(t => t.book !== p.book);
-      // Best current payout across books (dates differ, so each chip shows its own snapshot date).
-      const bestOdds = Math.max(p.lastOdds, ...others.map(t => t.lastOdds));
-      const star = (t) => (others.length > 0 && t.lastOdds === bestOdds ? ' <span style="color:#FBBF24;" title="Best current payout across books">\u2605</span>' : '');
-      const alongside = others.length > 0
-        ? `<div style="font-size:0.66rem; color:#64748B; padding:0 0 4px 0; border-bottom:1px solid rgba(148,163,184,0.08);">also: ${others.map(t => `${BOOK_DISPLAY_NAME[t.book] || t.book} <span style="color:#94A3B8;">${formatAmericanOdds(t.lastOdds)}</span> (${t.lastDate.slice(5)})${star(t)}`).join(' &nbsp;\u00b7&nbsp; ')}</div>`
+  function renderLegacyOpenParlaysSection(lp) {
+    if (!lp || !lp.tickets || lp.tickets.length === 0) return '';
+    const money = n => `$${Number(n || 0).toFixed(2)}`;
+    const sum = (arr, k) => arr.reduce((acc, t) => acc + Number(t[k] || 0), 0);
+    const onB = lp.tickets.filter(t => t.onBankroll);
+    const offB = lp.tickets.filter(t => !t.onBankroll);
+    const openSpots = sum(lp.tickets, 'open_spots');
+    const verified = lp.verifiedAt ? String(lp.verifiedAt).slice(0, 10) : '';
+    const badge = (txt, color, bg) => `<span style="background:${bg}; color:${color}; border:1px solid ${color}66; font-weight:800; font-size:0.62rem; padding:3px 7px; border-radius:4px; text-transform:uppercase; white-space:nowrap;">${txt}</span>`;
+    const cards = lp.tickets.map(t => {
+      const locked = (t.locked_legs || []).map(l => {
+        const ok = String(l.status || '').toUpperCase() === 'WON';
+        const pr = l.price === null || l.price === undefined ? '' : ` (${Number(l.price) > 0 ? '+' : ''}${l.price})`;
+        return `<div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:2px 8px; font-size:0.74rem; padding:4px 0; border-bottom:1px solid rgba(148,163,184,0.10);">
+            <span style="color:#CBD5E1;">${ok ? '\u2705' : '\u2b1c'} ${escapeHtml(l.selection)}${escapeHtml(pr)}</span>
+            <span style="color:${ok ? 'var(--accent-green)' : '#94A3B8'}; font-size:0.66rem; text-transform:uppercase; white-space:nowrap;">${escapeHtml(l.status || '')}${l.result ? ` &middot; ${escapeHtml(l.result)}` : ''}</span>
+          </div>`;
+      }).join('\n');
+      const planLegs = t.plan ? t.plan.legs : [];
+      const spots = Array.from({ length: Number(t.open_spots || 0) }, (_, i) => {
+        const fill = planLegs[i];
+        return `<div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:2px 8px; font-size:0.74rem; padding:4px 0; border-bottom:1px dashed rgba(245,158,11,0.25);">
+            <span style="color:#FBBF24;">\u23f3 OPEN SPOT ${i + 1}${fill ? ` &rarr; <strong style="color:#F8FAFC;">${escapeHtml(fill)}</strong>` : ''}</span>
+            <span style="color:#94A3B8; font-size:0.66rem; text-transform:uppercase; white-space:nowrap;">${fill ? 'planned fill (est.)' : 'no planned fill'}</span>
+          </div>`;
+      }).join('\n');
+      const planLine = t.plan
+        ? `<div style="font-size:0.72rem; color:#94A3B8; margin-top:4px;"><strong style="color:#C4B5FD;">Plan:</strong> ${escapeHtml(t.plan.role)} &middot; pays ~${money(t.plan.paysIfHit)} if fills hit &middot; P(hit) ${t.plan.pHit}% &middot; equity ${money(t.plan.equity)}</div>`
         : '';
-      return renderPriceWatchTrendRow(p, bookLabel).replace(bookLabel, `${bookLabel}${star(p)}`) + alongside;
-    }).join('\n');
-
-    return `
-      <details class="ff-starters-details futures-price-watch-details" style="margin-bottom:12px; background:rgba(15,23,42,0.4); border:1px solid #1E293B; border-radius:8px; padding:10px 12px;" open>
-        <summary style="font-size:0.8rem; color:#60A5FA; cursor:pointer; font-weight:800; user-select:none; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
-          <span style="display:flex; align-items:center; gap:6px;">
-            <span class="ff-details-arrow" style="font-size:0.75rem; color:#60A5FA; display:inline-block; transition:transform 0.15s ease;">\u25B6</span>
-            \ud83d\udcc9 ${watch.team} \u2014 Price Watch (Not Bought Yet)
-          </span>
-          ${dipBadge}
-        </summary>
-        ${watch.note ? `<div style="font-size:0.7rem; color:#64748B; margin-top:6px; margin-bottom:8px;">${escapeHtml(watch.note)}</div>` : ''}
-        ${watch.sbWinTrends.length > 0 ? `
-          <div style="margin-top:6px;">
-            <div style="font-size:0.68rem; font-weight:800; color:#94A3B8; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:2px;">SB Win</div>
-            ${watch.sbWinTrends.map(t => renderPriceWatchTrendRow(t, BOOK_DISPLAY_NAME[t.book] || t.book)).join('\n')}
+      return `
+      <div class="card" style="background:#0F172A; border:1px solid ${t.onBankroll ? 'rgba(16,185,129,0.45)' : '#1E293B'}; border-radius:10px; padding:14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+          <div>
+            <div style="font-weight:800; font-size:0.92rem; color:#F8FAFC;">#${escapeHtml(t.ticket_number)} &bull; BKR</div>
+            <div style="font-size:0.72rem; color:#94A3B8; margin-top:2px;">${(t.locked_legs || []).length} locked / ${t.total_legs} legs &bull; ${t.open_spots} open &bull; placed ${escapeHtml(String(t.placed || '').slice(0, 10))}</div>
           </div>
-        ` : ''}
-        ${watch.exactaRows.length > 0 ? `
-          <div style="margin-top:10px;">
-            <div style="font-size:0.68rem; font-weight:800; color:#94A3B8; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:2px;">Exacta Matchup (${watch.exactaRows.length} pairings, biggest movers first)</div>
-            <div style="max-height:260px; overflow-y:auto; padding-right:4px;">
-              ${exactaRowsHtml}
-            </div>
+          <div style="display:flex; flex-wrap:wrap; justify-content:flex-end; gap:4px; flex-shrink:0;">
+            ${t.onBankroll ? badge(`${escapeHtml(t.counts_toward_bankroll)} bankroll`, '#10B981', 'rgba(16,185,129,0.15)') : badge('off-bankroll', '#94A3B8', 'rgba(148,163,184,0.12)')}
+            ${badge('open', '#F59E0B', 'rgba(245,158,11,0.12)')}
           </div>
-        ` : ''}
-      </details>
-    `;
-  }
-
-  function renderFuturesPriceWatchSection(watchList) {
-    if (!watchList || watchList.length === 0) return '';
-    return `
-      <div class="tickets-section-header" style="margin-bottom:6px;">
-        <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
-          <span style="font-size:0.82rem; font-weight:800; letter-spacing:0.5px; color:#F8FAFC; text-transform:uppercase;">
-            \ud83d\udcc9 Price Watch
-          </span>
-          <span style="font-size:0.75rem; color:#94A3B8;">Monitor-only -- not positions. Tracks SB Win &amp; Exacta Matchup price history and flags a team once its price has dipped past its alert threshold.</span>
         </div>
+        <div style="display:flex; gap:14px; flex-wrap:wrap; font-size:0.78rem;">
+          <span style="color:#94A3B8;">Stake: <strong style="color:#F8FAFC;">${money(t.stake_usd)}</strong></span>
+          <span style="color:#94A3B8;">BKR odds: <strong style="color:#F8FAFC;">${escapeHtml(t.book_odds || '\u2014')}</strong></span>
+          <span style="color:#94A3B8;">BKR returns: <strong style="color:var(--accent-green);">${money(t.book_displayed_returns_usd)}</strong></span>
+        </div>
+        <div>${locked}${spots}</div>
+        ${planLine}
+        ${t.ledgerStatus ? `<div style="font-size:0.66rem; color:#64748B;">Ledger: ${escapeHtml(t.ledgerStatus)}${t.ledger_note ? ` &middot; ${escapeHtml(t.ledger_note)}` : ''}</div>` : '<div style="font-size:0.66rem; color:#64748B;">Ledger: not in the wager ledger (legacy open-spot file)</div>'}
+      </div>`;
+    }).join('\n');
+    return `
+      <div class="tickets-section-header" id="legacy-open-parlays-header" style="margin-top:18px; flex-direction:column; align-items:stretch; gap:4px;">
+        <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+          <span style="font-size:0.82rem; font-weight:800; letter-spacing:0.5px; color:#F8FAFC; text-transform:uppercase;">\ud83c\udf9f\ufe0f Legacy Open Parlays (${lp.tickets.length})</span>
+          <span style="font-size:0.78rem; color:#94A3B8;">Open spots: <strong style="color:#FBBF24;">${openSpots}</strong></span>
+          <span style="font-size:0.78rem; color:#94A3B8;">2026 bankroll: <strong style="color:#F8FAFC;">${money(sum(onB, 'stake_usd'))}</strong> &rarr; <strong style="color:var(--accent-green);">${money(sum(onB, 'book_displayed_returns_usd'))}</strong> (${onB.length})</span>
+          <span style="font-size:0.78rem; color:#94A3B8;">Off-bankroll: <strong style="color:#F8FAFC;">${money(sum(offB, 'stake_usd'))}</strong> &rarr; <strong style="color:#CBD5E1;">${money(sum(offB, 'book_displayed_returns_usd'))}</strong> (${offB.length})</span>
+        </div>
+        <div style="font-size:0.7rem; color:#64748B; margin-top:4px;">BKR open-bets screen verified live by Andy ${escapeHtml(verified)}. Returns are BKR's displayed figures. Planned fills from m7/LEGACY-PLAN.md (estimated prices; Andy places).${lp.planOrder ? ` Order: ${escapeHtml(lp.planOrder)}` : ''}</div>
       </div>
-      ${watchList.map(watch => renderFuturesPriceWatchTeam(watch)).join('\n')}
+      <div id="legacy-open-parlays-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:12px; margin-top:10px; margin-bottom:14px;">
+        ${cards}
+      </div>
     `;
   }
 
@@ -3863,7 +3737,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
             🏈 Fantasy Football (<span id="tab-fantasy-kicker-alert" style="color:#F59E0B; font-weight:800;">${fantasyData.leaguesNeedingKicker || 0} Drop Alerts</span>)
           </button>
           <button class="tab-btn" id="tab-btn-futures" onclick="showTab('futures')">
-            📈 Futures Portfolio (<span id="tab-futures-count">${futuresLive.length}</span> Active)
+            📈 Futures Portfolio (<span id="tab-futures-count">${futuresLive.length}</span> Active${legacyOpenParlays.tickets.length ? ` + ${legacyOpenParlays.tickets.length} Open Parlays` : ''})
           </button>
         </div>
       </div>
@@ -4846,10 +4720,8 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
       <div id="tab-futures-wrap" style="display:none;">
         <div class="filter-bar">
           <span>Season-Long Futures Portfolio:</span>
-          <span style="font-size:0.75rem; color:#94A3B8;">Not tied to any single game day -- these ride the whole season. Multiple tickets on the same future are grouped into one card.</span>
+          <span style="font-size:0.75rem; color:#94A3B8;">Not tied to any single game day -- these ride the whole season. Actual positions only. Multiple tickets on the same future are grouped into one card; legacy open-spot parlays are listed below the futures.</span>
         </div>
-
-        ${renderFuturesPriceWatchSection(futuresPriceWatchList)}
 
         <div class="tickets-section-header" id="futures-summary-header">
           <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
@@ -4869,6 +4741,8 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
         <div id="futures-empty" class="empty-slips-msg" style="display:${futuresLive.length === 0 ? 'block' : 'none'};">
           No active season-long futures on the board right now.
         </div>
+
+        ${renderLegacyOpenParlaysSection(legacyOpenParlays)}
 
         <div id="futures-resolved-section-wrap" style="display:${futuresResolved.length > 0 ? 'block' : 'none'};">
           <div class="cashed-divider-line">
