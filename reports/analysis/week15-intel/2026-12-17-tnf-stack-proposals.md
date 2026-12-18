@@ -26,3 +26,29 @@ Risk: 3 expert props have Herbert 218.5-222.5 OVER, and a two-score SF lead push
 | Keenan Allen o30.5 rec yds | AN -113 (BKR 36.5) | Ammirante, BettingPros, Prop Guru; season avg 48, L5 3/5 vs 36.5 |
 | George Kittle o53.5 rec yds | VSiN -114 (BKR 55.5) | VSiN + Erickson; season 8/13 over 55.5 |
 | Keaton Mitchell u8.5 rush yds | AN -118 | same as A; drop it here if A is placed (concentration) |
+
+## DKP ~20-1 stacks (Andy 4:14 PM: <=6 legs). Est = 1/product of no-vig BKR / DKP ATD % (DKP 1:20 PM capture); DKP's own price will run a bit lower. Verify lines in app.
+
+### DKP D (~20-1): SF blowout, McCaffrey carries it (+1876 fair est, ~5.1%)
+- SF spread  -10 (BKR -109; p~0.50)
+- Keaton Mitchell rush_yds under 7.5 (BKR -127; p~0.54)
+- Christian McCaffrey carries over 14.5 (BKR -111; p~0.51)
+- Christian McCaffrey anytime_td yes  (DKP 75%; p~0.75)
+- George Kittle anytime_td yes  (DKP 49%; p~0.49)
+- Model side (SF -10 S14 PLAY). Kittle TD overlaps Andy's DKP 8-pick Kittle exposure.
+
+### DKP E (~20-1): low-scoring grind (+1948 fair est, ~4.9%)
+- Game total under 51 (BKR -109; p~0.50)
+- Justin Herbert pass_td under 1.5 (BKR -170; p~0.61)
+- Keaton Mitchell rush_yds under 7.5 (BKR -127; p~0.54)
+- Brock Purdy pass_att under 30.5 (AN +100/-135; p~0.52)
+- Ladd McConkey receptions under 5.5 (BKR -140; p~0.57)
+- Fair total 48.8; Herbert TD over 2/12; McConkey 5.5 over 2/10. Concentration: more UNDER on top of BKR 743313788 (U51.5); Mitchell also in D.
+
+### DKP F (~20-1, hedge): LAC stays close, both offenses move (+2386 fair est, ~4.0%)
+- LAC spread  10 (BKR -107; p~0.50)
+- Keenan Allen rec_yds over 30.5 (AN -113 (BKR 36.5); p~0.60)
+- Omarion Hampton anytime_td yes  (DKP 46%; p~0.46)
+- George Kittle rec_yds over 53.5 (VSiN -114 (BKR 55.5); p~0.53)
+- Christian McCaffrey receptions over 3.5 (BKR -134; p~0.55)
+- CONTRARIAN to model (sharp/expert/podcast side LAC). Hedges Andy's SF -8 SGP. Not AI-backed on the side.

@@ -219,6 +219,177 @@
     }
    ],
    "created_at": "2026-12-18T00:05:14+00:00"
+  },
+  {
+   "id": "w15-tnf-dkp-D",
+   "title": "DKP D (~20-1): SF blowout, McCaffrey carries it",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/analysis/week15-intel/2026-12-17-tnf-stack-proposals.md",
+   "book": "DKP",
+   "price": "+1876 fair est",
+   "stake": 5,
+   "status": "proposed",
+   "note": "DKP off-bankroll. Model side (SF -10 S14 PLAY). Kittle TD overlaps Andy's DKP 8-pick Kittle exposure.",
+   "legs": [
+    {
+     "game": "SF @ LAC",
+     "kind": "spread",
+     "team": "SF",
+     "line": -10,
+     "price": "BKR -109"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Keaton Mitchell",
+     "key": "rush_yds",
+     "line": 7.5,
+     "dir": "under",
+     "price": "BKR -127"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Christian McCaffrey",
+     "key": "carries",
+     "line": 14.5,
+     "dir": "over",
+     "price": "BKR -111"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Christian McCaffrey",
+     "key": "anytime_td",
+     "dir": "yes",
+     "price": "DKP 75%"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "George Kittle",
+     "key": "anytime_td",
+     "dir": "yes",
+     "price": "DKP 49%"
+    }
+   ],
+   "created_at": "2026-12-18T00:15:28+00:00"
+  },
+  {
+   "id": "w15-tnf-dkp-E",
+   "title": "DKP E (~20-1): low-scoring grind",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/analysis/week15-intel/2026-12-17-tnf-stack-proposals.md",
+   "book": "DKP",
+   "price": "+1948 fair est",
+   "stake": 5,
+   "status": "proposed",
+   "note": "DKP off-bankroll. Fair total 48.8; Herbert TD over 2/12; McConkey 5.5 over 2/10. Concentration: more UNDER on top of BKR 743313788 (U51.5); Mitchell also in D.",
+   "legs": [
+    {
+     "game": "SF @ LAC",
+     "kind": "total",
+     "line": 51,
+     "dir": "under",
+     "price": "BKR -109"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Justin Herbert",
+     "key": "pass_td",
+     "line": 1.5,
+     "dir": "under",
+     "price": "BKR -170"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Keaton Mitchell",
+     "key": "rush_yds",
+     "line": 7.5,
+     "dir": "under",
+     "price": "BKR -127"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Brock Purdy",
+     "key": "pass_att",
+     "line": 30.5,
+     "dir": "under",
+     "price": "AN +100/-135"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Ladd McConkey",
+     "key": "receptions",
+     "line": 5.5,
+     "dir": "under",
+     "price": "BKR -140"
+    }
+   ],
+   "created_at": "2026-12-18T00:15:28+00:00"
+  },
+  {
+   "id": "w15-tnf-dkp-F",
+   "title": "DKP F (~20-1, hedge): LAC stays close, both offenses move",
+   "family": "prop_parlay",
+   "funding": "cash",
+   "source_doc": "reports/analysis/week15-intel/2026-12-17-tnf-stack-proposals.md",
+   "book": "DKP",
+   "price": "+2386 fair est",
+   "stake": 5,
+   "status": "proposed",
+   "note": "DKP off-bankroll. CONTRARIAN to model (sharp/expert/podcast side LAC). Hedges Andy's SF -8 SGP. Not AI-backed on the side.",
+   "legs": [
+    {
+     "game": "SF @ LAC",
+     "kind": "spread",
+     "team": "LAC",
+     "line": 10,
+     "price": "BKR -107"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Keenan Allen",
+     "key": "rec_yds",
+     "line": 30.5,
+     "dir": "over",
+     "price": "AN -113 (BKR 36.5)"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Omarion Hampton",
+     "key": "anytime_td",
+     "dir": "yes",
+     "price": "DKP 46%"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "George Kittle",
+     "key": "rec_yds",
+     "line": 53.5,
+     "dir": "over",
+     "price": "VSiN -114 (BKR 55.5)"
+    },
+    {
+     "game": "SF @ LAC",
+     "kind": "prop",
+     "player": "Christian McCaffrey",
+     "key": "receptions",
+     "line": 3.5,
+     "dir": "over",
+     "price": "BKR -134"
+    }
+   ],
+   "created_at": "2026-12-18T00:15:28+00:00"
   }
  ]
 }
