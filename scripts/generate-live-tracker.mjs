@@ -1585,7 +1585,14 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
     }).join('\n');
 
     return `
-      <div class="card" style="background:#0F172A; border:1px solid #1E293B; border-radius:10px; padding:14px; display:flex; flex-direction:column; gap:10px;">
+      <div class="card fut-sortable-card" draggable="true" data-fut-key="${escapeHtml(`${group.market}::${String(group.selection).toLowerCase().trim()}`)}" style="background:#0F172A; border:1px solid #1E293B; border-radius:10px; padding:14px; display:flex; flex-direction:column; gap:10px;">
+        <div class="fut-sort-bar" style="display:flex; align-items:center; gap:6px; font-size:0.7rem; color:#64748B; margin:-4px 0 -2px;">
+          <span class="fut-drag-handle" title="Drag to reorder" style="cursor:grab; font-size:0.9rem; color:#94A3B8; user-select:none;">&#10303;</span>
+          <button type="button" class="fut-move-btn" data-fut-move="up" title="Move up" style="background:#1E293B; color:#CBD5E1; border:1px solid #334155; border-radius:4px; font-size:0.66rem; padding:1px 6px; cursor:pointer;">&#9650;</button>
+          <button type="button" class="fut-move-btn" data-fut-move="down" title="Move down" style="background:#1E293B; color:#CBD5E1; border:1px solid #334155; border-radius:4px; font-size:0.66rem; padding:1px 6px; cursor:pointer;">&#9660;</button>
+          <button type="button" class="fut-move-btn fut-park-btn" data-fut-move="park" title="Park at the bottom (looks dead)" style="background:#1E293B; color:#CBD5E1; border:1px solid #334155; border-radius:4px; font-size:0.66rem; padding:1px 7px; cursor:pointer;">&#128164; Park</button>
+          <span class="fut-parked-tag" style="display:none; margin-left:auto; color:#94A3B8; font-weight:800; text-transform:uppercase; letter-spacing:0.4px;">Parked</span>
+        </div>
         <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
           <div>
             <div style="font-weight:800; font-size:0.92rem; color:#F8FAFC;">${group.selection}</div>
@@ -1624,7 +1631,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
               To-Win: <strong style="color:var(--accent-green);">$${b.activeToWin.toFixed(2)}</strong>
             </span>
           </summary>
-          <div class="cards-grid" style="margin-top:10px;">
+          <div class="cards-grid fut-sortable-grid" data-fut-section="futures-team-${idPrefix}-${b.teamAbbr || 'other'}" style="margin-top:10px;">
             ${b.groups.map(group => renderFuturesGroupCard(group)).join('\n')}
           </div>
         </details>
@@ -4734,6 +4741,10 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
           </div>
         </div>
 
+        <div style="display:flex; justify-content:flex-end; align-items:center; gap:10px; margin:6px 0 8px; font-size:0.7rem; color:#64748B;">
+          <span>Drag cards (or use &#9650; &#9660;) to reorder inside a team; &#128164; Park sends a dead-looking ticket to the bottom. Order is saved in this browser.</span>
+          <button type="button" id="fut-order-reset" style="background:#1E293B; color:#CBD5E1; border:1px solid #334155; border-radius:4px; font-size:0.68rem; padding:3px 8px; cursor:pointer;">&#8634; Reset order</button>
+        </div>
         <div id="futures-cards-grid">
           ${renderFuturesTeamSections(groupFuturesByTeam(futuresLive), 'live')}
         </div>
@@ -10183,6 +10194,89 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
       }
     }
 
+    // Futures cards: per-team manual order + park (saved in localStorage, keyed by team section).
+    function initFuturesSorting() {
+      var PREFIX = 'futOrder:';
+      function load(sec) { try { return JSON.parse(localStorage.getItem(PREFIX + sec) || 'null') || { order: [], parked: [] }; } catch (e) { return { order: [], parked: [] }; } }
+      function cards(grid) { return Array.prototype.slice.call(grid.querySelectorAll(':scope > .fut-sortable-card')); }
+      function styleParked(card, parked) {
+        card.classList.toggle('fut-parked', parked);
+        card.style.opacity = parked ? '0.45' : '';
+        var tag = card.querySelector('.fut-parked-tag'); if (tag) tag.style.display = parked ? 'inline' : 'none';
+        var btn = card.querySelector('.fut-park-btn'); if (btn) btn.innerHTML = parked ? '&#9889; Unpark' : '&#128164; Park';
+      }
+      function normalize(grid) {
+        // parked cards always sit below the active ones, keeping their relative order
+        cards(grid).filter(function (c) { return c.classList.contains('fut-parked'); }).forEach(function (c) { grid.appendChild(c); });
+      }
+      function save(grid) {
+        var cs = cards(grid);
+        var st = { order: cs.map(function (c) { return c.dataset.futKey; }),
+          parked: cs.filter(function (c) { return c.classList.contains('fut-parked'); }).map(function (c) { return c.dataset.futKey; }) };
+        try { localStorage.setItem(PREFIX + grid.dataset.futSection, JSON.stringify(st)); } catch (e) {}
+      }
+      function apply(grid) {
+        var st = load(grid.dataset.futSection);
+        var cs = cards(grid);
+        var rank = {}; st.order.forEach(function (k, i) { rank[k] = i; });
+        // cards not seen before keep their built position, after the saved ones
+        cs.map(function (c, i) { return { c: c, r: (c.dataset.futKey in rank) ? rank[c.dataset.futKey] : 100000 + i }; })
+          .sort(function (a, b) { return a.r - b.r; })
+          .forEach(function (x) { grid.appendChild(x.c); });
+        cs.forEach(function (c) { styleParked(c, st.parked.indexOf(c.dataset.futKey) !== -1); });
+        normalize(grid);
+      }
+      var grids = Array.prototype.slice.call(document.querySelectorAll('.fut-sortable-grid'));
+      grids.forEach(apply);
+      var dragging = null;
+      grids.forEach(function (grid) {
+        grid.addEventListener('click', function (e) {
+          var btn = e.target.closest('[data-fut-move]'); if (!btn) return;
+          var card = btn.closest('.fut-sortable-card'); if (!card || card.parentNode !== grid) return;
+          var mv = btn.getAttribute('data-fut-move');
+          if (mv === 'up' && card.previousElementSibling) grid.insertBefore(card, card.previousElementSibling);
+          else if (mv === 'down' && card.nextElementSibling) grid.insertBefore(card.nextElementSibling, card);
+          else if (mv === 'park') {
+            var parked = !card.classList.contains('fut-parked');
+            styleParked(card, parked);
+            if (parked) grid.appendChild(card);
+            else { var firstParked = grid.querySelector(':scope > .fut-parked'); grid.insertBefore(card, firstParked); }
+          }
+          // moving an active card into the parked zone (or a parked one above active) is undone by normalize
+          normalize(grid); save(grid);
+        });
+        grid.addEventListener('dragstart', function (e) {
+          var card = e.target.closest && e.target.closest('.fut-sortable-card');
+          if (!card || card.parentNode !== grid) return;
+          dragging = card; card.style.outline = '2px dashed #60A5FA';
+          try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', card.dataset.futKey); } catch (err) {}
+        });
+        grid.addEventListener('dragover', function (e) {
+          if (!dragging || dragging.parentNode !== grid) return;
+          e.preventDefault();
+          var over = e.target.closest && e.target.closest('.fut-sortable-card');
+          if (!over || over === dragging || over.parentNode !== grid) return;
+          var r = over.getBoundingClientRect();
+          var after = (e.clientY - r.top) > r.height / 2 || ((e.clientX - r.left) > r.width / 2 && Math.abs(e.clientY - (r.top + r.height / 2)) < r.height / 4);
+          grid.insertBefore(dragging, after ? over.nextElementSibling : over);
+        });
+        grid.addEventListener('drop', function (e) { if (dragging && dragging.parentNode === grid) e.preventDefault(); });
+        grid.addEventListener('dragend', function () {
+          if (!dragging) return;
+          dragging.style.outline = '';
+          var g = dragging.parentNode; dragging = null;
+          if (g && g.classList.contains('fut-sortable-grid')) { normalize(g); save(g); }
+        });
+      });
+      var reset = document.getElementById('fut-order-reset');
+      if (reset) reset.addEventListener('click', function () {
+        if (!confirm('Reset the saved futures card order and unpark every card?')) return;
+        try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf(PREFIX) === 0) localStorage.removeItem(k); }); } catch (e) {}
+        location.reload();
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', initFuturesSorting);
     document.addEventListener('DOMContentLoaded', loadState);
   </script>
   <!-- ADD NEW SLIP MODAL (SUNDAY & BEYOND) -->
