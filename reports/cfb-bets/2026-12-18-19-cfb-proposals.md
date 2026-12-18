@@ -48,3 +48,14 @@ Lines below are DK via ESPN API, captured 2026-12-17 18:04 PT (data/pickem/odds/
 - Exposure: 1 play now ($10) + at most 1 conditional ($10) — far inside R11-1 ($60/game).
 - Bowl Mania (other lane, not touched): monitor 12/17 18:04 flags #6 BYU now 48.3% and the re-run card picks Indiana — the 8 PM check-in owns that call.
 - Not logged to claude/recommendation-ledger-2026.md (needs Andy's OK).
+
+## Expert / podcast context (added 2026-12-17 ~19:10 PT; S6: context only, no lean or play changed)
+Source: Big Bets On Campus (Action Network: Stuckey, Collin Wilson, Calabrese, Nunn), Bowl Preview Part 1 (12/10: Boca, Gasparilla) and Part 2 (12/17: four CFP games), via Omny's published transcripts -> reports/cfb-bets/podcast-intel-20261217.md (speaker labels are generic; machine-picked lines). Sweep: SGP Boca pick-of-the-day (12/12) and SI/Clutch/therx previews checked too.
+| Game | What the experts said | vs our lean |
+|---|---|---|
+| UConn @ FAU | Split: one lays UConn (and a UConn RB over 100 rush yds), one likes UConn partly on FAU QB doubt, one takes FAU at home (unbeaten there). QB doubt is stale: Veltkamp "will play" per the 12/11 sweep and Fox player notes; SBD 12/17 lists only FAU's interim HC. | FAU +1.5 lean = 1 of 3; no total stance heard (our Under is a wind play) |
+| Cincinnati v Alabama | Split: one makes it ALA −20 at full strength and backs ALA; one likes running dogs with motivation edges / CIN ML. Opt-outs (Coleman-Williams, Z. Brown) discussed 12/10, before the later OL/RB news. | CIN lean = 1 of 2 |
+| Indiana @ BYU | Two hosts lean Under (plus first-half Under); two back BYU to win outright; Hoover/IU OL injuries cited. | Agrees: BYU +1.5, Under 43.5 |
+| Iowa @ Tennessee | Hosts love the Under / 1H Under (field position, FGs); one plays Iowa ML, one leans Iowa +points. | Side agrees (Iowa). **Total flag: experts Under vs our model-only Over 36.5 lean** (S6: expert totals are a flag; lean stays a no-bet LEAN) |
+| Boise St @ Texas | One plays Texas 1H; one passes on Boise; Boise RB health (exited two games injured) raised. | Our Boise +18.5 lean is against the only stated side |
+| Texas Tech @ Miami | One played Miami −6.5 pre-ruling ("Miami wins big"); one held TTU tickets from before the ruling; one picks TTU outright *assuming Castellanos plays*. Hosts disagree on the Castellanos-vs-Hammond spread gap. | Conditionals unchanged |

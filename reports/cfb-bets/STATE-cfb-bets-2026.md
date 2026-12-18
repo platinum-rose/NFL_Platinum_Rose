@@ -17,8 +17,14 @@ reports/cfb-bets/PROCESS-cfb-bets.md (monitor -> Massey json -> scripts/cfb-bets
 - LEANS: FAU +1.5 · CIN +16.5 / U54.5 · BYU +1.5 / U43.5 · IOWA +4 / O36.5 · BOISE +18.5 / O51.5.
 - Placed: NONE reported yet. Ledger: LOGGED as CFB-1 (Boca Under), CFB-2 (TTU-MIA conditional), CFB-3 (leans) in project doc claude/recommendation-ledger-2026.md + repo mirror docs/claude-project-dev/recommendation-ledger-2026.md (Andy OK 12/17). Future windows: log there without asking again.
 
+## Intel ingestion (set up 12/17 19:15 PT)
+- Podcasts: scripts/cfb-bets/cfb-podcast-sweep.mjs + config/cfb-podcast-sources.json (BBOC via Omny RSS + VTT transcripts; TCFE via Apple id, no transcripts -> Antigravity). Data data/podcasts-cfb/; report reports/cfb-bets/podcast-intel-20261217.md (run offline from firecrawl captures; Windows run needs network).
+- Antigravity: docs/antigravity/cfb-bowl-podcast-sweep-prompt-2026-12-17.md — NOT started; Andy kicks it off.
+- 12/18-19 context added to the proposals file: experts agree on BYU/Under and Iowa side; flag = Iowa-Tenn experts Under vs our model Over lean.
+
 ## Open items
 - Andy: say what he places (then update CFB-n status).
+- Optional: schedule the podcast sweep on Windows (like register-bowl-monitor.ps1) — needs Andy's OK.
 - Grade 12/18-19 from ESPN finals next session; then window 2 (12/20-12/23 bowls) via PROCESS.
 - BKR prices not captured (browser lane); Andy checks BKR vs the thresholds in the proposals file.
 - api.weather.gov / open-meteo blocked in VM and cloud shells; NWS pages read via firecrawl.
