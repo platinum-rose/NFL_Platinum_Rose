@@ -1,0 +1,24 @@
+# STATE — CFB bets lane 2026 (Claude Team 2) — rewritten 2026-12-17 18:40 PT
+Separate from Bowl Mania (reports/cfb-bowls/STATE-bowl-mania-2026.md): never edit that card or STATE from here.
+Repo branch claude/w5-prop-cards-2026-10-11 (shared). Commit named files with a temp index; never push.
+
+## Settings (Andy 12/17 18:05 PT)
+- 1u = $10, flat straight bets. Sides + totals only (no props, no parlays for now).
+- Books: BKR, BEO, DK, Kalshi (DKP/FDP only if they list CFB).
+- Bankroll: "depends on book" -> read as NFL rules: BKR/BEO/DK/Kalshi on the official 2026 bankroll; DKP/FDP off. AWAITING Andy's confirmation.
+- Rules ported: S14 (side PLAY = 2+ pt edge vs BKR), S22 (Under = wind 15+ km/h or named QB downgrade), C4 (no totals on shaky-QB game until final availability report), R11-1 ($60/game), S6 (experts/splits context only). Lane add: both ratings (FPI, Massey) must sit on the play's side of the line.
+
+## Process
+reports/cfb-bets/PROCESS-cfb-bets.md (monitor -> Massey json -> scripts/cfb-bets/cfb-fair-lines.mjs -> news -> NWS -> gates -> proposals file).
+
+## Window 1: 12/18-12/19 — reports/cfb-bets/2026-12-18-19-cfb-proposals.md (DK lines 12/17 18:04 PT)
+- PLAY: Boca Raton UNDER 69.5 (1u; 69+; wind gate; re-check NWS ~7 AM PT Fri).
+- CONDITIONAL TTU@MIA at the ~3:00 PM PT Sat availability report: Castellanos out -> UNDER 61.5 (60.5+); Castellanos in -> TTU +8.5 or better.
+- LEANS: FAU +1.5 · CIN +16.5 / U54.5 · BYU +1.5 / U43.5 · IOWA +4 / O36.5 · BOISE +18.5 / O51.5.
+- Placed: NONE reported yet. Ledger (claude/recommendation-ledger-2026.md): NOT logged — needs Andy's OK.
+
+## Open items
+- Andy: confirm bankroll mapping; say what he places; OK (or not) to log proposals to the recommendation ledger.
+- Grade 12/18-19 from ESPN finals next session; then window 2 (12/20-12/23 bowls) via PROCESS.
+- BKR prices not captured (browser lane); Andy checks BKR vs the thresholds in the proposals file.
+- api.weather.gov / open-meteo blocked in VM and cloud shells; NWS pages read via firecrawl.
