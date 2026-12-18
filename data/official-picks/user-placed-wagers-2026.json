@@ -81661,7 +81661,7 @@
     "promotion": "+10% profit boost (DKP combo boost)",
     "boost_pct": 10,
     "boost_included_in_payout": true,
-    "status": "PENDING",
+    "status": "SETTLED",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -81694,8 +81694,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 38,
+        "grading_note": "38 rec yds. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Ladd McConkey",
@@ -81714,8 +81715,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 3,
+        "grading_note": "3 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Omarion Hampton",
@@ -81734,8 +81736,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Kaelon Black",
@@ -81754,8 +81757,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 9,
+        "grading_note": "9 carries. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Brock Purdy",
@@ -81774,8 +81778,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 3,
+        "grading_note": "3 pass TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Justin Herbert",
@@ -81794,8 +81799,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 INT. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Deebo Samuel",
@@ -81814,8 +81820,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Oronde Gadsden II",
@@ -81834,10 +81841,16 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 7,
+        "grading_note": "7 rec yds. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       }
-    ]
+    ],
+    "result": "loss",
+    "profit_usd": -10.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T10:30:03Z",
+    "progress_notes": "SETTLED LOSS 2026-12-18 02:30 PT (mobile tracker ESPN grading): lost leg(s) George Kittle 50+ Receiving Yards; Ladd McConkey 4+ Receptions; Omarion Hampton Anytime TD Scorer; Justin Herbert 1+ Interceptions Thrown; Oronde Gadsden II Receiving Yards Over 7.5"
   },
   {
     "id": "bet_20261217_bkr_743313788_tnf_sgp2_sfm8_u51p5",
@@ -81881,7 +81894,7 @@
     "open_spot_rule": null,
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
+    "status": "SETTLED",
     "needs_confirmation": [
       "ownership assumed solo (Andy)",
       "R11-1: SF@LAC single-game cash $30 of $60 cap"
@@ -81902,11 +81915,12 @@
         "line": -8,
         "selection": "SF -8 Spread",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 1,
         "source": "Bookmaker",
         "key": "leg_bet_20261217_bkr_743313788_tnf_sgp2_sfm8_u51p5_1",
-        "actual_stat": null
+        "actual_stat": null,
+        "grading_note": "SF 31-21 · covering by 2. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -81922,13 +81936,19 @@
         "line": 51.5,
         "selection": "Under 51.5 Total Points",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "leg_num": 2,
         "source": "Bookmaker",
         "key": "leg_bet_20261217_bkr_743313788_tnf_sgp2_sfm8_u51p5_2",
-        "actual_stat": null
+        "actual_stat": 52,
+        "grading_note": "total 52. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       }
-    ]
+    ],
+    "result": "loss",
+    "profit_usd": -30.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T10:30:03Z",
+    "progress_notes": "SETTLED LOSS 2026-12-18 02:30 PT (mobile tracker ESPN grading): lost leg(s) Under 51.5 Total Points"
   },
   {
     "id": "bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec",
@@ -81972,7 +81992,7 @@
     "open_spot_rule": null,
     "bankroll_exempt": false,
     "bankroll_exempt_reason": null,
-    "status": "PENDING",
+    "status": "SETTLED",
     "needs_confirmation": [
       "ownership assumed solo (Andy)",
       "placed_at approximate (~4:15 PM PT); slip Accepted Date shows 12/18 (server UTC)",
@@ -81995,11 +82015,12 @@
         "line": 0.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 1,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_1",
-        "actual_stat": null
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -82015,11 +82036,12 @@
         "line": 49.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "leg_num": 2,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_2",
-        "actual_stat": null
+        "actual_stat": 38,
+        "grading_note": "38 rec yds. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -82035,11 +82057,12 @@
         "line": 3.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 3,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_3",
-        "actual_stat": null
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -82055,11 +82078,12 @@
         "line": 0.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 4,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_4",
-        "actual_stat": null
+        "actual_stat": 1,
+        "grading_note": "1 sacks. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -82075,11 +82099,12 @@
         "line": 0.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "leg_num": 5,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_5",
-        "actual_stat": null
+        "actual_stat": 0,
+        "grading_note": "0 INT. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -82095,11 +82120,12 @@
         "line": 0.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 6,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_6",
-        "actual_stat": null
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -82115,11 +82141,12 @@
         "line": 0.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "LOST",
         "leg_num": 7,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_7",
-        "actual_stat": null
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "game": "SF @ LAC",
@@ -82135,13 +82162,19 @@
         "line": 1.5,
         "direction": "over",
         "price": null,
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 8,
         "source": "BetOnline",
         "key": "leg_bet_20261217_beo_1024925807_tnf_sgp8_kittletd_kittle50_deebo4rec_bosasack_herbertint_cmctd_hamptontd_hampton2rec_8",
-        "actual_stat": null
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       }
-    ]
+    ],
+    "result": "loss",
+    "profit_usd": -10.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T10:30:03Z",
+    "progress_notes": "SETTLED LOSS 2026-12-18 02:30 PT (mobile tracker ESPN grading): lost leg(s) George Kittle 50+ Receiving Yards; Justin Herbert Over 0.5 Pass Interceptions; Omarion Hampton 1+ Touchdowns"
   },
   {
     "id": "bet_20261217_dkp_7pick_w15tnf_black20ry_herbert210_deebo3rec_mcconkey50_mcconkeytd_kittletd_cmctd",
@@ -82184,7 +82217,7 @@
     "promotion": "+10% profit boost (DKP combo boost)",
     "boost_pct": 10,
     "boost_included_in_payout": true,
-    "status": "PENDING",
+    "status": "SETTLED",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -82217,8 +82250,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 31,
+        "grading_note": "31 rush yds. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Justin Herbert",
@@ -82237,8 +82271,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 291,
+        "grading_note": "291 pass yds. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Deebo Samuel",
@@ -82257,8 +82292,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Ladd McConkey",
@@ -82277,8 +82313,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 33,
+        "grading_note": "33 rec yds. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Ladd McConkey",
@@ -82297,8 +82334,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "George Kittle",
@@ -82317,8 +82355,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Christian McCaffrey",
@@ -82337,10 +82376,16 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       }
-    ]
+    ],
+    "result": "loss",
+    "profit_usd": -9.97,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T10:30:03Z",
+    "progress_notes": "SETTLED LOSS 2026-12-18 02:30 PT (mobile tracker ESPN grading): lost leg(s) Ladd McConkey 50+ Receiving Yards; Ladd McConkey Anytime TD Scorer"
   },
   {
     "id": "bet_20261217_dkp_6pick_w15tnf_kallen3rec_deebo3rec_hampton2rec_deebotd_hamptontd_purdy2td",
@@ -82383,7 +82428,7 @@
     "promotion": null,
     "boost_pct": null,
     "boost_included_in_payout": false,
-    "status": "PENDING",
+    "status": "SETTLED",
     "is_split": false,
     "split_partner": null,
     "split_designation": null,
@@ -82416,8 +82461,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 2,
+        "grading_note": "2 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Deebo Samuel",
@@ -82436,8 +82482,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Omarion Hampton",
@@ -82456,8 +82503,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Deebo Samuel",
@@ -82476,8 +82524,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Omarion Hampton",
@@ -82496,8 +82545,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Brock Purdy",
@@ -82516,10 +82566,16 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Predictions",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 3,
+        "grading_note": "3 pass TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       }
-    ]
+    ],
+    "result": "loss",
+    "profit_usd": -10.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T10:30:03Z",
+    "progress_notes": "SETTLED LOSS 2026-12-18 02:30 PT (mobile tracker ESPN grading): lost leg(s) Keenan Allen 3+ Receptions; Deebo Samuel Anytime TD Scorer; Omarion Hampton Anytime TD Scorer"
   },
   {
     "date": "2026-12-17",
@@ -82537,7 +82593,7 @@
     },
     "is_split": false,
     "split_partner": null,
-    "status": "PENDING",
+    "status": "SETTLED",
     "funding_type": "cash",
     "is_promo_credit": false,
     "bankroll_exempt": true,
@@ -82582,8 +82638,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Pick6",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 291,
+        "grading_note": "291 pass yds. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "George Kittle",
@@ -82602,8 +82659,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Pick6",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 1,
+        "grading_note": "1 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Ladd McConkey",
@@ -82622,8 +82680,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Pick6",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Cameron Dicker",
@@ -82642,8 +82701,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Pick6",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 FG. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Keenan Allen",
@@ -82662,8 +82722,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Pick6",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 2,
+        "grading_note": "2 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Deebo Samuel",
@@ -82682,8 +82743,9 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Pick6",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "WON",
+        "actual_stat": 4,
+        "grading_note": "4 rec. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       },
       {
         "player": "Mike Evans",
@@ -82702,14 +82764,20 @@
         "game_start": "12/17/2026 @ 5:15 PM",
         "source": "DraftKings Pick6",
         "price": null,
-        "status": "PENDING",
-        "actual_stat": null
+        "status": "LOST",
+        "actual_stat": 0,
+        "grading_note": "0 TD. ESPN 401873124, mobile-tracker grading 2026-12-18 02:30 PT"
       }
     ],
     "result_detail": "6/7 flex payout: Pick6 Win - Minimum Payout $21.34 (ID F3B38FB3-4B44-5C0A-9284-8432D11C6B69) + Extra Contest Prizes $20.38 (ID EC35FA89-A30E-5250-0CC4-6C9C9E4D4106), credited 11/29 8:58 PM PT",
     "promotion": "50% Winnings Boost (Pick6 entry)",
     "boost_pct": 50,
-    "boost_included_in_payout": true
+    "boost_included_in_payout": true,
+    "result": "loss",
+    "profit_usd": -10.0,
+    "settled_payout_usd": 0,
+    "graded_at": "2026-12-18T10:30:03Z",
+    "progress_notes": "SETTLED LOSS 2026-12-18 02:30 PT (mobile tracker ESPN grading): lost leg(s) L. McConkey MORE 0.5 Rush+Rec TD (1.6x); C. Dicker MORE 0.5 FGM (0.6x); K. Allen MORE 2.5 Rec (0.7x); M. Evans MORE 0.5 Rush+Rec TD (1.4x)"
   },
   {
     "id": "bet_20261217_bkr_743319332_wknd_hedge_sea1hml_cincaro54_gbml_larml_detp4p5_lacp11p5_open2",
@@ -82877,11 +82945,12 @@
         "line": 11.5,
         "selection": "LAC +11.5 Spread (placed live)",
         "price": "-114",
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 6,
         "source": "Bookmaker",
         "key": "leg_bet_20261217_bkr_743319332_wknd_hedge_sea1hml_cincaro54_gbml_larml_detp4p5_lacp11p5_open2_6",
-        "actual_stat": null
+        "actual_stat": "LAC -10",
+        "grading_note": "SF 31, LAC 21 (SF by 10). ESPN 401873124, graded 2026-12-18 13:05 PT (Claude Team 2, W15 TNF settlement)"
       },
       {
         "leg_num": 7,
@@ -82911,7 +82980,8 @@
         "approved_at": "2026-12-17T18:05:00-08:00",
         "reason": "Intended exception: futures-hedge parlay (regular season merged with futures-portfolio focus)"
       }
-    ]
+    ],
+    "progress_notes": "| 2026-12-18 13:05 PT: SF@LAC leg WON (SF 31, LAC 21 (SF by 10)); ticket stays PENDING (weekend legs + 2 open spots)."
   },
   {
     "id": "bet_20261217_bkr_743308668_wknd_hedge_seaml_gbml_larml_detp4p5_sfm8_open2",
@@ -83056,11 +83126,12 @@
         "line": -8,
         "selection": "SF -8 Spread",
         "price": "-131",
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 5,
         "source": "Bookmaker",
         "key": "leg_bet_20261217_bkr_743308668_wknd_hedge_seaml_gbml_larml_detp4p5_sfm8_open2_5",
-        "actual_stat": null
+        "actual_stat": "SF +10",
+        "grading_note": "SF 31, LAC 21 (SF by 10). ESPN 401873124, graded 2026-12-18 13:05 PT (Claude Team 2, W15 TNF settlement)"
       },
       {
         "leg_num": 6,
@@ -83090,7 +83161,8 @@
         "approved_at": "2026-12-17T18:05:00-08:00",
         "reason": "Intended exception: futures-hedge parlay (regular season merged with futures-portfolio focus)"
       }
-    ]
+    ],
+    "progress_notes": "| 2026-12-18 13:05 PT: SF@LAC leg WON (SF 31, LAC 21 (SF by 10)); ticket stays PENDING (weekend legs + 2 open spots)."
   },
   {
     "id": "bet_20261217_bkr_743308713_wknd_hedge_sfm8_seam9p5_detp4p5_larml_gbml_open2",
@@ -83155,11 +83227,12 @@
         "line": -8,
         "selection": "SF -8 Spread",
         "price": "-131",
-        "status": "PENDING",
+        "status": "WON",
         "leg_num": 1,
         "source": "Bookmaker",
         "key": "leg_bet_20261217_bkr_743308713_wknd_hedge_sfm8_seam9p5_detp4p5_larml_gbml_open2_1",
-        "actual_stat": null
+        "actual_stat": "SF +10",
+        "grading_note": "SF 31, LAC 21 (SF by 10). ESPN 401873124, graded 2026-12-18 13:05 PT (Claude Team 2, W15 TNF settlement)"
       },
       {
         "game": "SEA @ PHI",
@@ -83269,6 +83342,328 @@
         "approved_at": "2026-12-17T18:05:00-08:00",
         "reason": "Intended exception: futures-hedge parlay (regular season merged with futures-portfolio focus)"
       }
-    ]
+    ],
+    "progress_notes": "| 2026-12-18 13:05 PT: SF@LAC leg WON (SF 31, LAC 21 (SF by 10)); ticket stays PENDING (weekend legs + 2 open spots)."
+  },
+  {
+    "id": "bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1",
+    "ticket_number": "743331813",
+    "book_ticket_number": "743331813",
+    "placed_at": "2026-12-18T07:30:00-08:00",
+    "date": "2026-12-18",
+    "recorded_at": "2026-12-18T15:45:00Z",
+    "season": 2026,
+    "week": 15,
+    "game": "Multi (5 CFB + 1 NFL + 1 open spot)",
+    "game_title": "BKR weekend parlay: UConn@FAU u70 / BYU ML / Alabama -14 / Texas Tech +8.5 / Boise St +19.5 / SEA ML + 1 open spot",
+    "book": "Bookmaker",
+    "book_source": "Slip text pasted by Andy (chat 2026-12-18 7:35 AM PT, Claude Team 2)",
+    "ticket_type": "7 Leg Parlay (1 open spot)",
+    "category": "Parlay",
+    "funding_type": "cash",
+    "is_promo_credit": false,
+    "owner": "Andy",
+    "ownership_type": "solo",
+    "bankroll_owner": "Andy",
+    "ownership_shares": {
+      "Andy": 1,
+      "Amanda": 0,
+      "Alejandro": 0
+    },
+    "is_split": false,
+    "split_partner": null,
+    "cash_risk_usd": 10.0,
+    "andy_cash_risk_usd": 10.0,
+    "stake_usd": 10.0,
+    "units": 1.0,
+    "odds_american": "+4508",
+    "odds_decimal": 46.08,
+    "odds_source": "slip: stake $10, win $450.79, returns $460.79 (open spot priced at BKR default -110; 6 locked legs = 24.14x)",
+    "promotion": null,
+    "potential_payout_usd": 460.79,
+    "potential_profit_usd": 450.79,
+    "locked_multiplier": 46.08,
+    "open_spots": 1,
+    "open_spot_rule": "Fill the open spot before its game (Andy; fill TBD)",
+    "bankroll_exempt": false,
+    "bankroll_exempt_reason": null,
+    "status": "PENDING",
+    "needs_confirmation": [
+      "ownership assumed solo (Andy)",
+      "placed_at approximate (before the 8:00 AM PT Boca Raton Bowl kickoff; slip pasted 7:35 AM)",
+      "R12-1: 7+ leg cash ticket at $10 - W15 already has 3 BKR 7+ leg weekend tickets logged as intended exceptions; exception for this one too?",
+      "R13-3 (CFB fair 12/17 21:54): Alabama -14 and Texas Tech +8.5 match model lean; BYU ML is against the composite lean (Indiana by 1.7, LEAN, ratings split); UConn@FAU Under 70 not model-backed (Massey 69; no wind/QB flag); Boise St +19.5 has no model row",
+      "mixed CFB + NFL ticket: counts against the official 2026 bankroll (BKR cash)"
+    ],
+    "card_section": "W15 weekend - official BKR play (Andy): CFB bowls/CFP + SEA ML",
+    "legs": [
+      {
+        "leg_num": 1,
+        "game": "UConn @ FAU (CFB)",
+        "game_id": "cfb_2026_401874405",
+        "kickoff_utc": "2026-12-18T16:00:00.000Z",
+        "game_start": "12/18/2026 @ 8:00 AM (BKR slip 8:15 AM)",
+        "player": null,
+        "team": null,
+        "opponent": null,
+        "market": "total",
+        "target_stat": "total_points",
+        "direction": "under",
+        "line": 70,
+        "selection": "Under 70 Total Points",
+        "price": "-115",
+        "status": "WON",
+        "source": "Bookmaker",
+        "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_1",
+        "actual_stat": "59",
+        "sport": "CFB",
+        "event": "Boca Raton Bowl",
+        "grading_note": "UConn 42, FAU 17 (total 59). ESPN 401874405 Boca Raton Bowl, final 12/18, graded 2026-12-18 13:05 PT (Claude Team 2, W15 TNF settlement)"
+      },
+      {
+        "leg_num": 2,
+        "game": "Indiana @ BYU (CFB)",
+        "game_id": "cfb_2026_401874295",
+        "kickoff_utc": "2026-12-19T01:00:00.000Z",
+        "game_start": "12/18/2026 @ 5:00 PM (BKR slip 5:15 PM)",
+        "player": null,
+        "team": "BYU",
+        "opponent": "Indiana",
+        "market": "moneyline",
+        "target_stat": "moneyline",
+        "direction": "win",
+        "line": null,
+        "selection": "BYU Money Line",
+        "price": "-105",
+        "status": "PENDING",
+        "source": "Bookmaker",
+        "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_2",
+        "actual_stat": null,
+        "sport": "CFB",
+        "event": "CFP First Round"
+      },
+      {
+        "leg_num": 3,
+        "game": "Cincinnati @ Alabama (CFB)",
+        "game_id": "cfb_2026_401874406",
+        "kickoff_utc": "2026-12-18T19:30:00.000Z",
+        "game_start": "12/18/2026 @ 11:30 AM (BKR slip 11:45 AM)",
+        "player": null,
+        "team": "Alabama",
+        "opponent": "Cincinnati",
+        "market": "spread",
+        "target_stat": "spread",
+        "direction": "cover",
+        "line": -14,
+        "selection": "Alabama -14",
+        "price": "-130",
+        "status": "PENDING",
+        "source": "Bookmaker",
+        "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_3",
+        "actual_stat": null,
+        "sport": "CFB",
+        "event": "Gasparilla Bowl"
+      },
+      {
+        "leg_num": 4,
+        "game": "Texas Tech @ Miami (CFB)",
+        "game_id": "cfb_2026_401874298",
+        "kickoff_utc": "2026-12-20T00:30:00.000Z",
+        "game_start": "12/19/2026 @ 4:30 PM",
+        "player": null,
+        "team": "Texas Tech",
+        "opponent": "Miami",
+        "market": "spread",
+        "target_stat": "spread",
+        "direction": "cover",
+        "line": 8.5,
+        "selection": "Texas Tech +8.5",
+        "price": "-128",
+        "status": "PENDING",
+        "source": "Bookmaker",
+        "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_4",
+        "actual_stat": null,
+        "sport": "CFB",
+        "event": "CFP First Round"
+      },
+      {
+        "leg_num": 5,
+        "game": "Boise State @ Texas (CFB)",
+        "game_id": "cfb_2026_401874297",
+        "kickoff_utc": "2026-12-19T20:30:00.000Z",
+        "game_start": "12/19/2026 @ 12:30 PM",
+        "player": null,
+        "team": "Boise State",
+        "opponent": "Texas",
+        "market": "spread",
+        "target_stat": "spread",
+        "direction": "cover",
+        "line": 19.5,
+        "selection": "Boise State +19.5",
+        "price": "-127",
+        "status": "PENDING",
+        "source": "Bookmaker",
+        "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_5",
+        "actual_stat": null,
+        "sport": "CFB",
+        "event": "CFP First Round"
+      },
+      {
+        "leg_num": 6,
+        "game": "SEA @ PHI",
+        "game_id": "nfl_2026_2_w15_SEA_at_PHI",
+        "kickoff_utc": "2026-12-19T22:00:00.000Z",
+        "game_start": "12/19/2026 @ 2:00 PM",
+        "player": null,
+        "team": "SEA",
+        "opponent": "PHI",
+        "market": "moneyline",
+        "target_stat": "moneyline",
+        "direction": "win",
+        "line": null,
+        "selection": "SEA Money Line",
+        "price": "-575",
+        "status": "PENDING",
+        "source": "Bookmaker",
+        "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_6",
+        "actual_stat": null
+      },
+      {
+        "leg_num": 7,
+        "game": "TBD (W15 weekend)",
+        "market": "open_slot",
+        "selection": "1 OPEN SPOT",
+        "line": null,
+        "price": "-110 (Default)",
+        "status": "OPEN",
+        "key": "leg_bet_20261218_bkr_743331813_wknd_conn_fau_u70_byuml_alam14_ttp8p5_boisep19p5_seaml_open1_7"
+      }
+    ],
+    "progress_notes": "| 2026-12-18 13:05 PT: UConn@FAU u70 WON (59); 4 CFB legs + SEA ML + 1 open spot still live."
+  },
+  {
+    "id": "bet_20261218_dkp_3pick_cfb_conn_fau_u72p5_alam13p5_byup3p5_boost20",
+    "ticket_number": null,
+    "book_ticket_number": null,
+    "placed_at": "2026-12-18T08:01:00-08:00",
+    "date": "2026-12-18",
+    "recorded_at": "2026-12-18T16:05:00Z",
+    "season": 2026,
+    "week": 15,
+    "game": "Multi (3 CFB)",
+    "game_title": "DKP 3-pick CFB combo: UConn@FAU u72.5 / Alabama -13.5 / BYU +3.5 (20% All Sport Profit Boost)",
+    "book": "DraftKings Predictions",
+    "book_source": "DKP 'Order Successful' screen pasted by Andy 2026-12-18 8:02 AM PT",
+    "ticket_type": "3 Pick Combo Contract (Event Trading)",
+    "category": "Prop/Prediction Market",
+    "funding_type": "cash",
+    "is_promo_credit": false,
+    "owner": "Andy",
+    "ownership_type": "solo",
+    "bankroll_owner": "Andy",
+    "ownership_shares": {
+      "Andy": 1,
+      "Amanda": 0,
+      "Alejandro": 0
+    },
+    "andy_cash_risk_usd": 9.87,
+    "alejandro_cash_risk_usd": 0,
+    "amanda_cash_risk_usd": 0,
+    "cash_risk_usd": 9.87,
+    "stake_usd": 9.87,
+    "fee_usd": null,
+    "odds_american": "+415",
+    "odds_decimal": 5.15,
+    "odds_source": "DKP slip: total $9.87, payout $44.00 -> $50.83 with 20% All Sport Profit Boost (21% implied)",
+    "base_payout_usd": 44.0,
+    "potential_payout_usd": 50.83,
+    "potential_profit_usd": 40.96,
+    "displayed_probability_pct": 21.0,
+    "promotion": "20% All Sport Profit Boost",
+    "boost_pct": 20,
+    "boost_included_in_payout": true,
+    "status": "PENDING",
+    "is_split": false,
+    "split_partner": null,
+    "split_designation": null,
+    "split_type": null,
+    "split_count": null,
+    "split_details": null,
+    "bankroll_exempt": true,
+    "bankroll_exempt_reason": "DKP order after the Nov. 29, 2026, 8:56 p.m. PT cash-window cutoff: off the official bankroll.",
+    "needs_confirmation": [
+      "order id not shown",
+      "placed ~8:01 AM PT; UConn@FAU kickoff 8:00 AM PT (ESPN) - leg 1 may have been bought at/after kick"
+    ],
+    "card_section": "W15 weekend - solo DKP CFB 3-pick (Andy)",
+    "external_url": null,
+    "payout_status": null,
+    "legs": [
+      {
+        "player": null,
+        "team": null,
+        "opponent": null,
+        "market": "total",
+        "target_stat": "total_points",
+        "direction": "under",
+        "line": 72.5,
+        "selection": "Under 72.5 Alternate Total Points",
+        "leg_num": 1,
+        "key": "leg_bet_20261218_dkp_3pick_cfb_conn_fau_u72p5_alam13p5_byup3p5_boost20_1",
+        "game": "UConn @ FAU (CFB)",
+        "game_id": "cfb_2026_401874405",
+        "kickoff_utc": "2026-12-18T16:00:00.000Z",
+        "game_start": "12/18/2026 @ 8:00 AM",
+        "source": "DraftKings Predictions",
+        "price": null,
+        "status": "WON",
+        "actual_stat": "59",
+        "sport": "CFB",
+        "grading_note": "UConn 42, FAU 17 (total 59). ESPN 401874405 Boca Raton Bowl, final 12/18, graded 2026-12-18 13:05 PT (Claude Team 2, W15 TNF settlement)"
+      },
+      {
+        "player": null,
+        "team": "Alabama",
+        "opponent": "Cincinnati",
+        "market": "spread",
+        "target_stat": "spread",
+        "direction": "cover",
+        "line": -13.5,
+        "selection": "Alabama -13.5 Alternate Spread",
+        "leg_num": 2,
+        "key": "leg_bet_20261218_dkp_3pick_cfb_conn_fau_u72p5_alam13p5_byup3p5_boost20_2",
+        "game": "Cincinnati @ Alabama (CFB)",
+        "game_id": "cfb_2026_401874406",
+        "kickoff_utc": "2026-12-18T19:30:00.000Z",
+        "game_start": "12/18/2026 @ 11:30 AM",
+        "source": "DraftKings Predictions",
+        "price": null,
+        "status": "PENDING",
+        "actual_stat": null,
+        "sport": "CFB"
+      },
+      {
+        "player": null,
+        "team": "BYU",
+        "opponent": "Indiana",
+        "market": "spread",
+        "target_stat": "spread",
+        "direction": "cover",
+        "line": 3.5,
+        "selection": "BYU +3.5 Alternate Spread",
+        "leg_num": 3,
+        "key": "leg_bet_20261218_dkp_3pick_cfb_conn_fau_u72p5_alam13p5_byup3p5_boost20_3",
+        "game": "Indiana @ BYU (CFB)",
+        "game_id": "cfb_2026_401874295",
+        "kickoff_utc": "2026-12-19T01:00:00.000Z",
+        "game_start": "12/18/2026 @ 5:00 PM",
+        "source": "DraftKings Predictions",
+        "price": null,
+        "status": "PENDING",
+        "actual_stat": null,
+        "sport": "CFB"
+      }
+    ],
+    "progress_notes": "| 2026-12-18 13:05 PT: UConn@FAU u72.5 WON (59); ALA -13.5 (in progress) + BYU +3.5 pending."
   }
 ]
