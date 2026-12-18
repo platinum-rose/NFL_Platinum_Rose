@@ -42,7 +42,7 @@ Sources: ESPN `data/research-intel/source-evidence/espn-status-w15-thu1551.json`
 - **Pick'em SF vs SEA confidence:** DK no-vig now SEA 83.2% (SEA -11.5 / 38.5, -650/+473) vs SF 81.2% (SF -9.5). The market gap grew from 0.3 to 2.0 pts after the SF move. Fair: SF -13.5 vs SEA -12.6 (model +0.9 to SF). A 50/50 market/model blend still puts SEA higher (SEA ~-12.1 vs SF ~-11.5). **Recommendation: keep the card as is, SEA 15 / SF 14** (duma 2 runs the market strategy). Flip to SF 15 only if you want to follow the model over the market. The SF slot locks at 5:15 PM kickoff.
 
 ## Inactives + tiebreaker re-check (Thu 4:40 PM PT; espn-status-w15-thu1640.json, dk-lines-2026-12-17-1640.json)
-- Deebo Samuel and Mike Evans no longer on the ESPN injury list -> ACTIVE (Andy also saw active reports 4:00 PM). OUT: SF CB Deommodore Lenoir; LAC RB Kimani Vidal, LB Daiyan Henley, CB Isas Waxter.
+- Deebo Samuel and Mike Evans no longer on the ESPN injury list -> ACTIVE (Andy also saw active reports 4:00 PM). OUT: SF Rourke, Kareem, Lenoir, Cooks, Cowing, Cruz (inactives per 3:51 PM close-out); LAC RB Kimani Vidal, LB Daiyan Henley, CB Isas Waxter.
 - DK SF -10 -> -9.5 (some books still -10), total 50.5 (over juice -114 -> -117). Fair SF -13.5 / 48.8 -> edge 4.0 vs DK -9.5.
 - Tiebreaker 2 FINAL: MOST = SF 30.0 implied (BUF 29.75, CIN 29.5; fair SF 31.3 vs BUF/CIN ~28.3). FEWEST = NE 13.5 (tie with PHI 13.5; fair NE 13.3 vs PHI 13.8; MIA 14.5 next).
 - Placed on TNF (ledger): BKR 743313788 SF -8 / U51.5 $30; BEO 1024925807 8-leg $10; DKP 8-pick $10 (off-bankroll). SF@LAC single-game cash $40 of $60. Proposals A-F: 2026-12-17-tnf-stack-proposals.md.
