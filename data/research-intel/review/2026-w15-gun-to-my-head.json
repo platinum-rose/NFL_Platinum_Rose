@@ -2,8 +2,8 @@
  "schema": "gun_to_my_head_v1",
  "season": 2026,
  "week": 15,
- "as_of": "2026-12-19T00:21:29-08:00",
- "generated_at": "2026-12-19T00:21:29-08:00",
+ "as_of": "2026-12-19T00:35:27-08:00",
+ "generated_at": "2026-12-19T00:35:27-08:00",
  "spec": "docs/specs/GUN_TO_MY_HEAD_PICKS_SPEC.md",
  "label": "Lean \u00b7 No Platinum Rose endorsement",
  "official_gate": {
@@ -20,8 +20,8 @@
   "beo": "data/generated/props/betonline-live-2026-12-18-week15.json"
  },
  "tier_counts": {
-  "Official pick": 7,
-  "Lean": 22,
+  "Official pick": 5,
+  "Lean": 24,
   "Thin lean": 1
  },
  "calls": [
@@ -104,15 +104,15 @@
    "tier": "Lean",
    "call": "Over 39",
    "books": [
-    "BKR Over 39 (-108)"
+    "BKR Over 39 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 39,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.516,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN Over at 39-39.5; flips to Under lean at 40.5+",
    "tips": [],
@@ -257,15 +257,15 @@
    "tier": "Lean",
    "call": "WAS -5",
    "books": [
-    "BKR WAS -5 (-108)"
+    "BKR WAS -5 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": -5,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.507,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN at any number; PLAY only at WAS -3 or better; at -5.5 lean moves to ATL +5.5",
    "tips": [],
@@ -309,15 +309,15 @@
    "tier": "Lean",
    "call": "Under 41.5",
    "books": [
-    "BKR Under 41.5 (-108)"
+    "BKR Under 41.5 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 41.5,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.515,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN to 41; no edge at 40.5; flips to Over lean at 39.5. Not a PLAY: wind 13.4 km/h (<15) and Dalton downgrade priced before AN open",
    "tips": [],
@@ -359,15 +359,15 @@
    "tier": "Lean",
    "call": "PIT -2.5",
    "books": [
-    "BKR PIT -2.5 (-113)"
+    "BKR PIT -2.5 (-115)"
    ],
    "best": {
     "book": "BKR",
     "line": -2.5,
-    "price": -113
+    "price": -115
    },
    "sim_p": 0.525,
-   "break_even": 0.5305164319248826,
+   "break_even": 0.5348837209302326,
    "sim_at": null,
    "holds_to": "LEAN to PIT -3 (-120); flips to BAL LEAN at PIT -3.5; PLAY unreachable (needs ~PIT pk)",
    "tips": [],
@@ -391,7 +391,7 @@
    "home": "PIT",
    "kickoff_utc": "2026-12-20T18:00:00.000Z",
    "market": "total",
-   "endorsed": true,
+   "endorsed": false,
    "execution_eligible": false,
    "conditions": [
     "Boswell inactive -> spread to neutral/BAL lean; Under firmer",
@@ -400,32 +400,33 @@
    ],
    "families": {},
    "evidence_direction": null,
-   "evidence_tier": "Strong lean",
-   "n_for": 6,
+   "evidence_tier": "Lean",
+   "n_for": 7,
    "n_against": 1,
-   "official": "Platinum Rose pick (synthesis PLAY)",
+   "official": "Synthesis LEAN: not elevated",
    "official_conflict": null,
    "supercontest": null,
    "call_direction": "Under",
-   "tier": "Official pick",
+   "tier": "Lean",
    "call": "Under 39",
    "books": [
-    "BKR Under 39 (-103)"
+    "BKR Under 39 (-105)"
    ],
    "best": {
     "book": "BKR",
     "line": 39,
-    "price": -103
+    "price": -105
    },
    "sim_p": 0.518,
-   "break_even": 0.5073891625615764,
+   "break_even": 0.5121951219512195,
    "sim_at": null,
    "holds_to": "PLAY to u38.5 (-110); LEAN at 38 or lower, or if Sunday sustained wind forecast < 15 km/h",
    "tips": [],
    "best_case": {},
    "note": "Fair 38.25; edge 0.75 pt.",
    "for": [
-    "Wind gate re-checked Open-Meteo refresh 2026-12-19T02:56Z (data/research-intel/review/2026-w15-weather-venue.json): 18.4 km/h, gusts 45 (moderate); S22 Under PLAY holds",
+    "Saturday check: Sunday sustained-wind forecast fell to 13.7 km/h (Open-Meteo 08:18Z, Sat 12:18 AM PT), and this pick's own condition says LEAN if the Sunday forecast is under 15 km/h; re-check in the Saturday delta (back to PLAY at 15+ km/h; backup QBs Brissett/Rudolph still favour the Under)",
+    "Wind gate re-checked Open-Meteo refresh 2026-12-19T08:18Z (Sat 12:18 AM PT): 13.7 km/h, gusts 36 (down from 18.4; below the 15 km/h gate)",
     "Weather gate met: wind 18.2 km/h sustained, gusts 47.2 km/h, 43F, open-air [data/research-intel/review/2026-w15-weather-venue.json 01:53Z]",
     "Two backup QBs (Brissett, Rudolph) [scratch/w15-qb-confirmations-1218.md]",
     "PIT offense 31st pts/drive last 3 wks, RZ TD 36%; BAL 1.20 pts/drive vs winning teams (31st) [dossiers; Hribar worksheet 12/16]",
@@ -435,7 +436,7 @@
    "against": [
     "Both secondaries depleted (BAL 2 CB out, PIT 3 CB + S Elliott), Hendrickson out, teams co-lead NFL in 50+ yd plays; model fair 41.4; BAL 20 giveaways -> short fields; gust forecasts noisy."
    ],
-   "why": "Synthesis PLAY (news); fair 38.25, edge 0.75."
+   "why": "Synthesis LEAN (news); fair 38.25, edge 0.75."
   },
   {
    "id": "gtmh-w15-CIN@CAR-side",
@@ -463,15 +464,15 @@
    "tier": "Lean",
    "call": "CAR +3",
    "books": [
-    "BKR CAR +3 (+103)"
+    "BKR CAR +3 (+101)"
    ],
    "best": {
     "book": "BKR",
     "line": 3.0,
-    "price": 103
+    "price": 101
    },
    "sim_p": 0.497,
-   "break_even": 0.4926108374384236,
+   "break_even": 0.49751243781094534,
    "sim_at": null,
    "holds_to": "LEAN at CAR +3 to about -110; coin flip at +2.5; firms at +3.5 (about 53% raw); PLAY only at about CAR +6.5",
    "tips": [],
@@ -495,7 +496,7 @@
    "home": "CAR",
    "kickoff_utc": "2026-12-20T18:00:00.000Z",
    "market": "total",
-   "endorsed": true,
+   "endorsed": false,
    "execution_eligible": false,
    "conditions": [
     "Horn activated/active -> CAR +0.3; firms CAR and Under leans",
@@ -504,31 +505,32 @@
    ],
    "families": {},
    "evidence_direction": null,
-   "evidence_tier": "Strong lean",
-   "n_for": 5,
+   "evidence_tier": "Lean",
+   "n_for": 6,
    "n_against": 1,
-   "official": "Platinum Rose pick (synthesis PLAY)",
+   "official": "Synthesis LEAN: not elevated",
    "official_conflict": null,
    "supercontest": null,
    "call_direction": "Under",
-   "tier": "Official pick",
+   "tier": "Lean",
    "call": "Under 56",
    "books": [
-    "BKR Under 56 (-116)"
+    "BKR Under 56 (-118)"
    ],
    "best": {
     "book": "BKR",
     "line": 56.0,
-    "price": -116
+    "price": -118
    },
    "sim_p": 0.525,
-   "break_even": 0.5370370370370371,
+   "break_even": 0.5412844036697247,
    "sim_at": null,
    "holds_to": "PLAY at 56 or higher at -116 or better; LEAN at 55.5 or if the forecast falls under 15 km/h",
    "tips": [],
    "best_case": {},
    "note": "Fair 55.5; edge 0.5 pt.",
    "for": [
+    "Saturday reprice: Under 56 now -118 on the public Bookmaker board, past its own PLAY limit (-116 or better), so LEAN; back to PLAY if -116 or better returns (wind 18.5 km/h still meets the gate)",
     "Wind gate (S22) now met: sustained 16.9 km/h, gusts 31 at kickoff (Open-Meteo refresh 2026-12-19T02:56Z (data/research-intel/review/2026-w15-weather-venue.json)); the sides synthesis named 15+ km/h as its Under PLAY trigger. Thin: fair 55.5, edge 0.5",
     "Total moved 52.5 (AN open) to 56 (+3.5); BKR now shades the Under (o +100 / u -116), so the market treats 56 as the ceiling",
     "Waller (CAR leading TE) doubtful; Horn/Ekwonu possible returns strengthen CAR pass D/protection vs the injury-driven Over narrative [panthers.com REG-15]",
@@ -538,7 +540,7 @@
    "against": [
     "Both offenses top-8 EPA; benign weather (51F, 0% precip); CAR home games 6-0 to the Over; CAR LB corps and secondary depleted; a 31-28 type game clears 56; the Under carries a -116 tax."
    ],
-   "why": "Synthesis PLAY (news); fair 55.5, edge 0.5."
+   "why": "Synthesis LEAN (news); fair 55.5, edge 0.5."
   },
   {
    "id": "gtmh-w15-CLE@NYG-side",
@@ -566,15 +568,15 @@
    "tier": "Lean",
    "call": "CLE +3",
    "books": [
-    "BKR CLE +3 (-114)"
+    "BKR CLE +3 (-116)"
    ],
    "best": {
     "book": "BKR",
     "line": 3,
-    "price": -114
+    "price": -116
    },
    "sim_p": 0.531,
-   "break_even": 0.5327102803738317,
+   "break_even": 0.5370370370370371,
    "sim_at": null,
    "holds_to": "PLAY at CLE +3.5 (<= -115); LEAN at +3 and +2.5; at -114 shrunk prob 53.1% ~ breakeven 53.3% excl push, prefer -110 or better / contest line",
    "tips": [],
@@ -618,15 +620,15 @@
    "tier": "Lean",
    "call": "Under 41",
    "books": [
-    "BKR Under 41 (-103)"
+    "BKR Under 41 (-105)"
    ],
    "best": {
     "book": "BKR",
     "line": 41,
-    "price": -103
+    "price": -105
    },
    "sim_p": 0.51,
-   "break_even": 0.5073891625615764,
+   "break_even": 0.5121951219512195,
    "sim_at": null,
    "holds_to": "LEAN to 40.5; at 40 or lower coin flip; PLAY only if kickoff forecast sustained wind >= 15 km/h",
    "tips": [],
@@ -670,15 +672,15 @@
    "tier": "Lean",
    "call": "TEN +1",
    "books": [
-    "BKR TEN +1 (-107)"
+    "BKR TEN +1 (-109)"
    ],
    "best": {
     "book": "BKR",
     "line": 1.0,
-    "price": -107
+    "price": -109
    },
    "sim_p": 0.504,
-   "break_even": 0.5169082125603864,
+   "break_even": 0.5215311004784688,
    "sim_at": null,
    "holds_to": "LEAN at TEN +1 or better; flips to LEAN IND at pick'em; PLAY only at TEN +3",
    "tips": [],
@@ -720,15 +722,15 @@
    "tier": "Lean",
    "call": "Under 48",
    "books": [
-    "BKR Under 48 (-113)"
+    "BKR Under 48 (-115)"
    ],
    "best": {
     "book": "BKR",
     "line": 48,
-    "price": -113
+    "price": -115
    },
    "sim_p": 0.5,
-   "break_even": 0.5305164319248826,
+   "break_even": 0.5348837209302326,
    "sim_at": null,
    "holds_to": "LEAN at 48 or higher; no play under 47.5",
    "tips": [],
@@ -768,15 +770,15 @@
    "tier": "Official pick",
    "call": "JAX +4",
    "books": [
-    "BKR JAX +4 (-106)"
+    "BKR JAX +4 (-108)"
    ],
    "best": {
     "book": "BKR",
     "line": 4.0,
-    "price": -106
+    "price": -108
    },
    "sim_p": 0.525,
-   "break_even": 0.5145631067961165,
+   "break_even": 0.5192307692307692,
    "sim_at": null,
    "holds_to": "PLAY at JAX +4 or better (BetOnline +4.5 -115 qualifies); LEAN at +3.5",
    "tips": [],
@@ -819,15 +821,15 @@
    "tier": "Lean",
    "call": "Under 40",
    "books": [
-    "BKR Under 40 (-108)"
+    "BKR Under 40 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 40.0,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.516,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN at any number; strengthens at 41+; ~zero edge at 38.5 or lower",
    "tips": [],
@@ -869,15 +871,15 @@
    "tier": "Lean",
    "call": "MIA +14",
    "books": [
-    "BKR MIA +14 (-108)"
+    "BKR MIA +14 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 14,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.506,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN at MIA +14 only; PLAY requires MIA +15.5 or better (not offered); at +13.5 coin flip",
    "tips": [],
@@ -919,22 +921,22 @@
    "tier": "Official pick",
    "call": "Under 42.5",
    "books": [
-    "BKR Under 42.5 (-113)"
+    "BKR Under 42.5 (-115)"
    ],
    "best": {
     "book": "BKR",
     "line": 42.5,
-    "price": -113
+    "price": -115
    },
    "sim_p": 0.521,
-   "break_even": 0.5305164319248826,
+   "break_even": 0.5348837209302326,
    "sim_at": null,
    "holds_to": "PLAY to 42 -115; LEAN at 41.5 or lower or if forecast wind < 15 km/h",
    "tips": [],
    "best_case": {},
    "note": "Fair 41.5; edge 1.0 pt.",
    "for": [
-    "Wind gate re-checked Open-Meteo refresh 2026-12-19T02:56Z (data/research-intel/review/2026-w15-weather-venue.json): 25.0 km/h, gusts 51 (now HIGH, up from 19 km/h); S22 Under PLAY holds",
+    "Wind gate re-checked Open-Meteo refresh 2026-12-19T08:18Z (Sat 12:18 AM PT): 22.1 km/h, gusts 50 (HIGH); S22 Under PLAY holds",
     "Under PLAY wind gate met: 19.2 km/h sustained, 35.3 km/h gusts, 38F at open-air Lambeau [data/research-intel/review/2026-w15-weather-venue.json 2026-12-19T01:53Z]",
     "Market drifted toward Under: 42.5 unchanged from AN open, Under now -113",
     "Thin price edge (~1 prob pt over no-vig 51.1%); model fair total 43.1 is not a reason and points Over"
@@ -970,15 +972,15 @@
    "tier": "Lean",
    "call": "TB -6.5",
    "books": [
-    "BKR TB -6.5 (-110)"
+    "BKR TB -6.5 (-112)"
    ],
    "best": {
     "book": "BKR",
     "line": -6.5,
-    "price": -110
+    "price": -112
    },
    "sim_p": 0.53,
-   "break_even": 0.5238095238095238,
+   "break_even": 0.5283018867924528,
    "sim_at": null,
    "holds_to": "PLAY only at TB -4.5 or shorter; LEAN TB through -8; neutral -8.5; NO lean at -9+",
    "tips": [],
@@ -1022,15 +1024,15 @@
    "tier": "Lean",
    "call": "Under 43",
    "books": [
-    "BKR Under 43 (-113)"
+    "BKR Under 43 (-115)"
    ],
    "best": {
     "book": "BKR",
     "line": 43,
-    "price": -113
+    "price": -115
    },
    "sim_p": 0.521,
-   "break_even": 0.5305164319248826,
+   "break_even": 0.5348837209302326,
    "sim_at": null,
    "holds_to": "LEAN Under at 43+; neutral 42; Over lean at 41.5 or lower; PLAY review only if wind 15+ km/h",
    "tips": [],
@@ -1073,15 +1075,15 @@
    "tier": "Lean",
    "call": "ARI +5.5",
    "books": [
-    "BKR ARI +5.5 (-106)"
+    "BKR ARI +5.5 (-108)"
    ],
    "best": {
     "book": "BKR",
     "line": 5.5,
-    "price": -106
+    "price": -108
    },
    "sim_p": 0.505,
-   "break_even": 0.5145631067961165,
+   "break_even": 0.5192307692307692,
    "sim_at": null,
    "holds_to": "LEAN at ARI +5.5 or better; PLAY only at ARI +7.5; neutral +5; flips to NYJ at +4.5",
    "tips": [],
@@ -1123,15 +1125,15 @@
    "tier": "Lean",
    "call": "Over 43.5",
    "books": [
-    "BKR Over 43.5 (-107)"
+    "BKR Over 43.5 (-109)"
    ],
    "best": {
     "book": "BKR",
     "line": 43.5,
-    "price": -107
+    "price": -109
    },
    "sim_p": 0.534,
-   "break_even": 0.5169082125603864,
+   "break_even": 0.5215311004784688,
    "sim_at": null,
    "holds_to": "LEAN to 44; neutral 44.5-45; Under lean at 45.5+",
    "tips": [],
@@ -1173,15 +1175,15 @@
    "tier": "Lean",
    "call": "LAR -3",
    "books": [
-    "BKR LAR -3 (-122)"
+    "BKR LAR -3 (-124)"
    ],
    "best": {
     "book": "BKR",
     "line": -3,
-    "price": -122
+    "price": -124
    },
    "sim_p": 0.537,
-   "break_even": 0.5495495495495495,
+   "break_even": 0.5535714285714286,
    "sim_at": null,
    "holds_to": "LEAN at -3/-3.5; no PLAY on current info (needs 2.0 pts on script AND adjusted fair, i.e. LAR -2 or better); price acceptable at -3 -115 or better / -3.5 -105; flips to DAL at -4.5 or worse",
    "tips": [],
@@ -1224,15 +1226,15 @@
    "tier": "Lean",
    "call": "Under 51.5",
    "books": [
-    "BKR Under 51.5 (-108)"
+    "BKR Under 51.5 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 51.5,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.515,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN at 51.5; PLAY only on named trigger (Stafford downgrade/limited); fades below 50; consider Over at 49.5 or lower",
    "tips": [],
@@ -1275,15 +1277,15 @@
    "tier": "Lean",
    "call": "LV +7",
    "books": [
-    "BKR LV +7 (-108)"
+    "BKR LV +7 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 7.0,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.515,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN at LV +7 (to -115); no edge at +6.5; PLAY only at LV +8.5 or better",
    "tips": [],
@@ -1327,15 +1329,15 @@
    "tier": "Lean",
    "call": "Over 45",
    "books": [
-    "BKR Over 45 (-108)"
+    "BKR Over 45 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 45.0,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.516,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "LEAN to o45.5; no lean at 46+; no PLAY trigger (no qualifying non-model Over reason)",
    "tips": [],
@@ -1378,15 +1380,15 @@
    "tier": "Lean",
    "call": "DET +4.5",
    "books": [
-    "BKR DET +4.5 (-108)"
+    "BKR DET +4.5 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 4.5,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.527,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "PLAY at DET +5.5 or better; LEAN at +4.5/+4; thin LEAN at +3.5",
    "tips": [],
@@ -1429,15 +1431,15 @@
    "tier": "Lean",
    "call": "Under 45",
    "books": [
-    "BKR Under 45 (-114)"
+    "BKR Under 45 (-116)"
    ],
    "best": {
     "book": "BKR",
     "line": 45,
-    "price": -114
+    "price": -116
    },
    "sim_p": 0.522,
-   "break_even": 0.5327102803738317,
+   "break_even": 0.5370370370370371,
    "sim_at": null,
    "holds_to": "LEAN only (dome, no QB downgrade => no Under PLAY path); price best at u45.5 or u45 -110 or better; -114 exceeds shrunk prob",
    "tips": [],
@@ -1479,15 +1481,15 @@
    "tier": "Lean",
    "call": "KC -11",
    "books": [
-    "BKR KC -11 (-103)"
+    "BKR KC -11 (-105)"
    ],
    "best": {
     "book": "BKR",
     "line": -11,
-    "price": -103
+    "price": -105
    },
    "sim_p": 0.517,
-   "break_even": 0.5073891625615764,
+   "break_even": 0.5121951219512195,
    "sim_at": null,
    "holds_to": "LEAN at any price while DeVito starts; PLAY if Behren Morton named starter and KC <= -11.5 (Morton fair -13.75, edge 2.75)",
    "tips": [],
@@ -1531,22 +1533,22 @@
    "tier": "Official pick",
    "call": "Under 37",
    "books": [
-    "BKR Under 37 (-104)"
+    "BKR Under 37 (-106)"
    ],
    "best": {
     "book": "BKR",
     "line": 37,
-    "price": -104
+    "price": -106
    },
    "sim_p": 0.511,
-   "break_even": 0.5098039215686274,
+   "break_even": 0.5145631067961165,
    "sim_at": null,
    "holds_to": "PLAY at 37 to -110; LEAN at 36.5 or lower, or if Monday forecast < 24 km/h sustained wind",
    "tips": [],
    "best_case": {},
    "note": "Fair 36.0; edge 1.0 pt.",
    "for": [
-    "Wind gate re-checked Open-Meteo refresh 2026-12-19T02:56Z (data/research-intel/review/2026-w15-weather-venue.json): 37.7 km/h, gusts 73 (HIGH); S22 Under PLAY holds",
+    "Wind gate re-checked Open-Meteo refresh 2026-12-19T08:18Z (Sat 12:18 AM PT): 36.3 km/h, gusts 75 (HIGH); S22 Under PLAY holds",
     "S22 Under gate met: Open-Meteo best_match/GFS 37.7 km/h sustained, gusts 71 at kickoff hour; ECMWF 27.4 km/h, gusts 55 (pulled ~6:30 PM PT 12/18; packet 37.7/73.4) [data/research-intel/review/2026-w15-weather-venue.json; api.open-meteo.com]",
     "Wind-adjusted view 36.0 = model base 40 minus ~3-3.5 wind minus Morton-risk weight",
     "Named QB downgrade risk: DeVito Q (chest/ribs) -> rookie Behren Morton if out [qb_operator_notes]",
