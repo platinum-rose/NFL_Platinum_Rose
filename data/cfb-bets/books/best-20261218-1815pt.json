@@ -1,0 +1,170 @@
+{
+ "built_pt": "20261218-1815pt",
+ "snapshot": "data\\pickem\\odds\\monitor\\espn-api-20261218-1705pt.json",
+ "fair": "data/cfb-bets/fair-20261218-1820.json",
+ "books": {
+  "bkr": "data/cfb-bets/books/bkr-20261218-1814pt.txt"
+ },
+ "kalshi": "data\\cfb-bets\\kalshi\\kalshi-20261218-1519pt.json",
+ "rows": [
+  {
+   "espn_id": "401874296",
+   "game": "Iowa @ Tennessee",
+   "quotes": [
+    {
+     "book": "DK",
+     "home": -4,
+     "total": 36.5
+    },
+    {
+     "book": "Bovada",
+     "home": -4,
+     "total": 36.5
+    },
+    {
+     "book": "BKR",
+     "home": -4,
+     "home_px": -103,
+     "away_px": -113,
+     "total": 37,
+     "over_px": -104,
+     "under_px": -112
+    },
+    {
+     "book": "Kalshi",
+     "home": -3.5,
+     "total": 36.5,
+     "note": "rung nearest 50c (Kalshi has no single line; see kalshi-latest.md for prices)"
+    }
+   ],
+   "best_home": {
+    "book": "Kalshi",
+    "line": -3.5
+   },
+   "best_away": {
+    "book": "DK",
+    "line": 4
+   },
+   "best_over": {
+    "book": "DK",
+    "total": 36.5
+   },
+   "best_under": {
+    "book": "BKR",
+    "total": 37
+   },
+   "model_side": "Iowa",
+   "composite_home_margin": 3.91,
+   "s14_ref_book": "BKR",
+   "s14_edge_vs_ref": 0.09,
+   "edge_at_best_number": 0.09,
+   "gate_fair": "LEAN"
+  },
+  {
+   "espn_id": "401874297",
+   "game": "Boise St @ Texas",
+   "quotes": [
+    {
+     "book": "DK",
+     "home": -17.5,
+     "total": 51.5
+    },
+    {
+     "book": "Bovada",
+     "home": -17.5,
+     "total": 51
+    },
+    {
+     "book": "BKR",
+     "home": -18,
+     "home_px": -106,
+     "away_px": -110,
+     "total": 51.5,
+     "over_px": -107,
+     "under_px": -109
+    },
+    {
+     "book": "Kalshi",
+     "home": -17.5,
+     "total": 51.5,
+     "note": "rung nearest 50c (Kalshi has no single line; see kalshi-latest.md for prices)"
+    }
+   ],
+   "best_home": {
+    "book": "DK",
+    "line": -17.5
+   },
+   "best_away": {
+    "book": "BKR",
+    "line": 18
+   },
+   "best_over": {
+    "book": "Bovada",
+    "total": 51
+   },
+   "best_under": {
+    "book": "DK",
+    "total": 51.5
+   },
+   "model_side": "Texas",
+   "composite_home_margin": 18.39,
+   "s14_ref_book": "BKR",
+   "s14_edge_vs_ref": 0.39,
+   "edge_at_best_number": 0.89,
+   "gate_fair": "LEAN"
+  },
+  {
+   "espn_id": "401874298",
+   "game": "Texas Tech @ Miami",
+   "quotes": [
+    {
+     "book": "DK",
+     "home": -7.5,
+     "total": 63.5
+    },
+    {
+     "book": "Bovada",
+     "home": -7,
+     "total": 64
+    },
+    {
+     "book": "BKR",
+     "home": -8,
+     "home_px": -108,
+     "away_px": -108,
+     "total": 63,
+     "over_px": -108,
+     "under_px": -108
+    },
+    {
+     "book": "Kalshi",
+     "home": -7.5,
+     "total": 63.5,
+     "note": "rung nearest 50c (Kalshi has no single line; see kalshi-latest.md for prices)"
+    }
+   ],
+   "best_home": {
+    "book": "Bovada",
+    "line": -7
+   },
+   "best_away": {
+    "book": "BKR",
+    "line": 8
+   },
+   "best_over": {
+    "book": "BKR",
+    "total": 63
+   },
+   "best_under": {
+    "book": "Bovada",
+    "total": 64
+   },
+   "model_side": "Texas Tech",
+   "composite_home_margin": 5.74,
+   "s14_ref_book": "BKR",
+   "s14_edge_vs_ref": 2.26,
+   "edge_at_best_number": 2.26,
+   "gate_fair": "LEAN"
+  }
+ ]
+}

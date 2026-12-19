@@ -1,6 +1,6 @@
 // node scripts/cfb-bets/test-cfb-book-prices.mjs — fixture tests for the BKR/BEO text parser (layouts are assumed; re-check on first live capture).
 import assert from 'node:assert/strict';
-import { parseBookText, num } from './cfb-book-prices.mjs';
+import { parseBookText, parseBkrBoard, num } from './cfb-book-prices.mjs';
 const team = (name, display, short, keys) => ({ name, display, short, keys });
 const games = [
   { espn_id: '1', home: team('Florida Atlantic', 'Florida Atlantic Owls', 'FAU', ['floridaatlantic', 'fau']), away: team('UConn', 'UConn Huskies', 'UConn', ['uconn', 'huskies']) },
@@ -18,4 +18,9 @@ const B = `College Football\nTexas Tech Red Raiders +8.5 -110 O 61.5 -110 +265\n
 const b = parseBookText(B, games);
 assert.deepEqual([b['2'].away.spread, b['2'].away.ml, b['2'].home.spread, b['2'].home.ml, b['2'].total, b['2'].under_px], [8.5, 265, -8.5, -335, 61.5, -110]);
 assert.equal(b['1'], undefined);
+// Layout C: real Bookmaker board (2026-12-18 capture): names first, then ML/ML/Ov/Un/spread/spread; live rows carry scores.
+const C = `Dec 18\nLIVE\n2nd Quarter\n+17 Props\nMiami\n21\nTexas Tech\n7\n+16\n-281\n+215\nOv 58\n-122\nUn 58\n-105\n-7\n+100\n+7\n-127\nDec 21\nUConn\nFlorida Atlantic\n+12\n-120\n+100\nOv 69.5\n-110\nUn 69.5\n-110\n-1.5\n-110\n+1.5\n-110\n`;
+const c = parseBkrBoard(C, games);
+assert.deepEqual([c['2'].home.spread, c['2'].home.spread_px, c['2'].away.spread, c['2'].away.ml, c['2'].total, c['2'].live], [-7, 100, 7, 215, 58, true]);
+assert.deepEqual([c['1'].away.spread, c['1'].home.spread, c['1'].home.ml, c['1'].over_px, c['1'].total, c['1'].live], [-1.5, 1.5, 100, -110, 69.5, false]);
 console.log('cfb-book-prices parser: all fixture tests pass');

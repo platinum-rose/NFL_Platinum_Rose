@@ -70,6 +70,29 @@ export function parseBookText(text, games) {
   return out;
 }
 
+/** Bookmaker board layout (captured 2026-12-18 from be.bookmaker.eu sportsbook): two team-name lines (live games put a score
+ *  line after each name), then [+N props], ML1, ML2, "Ov N", price, "Un N", price, spread1, price1, spread2, price2. */
+export function parseBkrBoard(text, games) {
+  const L = text.replace(/\u00a0/g, ' ').split(/\r?\n/).map(x => x.trim()).filter(Boolean);
+  const sideOf = (name) => { for (const g of games) for (const side of ['home', 'away']) { const t = g[side]; const n = normT(name.replace(/\bFlorida$/, '')); const c = [t.display, t.name, t.short, ...(t.keys || [])].filter(Boolean).map(normT).filter(k => k.length >= 3); if (c.some(k => n === k || (n.length >= 4 && k === n))) return { id: g.espn_id, side }; } return null; };
+  const out = {};
+  for (let i = 0; i < L.length - 3; i++) {
+    const a = sideOf(L[i]); if (!a) continue;
+    let j = i + 1; if (/^\d{1,3}$/.test(L[j])) j++;
+    const b = sideOf(L[j] || ''); if (!b || b.id !== a.id || b.side === a.side) continue;
+    j++; if (/^\d{1,3}$/.test(L[j])) j++;
+    const t = L.slice(j, j + 12); let k = 0; if (/^\+\d{1,3}$/.test(t[0]) && /^([+-]\d{3,5}|EV)$/i.test(t[1] || '')) k = 1;
+    const ml1 = price(t[k]), ml2 = price(t[k + 1]);
+    const ov = (t[k + 2] || '').match(/^Ov\s+(\d+(?:\.5|½)?)$/i), un = (t[k + 4] || '').match(/^Un\s+(\d+(?:\.5|½)?)$/i);
+    const s1 = t[k + 6], p1 = price(t[k + 7]), s2 = t[k + 8], p2 = price(t[k + 9]);
+    const r = out[a.id] = { home: {}, away: {}, total: ov ? num(ov[1]) : un ? num(un[1]) : null, over_px: ov ? price(t[k + 3]) : null, under_px: un ? price(t[k + 5]) : null, live: /^\d{1,3}$/.test(L[i + 1]) };
+    r[a.side] = { ml: ml1, spread: /^[+-]?\d|^pk$/i.test(s1 || '') ? num(s1) : null, spread_px: p1 };
+    r[b.side] = { ml: ml2, spread: /^[+-]?\d|^pk$/i.test(s2 || '') ? num(s2) : null, spread_px: p2 };
+    i = j + k + 9;
+  }
+  return out;
+}
+
 async function main() {
   const from = arg('from'), to = arg('to');
   if (!from || !to) { console.error('need --from and --to'); process.exit(1); }
@@ -82,7 +105,7 @@ async function main() {
   if (stdinBook) { const t = fs.readFileSync(0, 'utf8'); const f = path.join(BOOKS, `${stdinBook}-${stamp}.txt`); fs.writeFileSync(f, t); argv.push(`--${stdinBook}`, f); }
   const bookFile = (b) => arg(b) || (newest(BOOKS, new RegExp(`^${b}-\\d{8}-\\d{4}pt\\.txt$`)) ? path.join(BOOKS, newest(BOOKS, new RegExp(`^${b}-\\d{8}-\\d{4}pt\\.txt$`))) : null);
   const parsed = {};
-  for (const b of ['bkr', 'beo']) { const f = bookFile(b); if (f) parsed[b] = { file: f, lines: parseBookText(fs.readFileSync(f, 'utf8'), games) }; }
+  for (const b of ['bkr', 'beo']) { const f = bookFile(b); if (!f) continue; const txt = fs.readFileSync(f, 'utf8'); const board = /\nOv \d/.test(txt) ? parseBkrBoard(txt, games) : {}; parsed[b] = { file: f, lines: Object.keys(board).length ? board : parseBookText(txt, games) }; }
   const fairPath = arg('fair'); const fair = fairPath ? Object.fromEntries(JSON.parse(fs.readFileSync(fairPath, 'utf8')).rows.map(r => [String(r.espn_id), r])) : {};
   const cfbdPath = arg('cfbd'); const cfbd = cfbdPath ? Object.fromEntries(JSON.parse(fs.readFileSync(cfbdPath, 'utf8')).rows.map(r => [String(r.espn_id), r])) : {};
   const kPath = arg('kalshi', newest('data/cfb-bets/kalshi', /^kalshi-.*\.json$/) ? path.join('data/cfb-bets/kalshi', newest('data/cfb-bets/kalshi', /^kalshi-.*\.json$/)) : null);
