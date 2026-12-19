@@ -2,8 +2,8 @@
  "schema": "gun_to_my_head_v1",
  "season": 2026,
  "week": 15,
- "as_of": "2026-12-18T19:48:35-08:00",
- "generated_at": "2026-12-18T19:48:35-08:00",
+ "as_of": "2026-12-19T00:21:29-08:00",
+ "generated_at": "2026-12-19T00:21:29-08:00",
  "spec": "docs/specs/GUN_TO_MY_HEAD_PICKS_SPEC.md",
  "label": "Lean \u00b7 No Platinum Rose endorsement",
  "official_gate": {
@@ -21,7 +21,8 @@
  },
  "tier_counts": {
   "Official pick": 7,
-  "Lean": 23
+  "Lean": 22,
+  "Thin lean": 1
  },
  "calls": [
   {
@@ -41,7 +42,7 @@
    "families": {},
    "evidence_direction": null,
    "evidence_tier": "Strong lean",
-   "n_for": 5,
+   "n_for": 6,
    "n_against": 1,
    "official": "Platinum Rose pick (synthesis PLAY)",
    "official_conflict": null,
@@ -50,15 +51,15 @@
    "tier": "Official pick",
    "call": "SEA -11",
    "books": [
-    "BKR SEA -11 (-107)"
+    "BKR SEA -11 (-115)"
    ],
    "best": {
     "book": "BKR",
     "line": -11,
-    "price": -107
+    "price": -115
    },
    "sim_p": 0.524,
-   "break_even": 0.5169082125603864,
+   "break_even": 0.5348837209302326,
    "sim_at": null,
    "holds_to": "PLAY at SEA -11 only (edge 1.6 at -11.5 = LEAN); thin and model-only",
    "tips": [],
@@ -66,6 +67,7 @@
    "note": "Fair SEA -13.1; edge 2.1 pt.",
    "for": [
     "fri3 fair lines: the stale \"CARRIED: Darnold\" -1.0 ADJ was removed (Darnold says his rib is completely healed; not on the W15 injury report; ESPN qb_flag ok), so fair SEA -13.1 vs BKR -11 = 2.1-pt edge (S14 PLAY, thin)",
+    "Saturday check: line still -11, price -107 to -115 (public Bookmaker board, page updated Fri 9:59 PM PT, checked Sat 12:19 AM PT); PLAY holds at -11",
     "Fair-lines model PHI +13.7 (fair +12.6, edge 1.6); my view SEA -13 after 0.7 low-total compression trim -> fair -12.0, edge 1.0 (<2.0 = LEAN)",
     "SEA def EPA #3 vs PHI off EPA #31 with Milton at QB",
     "PHI CB Woolen and CB Ringo OUT, Jones/McWilliams Q, Greenard IR vs SEA passing game (Kupp opp score 9.0)",
@@ -142,31 +144,32 @@
    ],
    "families": {},
    "evidence_direction": null,
-   "evidence_tier": "Lean",
-   "n_for": 4,
+   "evidence_tier": "Thin lean",
+   "n_for": 5,
    "n_against": 1,
-   "official": "Synthesis LEAN: not elevated",
+   "official": "Synthesis PASS: not elevated",
    "official_conflict": null,
    "supercontest": null,
    "call_direction": "BUF",
-   "tier": "Lean",
-   "call": "BUF -3",
+   "tier": "Thin lean",
+   "call": "BUF -3.5",
    "books": [
-    "BKR BUF -3 (-122)"
+    "BKR BUF -3.5 (-105)"
    ],
    "best": {
     "book": "BKR",
-    "line": -3.0,
-    "price": -122
+    "line": -3.5,
+    "price": -105
    },
    "sim_p": 0.532,
-   "break_even": 0.5495495495495495,
+   "break_even": 0.5121951219512195,
    "sim_at": null,
    "holds_to": "LEAN to -3 -115; at -122 price ~cancels edge (shrunk 53.2% vs 54.95% break-even excl push); -3.5 = edge ~0 (nominal lean stays BUF); PLAY would need fair -5.0 (view -7), nothing supports",
    "tips": [],
    "best_case": {},
-   "note": "Fair -3.6; edge 0.6 pt.",
+   "note": "Fair -3.6; edge 0.1 pt.",
    "for": [
+    "Saturday check: market moved from BUF -3 -122 to BUF -3.5 -105 (public Bookmaker board, page updated Fri 9:59 PM PT, checked Sat 12:19 AM PT); the synthesis LEAN limit is -3 -115 and -3.5 is edge ~0, so the side is a PASS (nominal lean BUF)",
     "Fair-lines Fri2: model BUF -3.9, fair -3.7, edge vs BKR 0.7; YPP component 6.88 (BUF 5.99/5.17 vs CHI 5.49/5.71)",
     "SRS BUF 8.28 (#2) vs CHI 7.23 (#5), +1.5 HFA",
     "Net injuries ~0.3 to BUF: CHI CB Cam Lewis OUT, CB Clark Phillips III OUT, OT Ozzy Trapilo OUT, TE Loveland OUT, S Bryant Q (IR-DTR), DE Booker Q; BUF TE Latu OUT, DE Rousseau Q",
@@ -175,7 +178,7 @@
    "against": [
     "CHI 11-2 with #7 EPA defense and Ben Johnson 9-3 ATS as dog; -122 juice already prices BUF's edge and ~8% pushes at 3; BUF TO margin -6; Booker in + Rousseau out swings pass-rush matchup to CHI."
    ],
-   "why": "Synthesis LEAN (model); fair -3.6, edge 0.6."
+   "why": "Synthesis PASS (model); fair -3.6, edge 0.1."
   },
   {
    "id": "gtmh-w15-CHI@BUF-total",
@@ -203,22 +206,22 @@
    "tier": "Official pick",
    "call": "Under 56.5",
    "books": [
-    "BKR Under 56.5 (-108)"
+    "BKR Under 56.5 (-110)"
    ],
    "best": {
     "book": "BKR",
     "line": 56.5,
-    "price": -108
+    "price": -110
    },
    "sim_p": 0.53,
-   "break_even": 0.5192307692307692,
+   "break_even": 0.5238095238095238,
    "sim_at": null,
    "holds_to": "PLAY at 56.5/56 to -112; LEAN at 55.5 or lower, or if Sat forecast sustained wind < 15 km/h",
    "tips": [],
    "best_case": {},
    "note": "Fair 55.5; edge 1.0 pt.",
    "for": [
-    "Wind gate re-checked Open-Meteo refresh 2026-12-19T02:56Z (data/research-intel/review/2026-w15-weather-venue.json): 17.4 km/h, gusts 44 (moderate); S22 Under PLAY holds",
+    "Wind gate re-checked Open-Meteo refresh 2026-12-19T08:18Z (Sat 12:18 AM PT): 19.0 km/h, gusts 41 (moderate; up from 17.4); S22 Under PLAY holds",
     "Under-PLAY gate met: forecast max sustained wind 18.3 km/h (>=15), gusts 47.2 km/h, 27F, materiality moderate",
     "Total 4 pts above AN open 52.5 (near 50-yr high Bears total) with conditions worsening",
     "Fair-total model (base 49.7 / fair 53.1) noted but NOT a reason per backtest rule"
