@@ -441,6 +441,9 @@ const legWeekD = (l) => { const m = String(l?.game_id || '').match(/_w(\d{2})_/)
 const touchesWeekD = (w, wk) => (w.legs || []).some((l) => legWeekD(l) === Number(wk));
 // a leg tagged to another week is held (not graded) on this week's tracker
 const isFutureLegD = (l, wk) => { const n = legWeekD(l); return n !== null && n > Number(wk); };
+// 2026-12-19 (Andy): show every unsettled ticket whatever its week (open-spot parlays carry across weeks), and any ticket graded in the
+// last 48 h so a cross-week cash (e.g. a W13 open-spot fill that won on a CFB game) is visible on the current board.
+const liveAnyWeekD = (w) => w.status !== 'SETTLED' || (w.graded_at && (Date.now() - Date.parse(w.graded_at)) < 48 * 3600 * 1000);
 const DEFAULT_WEEK = getNFLWeekInfo(new Date(Date.now() - WEEK_ROLLOVER_GRACE_MS)).week || 1;
 
 export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEFAULT_OUT_PUBLIC, DEFAULT_OUT_DOCS], partner = null } = {}) {
@@ -487,7 +490,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
 
   const rawWagers = await readFile(WAGERS_PATH, 'utf8');
   const allWagers = JSON.parse(rawWagers);
-  const wagers = await prepareTrackerWagers(allWagers.filter(w => (w.week === week || !w.week || touchesWeekD(w, week)) && w.game !== 'NFL Futures' && (!partner || isPartnerWager(w))).map(w => (partner ? toPartnerView(w) : w)), ROOT);
+  const wagers = await prepareTrackerWagers(allWagers.filter(w => (w.week === week || !w.week || touchesWeekD(w, week) || liveAnyWeekD(w)) && w.game !== 'NFL Futures' && (!partner || isPartnerWager(w))).map(w => (partner ? toPartnerView(w) : w)), ROOT);
   // SGP-paired game-line legs are stored as sgp_spread / sgp_total / sgp_moneyline (to keep the
   // pair label), but the live grader only understands spread / total / moneyline, so those legs
   // never got a live projection. Normalize in memory only; the ledger keeps the sgp_ names.
