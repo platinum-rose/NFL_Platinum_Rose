@@ -2,7 +2,7 @@
  "schema": "gtmh_props_v1",
  "season": 2026,
  "week": 15,
- "generated_at": "2026-12-18T19:33:53-08:00",
+ "generated_at": "2026-12-18T19:48:35-08:00",
  "label": "Lean \u00b7 No Platinum Rose endorsement",
  "intro_note": "<b>Platinum Rose prop picks this week: none elevated.</b> The per-game prop passes graded 0 props PLAY (shown here as Strong lean); without a calibrated player projection they stay Gun to my head leans and feed the prop stacks on the card.",
  "lines_note": "Prices: Bookmaker Fri 12/18 6:00-6:09 PM PT and BetOnline Fri 5:48 PM PT; scorer (ATD/FTD) prices are DK Predictions reference numbers except NE@KC (BKR).",
@@ -246,6 +246,53 @@
       }
      ],
      "synthesis_tier": "LEAN"
+    },
+    {
+     "game": "SEA@PHI",
+     "player": "SEA @ PHI game",
+     "team": "",
+     "market": "fg_made",
+     "category": "Kicking",
+     "label": "field goals made",
+     "side": "Under",
+     "line": 3.5,
+     "call": "SEA @ PHI game Under 3.5 field goals made",
+     "best": {
+      "book": "BetOnline",
+      "price": -145,
+      "at": "Fri 5:48 PM PT",
+      "fresh": true
+     },
+     "books": [
+      "BetOnline SEA @ PHI game Under 3.5 field goals made (-145)"
+     ],
+     "implied": 0.5918367346938775,
+     "no_vig": 0.5599,
+     "tier": "Lean",
+     "n_for": 2,
+     "n_against": 1,
+     "strength": 0.0324,
+     "conditions": [
+      "Kicking legs are judgment reads (no kicker model); re-check the wind before placing"
+     ],
+     "evidence": [
+      {
+       "family": "Kicking pass",
+       "direction": "for",
+       "detail": "Philadelphia scores only 1.38 points per home drive and rarely reaches field-goal range against the No. 3 defense; Seattle converts its red-zone trips into touchdowns. Wind is low (7.6 km/h), so this rests on drive quality, not weather."
+      },
+      {
+       "family": "Math",
+       "direction": "for",
+       "detail": "Poisson lambda 3.1 gives 62.5% for 3 or fewer made; no-vig Under 56.0%; shrunk 59.2% (edge +3.2 pts, LEAN below the 4-pt PLAY bar). Philadelphia team Under 1.5 FG made is -170 at BetOnline: same read, price too heavy for parlays."
+      },
+      {
+       "family": "Counter-case",
+       "direction": "against",
+       "detail": "A 39 total is low: if Seattle stalls in the red zone, three or four field goals is a realistic outcome."
+      }
+     ],
+     "synthesis_tier": "LEAN"
     }
    ]
   },
@@ -484,6 +531,53 @@
        "family": "Counter-case",
        "direction": "against",
        "detail": "Reference price only; Swift knee, wind lowers passing TDs"
+      }
+     ],
+     "synthesis_tier": "LEAN"
+    },
+    {
+     "game": "CHI@BUF",
+     "player": "CHI @ BUF game",
+     "team": "",
+     "market": "fg_made",
+     "category": "Kicking",
+     "label": "field goals made",
+     "side": "Under",
+     "line": 3.5,
+     "call": "CHI @ BUF game Under 3.5 field goals made",
+     "best": {
+      "book": "BetOnline",
+      "price": -150,
+      "at": "Fri 5:48 PM PT",
+      "fresh": true
+     },
+     "books": [
+      "BetOnline CHI @ BUF game Under 3.5 field goals made (-150)"
+     ],
+     "implied": 0.6000000000000001,
+     "no_vig": 0.569,
+     "tier": "Lean",
+     "n_for": 2,
+     "n_against": 1,
+     "strength": 0.0391,
+     "conditions": [
+      "Kicking legs are judgment reads (no kicker model); re-check the wind before placing"
+     ],
+     "evidence": [
+      {
+       "family": "Kicking pass",
+       "direction": "for",
+       "detail": "Wind 17.4 km/h sustained with 44 km/h gusts and about 27F at kickoff (Open-Meteo Fri 6:56 PM): long attempts get shorter and rarer and coaches go for it on fourth down, so fewer field goals are made than in a normal game."
+      },
+      {
+       "family": "Math",
+       "direction": "for",
+       "detail": "Poisson lambda 3 gives 64.7% for 3 or fewer made; no-vig Under 56.9%; shrunk 60.8% (edge +3.9 pts, LEAN below the 4-pt PLAY bar). Correlated alternative: Bears team Under 1.5 FG made -105 at BetOnline (use one, not both)."
+      },
+      {
+       "family": "Counter-case",
+       "direction": "against",
+       "detail": "A low-scoring, stalled-drive game can produce more short field goals, and both kickers are familiar with cold weather."
       }
      ],
      "synthesis_tier": "LEAN"

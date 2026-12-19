@@ -1,0 +1,42 @@
+{
+ "news_flags_resolved": {
+  "done": true,
+  "note": "Trades, QB changes, pulled markets and late news checked. RotoWire/Rotoworld are acceptable when current and source-attributed; record the sources and reflect material changes in packets/narratives.",
+  "required": [
+   "friday",
+   "saturday"
+  ],
+  "checked_at": "2026-12-19T00:50Z",
+  "by": "Claude Team 2",
+  "evidence": "QB changes: JAX Trevor Lawrence OUT (concussion) -> Quinn Ewers starts (ESPN 12/18 'Jaguars rule out Trevor Lawrence'; PFT 12/18; Rotowire 12/18; ESPN injury feed 15:28 PT) - fair-line ADJ JAX -5.0 applied (fair-lines-w15-fri.json). Roster moves: Jets released CB Jarvis Brownlee (ESPN 12/15); ESPN roster now NYG -> secondary-roles seed fixed (NYG, depth). BAL Trey Hendrickson to IR (ESPN 12/18). Late news: TB Bucky Irving OUT (Bowles/ESPN/PFT 12/18); WAS Brandon Aiyuk OUT W15 (Quinn via PFT 12/18); CLE Judkins OUT (ESPN 12/18); CIN Burrow cleared (PFT 12/18); DET Gibbs likely to return (PFT 12/18); KC Pacheco ankle concern (PFT 12/18); MIA Malik Willis Q (PFT 12/18). Markets: DK 12/18 15:28 PT HOU -3 -> -3.5 / 41.5 -> 40.5 after Lawrence news; GB -13.5 -> -14. BKR lines last captured Thu 12/17 (Friday BKR re-capture not run). Narratives/packets to reflect these in the stage run."
+ },
+ "qb_status_confirmed": {
+  "done": true,
+  "note": "Every starting QB checked against team/league reports or current, source-attributed RotoWire/Rotoworld. Do not clear on projection, rumor, conflicting reports or \"trending\" language; record sources.",
+  "required": [
+   "friday",
+   "saturday"
+  ],
+  "checked_at": "2026-12-19T00:50Z",
+  "by": "Claude Team 2",
+  "evidence": "ESPN injury/depth feed 2026-12-18 15:28 PT (data/research-intel/source-evidence/espn-status-w15-fri1528.json), all 30 remaining teams: ARI Slovis; ATL Dalton; BAL Brissett; BUF Allen; CAR Young; CHI Williams; CIN Burrow (Q tag removed; PFT 12/18 'good to go'); CLE Shedeur Sanders; DAL Prescott; DEN Nix; DET Goff; GB Love; HOU Stroud; IND Richardson; JAX Quinn Ewers (Lawrence OUT; Jaguars via ESPN/PFT 12/18); KC Mahomes (full practice; Rotowire 12/17); LAR Stafford; LV Mendoza; MIA McCord (Willis Q, PFT 12/18); MIN Cousins; NE DeVito (Q, chest/ribs, limited Fri per Chiefs site via ESPN feed; ESPN 12/16: took first-team reps Wed, expects to play); NO Rattler (Shough OUT); NYG McCarthy; NYJ Geno Smith; PHI Milton; PIT Rudolph; SEA Darnold; TB Mayfield; TEN Ward; WAS Daniels.",
+  "open_items": [
+   "NE QB: Tommy DeVito Questionable (chest/ribs) for MNF 12/21; backup Behren Morton. Re-check Sat/Mon; Friday report must disclose it."
+  ]
+ },
+ "final_injury_reports_checked": {
+  "done": true,
+  "note": "Friday's official designations (Out/Doubtful/Questionable) checked for every game",
+  "required": [
+   "saturday"
+  ],
+  "checked_at": "2026-12-19T00:50Z",
+  "by": "Claude Team 2",
+  "evidence": "Friday designations: data/player-availability/latest.json (built 2026-12-18 23:00Z, 3 PM PT cadence) + ESPN injury feed 15:28 PT for all 15 remaining games; key OUT: Lawrence (JAX), Irving (TB), Aiyuk (WAS), Judkins (CLE), Goedert (PHI, Sat), Latu (BUF), Mooney (NYG), Key (IND), Ingram (HOU); key Q: DeVito (NE), Willis (MIA), Perine (CIN), Charbonnet (SEA, expected to play), Pacheco (KC), Boswell (PIT K), Gibbs (DET, likely to play)."
+ },
+ "supercontest_report_reviewed": {
+  "done": false,
+  "note": "Andy has the Friday SC Intel report (the official five is NOT a prerequisite for either report)",
+  "required": []
+ }
+}

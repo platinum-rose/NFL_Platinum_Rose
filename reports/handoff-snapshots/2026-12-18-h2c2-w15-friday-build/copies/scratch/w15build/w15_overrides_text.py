@@ -1,0 +1,3 @@
+OV = {'SEA': 'fri3 fair lines removed the stale "CARRIED: Darnold" -1.0 adjustment (Darnold said his rib is "completely healed" and he was not on the W15 injury report; ESPN qb_flag ok), giving fair SEA -13.1 against Bookmaker -11: a 2.1-point S14 edge',
+      'CIN@CAR': 'The wind gate (S22) is now met: the Fri 6:56 PM PT forecast has 16.9 km/h sustained wind and 31 km/h gusts at kickoff, and the sides synthesis named 15+ km/h as its Under PLAY trigger',
+      'MIA@GB': 'The refreshed forecast raised Lambeau to 25.0 km/h sustained with 51 km/h gusts (materiality HIGH, up from 19.2 km/h), which strengthens the weather case'}

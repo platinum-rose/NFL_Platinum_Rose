@@ -1,0 +1,67 @@
+# Hand-written W15 SuperContest Pitch / Pushback (Claude, Fri 12/18). Spread only. Facts from the per-game sides syntheses, fri3 fair lines and fri3 sims.
+import json
+SRC = lambda gid: {'1': f"reports/intel/games/2026-w15-game-{gid.replace('@','_at_')}-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
+                   '2': 'reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)',
+                   '3': 'reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)',
+                   '4': 'data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)',
+                   '5': 'scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis'}
+I = lambda t, *r: dict(text=t, ref=list(r))
+P = {
+ 'IND': ('IND@TEN', 'IND +1.5', False,
+  [I('The contest posted TEN -1.5, but Bookmaker now deals TEN +1 (IND -1 -109), so the market has moved 2.5 points toward Indianapolis since the contest lines were set. We get the stale number in our favour.', 4),
+   I('The fri3 fair line is TEN +1.1. Against the contest IND +1.5 that is about 2.6 points of edge, the largest gap between a fair line and a contest number anywhere on the Week 15 board.', 2),
+   I('Centred on that fair line, the simulator has Indianapolis covering +1.5 in 56.8% of games before any shrink. Most of the margin mass sits between a TEN win by 1 and an IND win by 3, and that whole window cashes.', 3)],
+  [I('The IND@TEN synthesis itself leans TEN +1 at Bookmaker (its fair line is TEN +0.8). The Indianapolis edge exists because the contest number is stale, not because the model expects a comfortable Colts win.', 1, 2),
+   I('Indianapolis is thin in the secondary: CB Gardner is on IR and CBs Walley (hip) and Edwards did not practise Friday and are Questionable, with edge rusher Key OUT. If both corners sit, Cam Ward has an easier day.', 5),
+   I("The synthesis credits Anthony Richardson with +1.0 point over the season baseline on a two-start sample. If his recent efficiency (6.4 and 5.0 yards per play) does not hold, the Colts' side of the number shrinks.", 1)]),
+ 'DET': ('DET@MIN', 'DET +4.5', False,
+  [I('fri3 has Minnesota -2.4 as the fair line against the contest MIN -4.5, a 2.1-point gap. The contest number equals Bookmaker, so the hook is not a contest quirk: the market is simply higher on the Vikings than the model.', 2, 4),
+   I('The DET@MIN synthesis is more cautious after adjusting for the Detroit offensive-line injuries and the Gibbs ankle, and still lands at MIN -3.25. A field-goal game is the most likely single outcome, so the 4.5 covers both 3 and 4.', 1),
+   I('Centred on the fri3 line, the simulator has Detroit +4.5 covering 55.6% of the time. Even the synthesis-only view (1.25 points of edge) keeps Detroit on the right side of a key-number cluster.', 3, 1)],
+  [I("Detroit's depleted line (Sewell on IR, two more tackles out) meets the most aggressive blitz in the league after ten days of preparation. Sacks and turnovers are exactly how a three-point game becomes ten.", 1, 5),
+   I('Minnesota is 8-0 straight up as a favourite this season, and the line has moved 1.5 points toward the Vikings even though about 78% of the money is on Detroit (splits are context only, never a reason).', 1),
+   I('Jahmyr Gibbs is back from an ankle injury after missing Week 14 and was limited all week. If he is held back or limited in snaps, the Detroit offense loses its best answer to the blitz.', 5)]),
+ 'JAX': ('JAX@HOU', 'JAX +3.5', False,
+  [I('fri3 puts Houston -1.6 as the fair line against the contest HOU -3.5, so Jacksonville +3.5 carries 1.9 points of edge. The synthesis grades JAX +4 at Bookmaker a PLAY and +3.5 a LEAN.', 2, 1),
+   I('That fair line already includes a full 5-point penalty for Trevor Lawrence being OUT (concussion) with Quinn Ewers starting, plus a half point for the short week. The rating gap between these rosters is what remains.', 2, 5),
+   I('Jacksonville has the No. 1 defense by EPA per play, and Houston scored only 10 and 19 points in its last two games. Centred on fri3, the simulator has Jacksonville covering +3.5 in 55.0% of games.', 1, 3)],
+  [I("The market moved 5.5 points on the Lawrence news. It may still undersell how a backup QB on a short week handles Houston's elite pass rush, and several Jacksonville linemen are listed day-to-day or IR.", 1, 5),
+   I('Houston won the Week 6 meeting 34-31. Its 2-7 record in one-score games flatters the gap between the teams, which the model reads as a Jacksonville edge rather than late-game variance.', 1),
+   I('This edge is model-only: it comes from team-strength ratings, not news. Backtested 2-point edges went 24-16 in Weeks 3-10, encouraging but not yet proven, so treat it as a disciplined lean.', 1)]),
+ 'KC': ('NE@KC', 'KC -10.5', False,
+  [I('fri3 has Kansas City -12.2 as the fair line against the contest KC -10.5, 1.7 points of edge. The contest number is half a point better than Bookmaker KC -11, which keeps 11 in the winning window.', 2, 4),
+   I('New England is down to Tommy DeVito (Questionable, chest/ribs) with Drake Maye OUT. If backup Behren Morton starts, the synthesis adds about 2.5 points to Kansas City and the side moves into PLAY territory at -11.5.', 1, 5),
+   I("NE's offense has produced 1.70 points per drive over its last four games (27th) with a 15.9% turnover rate, against a Kansas City defense allowing a league-low 1.23 points per drive at home.", 1)],
+  [I('The quarterback for New England is not settled until Monday inactives. DeVito is 2-1 as a starter (35-10 at LAC, 26-24 vs BUF, 9-10 vs MIN), so he is not a guaranteed blowout opponent.', 5, 1),
+   I('Heavy wind is forecast at Arrowhead (38 km/h sustained, gusts to 73). Wind compresses scoring and makes a double-digit margin harder to reach, and the Kansas City kicking game is uncertain in those conditions.', 1),
+   I('Patrick Mahomes is playing through a hamstring that limits scrambling. Action Network notes Kansas City is 3-9 against the spread as a 7-plus favourite after allowing 30 points (context only).', 1)]),
+ 'CLE': ('CLE@NYG', 'CLE +3', False,
+  [I('The CLE@NYG synthesis has New York -1.3 as the fair line against the contest NYG -3, 1.7 points of edge on the most important key number in football. A Giants win by exactly 3 is a push, not a loss.', 1, 2),
+   I("The Giants' protection is compromised: OT Francis Mauigoa is OUT and C Bryan Hudson is on IR, against a Cleveland front with an 8.3% FTN sack rate and the No. 11 defense by EPA per play.", 1, 5),
+   I("New York's secondary is in the high-vulnerability tier, with slot CB Newsome II and three more corners on IR. Cleveland rates slightly better by SRS (No. 18 vs No. 20), so the model makes this close to a pick'em.", 1)],
+  [I('Cleveland is 2-4 away from home and has the league-low 1.43 points per drive on the road. This is its first road game since Week 9, and the offense loses RB1 Quinshon Judkins (OUT) with WR1 Boston Questionable.', 1, 5),
+   I('The Giants are a buy-low spot after losses to SF and SEA, and the look-ahead line was NYG -3.5 to -4. The market has held 3 all week, which says bettors are not rushing to Cleveland.', 1),
+   I('The simulator, centred on the fri3 line, gives Cleveland only 50.3% to cover outright with an 8.2% push. Most of the value is in not losing on a 3-point Giants win, so this is the thinnest of the five.', 3)]),
+ 'SEA': ('SEA@PHI', 'SEA -11.5', True,
+  [I('fri3 removed a stale -1.0 "CARRIED: Darnold" adjustment. Darnold says his rib is completely healed and he was not on the Week 15 injury report, so the fair line is SEA -13.1, 2.1 points better than Bookmaker -11.', 2, 5),
+   I('Seattle has the No. 3 defense by EPA per play against the No. 31 offense with Joe Milton at quarterback. Philadelphia is missing CBs Riq Woolen and Kelee Ringo (OUT), and edge Jonathan Greenard is on IR.', 1, 5),
+   I('Against the contest number SEA -11.5 the edge is 1.6 points, and the simulator, centred on fri3, has Seattle covering 54.7% of the time. That makes it a strong alternate, just behind the five.', 2, 3)],
+  [I('An 11.5-point margin is a lot in a game the market expects to be low scoring. Big favourites in these spots give up late backdoor scores, and Philadelphia has played three of its last four games within one score.', 1),
+   I('Seattle is only 2-3 on the road this season, and the contest number is half a point worse than Bookmaker. If Philadelphia turns to Tanner McKee early, its floor probably rises slightly.', 1, 4),
+   I('The 2.1-point Bookmaker edge rests entirely on removing the stale adjustment, so it is model-only. The synthesis called it borderline before the fix; it is an alternate, not a top-five pick.', 1, 2)]),
+ 'TB': ('NO@TB', 'TB -6.5', True,
+  [I('fri3 puts Tampa Bay -7.9 as the fair line against the contest TB -6.5, 1.4 points of edge, and the synthesis view is TB -8.5 even after charging Tampa Bay 0.75 points for Bucky Irving being OUT.', 2, 1),
+   I("Tampa Bay's defense ranks No. 6 by EPA per play, and New Orleans carries a -13 turnover margin with backup Spencer Rattler at quarterback (Tyler Shough OUT).", 1, 5),
+   I('At -6.5 the contest keeps a win by 7 as a cover; the simulator puts 8.1% of outcomes exactly on 7 and has Tampa Bay covering 53.8% of the time, centred on the fri3 fair line.', 3)],
+  [I("Tampa Bay's offense ranks only No. 24 by EPA per play and now loses its lead back, and the Buccaneers are 2-5 at home and 3-6 in one-score games this season.", 1, 5),
+   I('A divisional road underdog with a pass-heavy backup quarterback is a classic backdoor profile: garbage-time scores against soft coverage can turn a 10-point game into a 6-point loss.', 1),
+   I('The line held at 6.5 through the Irving news, so the market may already rate Tampa Bay lower than the model does. FTN context in the packet runs only through Week 12.', 1, 4)]),
+}
+S = {t: dict(game=g, pick=pk, pitch=pi, pushback=pu, sources=SRC(g), alternate=alt) for t, (g, pk, alt, pi, pu) in P.items()}
+for t, e in S.items():
+    for k in ('pitch', 'pushback'):
+        for x in e[k]: assert len(x['text']) >= 120, (t, k, len(x['text']), x['text'])
+json.dump(dict(schema='supercontest_pitch_v1', season=2026, week=15, as_of='2026-12-18T20:15:00-08:00',
+               method='Dashboard AI five (spread only, contest lines): IND +1.5, DET +4.5, JAX +3.5, KC -10.5, CLE +3; alternates SEA -11.5, TB -6.5. Ranked by fri3 fair-line edge vs the contest line and confirmed against each game synthesis. Hand-written by Claude from the syntheses, fri3 fair lines and fri3 sims.',
+               picks=S), open('reports/intel/supercontest-pitches-2026-w15.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+print('ok', len(S))

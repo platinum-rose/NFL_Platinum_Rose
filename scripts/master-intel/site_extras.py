@@ -984,6 +984,7 @@ def props_lab(ctx):
         game_pills.append(f'<a href="#" class="lf-game-link" data-game="{E(gid)}">{E(g.get("away",""))}@{E(g.get("home",""))} ({n_g})</a>')
     h.append(f'<div class="jump-to-game-bar" style="margin: 10px 0 18px 0; font-size: 12.5px; line-height: 1.8;"><strong>Filter by game:</strong> {" · ".join(game_pills)}</div>')
 
+    _BYG = []; _byg_at = len(h)   # 2026-12-18 (Andy): quick list by game, inserted above the category board
     # Categories Content
     _anch = set()   # one #props-<game> anchor per game, on its first matchup group
     for cid, title, icon, _ in CATEGORIES:
@@ -1138,6 +1139,8 @@ def props_lab(ctx):
                         wy = 'called this leg (no written reason stored; see the source)'
                     whos.append(f'<li><b>{E(s["who"])}</b>{E(lq)}{E(q)}: {E(wy)} <span class="src">— {source_html(r, ctx)}</span></li>')
 
+            _BYG.append(dict(gid=gid, player=player, tm=tm, mkt=mkt_label, desc=base_desc, price=price_span, flags=" ".join(flags), whos="".join(whos), cat=title, score=score,
+                             href=f"#prop-{slug(player)}-{slug(mkey)}-{slug(side)}"))
             card_id = f"prop-{slug(player)}-{slug(mkey)}-{slug(side)}"
             dat = (f'data-kind="{E(title)}" data-game="{E(gid)}" data-card="{1 if card else 0}" '
                    f'data-sup="{nsup}" data-bad="{1 if bad else 0}" data-gtmh="{"strong" if gt == "Strong lean" else ("lean" if gt else "")}" data-player="{E(player.lower())}" '
@@ -1196,6 +1199,20 @@ def props_lab(ctx):
         if _last_gid is not None: h.append('</div></details>')
         h.append('</div><p class="cat-none muted-note" hidden>No props match the active filters in this category.</p></div></details>')
 
+    if _BYG:
+        _o = {g_: i_ for i_, g_ in enumerate(ctx['order'])}
+        _bg = ['<details class="rollup-box section-pool byg-box" id="props-by-game" open><summary><span class="sum-text">📋 Quick list by game — '
+               f'{len(_BYG)} legs</span></summary><div class="rollup-content"><p class="muted-note">Every recommended leg for each game on one line. '
+               'Open a game for its list, then open a leg for the rationale. Ladders, book prices and filters are in the category board below.</p>']
+        for _gid in sorted({x['gid'] for x in _BYG}, key=lambda z: _o.get(z, 99)):
+            _gg = ctx['games'].get(_gid) or {}; _ls = sorted([x for x in _BYG if x['gid'] == _gid], key=lambda x: (x['cat'], -x['score'], x['player']))
+            _bg.append(f'<details class="byg-game" data-game="{E(_gid)}"><summary>{E(_gg.get("away",""))} @ {E(_gg.get("home",""))} <small>{E(_gg.get("kickoff_pt",""))}</small> <span class="byg-n">{len(_ls)} legs</span></summary><div class="byg-list">')
+            for x in _ls:
+                _bg.append(f'<details class="byg-leg"><summary><b>{E(x["player"])}</b> <span class="byg-rec">{E(x["desc"])} {x["price"]}</span> <span class="prop-mkt-tag">{E(x["cat"])}</span> {x["flags"]}</summary>'
+                           f'<ul class="leg-src">{x["whos"] or "<li>No written rationale stored.</li>"}</ul><p class="byg-more"><a href="{x["href"]}" class="table-link">Ladder and book prices for this leg ↓</a></p></details>')
+            _bg.append('</div></details>')
+        _bg.append('</div></details>')
+        h.insert(_byg_at, ''.join(_bg))
     h.append(market_captures.reference_boards(ctx['week'], ctx['date']))
     h.append('</div>')
     return ''.join(h)
@@ -1572,6 +1589,7 @@ tr.split-big td{background:rgba(250,204,21,.12)}tr.split-lean td{background:rgba
 .prop-expand-indicator{font-size:11px;color:var(--muted);transition:transform .2s ease;margin-left:4px}
 .prop-card[open] .prop-expand-indicator{transform:rotate(180deg);color:var(--accent)}
 .prop-card-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--border)}
+.byg-game{border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:8px;background:var(--raised);margin:6px 0}.byg-game>summary{cursor:pointer;padding:8px 12px;font-size:14px;font-weight:800;list-style:none}.byg-game>summary::-webkit-details-marker,.byg-leg>summary::-webkit-details-marker{display:none}.byg-game>summary::before{content:"▸ ";color:var(--muted)}.byg-game[open]>summary::before{content:"▾ "}.byg-game small,.byg-n{font-weight:600;color:var(--muted);margin-left:6px}.byg-list{padding:2px 12px 10px}.byg-leg{border-top:1px solid var(--border)}.byg-leg>summary{cursor:pointer;padding:7px 2px;list-style:none;font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.byg-leg>summary::before{content:"+";color:var(--accent);font-weight:800;width:12px}.byg-leg[open]>summary::before{content:"−"}.byg-rec{color:var(--accent);font-weight:700}.byg-leg .leg-src{margin:4px 0 6px 20px;font-size:12.5px}.byg-more{margin:0 0 8px 20px;font-size:12px}
 .prop-baseline-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:7px 12px;border-radius:8px;background:var(--card);border:1px solid var(--border);font-size:12.5px;color:var(--body)}
 .prop-baseline-label{color:var(--muted);font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
 .prop-baseline-val b{color:var(--accent)}
