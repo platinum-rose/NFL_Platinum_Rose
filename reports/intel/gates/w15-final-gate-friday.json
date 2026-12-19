@@ -3,7 +3,7 @@
  "season": 2026,
  "week": 15,
  "stage": "friday",
- "run_at": "2026-12-18T16:12:01.489414-08:00",
+ "run_at": "2026-12-18T17:26:03.274912-08:00",
  "verdict": "RED",
  "games_remaining": 15,
  "bkr_capture_date": "2026-12-17",
@@ -62,11 +62,18 @@
    "Ben Solak": [
     "pull:ESPN NFL"
    ],
+   "Kendra Middleton": [
+    "youtube"
+   ],
+   "Chris Welsh": [
+    "youtube"
+   ],
    "Seth Woolcock": [
     "youtube"
    ],
    "Brandon Kravitz": [
-    "an-expert-picks-2026-week15.json"
+    "an-expert-picks-2026-week15.json",
+    "youtube"
    ],
    "Pat Fitzmaurice": [
     "youtube"
@@ -96,8 +103,6 @@
    "Jason Radowitz",
    "Even Money (hosts)",
    "Scott Bogman",
-   "Kendra Middleton",
-   "Chris Welsh",
    "Joe Madden",
    "John Ewing",
    "Ed Feng",
@@ -108,7 +113,7 @@
  },
  "provisional_open": [],
  "required_failures": 1,
- "warnings": 10,
+ "warnings": 9,
  "checks": [
   {
    "id": "A1",
@@ -134,7 +139,7 @@
    "title": "Roster gate (ESPN 2026, strict)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "status=PASS, roster age 0.1h, blocking=0",
+   "detail": "status=PASS, roster age 0.6h, blocking=0",
    "fix": ""
   },
   {
@@ -142,9 +147,9 @@
    "group": "Lines & markets",
    "title": "Bookmaker capture (SGP props + game lines)",
    "level": "REQUIRED",
-   "status": "PASS",
-   "detail": "data/generated/props\\bookmaker-live-2026-12-17-week15.json \u2014 29.9h old (limit 30h); games=16 (need 15)",
-   "fix": ""
+   "status": "FAIL",
+   "detail": "data/generated/props\\bookmaker-live-2026-12-17-week15.json \u2014 31.2h old (limit 30h); games=16 (need 15)",
+   "fix": "Recapture BKR via Claude in Chrome (runbook \u00a72), parse with bookmaker-sgp-dump-parse.mjs."
   },
   {
    "id": "L2",
@@ -170,7 +175,7 @@
    "title": "Master Intel pull (signals, expert picks, articles, splits)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/generated/master-intel/w15-pull.json \u2014 0.6h old (limit 30h); pulled_at=2026-12-18T23:35:45.903Z, signals=149, expert=0",
+   "detail": "data/generated/master-intel/w15-pull.json \u2014 1.8h old (limit 30h); pulled_at=2026-12-18T23:35:45.903Z, signals=149, expert=0",
    "fix": ""
   },
   {
@@ -179,7 +184,7 @@
    "title": "Betting splits (Action Network, context only)",
    "level": "ADVISORY",
    "status": "WARN",
-   "detail": "16 games, newest capture 2026-12-17T05:19:33.029+00:00 (42.9h; limit 30h)",
+   "detail": "16 games, newest capture 2026-12-17T05:19:33.029+00:00 (44.1h; limit 30h)",
    "fix": "Re-pull AN splits (Claude in Chrome, api v2 scoreboard bookIds=15) into the pull json."
   },
   {
@@ -188,7 +193,7 @@
    "title": "BetOnline player props (prop stacks, props pass)",
    "level": "ADVISORY",
    "status": "PASS",
-   "detail": "data/generated/props\\betonline-live-2026-12-18-week15.json; rows=676; age=3.0h",
+   "detail": "data/generated/props\\betonline-live-2026-12-18-week15.json; rows=676; age=4.2h",
    "fix": "npm run props:bol:cron (BEO posts Sunday props ~Sat afternoon)."
   },
   {
@@ -206,7 +211,7 @@
    "title": "Prediction markets + coherence",
    "level": "ADVISORY",
    "status": "PASS",
-   "detail": "data/prediction-markets/cross-market-coherence-latest.json \u2014 1.2h old (limit 36h)",
+   "detail": "data/prediction-markets/cross-market-coherence-latest.json \u2014 2.4h old (limit 36h)",
    "fix": ""
   },
   {
@@ -224,7 +229,7 @@
    "title": "Player availability / injury report",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/player-availability/latest.json \u2014 0.7h old (limit 24h)",
+   "detail": "data/player-availability/latest.json \u2014 1.9h old (limit 24h)",
    "fix": ""
   },
   {
@@ -233,7 +238,7 @@
    "title": "Projected starters",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/projected-starters/2026\\projected-starters-2026-12-18.json \u2014 1.2h old (limit 30h)",
+   "detail": "data/projected-starters/2026\\projected-starters-2026-12-18.json \u2014 2.4h old (limit 30h)",
    "fix": ""
   },
   {
@@ -251,7 +256,7 @@
    "title": "Team power ratings / SRS (fair lines)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/generated/team-profiles/team-power-ratings-2026.json \u2014 78.0h old (limit 192h)",
+   "detail": "data/generated/team-profiles/team-power-ratings-2026.json \u2014 79.3h old (limit 192h)",
    "fix": ""
   },
   {
@@ -269,7 +274,7 @@
    "title": "FTN Stats IQ weekly context",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (30h)",
+   "detail": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (31h)",
    "fix": "FTN refresh (weekly only)."
   },
   {
@@ -287,7 +292,7 @@
    "title": "YouTube / podcast picks (Gemini, cleaned)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/podcasts/youtube-extracted-picks-2026-w15.json: 72 picks",
+   "detail": "data/podcasts/youtube-extracted-picks-2026-w15.json: 98 picks",
    "fix": ""
   },
   {
@@ -341,7 +346,7 @@
    "title": "Article intel (VSiN, ESPN, Action Network, BettingPros, PFT, Walter...)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "149 article signals; sources={'BettingPros': 23, 'Action Network': 25, 'ESPN NFL': 27, 'Sharp Football': 2, 'VSiN': 53, 'Pro Football Talk': 16, 'Walter Football': 3}; newest 2026-12-18T23:33:20.894486+00:00 (0.6h)",
+   "detail": "149 article signals; sources={'BettingPros': 23, 'Action Network': 25, 'ESPN NFL': 27, 'Sharp Football': 2, 'VSiN': 53, 'Pro Football Talk': 16, 'Walter Football': 3}; newest 2026-12-18T23:33:20.894486+00:00 (1.9h)",
    "fix": ""
   },
   {
@@ -350,7 +355,7 @@
    "title": "Twitter/X bookmark intel (text)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "local reviewed digest: data/intel/articles/2026-w15/bookmark-text-intelligence-digest.md (0.6h)",
+   "detail": "local reviewed digest: data/intel/articles/2026-w15/bookmark-text-intelligence-digest.md (1.8h)",
    "fix": ""
   },
   {
@@ -368,7 +373,7 @@
    "title": "Preferred-expert final cards (coverage)",
    "level": "ADVISORY",
    "status": "WARN",
-   "detail": "roster status=confirmed; 25/37 experts with a Week 15 card found; missing: Collin Wilson, Jason Radowitz, Even Money (hosts), Scott Bogman, Kendra Middleton, Chris Welsh, Joe Madden, John Ewing, Ed Feng, Joe Holka, Lock & Cash, Marc Gartenberg",
+   "detail": "roster status=confirmed; 27/37 experts with a Week 15 card found; missing: Collin Wilson, Jason Radowitz, Even Money (hosts), Scott Bogman, Joe Madden, John Ewing, Ed Feng, Joe Holka, Lock & Cash, Marc Gartenberg",
    "fix": "Find each missing expert's card (article / podcast / YouTube / X) and ingest it, or list them under \"experts_no_card\": {\"names\": [...], \"note\": ...} in the gate-manual file after checking."
   },
   {
@@ -376,18 +381,18 @@
    "group": "Synthesis queues",
    "title": "Sides synthesis queue",
    "level": "REQUIRED",
-   "status": "FAIL",
-   "detail": "missing: scratch/w15-game-synthesis-queue-sides.json",
-   "fix": "python3 scripts/intel/build-game-synthesis-queue.py --week 15 --pass sides --date 2026-12-17 (rebuild LAST, after every input above)."
+   "status": "PASS",
+   "detail": "scratch/w15-game-synthesis-queue-sides.json: 15 packets; missing=none",
+   "fix": ""
   },
   {
    "id": "S2",
    "group": "Synthesis queues",
    "title": "Props synthesis queue",
    "level": "ADVISORY",
-   "status": "WARN",
-   "detail": "missing: scratch/w15-game-synthesis-queue-props.json",
-   "fix": "python3 scripts/intel/build-game-synthesis-queue.py --week 15 --pass props --date 2026-12-17 (rebuild LAST, after every input above)."
+   "status": "PASS",
+   "detail": "scratch/w15-game-synthesis-queue-props.json: 15 packets; missing={\"MIA@GB\": [\"betonline player-prop board thin/missing (22 rows)\"], \"IND@TEN\": [\"betonline player-prop board thin/missing (22 rows)\"], \"CLE@NYG\": [\"betonline player-prop board thin/missing (22 rows)\"], \"BAL@PIT\": [\"betonline player-prop board thin/missing (22 rows)\"], \"NO@TB\": [\"betonline player-prop",
+   "fix": ""
   },
   {
    "id": "M-news_flags_resolved",

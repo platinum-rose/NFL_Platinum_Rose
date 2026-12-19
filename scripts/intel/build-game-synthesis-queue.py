@@ -145,7 +145,9 @@ def team_rows_for_game(rows, A, H, max_teams=4, need_both=False):
 
 packets = []
 for g in slate.get('games', []):
-    A, H = g['away'], g['home']; M = f'{A}@{H}'
+    # 2026-12-18 (Claude Team 2): the slate feed now says WSH; BKR lines, fair lines and the ledger use WAS -> normalize.
+    _n = {'WSH': 'WAS', 'JAC': 'JAX', 'LA': 'LAR'}
+    A, H = _n.get(g['away'], g['away']), _n.get(g['home'], g['home']); M = f'{A}@{H}'
     ko = kickoff_utc(g)
     started = bool(ko and datetime.fromisoformat(ko.replace('Z', '+00:00')) <= now)
     if started and not a.include_started:
