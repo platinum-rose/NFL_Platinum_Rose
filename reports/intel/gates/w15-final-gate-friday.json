@@ -3,7 +3,7 @@
  "season": 2026,
  "week": 15,
  "stage": "friday",
- "run_at": "2026-12-18T15:37:18.475392-08:00",
+ "run_at": "2026-12-18T16:12:01.489414-08:00",
  "verdict": "RED",
  "games_remaining": 15,
  "bkr_capture_date": "2026-12-17",
@@ -87,7 +87,8 @@
     "bookmark-text-intelligence-digest.md"
    ],
    "The Prop Guru": [
-    "bookmark-text-intelligence-digest.md"
+    "bookmark-text-intelligence-digest.md",
+    "grok"
    ]
   },
   "missing": [
@@ -106,8 +107,8 @@
   ]
  },
  "provisional_open": [],
- "required_failures": 5,
- "warnings": 11,
+ "required_failures": 1,
+ "warnings": 10,
  "checks": [
   {
    "id": "A1",
@@ -132,9 +133,9 @@
    "group": "Analysis layer",
    "title": "Roster gate (ESPN 2026, strict)",
    "level": "REQUIRED",
-   "status": "FAIL",
-   "detail": "status=BLOCK, roster age 0.0h, blocking=1",
-   "fix": "python3 scripts/nfl-rosters/roster_vet.py --week 15 --date <date> --fetch --strict; fix names in source files."
+   "status": "PASS",
+   "detail": "status=PASS, roster age 0.1h, blocking=0",
+   "fix": ""
   },
   {
    "id": "L1",
@@ -142,7 +143,7 @@
    "title": "Bookmaker capture (SGP props + game lines)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/generated/props\\bookmaker-live-2026-12-17-week15.json \u2014 29.4h old (limit 30h); games=16 (need 15)",
+   "detail": "data/generated/props\\bookmaker-live-2026-12-17-week15.json \u2014 29.9h old (limit 30h); games=16 (need 15)",
    "fix": ""
   },
   {
@@ -169,7 +170,7 @@
    "title": "Master Intel pull (signals, expert picks, articles, splits)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/generated/master-intel/w15-pull.json \u2014 0.0h old (limit 30h); pulled_at=2026-12-18T23:35:45.903Z, signals=149, expert=0",
+   "detail": "data/generated/master-intel/w15-pull.json \u2014 0.6h old (limit 30h); pulled_at=2026-12-18T23:35:45.903Z, signals=149, expert=0",
    "fix": ""
   },
   {
@@ -178,7 +179,7 @@
    "title": "Betting splits (Action Network, context only)",
    "level": "ADVISORY",
    "status": "WARN",
-   "detail": "16 games, newest capture 2026-12-17T05:19:33.029+00:00 (42.3h; limit 30h)",
+   "detail": "16 games, newest capture 2026-12-17T05:19:33.029+00:00 (42.9h; limit 30h)",
    "fix": "Re-pull AN splits (Claude in Chrome, api v2 scoreboard bookIds=15) into the pull json."
   },
   {
@@ -187,7 +188,7 @@
    "title": "BetOnline player props (prop stacks, props pass)",
    "level": "ADVISORY",
    "status": "PASS",
-   "detail": "data/generated/props\\betonline-live-2026-12-18-week15.json; rows=676; age=2.4h",
+   "detail": "data/generated/props\\betonline-live-2026-12-18-week15.json; rows=676; age=3.0h",
    "fix": "npm run props:bol:cron (BEO posts Sunday props ~Sat afternoon)."
   },
   {
@@ -205,7 +206,7 @@
    "title": "Prediction markets + coherence",
    "level": "ADVISORY",
    "status": "PASS",
-   "detail": "data/prediction-markets/cross-market-coherence-latest.json \u2014 0.6h old (limit 36h)",
+   "detail": "data/prediction-markets/cross-market-coherence-latest.json \u2014 1.2h old (limit 36h)",
    "fix": ""
   },
   {
@@ -223,7 +224,7 @@
    "title": "Player availability / injury report",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/player-availability/latest.json \u2014 0.1h old (limit 24h)",
+   "detail": "data/player-availability/latest.json \u2014 0.7h old (limit 24h)",
    "fix": ""
   },
   {
@@ -232,7 +233,7 @@
    "title": "Projected starters",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/projected-starters/2026\\projected-starters-2026-12-18.json \u2014 0.6h old (limit 30h)",
+   "detail": "data/projected-starters/2026\\projected-starters-2026-12-18.json \u2014 1.2h old (limit 30h)",
    "fix": ""
   },
   {
@@ -250,7 +251,7 @@
    "title": "Team power ratings / SRS (fair lines)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/generated/team-profiles/team-power-ratings-2026.json \u2014 77.4h old (limit 192h)",
+   "detail": "data/generated/team-profiles/team-power-ratings-2026.json \u2014 78.0h old (limit 192h)",
    "fix": ""
   },
   {
@@ -268,7 +269,7 @@
    "title": "FTN Stats IQ weekly context",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (29h)",
+   "detail": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (30h)",
    "fix": "FTN refresh (weekly only)."
   },
   {
@@ -294,9 +295,9 @@
    "group": "Expert & media intel",
    "title": "Grok X-thread extraction (every week)",
    "level": "REQUIRED",
-   "status": "FAIL",
-   "detail": "0 CSV in data/vault-seed/manual/grok-week15-threads",
-   "fix": "Paste data/research-intel/grok-thread-prompt-latest.md into Grok \u2192 save CSV there \u2192 node scripts/load-external-intel-picks.mjs --dry-run, then --replace."
+   "status": "PASS",
+   "detail": "1 CSV in data/vault-seed/manual/grok-week15-threads (latest grok-twitter-picks-2026-12-18.csv)",
+   "fix": ""
   },
   {
    "id": "E3",
@@ -340,7 +341,7 @@
    "title": "Article intel (VSiN, ESPN, Action Network, BettingPros, PFT, Walter...)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "149 article signals; sources={'BettingPros': 23, 'Action Network': 25, 'ESPN NFL': 27, 'Sharp Football': 2, 'VSiN': 53, 'Pro Football Talk': 16, 'Walter Football': 3}; newest 2026-12-18T23:33:20.894486+00:00 (0.1h)",
+   "detail": "149 article signals; sources={'BettingPros': 23, 'Action Network': 25, 'ESPN NFL': 27, 'Sharp Football': 2, 'VSiN': 53, 'Pro Football Talk': 16, 'Walter Football': 3}; newest 2026-12-18T23:33:20.894486+00:00 (0.6h)",
    "fix": ""
   },
   {
@@ -349,7 +350,7 @@
    "title": "Twitter/X bookmark intel (text)",
    "level": "REQUIRED",
    "status": "PASS",
-   "detail": "local reviewed digest: data/intel/articles/2026-w15/bookmark-text-intelligence-digest.md (0.0h)",
+   "detail": "local reviewed digest: data/intel/articles/2026-w15/bookmark-text-intelligence-digest.md (0.6h)",
    "fix": ""
   },
   {
@@ -393,27 +394,27 @@
    "group": "Manual confirmations",
    "title": "news flags resolved",
    "level": "REQUIRED",
-   "status": "FAIL",
-   "detail": "Trades, QB changes, pulled markets and late news checked. RotoWire/Rotoworld are acceptable when current and source-attributed; record the sources and reflect material changes in packets/narratives.",
-   "fix": "Set \"done\": true (+ \"by\", \"at\") in data/generated/master-intel/w15-gate-manual.json when confirmed."
+   "status": "PASS",
+   "detail": "Trades, QB changes, pulled markets and late news checked. RotoWire/Rotoworld are acceptable when current and source-attributed; record the sources and reflect material changes in packets/narratives. \u2014 Claude Team 2",
+   "fix": ""
   },
   {
    "id": "M-qb_status_confirmed",
    "group": "Manual confirmations",
    "title": "qb status confirmed",
    "level": "REQUIRED",
-   "status": "FAIL",
-   "detail": "Every starting QB checked against team/league reports or current, source-attributed RotoWire/Rotoworld. Do not clear on projection, rumor, conflicting reports or \"trending\" language; record sources.",
-   "fix": "Set \"done\": true (+ \"by\", \"at\") in data/generated/master-intel/w15-gate-manual.json when confirmed."
+   "status": "PASS",
+   "detail": "Every starting QB checked against team/league reports or current, source-attributed RotoWire/Rotoworld. Do not clear on projection, rumor, conflicting reports or \"trending\" language; record sources. \u2014 Claude Team 2",
+   "fix": ""
   },
   {
    "id": "M-final_injury_reports_checked",
    "group": "Manual confirmations",
    "title": "final injury reports checked",
    "level": "ADVISORY",
-   "status": "WARN",
-   "detail": "Friday's official designations (Out/Doubtful/Questionable) checked for every game",
-   "fix": "Set \"done\": true (+ \"by\", \"at\") in data/generated/master-intel/w15-gate-manual.json when confirmed."
+   "status": "PASS",
+   "detail": "Friday's official designations (Out/Doubtful/Questionable) checked for every game \u2014 Claude Team 2",
+   "fix": ""
   },
   {
    "id": "M-supercontest_report_reviewed",
