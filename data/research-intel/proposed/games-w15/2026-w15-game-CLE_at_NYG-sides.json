@@ -1,0 +1,167 @@
+{
+ "game": "CLE@NYG",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:20:00Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "CLE +3",
+   "line": 3,
+   "price": -114,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:34.361Z",
+   "edge_prob": null,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "NYG -1.3",
+   "edge_pts": 1.7,
+   "playable_to": "PLAY at CLE +3.5 (<= -115); LEAN at +3 and +2.5; at -114 shrunk prob 53.1% ~ breakeven 53.3% excl push, prefer -110 or better / contest line",
+   "model_prob_raw": 0.548,
+   "model_prob": 0.531,
+   "supercontest_candidate": "y (low priority, contest line NYG -3.0 = BKR)",
+   "straight_up_winner": "NYG",
+   "pool_confidence": 3,
+   "parlay_leg_ok": "n - LEAN, never a cash parlay leg",
+   "standalone_preferred": "n - edge < 2.0",
+   "reasons": [
+    "Fair-lines fri2: model line NYG +0.4 (CLE by 0.4), fair NYG -1.3, edge 1.7 vs BKR -3 [reports/intel/w15-model/fair-lines-w15-fri2.json 02:13Z]",
+    "CLE SRS -1.41 (#18) vs NYG -2.45 (#20); CLE def EPA/play #11 [packet power_ratings; dossiers]",
+    "NYG OT Francis Mauigoa OUT + C Bryan Hudson IR vs CLE FTN sack rate 8.3% [clevelandbrowns.com REG-15 Friday report, live 02:19Z]",
+    "NYG secondary vulnerability tier high (slot CB Newsome II + 3 CBs IR) [packet secondary_matchups]",
+    "Sim at -3 with margin_adj -1.7: CLE cover 54.8% excl push, push 8.2%"
+   ],
+   "counter_case": "Buy-low NYG off SF/SEA losses (lookahead -3.5/-4); CLE 2-4 away, league-low 1.43 pts/drive on road, first road game since W9; CLE RB1 Judkins OUT, WR1 Boston Q; edge is model-only and under 2.0."
+  },
+  {
+   "market": "total",
+   "selection": "Under 41",
+   "line": 41,
+   "price": -103,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:34.361Z",
+   "edge_prob": null,
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": "40.0 (my view; fair-lines model 42.0)",
+   "edge_pts": 1.0,
+   "playable_to": "LEAN to 40.5; at 40 or lower coin flip; PLAY only if kickoff forecast sustained wind >= 15 km/h",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.51,
+   "supercontest_candidate": "n/a",
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "n - LEAN",
+   "standalone_preferred": "n",
+   "reasons": [
+    "CLE road offense league-low 1.43 pts/drive; CLE road game totals average about 40.7 [Sharp worksheet note in packet article_notes; CLE.md game log]",
+    "CLE defense EPA/play #11, 5.10 opp YPP [CLE.md]",
+    "Two backup QBs (Sanders, McCarthy) and skill losses: NYG Mooney OUT, CLE Judkins OUT, Boston Q [qb_operator_notes; Friday report]",
+    "Wind 14.1 km/h, gusts 23.4 at MetLife (just under the 15 km/h gate) [2026-w15-weather-venue.json]",
+    "Total up 3.5 from AN open 37.5, so we get the top of the range"
+   ],
+   "counter_case": "NYG last 5 games all 41+ (avg ~50); NYG allows 6.6% pass TD rate (29th); weak NYG pass rush gives Sanders a clean pocket; fair-lines model 42.0; league overs 53.4% this season."
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (thin value CLE +137; SU pick NYG)",
+   "line": null,
+   "price": 137,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:34.361Z",
+   "edge_prob": null,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": "CLE win 43.3% shrunk (raw 45.5% excl tie) vs no-vig 41.2%",
+   "edge_pts": null,
+   "playable_to": "CLE +150 or better -> LEAN",
+   "model_prob_raw": 0.455,
+   "model_prob": 0.433,
+   "supercontest_candidate": "n/a",
+   "straight_up_winner": "NYG",
+   "pool_confidence": 3,
+   "parlay_leg_ok": "n",
+   "standalone_preferred": "n",
+   "reasons": [
+    "Breakeven at +137 is 42.2%; shrunk 43.3% gives only +1.1 pts",
+    "Fair line still makes NYG the favorite (-1.3), so the SU pick is NYG"
+   ],
+   "counter_case": "CLE is the better team by SRS/pythag; if NYG's offense repeats W13-14 (23, 10 pts), CLE wins outright."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -1.7,
+  "total_adj": -1.0,
+  "reasons": [
+   "margin_adj = fair-lines fair line (NYG -1.3) minus BKR -3; no extra judgment (NYG Mauigoa OUT + CLE pass rush roughly offsets CLE Judkins/Hall OUT)",
+   "total_adj -1.0 matchup judgment: CLE road scoring and CLE defense vs NYG leaky TD rate; the fair-lines model's +1.0 over is not a reason (backtest rule)"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line -3 --total 41",
+   "away_cover_excl_push": 0.5,
+   "push": 0.082,
+   "under_excl_push": 0.5,
+   "home_win": 0.601
+  },
+  {
+   "args": "--home-line -3 --total 41 --margin-adj -1.7 --total-adj -1.0",
+   "note": "BKR line = SuperContest line",
+   "away_cover": 0.503,
+   "away_cover_excl_push": 0.548,
+   "push": 0.082,
+   "under": 0.515,
+   "under_excl_push": 0.531,
+   "home_win": 0.5575,
+   "home_win_excl_tie": 0.545
+  },
+  {
+   "args": "--home-line -3.5 --total 40.5 --margin-adj -2.2 --total-adj -0.5",
+   "away_cover": 0.558,
+   "under": 0.515
+  },
+  {
+   "args": "--home-line -2.5 --total 41 --margin-adj -1.2",
+   "away_cover": 0.531
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-browns-at-giants.json (capturedAt 2026-12-19T02:04:34Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md (12/18 3:28 PM PT)",
+  "data/research-intel/review/2026-w15-weather-venue.json",
+  "data/generated/team-dossiers/2026-w15/CLE.md, NYG.md (built 2026-12-15)",
+  "https://www.clevelandbrowns.com/team/injury-report/week/REG-15 (live fetch 2026-12-19T02:19Z; both teams' Friday designations)",
+  "packet: market.an_opener, supercontest_line, splits, an_primer, secondary_matchups, news_notes, article_notes, pick_signals, youtube_picks_approved (treated as unapproved)"
+ ],
+ "ambiguities": [
+  "AN opener total 37.5 vs an_primer total_open 39.5",
+  "Availability feed published_at for Watson/Dart IR rows is 2026-12-19T07:20Z (future timestamp bug)",
+  "youtube_picks_approved field name conflicts with the coordinator note that podcast picks are pending review; treated as unapproved",
+  "FTN tables stale through W12; fair-lines meta.inputs.availability cites a 12/02 file",
+  "Eluemunor (NYG G) starting role unverified"
+ ],
+ "delta_checklist": [
+  "CLE +3.5 at BKR -> spread PLAY (<= -115)",
+  "CLE +3 to -120 or worse -> contest-only lean",
+  "NYG -2.5 returns -> still LEAN CLE (edge 1.2), push protection gone",
+  "Denzel Boston inactive (about 8:30 AM PT Sun) -> CLE side about -0.3, Under strengthens",
+  "Eluemunor / Korie Black inactive -> small extra NYG downgrade",
+  "Kickoff forecast sustained wind >= 15 km/h -> Under PLAY criteria met",
+  "Total at 42+ -> Under lean improves; 40 or lower -> marginal",
+  "Any QB change -> rerun"
+ ],
+ "gate_notes": [
+  "missing_inputs: none",
+  "roster_vet PASS, 1.9 h at packet build",
+  "kickoff not passed (Sun 12/20 10:00 PT)",
+  "Friday designations from a live fetch of the Browns official report (search results were cached pre-Friday): CLE OUT Judkins, Mike Hall Jr.; Q Boston. NYG OUT Mooney, Mauigoa; Q Korie Black; Hudson IR",
+  "Jared Verse confirmed on CLE by the official report (resolves the feed's UNKNOWN row)",
+  "DC names in secondary_matchups ignored; HCs per dossiers (Monken, Harbaugh)",
+  "Under PLAY gate: McCarthy-for-Dart is a named QB downgrade but has been in place since W12 and is already priced; not treated as new, so Under stays LEAN",
+  "Report length is about 2,000 words with tables and source tags (target 900-1600)"
+ ]
+}

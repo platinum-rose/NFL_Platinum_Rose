@@ -1,0 +1,174 @@
+{
+ "game": "CHI@BUF",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:25:00Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "BUF -3",
+   "line": -3.0,
+   "price": -122,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-19T02:02:58.881Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -3.6,
+   "edge_pts": 0.6,
+   "edge_prob": null,
+   "playable_to": "LEAN to -3 -115; at -122 price ~cancels edge (shrunk 53.2% vs 54.95% break-even excl push); -3.5 = edge ~0 (nominal lean stays BUF); PLAY would need fair -5.0 (view -7), nothing supports",
+   "model_prob_raw": 0.534,
+   "model_prob": 0.532,
+   "supercontest_candidate": false,
+   "straight_up_winner": "BUF",
+   "pool_confidence": 5,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines Fri2: model BUF -3.9, fair -3.7, edge vs BKR 0.7; YPP component 6.88 (BUF 5.99/5.17 vs CHI 5.49/5.71) [Source: reports/intel/w15-model/fair-lines-w15-fri2.json]",
+    "SRS BUF 8.28 (#2) vs CHI 7.23 (#5), +1.5 HFA [Source: packet power_ratings]",
+    "Net injuries ~0.3 to BUF: CHI CB Cam Lewis OUT, CB Clark Phillips III OUT, OT Ozzy Trapilo OUT, TE Loveland OUT, S Bryant Q (IR-DTR), DE Booker Q; BUF TE Latu OUT, DE Rousseau Q [Source: DK Network injury page upd. Thu 12/17 7:15 PM ET; packet availability ESPN 12/17]",
+    "Secondary-matchup BUF offense vs CHI rated high vulnerability (severity 5.7; slot/TE middle boost) [Source: packet secondary_matchups]"
+   ],
+   "counter_case": "CHI 11-2 with #7 EPA defense and Ben Johnson 9-3 ATS as dog; -122 juice already prices BUF's edge and ~8% pushes at 3; BUF TO margin -6; Booker in + Rousseau out swings pass-rush matchup to CHI."
+  },
+  {
+   "market": "total",
+   "selection": "Under 56.5",
+   "line": 56.5,
+   "price": -108,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-19T02:02:58.881Z",
+   "tier": "PLAY",
+   "basis": "news",
+   "fair_line": 55.5,
+   "edge_pts": 1.0,
+   "edge_prob": null,
+   "playable_to": "PLAY at 56.5/56 to -112; LEAN at 55.5 or lower, or if Sat forecast sustained wind < 15 km/h",
+   "model_prob_raw": 0.561,
+   "model_prob": 0.53,
+   "supercontest_candidate": false,
+   "straight_up_winner": "BUF",
+   "pool_confidence": 5,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "reasons": [
+    "Under-PLAY gate met: forecast max sustained wind 18.3 km/h (>=15), gusts 47.2 km/h, 27F, materiality moderate [Source: data/research-intel/review/2026-w15-weather-venue.json, Open-Meteo 2026-12-19T01:53Z]",
+    "Total 4 pts above AN open 52.5 (near 50-yr high Bears total) with conditions worsening [Source: packet market.an_opener; an_primer]",
+    "Fair-total model (base 49.7 / fair 53.1) noted but NOT a reason per backtest rule [Source: reports/intel/w15-model/fair-lines-w15-fri2.json]"
+   ],
+   "counter_case": "Both offenses top-10 EPA, CHI secondary down two CBs, BUF just scored 40 at GB, Williams 11-2-1 Over on road; market held 56.5 all week despite firming forecast; wind figure is a window max, gusts forecast not observed."
+  },
+  {
+   "market": "moneyline",
+   "selection": "BUF ML",
+   "line": null,
+   "price": -171,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-19T02:02:58.881Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": -161,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "Re-check at BUF -160 or better (break-even 61.5%); CHI +154 needs 39.4% vs 38.2% shrunk",
+   "model_prob_raw": 0.62,
+   "model_prob": 0.618,
+   "supercontest_candidate": false,
+   "straight_up_winner": "BUF",
+   "pool_confidence": 5,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Sim BUF win 62.0% excl tie vs -171 break-even 63.1%; no-vig 61.6% [Source: margin-simulator runs]"
+   ],
+   "counter_case": "CHI wins ~38%; underdog/night ATS record for Johnson; turnover variance."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 1.2,
+  "total_adj": -2.0,
+  "reasons": [
+   "margin: model -3.9 vs BKR -3 (+0.9) plus ~+0.3 net injuries (CHI 2 CB + OT out vs BUF TE Latu) -> view BUF -4.2",
+   "total: -1.5 wind/gusts/cold (18.3 km/h, gusts 47, 27F); -1.0 partial weight to model base 49.7; +0.5 CHI depleted secondary -> view 54.5"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--selftest",
+   "result": "all self-tests passed"
+  },
+  {
+   "args": "--home-line -3 --total 56.5",
+   "home_cover_excl_push": 0.5,
+   "side_push": 0.0827,
+   "under_excl_push": 0.5,
+   "home_win_excl_tie": 0.5895,
+   "mean_margin": 3.34,
+   "mean_total": 56.5
+  },
+  {
+   "args": "--home-line -3 --total 56.5 --margin-adj 1.2 --total-adj -2.0",
+   "home_cover_excl_push": 0.5344,
+   "side_push": 0.0822,
+   "under_excl_push": 0.5605,
+   "home_win_excl_tie": 0.6201,
+   "mean_margin": 4.39,
+   "mean_total": 54.5,
+   "note": "also serves SuperContest (contest line -3 = BKR)"
+  },
+  {
+   "args": "--home-line -3.5 --total 56.5 --margin-adj 0.7 --total-adj -2.0",
+   "home_cover_excl_push": 0.5187,
+   "under_excl_push": 0.5605,
+   "home_win_excl_tie": 0.6466,
+   "note": "price-sensitivity at -3.5"
+  }
+ ],
+ "supercontest": {
+  "contest_line": "BUF -3",
+  "side": "BUF -3",
+  "candidate": false,
+  "model_prob_raw": 0.534,
+  "model_prob": 0.517,
+  "note": "marginal; BUF is the side if the card needs it"
+ },
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (CHI@BUF packet, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-bears-at-bills.json (capturedAt 2026-12-19T02:02:58.881Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "data/generated/props/bookmaker-live-2026-12-15-bears-at-bills.json; bookmaker-live-2026-12-17-bears-at-bills.json (line history)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json",
+  "data/research-intel/review/2026-w15-weather-venue.json",
+  "scratch/w15-qb-confirmations-1218.md (Andy-confirmed, 12/18 3:28 PM PT)",
+  "data/generated/team-dossiers/2026-w15/CHI.md; BUF.md",
+  "data/generated/master-intel/w15-roster-vet.json",
+  "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/ (updated Thu 12/17 7:15 PM ET)",
+  "https://atozsports.com/nfl/bears-bracing-to-be-without-austin-booker-injury-week-15-bills/ (12/16)"
+ ],
+ "ambiguities": [
+  "Availability feed: Beanie Bishop Jr. (CHI) SUSPENSION with future FantasyPros timestamp 2026-12-19T07:20Z - unverified, not used (~+0.2 BUF if true)",
+  "S Coby Bryant must be activated from IR to play - status unknown until inactives",
+  "AN total open 52.5 (packet) vs 51.5 (AN primer)",
+  "FTN context stale (through W12)",
+  "Fair-lines market_home_line -3.5 -101 is a non-BKR source; priced off BKR -3 -122"
+ ],
+ "delta_checklist": [
+  "Sat 12/19 3:50 PM PT inactives: Rousseau (BUF DE), Booker (CHI DE), Bryant activation (CHI S), Bishop status",
+  "Sat forecast: sustained wind <15 km/h and gusts <30 -> Under to LEAN; 25+ km/h or snow -> Under strengthens",
+  "Total <=55.5 -> Under LEAN; >=57.5 -> Under value improves",
+  "BUF -3 at -115 or better / -2.5 anywhere -> LEAN firms (not PLAY); -3.5 -> edge ~0",
+  "BUF ML -160 or better -> re-check"
+ ],
+ "gate_notes": [
+  "missing_inputs: none",
+  "roster_vet PASS, roster 1.9 h old; UNVERIFIED entries are other games",
+  "kickoff not passed (Sat 12/19 17:20 PT)",
+  "QBs Caleb Williams / Josh Allen per Andy-confirmed notes (normal starters)",
+  "Saturday game: final injury report was Thursday 12/17; verified via one web search (DK Network) + packet ESPN entries",
+  "Packet youtube_picks_approved contains podcast picks the coordinator says are pending Andy's review: treated as unapproved context only (spread picks are context_only under S6 anyway)",
+  "secondary_matchups coverage note carries a stale CHI DC name (Eberflus): ignored; dossier flags secondary context as prior-week",
+  "FantasyPros availability timestamps in the future: treated as unreliable",
+  "Weather wind figure is max over kickoff+3h window, not mean"
+ ]
+}

@@ -663,6 +663,12 @@ def main(src):
                         _pid = 'props-' + _c['id'][len(_pre):]
                         if new.find(id=_pid) is None:
                             _c.insert_before(soup_of(f'<a id="{_pid}"></a>').a)
+                # 2026-12-18 (Claude): a game with pool rows but no GTMH card or research block (W15 DEN@LV) still needs its anchor.
+                for _k in list(pages):
+                    if _k.startswith('game-') and _k.endswith('.html'):
+                        _pid = 'props-' + _k[5:-5]
+                        if new.find(id=_pid) is None:
+                            new.append(soup_of(f'<p class="muted" id="{_pid}">{_k[5:-5].upper().replace("-", " @ ")}: no priced player props on the Bookmaker or BetOnline boards for this build; scorer candidates are on the game page.</p>').p)
                 kill[0].insert_before(new)
                 for k in kill:
                     k.extract()

@@ -1,0 +1,171 @@
+{
+ "game": "CIN@CAR",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:21:53Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "CAR +3",
+   "line": 3.0,
+   "price": 103,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:10.753Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "CAR +2.7",
+   "edge_pts": 0.3,
+   "edge_prob": null,
+   "playable_to": "LEAN at CAR +3 to about -110; coin flip at +2.5; firms at +3.5 (about 53% raw); PLAY only at about CAR +6.5",
+   "model_prob_raw": 0.517,
+   "model_prob": 0.497,
+   "supercontest_candidate": "n (fringe: CAR +3.5 at the contest line 52.9% raw / 51.5% shrunk; 5th-pick filler only)",
+   "straight_up_winner": "CIN",
+   "pool_confidence": 5,
+   "parlay_leg_ok": "n - LEAN, never a cash leg",
+   "standalone_preferred": "n - edge 0.3 pts",
+   "reasons": [
+    "Fair-lines model CAR +1.9 (SRS/DVOA/YPP + 1.5 HFA) vs BKR +3 [reports/intel/w15-model/fair-lines-w15-fri2.json 02:13Z]",
+    "Injury adjustment toward CIN (Lloyd, P. Jones OUT; Waller doubtful) partly offset by possible Horn/Ekwonu returns; both already absent from CAR's season baseline [panthers.com REG-15 Fri report]",
+    "CAR +3 at +103: shrunk 49.7% vs 49.3% breakeven; CIN -3 -118 is the worse price",
+    "Exact-3 push 8.3% (sim) protects the +3 holder"
+   ],
+   "counter_case": "CIN holds a 5.5-pt SRS edge and the best QB; CAR defense #24 EPA missing LBs Lloyd and Jones against a CIN offense with 30 TDs through W12; CIN team total is juiced to o29.5 -125; if Horn is not activated, CIN by 7+ is live; CAR 6-10 ATS off a SU win (AN trend, context)."
+  },
+  {
+   "market": "total",
+   "selection": "Under 56",
+   "line": 56.0,
+   "price": -116,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:10.753Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "fair_line": "55.5",
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "LEAN at 56; firmer at 56.5/57 or -110; no value at 55 or lower; PLAY only on sustained wind 15+ km/h or a Burrow downgrade",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.525,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "n - LEAN; shrunk 52.5% is below the -116 breakeven (53.7%)",
+   "standalone_preferred": "n",
+   "reasons": [
+    "Total moved 52.5 (AN open) to 56 (+3.5); BKR now shades the Under (o +100 / u -116), so the market treats 56 as the ceiling",
+    "Waller (CAR leading TE) doubtful; Horn/Ekwonu possible returns strengthen CAR pass D/protection vs the injury-driven Over narrative [panthers.com REG-15]",
+    "Model fair total 53.6 is direction-only (fair-total edges 11-23 in backtest); not a reason",
+    "No PLAY trigger: wind 12 km/h (gusts 22) < 15; no QB downgrade (Burrow cleared)"
+   ],
+   "counter_case": "Both offenses top-8 EPA; benign weather (51F, 0% precip); CAR home games 6-0 to the Over; CAR LB corps and secondary depleted; a 31-28 type game clears 56; the Under carries a -116 tax."
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (CIN -179 / CAR +163)",
+   "line": null,
+   "price": null,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:10.753Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": "CIN about -150 (CAR win 40.2% raw)",
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "CAR ML only at +180 or better",
+   "model_prob_raw": 0.402,
+   "model_prob": 0.387,
+   "supercontest_candidate": null,
+   "straight_up_winner": "CIN",
+   "pool_confidence": 5,
+   "parlay_leg_ok": "n",
+   "standalone_preferred": "n",
+   "reasons": [
+    "CAR ML shrunk 38.7% vs 38.0% breakeven at +163 (<1 pt); CIN ML shrunk 61.3% vs 64.2% breakeven at -179"
+   ],
+   "counter_case": "A CAR outright win (about 40%) is plausible as a home dog with a top-8 offense; the price is just not long enough."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 0.6,
+  "total_adj": -1.0,
+  "reasons": [
+   "margin (home-positive vs BKR +3): model CAR +1.9 = +1.1; Lloyd + P. Jones OUT -0.5; Waller doubtful -0.2; Horn/Ekwonu return chance +0.2 net -> +0.6 (view CIN by 2.4)",
+   "total vs 56: -1.0 (view 55.0): Waller out, possible Horn/Ekwonu returns, +3.5 move already prices the shootout; model 53.6 is direction-only"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line 3 --total 56",
+   "home_cover_excl_push": 0.5,
+   "push": 0.0827,
+   "over_excl_push": 0.5,
+   "home_win_excl_tie": 0.387
+  },
+  {
+   "args": "--home-line 3 --total 56 --margin-adj 0.6 --total-adj -1.0",
+   "home_cover_excl_push": 0.5172,
+   "push": 0.0827,
+   "under_excl_push": 0.5313,
+   "home_win_excl_tie": 0.4022,
+   "mean_margin": -2.82,
+   "mean_total": 55.0
+  },
+  {
+   "args": "--home-line 3 --total 56 --margin-adj 0.3 --total-adj -0.5",
+   "label": "Horn and Ekwonu both out",
+   "home_cover_excl_push": 0.5086,
+   "under_excl_push": 0.5157,
+   "home_win_excl_tie": 0.3946
+  },
+  {
+   "args": "--home-line 3.5 --total 56 --margin-adj 1.1 --total-adj -1.0",
+   "label": "SuperContest line",
+   "home_cover_excl_push": 0.5292,
+   "push": 0.0,
+   "home_win_excl_tie": 0.3754
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-bengals-at-panthers.json (capturedAt 2026-12-19T02:04:10Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "data/odds/actionnetwork-openers-2026-w15.json (AN open CIN -3.5, total 52.5)",
+  "data/supercontest/week-15-lines.json (CIN -3.5, 2026-12-17T23:31Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md (Burrow cleared)",
+  "data/research-intel/review/2026-w15-weather-venue.json",
+  "data/generated/team-dossiers/2026-w15/CIN.md, CAR.md",
+  "data/generated/team-profiles/team-power-ratings-2026.json",
+  "packet secondary_matchups / article_notes / news_notes / an_primer / youtube_picks_approved / pick_signals",
+  "https://panthers.com/team/injury-report/week/REG-15 (official Fri report, both teams, fetched 2026-12-19 ~02:20Z)",
+  "https://www.panthers.com/news/three-takeaways-from-friday-including-ikem-ekwonu-getting-closer-injury-updates-and-more-darren-waller-jonathon-brooks (2026-12-11)"
+ ],
+ "ambiguities": [
+  "AN primer total_open 46.5 vs AN openers file 52.5; used 52.5",
+  "Mike Maher article selection unparseable ('volume', -3.5); ignored",
+  "Availability feed lists Ekwonu OUT; official report = QUESTIONABLE (LP all week, has not played in 2026)",
+  "Horn needs IR activation; unconfirmed at capture",
+  "Fair-lines file priced off DK 3.5/55.5, not BKR 3/56",
+  "FTN through W12 only; dossier availability 12/15 superseded by Friday report",
+  "Packet youtube_picks_approved vs operator note that podcast files are pending review; treated as context only",
+  "Coordinator 'Todd Wash' from article note only; secondary_matchups coach names ignored per rule"
+ ],
+ "delta_checklist": [
+  "Horn activated/active -> CAR +0.3; firms CAR and Under leans",
+  "Ekwonu active -> CAR protection boost; Lewis (LP Fri) expected active",
+  "Burrow limitation/scratch -> Under becomes PLAY, CAR firms",
+  "BKR CAR +3.5 -> lean firms (about 53%); CAR +2.5 -> coin flip; CIN -3 juice past -125 = move to 3.5",
+  "Total 57+ -> Under firms; 55 or lower -> no value; wind 15+ km/h sustained -> Under PLAY trigger",
+  "Inactives Sun about 8:30 AM PT (kickoff 10:00 AM PT)"
+ ],
+ "gate_notes": [
+  "missing_inputs: none",
+  "roster_vet PASS (age 1.9h at build; queue totals INFO 1/UNVERIFIED 2, file now UNVERIFIED 3; no CIN/CAR items)",
+  "kickoff in future: forward pick",
+  "availability feed misclassified Ekwonu (OUT vs official Q); CIN DT rows UNKNOWN in feed, official Bengals list = no designation",
+  "splits stale 12/17, context-only (S13)",
+  "FTN stale (W12)",
+  "Friday injury web check completed: panthers.com REG-15 (both teams)"
+ ]
+}

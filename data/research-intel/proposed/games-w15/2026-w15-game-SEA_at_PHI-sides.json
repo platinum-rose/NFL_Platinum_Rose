@@ -1,0 +1,160 @@
+{
+ "game": "SEA@PHI",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:19:50Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "SEA -11",
+   "line": -11,
+   "price": -107,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:02:33.823Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -12.0,
+   "edge_pts": 1.0,
+   "playable_to": "LEAN through SEA -12.5; PLAY only at SEA -9 or better; flips to PHI lean at -13.5",
+   "model_prob_raw": 0.56,
+   "model_prob": 0.529,
+   "supercontest_candidate": false,
+   "straight_up_winner": "SEA",
+   "pool_confidence": 15,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines model PHI +13.7 (fair +12.6, edge 1.6); my view SEA -13 after 0.7 low-total compression trim -> fair -12.0, edge 1.0 (<2.0 = LEAN)",
+    "SEA def EPA #3 vs PHI off EPA #31 with Milton at QB",
+    "PHI CB Woolen and CB Ringo OUT, Jones/McWilliams Q, Greenard IR vs SEA passing game (Kupp opp score 9.0)",
+    "Contest line -11.5 half-point worse than BKR; SC shrunk cover 52.2% = fringe"
+   ],
+   "counter_case": "11 points is 28% of a 39 total; backdoor and margin compression in low totals; PHI one-score in 3 of last 4; SEA only 2-3 away; model SEA -1.0 'Darnold' carry unexplained; SEA def missing Lawrence, Pritchett, Okada."
+  },
+  {
+   "market": "total",
+   "selection": "Over 39",
+   "line": 39,
+   "price": -108,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:02:33.823Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 40.0,
+   "edge_pts": 1.0,
+   "playable_to": "LEAN Over at 39-39.5; flips to Under lean at 40.5+",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.516,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "PHI secondary depleted (Woolen, Ringo OUT; Jones, McWilliams Q; Greenard IR) vs hot SEA passing (Darnold 5 TD W14)",
+    "Season median game totals SEA ~46, PHI ~44 vs a 39 line",
+    "Not a PLAY: injury news public since 12/17 and likely priced; model fair total (40.2) not a reason per backtest"
+   ],
+   "counter_case": "SEA elite D can hold PHI under 13.5; SEA lead becomes clock-killing; 35F with gusts 27 km/h; total reportedly opened 42.5 (AN primer), so the market moved Under; Sirianni Under trends (context only)."
+  },
+  {
+   "market": "moneyline",
+   "selection": "SEA ML",
+   "line": null,
+   "price": -599,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:02:33.823Z",
+   "tier": "PASS",
+   "basis": "market",
+   "fair_line": -533,
+   "edge_pts": null,
+   "playable_to": "Only at -533 or shorter (shrunk 84.2%)",
+   "model_prob_raw": 0.854,
+   "model_prob": 0.842,
+   "supercontest_candidate": false,
+   "straight_up_winner": "SEA",
+   "pool_confidence": 15,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk win prob 84.2% vs 85.7% breakeven at -599; no-vig 83.0%",
+    "SU pick SEA for BUK BUK/confidence pools (15 of 16; only GB bigger)"
+   ],
+   "counter_case": "Milton turnover-fest or a big-play game is PHI's only upset path; nothing in the inputs prices SEA above 86%."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -2.0,
+  "total_adj": 1.0,
+  "reasons": [
+   "margin -2.0 vs BKR +11 (view SEA -13): fair-lines model 13.7 trimmed 0.7 for margin compression in a 39-total game; PHI CB outs roughly offset by SEA DEF outs (Lawrence, Pritchett, Okada)",
+   "margin -1.5 vs SC +11.5 (same view)",
+   "total +1.0 (view 40): PHI secondary depletion and both teams' season game-total medians well above 39, partly offset by the clock-killing script"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line 11 --total 39",
+   "away_cover_excl_push": 0.5,
+   "over_excl_push": 0.5,
+   "home_win_excl_tie": 0.18
+  },
+  {
+   "args": "--home-line 11 --total 39 --margin-adj -2.0 --total-adj 1.0",
+   "away_cover_excl_push": 0.56,
+   "over_excl_push": 0.531,
+   "home_win_excl_tie": 0.146,
+   "side_push": 0.025,
+   "mean_margin": -13.87
+  },
+  {
+   "args": "--home-line 11.5 --total 39",
+   "away_cover_excl_push": 0.5,
+   "home_win_excl_tie": 0.172
+  },
+  {
+   "args": "--home-line 11.5 --total 39 --margin-adj -1.5 --total-adj 1.0",
+   "away_cover_excl_push": 0.544,
+   "over_excl_push": 0.531,
+   "home_win_excl_tie": 0.147
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (packet SEA@PHI, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-seahawks-at-eagles.json (capturedAt 2026-12-19T02:02:33.823Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (same capture, 6:02 PM PT 12/18)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (generated 2026-12-19T02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md (12/18 3:28 PM PT)",
+  "data/research-intel/review/2026-w15-weather-venue.json (via packet)",
+  "data/generated/team-dossiers/2026-w15/SEA.md, PHI.md (built 2026-12-15)",
+  "data/odds/actionnetwork-openers-2026-w15.json (AN open 12/13) via packet",
+  "data/supercontest/week-15-lines.json (captured 2026-12-17T23:31Z) via packet",
+  "data/secondary-matchups/secondary-matchup-vulnerability-2026-w15.json via packet",
+  "data/player-availability/latest.json via packet (ESPN/Seahawks.com/NBCSP quotes 12/17-18)",
+  "Web search 2026-12-18 (newsbreak, sports-now): Charbonnet Q/expected to play; 3 SEA ruled out"
+ ],
+ "ambiguities": [
+  "AN total open conflict: opener file 39.0 vs AN primer total_open 42.5",
+  "Fair-lines SEA adjustment -1.0 'CARRIED: Darnold' unexplained; if stale, model view ~14.7 and the edge vs BKR ~2.1 (borderline PLAY). Andy to confirm",
+  "Jalyx Hunt (broken hand) final designation not in packet rows",
+  "FTN data through W12 only; secondary-matchup notes keyed to the prior week",
+  "YouTube picks file pending Andy's review; treated as unapproved context only"
+ ],
+ "delta_checklist": [
+  "Sat ~12:30 PM PT inactives: PHI CB Jones and McWilliams both out -> Over firms; Charbonnet out -> trim Over",
+  "McKee named PHI starter -> SEA lean narrows ~0.5",
+  "Price: SEA -9 = PLAY; -10.5 to -12.5 = LEAN; -13.5 flips the lean to PHI. Total: Over lean to 39.5, flips to Under at 40.5+",
+  "Sustained wind 15+ km/h at kickoff -> drop Over lean",
+  "Andy confirms SEA -1.0 carry stale -> re-check spread PLAY"
+ ],
+ "gate_notes": [
+  "missing_inputs empty",
+  "roster_vet PASS, 1.9 h old (1 INFO, 2 UNVERIFIED)",
+  "kickoff not passed (Sat 12/19 2:00 PM PT)",
+  "one final-injury web search done; Thursday report is final for a Saturday game and matches the packet's ESPN rows",
+  "player-availability feed has known misclassification bugs; statuses taken from quoted team-site/ESPN rows",
+  "YouTube 'approved' rows treated as unapproved per the coordinator",
+  "OddsRelay not used",
+  "report ~1.8k words incl. tables/citations (target 900-1600)"
+ ]
+}

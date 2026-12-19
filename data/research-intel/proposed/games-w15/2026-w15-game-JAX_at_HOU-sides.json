@@ -1,0 +1,177 @@
+{
+  "game": "JAX@HOU",
+  "pass": "sides",
+  "generated_at": "2026-12-19T02:20:00Z",
+  "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "JAX +4",
+      "line": 4.0,
+      "price": -106,
+      "tier": "PLAY",
+      "basis": "model",
+      "fair_line": -1.9,
+      "edge_pts": 2.1,
+      "playable_to": "PLAY at JAX +4 or better (BetOnline +4.5 -115 qualifies); LEAN at +3.5",
+      "model_prob_raw": 0.5545,
+      "model_prob": 0.525,
+      "supercontest_candidate": true,
+      "straight_up_winner": "HOU",
+      "pool_confidence": 4,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "Fair-lines model HOU +0.4 with JAX -5.0 Lawrence adjustment (fair-lines-w15-fri2.json)",
+        "Judgment: JAX short week -0.5; HOU G Ingram + TE Klein OUT +0.3 -> view HOU +0.2, fair HOU -1.9 vs BKR -4",
+        "JAX defense EPA/play #1; HOU offense 10 and 19 pts last two games",
+        "Edge is model-only (team-strength gap vs market); W3-10 2+ edges 24-16, not proven"
+      ],
+      "counter_case": "Market's 5.5-pt move may undersell backup QB Ewers vs elite HOU pass rush on a short week; HOU won W6 meeting 34-31 and its 2-7 one-score record flatters JAX gap; model JAX rating could be inflated.",
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:06.818Z",
+      "edge_prob": null
+    },
+    {
+      "market": "total",
+      "selection": "Under 40",
+      "line": 40.0,
+      "price": -108,
+      "tier": "LEAN",
+      "basis": "news",
+      "fair_line": 39.0,
+      "edge_pts": 1.0,
+      "playable_to": "LEAN at any number; strengthens at 41+; ~zero edge at 38.5 or lower",
+      "model_prob_raw": 0.5312,
+      "model_prob": 0.516,
+      "supercontest_candidate": false,
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Named QB downgrade Lawrence -> Ewers (Andy-confirmed) and run-first JAX script (Tuten 20 carries W14)",
+        "HOU offense 10/19 pts last two, 25% RZ TD rate vs WAS; JAX allows 17.2 PPG",
+        "Model fair total 41.4 deliberately not used (fair-total 2+ backtest 11-23); QB downgrade already partly priced (42.5 -> 40), so LEAN not PLAY"
+      ],
+      "counter_case": "Dome; indoor overs 41-26 this season; Ewers turnovers vs HOU rush can create short fields; W6 meeting totaled 65; model fair 41.4.",
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:06.818Z",
+      "edge_prob": null
+    },
+    {
+      "market": "moneyline",
+      "selection": "JAX ML",
+      "line": null,
+      "price": 180,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -1.9,
+      "edge_pts": null,
+      "playable_to": "LEAN at +165 or longer; PASS below +165",
+      "model_prob_raw": 0.41,
+      "model_prob": 0.38,
+      "supercontest_candidate": false,
+      "straight_up_winner": "HOU",
+      "pool_confidence": 4,
+      "parlay_leg_ok": false,
+      "standalone_preferred": true,
+      "reasons": [
+        "Sim JAX win 41% raw / 38% shrunk vs 34.9% no-vig (break-even 35.7% at +180)"
+      ],
+      "counter_case": "HOU remains the more likely winner (~62% shrunk); this is a price play only.",
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:06.818Z",
+      "edge_prob": null
+    }
+  ],
+  "adjustments": {
+    "margin_adj": -2.0,
+    "total_adj": -1.0,
+    "reasons": [
+      "margin: view HOU +0.2 (model +0.4, JAX short week -0.5, HOU Ingram/Klein OUT +0.3); fair -1.9 vs BKR -4 = 2.1 toward JAX, run at soft cap -2.0",
+      "total: judgment view 39 (Ewers start, run-first JAX, HOU offense slump); model fair 41.4 not used per backtest rule"
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "baseline_bkr",
+      "home_line": -4,
+      "total": 40,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "away_cover_excl_push": 0.5,
+      "under_excl_push": 0.5,
+      "home_win_excl_tie": 0.6406
+    },
+    {
+      "label": "adjusted_bkr",
+      "home_line": -4,
+      "total": 40,
+      "margin_adj": -2.0,
+      "total_adj": -1.0,
+      "away_cover_excl_push": 0.5545,
+      "under_excl_push": 0.5312,
+      "home_win_excl_tie": 0.59,
+      "side_push": 0.0245,
+      "total_push": 0.0303
+    },
+    {
+      "label": "supercontest",
+      "home_line": -3.5,
+      "total": 40,
+      "margin_adj": -1.6,
+      "total_adj": -1.0,
+      "away_cover_excl_push": 0.5424,
+      "home_win_excl_tie": 0.5885
+    },
+    {
+      "label": "stress_hard_cap",
+      "home_line": -4,
+      "total": 40,
+      "margin_adj": -3.0,
+      "total_adj": 0,
+      "away_cover_excl_push": 0.5812,
+      "home_win_excl_tie": 0.5641
+    }
+  ],
+  "sources": [
+    "scratch/w15-game-synthesis-queue-sides.json (packet JAX@HOU, built 2026-12-19T02:13:36Z)",
+    "data/generated/props/bookmaker-live-2026-12-18-jaguars-at-texans.json (capturedAt 2026-12-19T02:05:06.818Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+    "data/generated/props/betonline-live-2026-12-19-jaguars-at-texans.json (2026-12-19T01:48:56Z)",
+    "reports/intel/w15-model/fair-lines-w15-fri2.json (generated 2026-12-19T02:13:26Z)",
+    "scratch/w15-qb-confirmations-1218.md (Andy-confirmed, 12/18 3:28 PM PT)",
+    "data/research-intel/source-evidence/espn-status-w15-fri1750.json (2026-12-19T01:50:48Z)",
+    "https://www.nfl.com/injuries/ (Week 15 official report, fetched ~2026-12-19T02:18Z)",
+    "data/generated/team-dossiers/2026-w15/JAX.md, HOU.md (built 2026-12-15)",
+    "data/research-intel/review/2026-w15-weather-venue.json (NRG roof; materiality none)",
+    "data/supercontest/week-15-lines.json (HOU -3.5, captured 2026-12-17)",
+    "data/odds/actionnetwork-openers-2026-w15.json (AN open JAX -1.5 / 47.5)",
+    "scripts/intel/margin-simulator.mjs (selftest PASS)"
+  ],
+  "ambiguities": [
+    "AN opener total 47.5 (openers file) conflicts with AN primer total_open 42.5; movement computed both ways",
+    "Simon Hunter's 'huge JAX OL injuries' claim not on official Friday report; several JAX OL appear as ESPN roster day-to-day/IR (long-term, presumably in recent form)",
+    "Podcast pick files pending Andy review: used as context only",
+    "FTN team tables stale (through W12)",
+    "W6 meeting (HOU 34-31) was at Wembley, London, listed as JAX home",
+    "VSiN Zachary Cohen 'Jaguars -6.5' row (12/16) likely stale/misparsed; not used"
+  ],
+  "delta_checklist": [
+    "JAX +3.5 at BKR -> spread PLAY becomes LEAN; HOU -4.5+ -> PLAY strengthens (edge 2.6)",
+    "Total 41+ -> Under LEAN strengthens; 38.5 or lower -> edge ~0 (still LEAN Under)",
+    "JAX ML shorter than +165 -> ML PASS",
+    "Inactives ~8:30 AM PT Sun 12/20: HOU To'oTo'o/Barmore out = small JAX boost; HOU OT Brown/Ersery out = supports Under",
+    "Any late JAX OL scratch -> downgrade spread to LEAN"
+  ],
+  "gate_notes": [
+    "missing_inputs: none",
+    "roster_vet PASS, roster age 1.9h",
+    "kickoff not passed (Sun 12/20 10:00 PT)",
+    "player statuses from packet qb_operator_notes + official nfl.com Friday report; stale availability row 'Travis Hunter (CB) OUT 2025-04-03' ignored",
+    "no QB scenario split needed (Lawrence officially OUT)",
+    "one web search for Friday report (hits were stale 2025/W6 pages) -> live nfl.com/injuries fetch used",
+    "coach names per team dossiers"
+  ]
+}

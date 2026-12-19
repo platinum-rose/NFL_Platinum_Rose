@@ -22,7 +22,7 @@ ADJ = {  # W15 TUESDAY v0 (Claude Team 2, 12/15). Re-verify Wed/Thu practice rep
     'MIN': (+0.5, 'CARRIED: Cousins starts'),
     'LAR': (-1.5, 'CARRIED: Nacua, Adams IR'),
     'PIT': (-1.0, 'CARRIED: Rudolph QB1'),
-    'SEA': (-1.0, 'CARRIED: Darnold'),
+    # 'SEA': (-1.0, 'CARRIED: Darnold'),  # REMOVED 12/18 FRI 7 PM (Claude): stale; Darnold rib 'completely healed' (Athlon/Heavy 12/16-17), not on W15 injury report, ESPN qb_flag ok
     'CLE': (-0.5, 'CARRIED: Shedeur Sanders (Watson IR)'),
     'WAS': (-0.5, 'CARRIED: McLaurin, Payne IR; Daniels ok'),
     'ATL': (-1.0, 'CARRIED: Dalton starts, Penix IR'),

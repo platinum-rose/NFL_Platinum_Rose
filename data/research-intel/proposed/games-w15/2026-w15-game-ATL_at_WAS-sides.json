@@ -1,0 +1,186 @@
+{
+ "game": "ATL@WAS",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:19:11Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "kickoff_pt": "Sun 12/20 10:00",
+ "roster_vet": {
+  "status": "PASS",
+  "age_h": 1.9
+ },
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "WAS -5",
+   "line": -5,
+   "price": -108,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -5.25,
+   "edge_pts": 0.25,
+   "playable_to": "LEAN at any number; PLAY only at WAS -3 or better; at -5.5 lean moves to ATL +5.5",
+   "model_prob_raw": 0.514,
+   "model_prob": 0.507,
+   "supercontest_candidate": false,
+   "straight_up_winner": "WAS",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines fri2: model WAS -4.6, fair -5.1, edge +0.1 vs BKR -5 [reports/intel/w15-model/fair-lines-w15-fri2.json 02:13Z]",
+    "Judgment +0.5: ATL offense <=17 pts six straight, 1.36 pts/drive last 9, 39 pts under implied totals under Dalton (Penix IR)",
+    "ATL slot CB Billy Bowman Jr. OUT vs Diggs slot role (secondary_matchups severity 1.8)",
+    "Offset: WAS WR depletion (McLaurin IR, Aiyuk OUT, Dyami Brown OUT, A. Williams Q) and DE Omenihu OUT",
+    "BKR -5 is 0.5 better than SC -5.5 and BetOnline -5.5"
+   ],
+   "counter_case": "Pure model says ATL (-4.6); WAS +12 TO margin on 9 giveaways should regress, 4-4-1 in one-score games; run-first WAS with thin WRs shortens game for the dog; line drifted 5.5->5; Drake London volume vs passive zone gives a backdoor.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:03:23.539Z",
+   "edge_prob": null
+  },
+  {
+   "market": "total",
+   "selection": "Under 41.5",
+   "line": 41.5,
+   "price": -108,
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": 41.0,
+   "edge_pts": 0.5,
+   "playable_to": "LEAN to 41; no edge at 40.5; flips to Over lean at 39.5. Not a PLAY: wind 13.4 km/h (<15) and Dalton downgrade priced before AN open",
+   "model_prob_raw": 0.53,
+   "model_prob": 0.515,
+   "supercontest_candidate": false,
+   "straight_up_winner": "WAS",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "WAS run-heavy plan (W14 11% below pass-rate expectation, JCM 17-130) with depleted WR room",
+    "ATL offense <=17 in six straight under Dalton; 3D 31.8%",
+    "Model fair total 42.7 disagrees; not used as a reason (S20)"
+   ],
+   "counter_case": "Model fair 42.7; ATL allowed 175 rush yds to CLE and loses slot CB vs Diggs; Daniels rushing back (75 yds); ATL 25 giveaways create short fields; Dalton threw 41x when trailing; PFT projects 43.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:03:23.539Z",
+   "edge_prob": null
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (SU: WAS)",
+   "line": null,
+   "price": -233,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": -5.25,
+   "edge_pts": null,
+   "playable_to": "ATL +208 needs ~+230 for a 2-pt edge; WAS needs better than -205",
+   "model_prob_raw": 0.675,
+   "model_prob": 0.679,
+   "supercontest_candidate": false,
+   "straight_up_winner": "WAS",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "No-vig WAS 68.3% vs sim 67.5% (ex-tie); ATL +208 no-vig 31.7% vs 32.5%: 0.8 pt, below threshold"
+   ],
+   "counter_case": "If Daniels is limited, ATL +208 becomes the value side.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:03:23.539Z",
+   "edge_prob": null
+  }
+ ],
+ "supercontest": {
+  "contest_line": "WAS -5.5",
+  "candidate": false,
+  "lean": "ATL +5.5 (fair -5.25; 0.25 pt; coin flip)"
+ },
+ "adjustments": {
+  "margin_adj": 0.5,
+  "total_adj": -1.0,
+  "reasons": [
+   "+0.5 ATL offensive shortfall under Dalton (1.36 pts/drive last 9; <=17 six straight)",
+   "+0.3 ATL slot CB Bowman Jr. OUT vs Diggs slot",
+   "-0.3 WAS WR depletion (Aiyuk/Dyami Brown OUT, McLaurin IR, A. Williams Q) + DE Omenihu OUT",
+   "-1.0 total: run-heavy WAS plan with thin WRs; ATL offense floor"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line -5 --total 41.5",
+   "home_cover_excl_push": 0.5,
+   "side_push": 0.0246,
+   "over": 0.5,
+   "home_win_excl_tie": 0.663
+  },
+  {
+   "args": "--home-line -5 --total 41.5 --margin-adj 0.5 --total-adj -1.0",
+   "home_cover_excl_push": 0.5139,
+   "away_cover_excl_push": 0.4861,
+   "side_push": 0.0245,
+   "over": 0.4697,
+   "under": 0.5303,
+   "home_win_excl_tie": 0.6752
+  },
+  {
+   "args": "--home-line -5.5 --total 41.5 (SC, view adj 0)",
+   "home_cover": 0.5,
+   "away_cover": 0.5,
+   "home_win_excl_tie": 0.674
+  },
+  {
+   "args": "--home-line -5.5 --total 41.5 --margin-adj -0.25 --total-adj -1.0 (SC, fair-line)",
+   "home_cover": 0.4932,
+   "away_cover": 0.5068,
+   "under": 0.5303,
+   "home_win_excl_tie": 0.668
+  }
+ ],
+ "market": {
+  "bkr": "WAS -5 -108 / ATL +5 -108; o/u 41.5 -108/-108; ML WAS -233 / ATL +208 (02:03Z 12/19)",
+  "an_open": "WAS -5.5 (-109), total 40.5, ML -250/+206 (12/13-14)",
+  "supercontest": "WAS -5.5",
+  "betonline": "WAS -5.5 -110; 41.5 o-113/u-107; ML -257/+212 (01:48Z)",
+  "bkr_team_totals": "WAS 23.5 o-110/u-103; ATL 17.5 o-104/u-110",
+  "bkr_1h": "WAS -3 -113; 1H total 20.5"
+ },
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (packet ATL@WAS, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-falcons-at-commanders.json (capturedAt 2026-12-19T02:03:23Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "data/generated/props/betonline-live-2026-12-19-falcons-at-commanders.json (01:48Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md (Andy-confirmed, 12/18 3:28 PM PT)",
+  "data/research-intel/review/2026-w15-weather-venue.json (2026-12-19T01:53:54Z)",
+  "data/generated/team-dossiers/2026-w15/ATL.md, WAS.md (built 2026-12-15)",
+  "data/odds/actionnetwork-openers-2026-w15.json",
+  "data/supercontest/week-15-lines.json (2026-12-17T23:31Z)",
+  "commanders.com Week 15 injury report (pub 2026-12-16; Wed/Thu only)",
+  "atlantafalcons.com/team/injury-report (Wed report only)",
+  "scripts/intel/margin-simulator.mjs (selftest PASS)"
+ ],
+ "ambiguities": [
+  "AN primer total_open 47.5 vs AN openers file 40.5; 40.5 used",
+  "WAS dossier tags Croskey-Merritt ir/worsening despite W14 17-130 and projected starter: likely misclassification",
+  "Penix/Turner-Yell feed timestamps future-dated (12/19 07:20Z/06:50Z)",
+  "Daniels injury listed as left elbow (team report, full Wed/Thu) vs ankle (Sharp worksheet); no designation",
+  "FTN tables stale (through W12)"
+ ],
+ "delta_checklist": [
+  "Daniels designation/limitation -> flip spread to ATL lean, drop total",
+  "BKR to WAS -5.5 -> lean moves to ATL +5.5; WAS -3 or better -> spread PLAY",
+  "Total <=40.5 -> Under edge gone; wind >=15 km/h -> re-check Under PLAY",
+  "Cosmi/A. Williams inactive -> small WAS downgrade; LaCale London/Hellams out -> small WAS upgrade",
+  "Inactives ~8:30 AM PT Sun 12/20"
+ ],
+ "gate_notes": [
+  "missing_inputs empty",
+  "roster_vet PASS (1.9 h at build)",
+  "kickoff not passed",
+  "Friday designations: one web search; team sites show Wed/Thu only; Friday statuses from packet ESPN feed (12/18 18:15-23:00Z) + PFT (Aiyuk OUT); WAS Chaisson/Robertson/Settle/Magee final status unconfirmed",
+  "Podcast/YouTube picks pending Andy review -> unapproved context, not counted; expert spread picks context_only (S6)",
+  "secondary_matchups coach/coordinator names ignored per rule",
+  "Report length ~1700 words incl. tables (target 900-1600)"
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "schema": "master_pitch_v1",
+ "season": 2026,
+ "week": 15,
+ "as_of": "2026-12-18T19:45:00-08:00",
+ "method": "Friday build from the 30 per-game synthesis passes (Claude). Platinum Rose = synthesis PLAY (S14 side edge 2+ vs BKR; S22 Under with wind 15+ km/h) plus coordinator overrides: SEA -11 via fri3 fair lines (stale Darnold ADJ removed) and CIN@CAR Under via the refreshed wind forecast. Pitch items come from the synthesis reasons; Pushback from its counter-case and ambiguities.",
+ "picks": {
+  "JAX@HOU|Side": {
+   "game": "JAX@HOU",
+   "pick": "JAX +4 (-106)",
+   "pitch": [
+    {
+     "text": "Fair-lines model HOU +0.4 with JAX -5.0 Lawrence adjustment (fair-lines-w15-fri2.json).",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Judgment: JAX short week -0.5; HOU G Ingram + TE Klein OUT +0.3 -> view HOU +0.2, fair HOU -1.9 vs BKR -4.",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "JAX defense EPA/play #1; HOU offense 10 and 19 pts last two games.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Edge is model-only (team-strength gap vs market); W3-10 2+ edges 24-16, not proven.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Simulator at the Bookmaker number JAX +4, centred on the fri3 fair line: 55.1% cover (2.4% push); raw, before any shrink toward 50%.",
+     "ref": [
+      4,
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Market's 5.5-pt move may undersell backup QB Ewers vs elite HOU pass rush on a short week.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "HOU won W6 meeting 34-31 and its 2-7 one-score record flatters JAX gap.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "model JAX rating could be inflated.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Price sensitivity: PLAY at JAX +4 or better (BetOnline +4.5 -115 qualifies); LEAN at +3.5.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: AN opener total 47.5 (openers file) conflicts with AN primer total_open 42.5; movement computed both ways.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w15-game-JAX_at_HOU-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-JAX_at_HOU-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
+    "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
+   }
+  },
+  "SEA@PHI|Side": {
+   "game": "SEA@PHI",
+   "pick": "SEA -11 (-107)",
+   "pitch": [
+    {
+     "text": "fri3 fair lines removed the stale \"CARRIED: Darnold\" -1.0 adjustment (Darnold said his rib is \"completely healed\" and he was not on the W15 injury report; ESPN qb_flag ok), giving fair SEA -13.1 against Bookmaker -11: a 2.1-point S14 edge.",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Fair-lines model PHI +13.7 (fair +12.6, edge 1.6); my view SEA -13 after 0.7 low-total compression trim -> fair -12.0, edge 1.0 (<2.0 = LEAN).",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "SEA def EPA #3 vs PHI off EPA #31 with Milton at QB.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "PHI CB Woolen and CB Ringo OUT, Jones/McWilliams Q, Greenard IR vs SEA passing game (Kupp opp score 9.0).",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Contest line -11.5 half-point worse than BKR; SC shrunk cover 52.2% = fringe.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Simulator at the Bookmaker number SEA -11, centred on the fri3 fair line: 54.9% cover (2.5% push); raw, before any shrink toward 50%.",
+     "ref": [
+      4,
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "The synthesis itself flagged SEA -11 as only borderline PLAY territory if the Darnold carry was stale; the edge is 2.1 and model-only, it is a LEAN at -11.5.",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "PHI has played three of its last four as one-score games and a 39 total makes an 11-point margin about 28% of expected points.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "11 points is 28% of a 39 total.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "backdoor and margin compression in low totals.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Price sensitivity: LEAN through SEA -12.5; PLAY only at SEA -9 or better; flips to PHI lean at -13.5.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: AN total open conflict: opener file 39.0 vs AN primer total_open 42.5.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w15-game-SEA_at_PHI-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-SEA_at_PHI-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
+    "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
+   }
+  },
+  "CHI@BUF|Total": {
+   "game": "CHI@BUF",
+   "pick": "Under 56.5 (-108)",
+   "pitch": [
+    {
+     "text": "Kickoff forecast 17.4 km/h sustained, gusts 43.9 km/h, 28F (materiality moderate); Bookmaker Under 56.5.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Under-PLAY gate met: forecast max sustained wind 18.3 km/h (>=15), gusts 47.2 km/h, 27F, materiality moderate.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Total 4 pts above AN open 52.5 (near 50-yr high Bears total) with conditions worsening.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Fair-total model (base 49.7 / fair 53.1) noted but NOT a reason per backtest rule.",
+     "ref": [
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Both offenses top-10 EPA, CHI secondary down two CBs, BUF just scored 40 at GB, Williams 11-2-1 Over on road.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "market held 56.5 all week despite firming forecast.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "wind figure is a window max, gusts forecast not observed.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Price sensitivity: PLAY at 56.5/56 to -112; LEAN at 55.5 or lower, or if Sat forecast sustained wind < 15 km/h.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: Availability feed: Beanie Bishop Jr. (CHI) SUSPENSION with future FantasyPros timestamp 2026-12-19T07:20Z - unverified, not used (~+0.2 BUF if true).",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w15-game-CHI_at_BUF-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-CHI_at_BUF-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
+    "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
+   }
+  },
+  "BAL@PIT|Total": {
+   "game": "BAL@PIT",
+   "pick": "Under 39 (-103)",
+   "pitch": [
+    {
+     "text": "Kickoff forecast 18.4 km/h sustained, gusts 44.6 km/h, 42F (materiality moderate); Bookmaker Under 39.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Weather gate met: wind 18.2 km/h sustained, gusts 47.2 km/h, 43F, open-air.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Two backup QBs (Brissett, Rudolph).",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "PIT offense 31st pts/drive last 3 wks, RZ TD 36%; BAL 1.20 pts/drive vs winning teams (31st).",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Boswell Q (back) in wind lowers FG value.",
+     "ref": [
+      3
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Both secondaries depleted (BAL 2 CB out, PIT 3 CB + S Elliott), Hendrickson out, teams co-lead NFL in 50+ yd plays.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "model fair 41.4.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "BAL 20 giveaways -> short fields.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "gust forecasts noisy.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Price sensitivity: PLAY to u38.5 (-110); LEAN at 38 or lower, or if Sunday sustained wind forecast < 15 km/h.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: packet projected_starters lists Aaron Rodgers as PIT QB (stale); operator note Rudolph governs; Rudolph-specific efficiency not in packet.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w15-game-BAL_at_PIT-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-BAL_at_PIT-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
+    "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
+   }
+  },
+  "MIA@GB|Total": {
+   "game": "MIA@GB",
+   "pick": "Under 42.5 (-113)",
+   "pitch": [
+    {
+     "text": "The refreshed forecast raised Lambeau to 25.0 km/h sustained with 51 km/h gusts (materiality HIGH, up from 19.2 km/h), which strengthens the weather case.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Kickoff forecast 25.0 km/h sustained, gusts 50.8 km/h, 39F (materiality high); Bookmaker Under 42.5.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Under PLAY wind gate met: 19.2 km/h sustained, 35.3 km/h gusts, 38F at open-air Lambeau.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Market drifted toward Under: 42.5 unchanged from AN open, Under now -113.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Thin price edge (~1 prob pt over no-vig 51.1%); model fair total 43.1 is not a reason and points Over.",
+     "ref": [
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "19 km/h is moderate.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "GB TT over 27.5 juiced -129.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "model fair total 43.1.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "blowout garbage time.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Price sensitivity: PLAY to 42 -115; LEAN at 41.5 or lower or if forecast wind < 15 km/h.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: availability feed tags Willis event_type IR while summary/NFL.com say Questionable (known misclassification); dossier 12/15 lists Willis IR.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w15-game-MIA_at_GB-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-MIA_at_GB-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
+    "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
+   }
+  },
+  "NE@KC|Total": {
+   "game": "NE@KC",
+   "pick": "Under 37 (-104)",
+   "pitch": [
+    {
+     "text": "Kickoff forecast 37.7 km/h sustained, gusts 73.4 km/h, 57F (materiality high); Bookmaker Under 37.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "S22 Under gate met: Open-Meteo best_match/GFS 37.7 km/h sustained, gusts 71 at kickoff hour; ECMWF 27.4 km/h, gusts 55 (pulled ~6:30 PM PT 12/18; packet 37.7/73.4).",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Wind-adjusted view 36.0 = model base 40 minus ~3-3.5 wind minus Morton-risk weight.",
+     "ref": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "text": "Named QB downgrade risk: DeVito Q (chest/ribs) -> rookie Behren Morton if out.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Model fair total 38.8 points Over and is NOT a reason (S22); the PLAY rests on weather.",
+     "ref": [
+      2,
+      3
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "KC 5-0 at home averaging 31.0 PPG (game totals 41/63/28/47/41).",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "NE turnovers create short fields and defensive-score risk, so a KC 31-10 blowout beats 37.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "57F not cold.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "ECMWF wind lower and a 3-day forecast can fade.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Price sensitivity: PLAY at 37 to -110; LEAN at 36.5 or lower, or if Monday forecast < 24 km/h sustained wind.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: Packet projected_starters lists Drake Maye QB as known; he is OUT (fibula) - overridden by operator notes.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w15-game-NE_at_KC-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-NE_at_KC-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
+    "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
+   }
+  },
+  "CIN@CAR|Total": {
+   "game": "CIN@CAR",
+   "pick": "Under 56 (-116)",
+   "pitch": [
+    {
+     "text": "The wind gate (S22) is now met: the Fri 6:56 PM PT forecast has 16.9 km/h sustained wind and 31 km/h gusts at kickoff, and the sides synthesis named 15+ km/h as its Under PLAY trigger.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Kickoff forecast 16.9 km/h sustained, gusts 31.0 km/h, 52F (materiality low); Bookmaker Under 56.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "Total moved 52.5 (AN open) to 56 (+3.5); BKR now shades the Under (o +100 / u -116), so the market treats 56 as the ceiling.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Waller (CAR leading TE) doubtful; Horn/Ekwonu possible returns strengthen CAR pass D/protection vs the injury-driven Over narrative.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Model fair total 53.6 is direction-only (fair-total edges 11-23 in backtest); not a reason.",
+     "ref": [
+      2
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Thin: the synthesis fair total is 55.5 (0.5-pt edge) and 16.9 km/h barely clears the gate; a calmer Sunday forecast drops it to a LEAN.",
+     "ref": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Both offenses top-8 EPA.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "benign weather (51F, 0% precip).",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "CAR home games 6-0 to the Over.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Price sensitivity: LEAN at 56; firmer at 56.5/57 or -110; no value at 55 or lower; PLAY only on sustained wind 15+ km/h or a Burrow downgrade.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: AN primer total_open 46.5 vs AN openers file 52.5; used 52.5.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w15-game-CIN_at_CAR-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-CIN_at_CAR-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
+    "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
+   }
+  }
+ }
+}

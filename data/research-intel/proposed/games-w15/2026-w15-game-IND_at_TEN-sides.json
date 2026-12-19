@@ -1,0 +1,185 @@
+{
+  "game": "IND@TEN",
+  "pass": "sides",
+  "generated_at": "2026-12-19T02:20:48Z",
+  "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "TEN +1",
+      "line": 1.0,
+      "price": -107,
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:04:57.011Z",
+      "tier": "LEAN",
+      "basis": "news",
+      "fair_line": "TEN +0.8",
+      "edge_pts": 0.2,
+      "edge_prob": null,
+      "playable_to": "LEAN at TEN +1 or better; flips to LEAN IND at pick'em; PLAY only at TEN +3",
+      "model_prob_raw": 0.511,
+      "model_prob": 0.504,
+      "supercontest_candidate": "n (BKR side; SC pick is IND +1.5, see separate row)",
+      "straight_up_winner": "IND",
+      "pool_confidence": 2,
+      "parlay_leg_ok": "n - LEAN, never a cash parlay leg",
+      "standalone_preferred": "n",
+      "reasons": [
+        "View IND -0.6 = model IND -0.7 [fair-lines-w15-fri2] + Richardson +1.0 - IND CB/EDGE losses 1.3 (Gardner IR, Walley/Edwards Q DNP Fri, Key OUT, TE depth) + TEN Truman Jones OUT 0.1",
+        "Official REG-15 reports scraped 12/18: IND CBs Walley (hip) and Edwards DNP Fri, Questionable",
+        "Edge only 0.2 pts vs BKR: direction, not a bet"
+      ],
+      "counter_case": "Richardson upgrade may exceed +1.0 (IND 6.4/5.0 YPP in his starts vs 4.61 season); market moved 2.5 pts to IND since AN open; TEN 1-5 home, #31 defense; if both IND CBs active the edge is gone."
+    },
+    {
+      "market": "spread",
+      "selection": "IND +1.5 (SuperContest locked line; contest pick, not a BKR price)",
+      "line": 1.5,
+      "price": null,
+      "book": "SuperContest (locked 2026-12-17T23:31Z)",
+      "captured_at": "2026-12-17T23:31:08.000Z",
+      "tier": "PLAY",
+      "basis": "market",
+      "fair_line": "TEN +0.8 (IND -0.8)",
+      "edge_pts": 2.3,
+      "edge_prob": null,
+      "playable_to": "Contest line fixed; holds unless Richardson/Taylor ruled out",
+      "model_prob_raw": 0.555,
+      "model_prob": 0.528,
+      "supercontest_candidate": "y",
+      "straight_up_winner": "IND",
+      "pool_confidence": 2,
+      "parlay_leg_ok": "n/a (contest)",
+      "standalone_preferred": "y",
+      "reasons": [
+        "Contest line TEN -1.5 vs BKR IND -1: 2.5-pt stale-line gap in IND's favour",
+        "Sim at home-line -1.5 with margin_adj -2.1: IND cover 55.5% (fair-lines script SC sim 56.8%)"
+      ],
+      "counter_case": "Richardson turnovers give TEN short fields; TEN WRs vs Gardner-less CB room; loses only if TEN wins by 2+."
+    },
+    {
+      "market": "total",
+      "selection": "Over 48",
+      "line": 48.0,
+      "price": -103,
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:04:57.011Z",
+      "tier": "LEAN",
+      "basis": "news",
+      "fair_line": "48.5",
+      "edge_pts": 0.5,
+      "edge_prob": null,
+      "playable_to": "LEAN to 48.5; market-only at 49.5+; Under PLAY if forecast wind sustained 25+ km/h",
+      "model_prob_raw": 0.531,
+      "model_prob": 0.51,
+      "supercontest_candidate": "n",
+      "straight_up_winner": null,
+      "pool_confidence": null,
+      "parlay_leg_ok": "n - LEAN",
+      "standalone_preferred": "n",
+      "reasons": [
+        "Named non-model reasons: IND CB depletion (Gardner IR + Walley/Edwards Q), Arden Key OUT, TEN pace (29.5% no-huddle, 26.3 s/play)",
+        "Not PLAY: Under wind trigger technically met too (16.2 km/h, gusts 29.5) so the triggers conflict; edge ~1 pt after 46.5->48 move",
+        "Expert Overs (Shepardson, Cohen, Reynolds, Erickson) flag_only; not a reason"
+      ],
+      "counter_case": "Wind 16 km/h gusting 30 in an open stadium; IND #29 offense, 4.6 YPP, run-heavy clock control (Taylor 31 carries); BKR shading Under at -113."
+    },
+    {
+      "market": "moneyline",
+      "selection": "PASS (IND -117 / TEN +104)",
+      "line": null,
+      "price": null,
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:04:57.011Z",
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": "IND 52.5% (~-111)",
+      "edge_pts": 0.0,
+      "edge_prob": null,
+      "playable_to": "IND only at +100 or better; TEN only at +125 or better",
+      "model_prob_raw": 0.526,
+      "model_prob": 0.525,
+      "supercontest_candidate": "n",
+      "straight_up_winner": "IND",
+      "pool_confidence": 2,
+      "parlay_leg_ok": "n",
+      "standalone_preferred": "n",
+      "reasons": [
+        "Fair IND win 52.5% vs no-vig 52.4%: no edge"
+      ],
+      "counter_case": "Market and model agree near pick'em; SU winner IND only narrowly (pool confidence 2/16)."
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 0.4,
+    "total_adj": 1.0,
+    "sc_margin_adj": -2.1,
+    "reasons": [
+      "margin +0.4 home: view IND -0.6 vs BKR IND -1 (Richardson +1.0; IND CB/EDGE -1.3; TEN T.Jones +0.1)",
+      "total +1.0: IND CB depletion + Key OUT + TEN pace, partly offset by wind 16 km/h and IND slow tempo",
+      "SC -2.1 vs home-line -1.5: same view; above the 2.0 soft cap because it reflects the 2.5-pt real market move; within the 3.0 hard cap"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line 1 --total 48",
+      "home_cover_excl_push": 0.5,
+      "over_excl_push": 0.5,
+      "home_win_excl_tie": 0.4635
+    },
+    {
+      "args": "--home-line 1 --total 48 --margin-adj 0.4 --total-adj 1.0",
+      "home_cover_excl_push": 0.5108,
+      "over_excl_push": 0.5313,
+      "home_win_excl_tie": 0.474
+    },
+    {
+      "args": "--home-line -1.5 --total 48",
+      "home_cover_excl_push": 0.5,
+      "over_excl_push": 0.5,
+      "home_win_excl_tie": 0.5244
+    },
+    {
+      "args": "--home-line -1.5 --total 48 --margin-adj -2.1 --total-adj 1.0",
+      "away_cover": 0.5549,
+      "home_cover": 0.4451,
+      "over_excl_push": 0.5313,
+      "home_win_excl_tie": 0.4693
+    }
+  ],
+  "sources": [
+    "scratch/w15-game-synthesis-queue-sides.json (IND@TEN packet, built 2026-12-19T02:13:36Z)",
+    "data/generated/props/bookmaker-live-2026-12-18-colts-at-titans.json (capturedAt 2026-12-19T02:04:57Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+    "data/generated/props/betonline-live-2026-12-19-colts-at-titans.json (2026-12-19T01:49:02Z)",
+    "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z); fair-lines-w15-tue-bkr.json; fair-lines-w15-thu2.json",
+    "reports/intel/w15-model/NOTES.md (PASS 5b BKR TEN -1 -> +1)",
+    "scratch/w15-qb-confirmations-1218.md (Andy-confirmed QBs)",
+    "data/generated/team-dossiers/2026-w15/IND.md, TEN.md",
+    "data/research-intel/review/2026-w15-weather-venue.json (wind 16.2 km/h, gust 29.5)",
+    "data/supercontest/week-15-lines.json (TEN -1.5)",
+    "https://www.colts.com/team/injury-report/week/REG-15 (scraped 2026-12-19 ~02:15Z)",
+    "https://www.tennesseetitans.com/team/injury-report/week/REG-15 (scraped 2026-12-19 ~02:15Z)"
+  ],
+  "ambiguities": [
+    "Richardson +1.0 QB credit rests on a two-start sample; FTN stale through W12",
+    "IND CB rotation without Gardner unverifiable; Edwards listed DNP with no injury",
+    "Packet feed 'Drew Ogletree' = official 'Andrew Ogletree' (OUT)",
+    "Podcast picks (Fitzmaurice, Tucker/Fezzik) pending Andy review: unapproved context only"
+  ],
+  "delta_checklist": [
+    "Inactives ~8:30 AM PT Sun 12/20: Walley+Edwards both OUT -> TEN/Over firm; both active -> side coin flip, look for IND at pk",
+    "Latham or Skoronski inactive -> shade IND/Under",
+    "BKR TEN +3 -> PLAY TEN; pk -> LEAN IND; IND +1.5 -> PLAY IND",
+    "BKR total <=47.5 better Over; >=49.5 drop to market-only; sustained wind 25+ km/h -> Under PLAY",
+    "SC IND +1.5 holds unless Richardson or Taylor ruled out"
+  ],
+  "gate_notes": [
+    "roster_vet PASS (1.9 h); no IND/TEN UNVERIFIED rows",
+    "missing_inputs: none",
+    "kickoff not passed",
+    "Friday official designations from team-site REG-15 pages; packet feed lagged on Walley, Edwards, Skoronski, Slater, Townsend",
+    "packet youtube_picks_approved treated as unapproved per dispatcher (files pending Andy review)",
+    "secondary_matchups coordinator names ignored; dossier HCs used"
+  ]
+}

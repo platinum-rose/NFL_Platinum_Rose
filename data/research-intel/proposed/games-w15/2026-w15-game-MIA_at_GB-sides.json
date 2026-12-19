@@ -1,0 +1,168 @@
+{
+  "game": "MIA@GB",
+  "pass": "sides",
+  "generated_at": "2026-12-19T02:20:45Z",
+  "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "MIA +14",
+      "line": 14,
+      "price": -108,
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:29.558Z",
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -13.6,
+      "edge_pts": 0.4,
+      "edge_prob": null,
+      "playable_to": "LEAN at MIA +14 only; PLAY requires MIA +15.5 or better (not offered); at +13.5 coin flip",
+      "model_prob_raw": 0.512,
+      "model_prob": 0.506,
+      "supercontest_candidate": false,
+      "straight_up_winner": "GB",
+      "pool_confidence": 16,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Fair-lines model fair GB -13.6 vs BKR -14 (edge 0.4) [reports/intel/w15-model/fair-lines-w15-fri2.json 2026-12-19T02:13Z]",
+        "Getting the hook through 14: sim push 2.6% at 14, median margin 14",
+        "If Willis active/starts, fair ~-12.8 and edge 1.2 (still LEAN)"
+      ],
+      "counter_case": "GB playing for playoff life after blowing a 17-pt lead to BUF; Love vs #27 EPA defense missing slot CB and SS (Trader Doubtful) can reach 30+ while McCord (9.4% sack rate) stalls; 28-13 covers GB -14."
+    },
+    {
+      "market": "total",
+      "selection": "Under 42.5",
+      "line": 42.5,
+      "price": -113,
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:29.558Z",
+      "tier": "PLAY",
+      "basis": "news",
+      "fair_line": 41.5,
+      "edge_pts": 1.0,
+      "edge_prob": null,
+      "playable_to": "PLAY to 42 -115; LEAN at 41.5 or lower or if forecast wind < 15 km/h",
+      "model_prob_raw": 0.53,
+      "model_prob": 0.521,
+      "supercontest_candidate": false,
+      "straight_up_winner": "GB",
+      "pool_confidence": 16,
+      "parlay_leg_ok": true,
+      "standalone_preferred": false,
+      "reasons": [
+        "Under PLAY wind gate met: 19.2 km/h sustained, 35.3 km/h gusts, 38F at open-air Lambeau [data/research-intel/review/2026-w15-weather-venue.json 2026-12-19T01:53Z]",
+        "Market drifted toward Under: 42.5 unchanged from AN open, Under now -113",
+        "Thin price edge (~1 prob pt over no-vig 51.1%); model fair total 43.1 is not a reason and points Over"
+      ],
+      "counter_case": "19 km/h is moderate; GB TT over 27.5 juiced -129; model fair total 43.1; blowout garbage time; Willis rushing if he plays."
+    },
+    {
+      "market": "moneyline",
+      "selection": "PASS (SU: GB)",
+      "line": null,
+      "price": -1006,
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:29.558Z",
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": null,
+      "edge_pts": null,
+      "edge_prob": null,
+      "playable_to": "PASS at current prices (MIA +704 / GB -1006)",
+      "model_prob_raw": 0.156,
+      "model_prob": 0.138,
+      "supercontest_candidate": false,
+      "straight_up_winner": "GB",
+      "pool_confidence": 16,
+      "parlay_leg_ok": false,
+      "standalone_preferred": false,
+      "reasons": [
+        "Sim MIA win 15.6% raw / 13.8% shrunk vs 12.0% no-vig, but 14-pt tails are where the margin sim is least reliable; no non-model reason",
+        "GB largest favorite on BKR board -> pool confidence 16"
+      ],
+      "counter_case": "MIA staff (HC Hafley, ex-GB DC) knows GB personnel; GB has collapsed late recently."
+    }
+  ],
+  "supercontest": {
+    "contest_line": "GB -13.5",
+    "candidate": false,
+    "sim_home_cover_at_contest_line": 0.503,
+    "note": "fair -13.6 vs -13.5: no edge either side"
+  },
+  "adjustments": {
+    "margin_adj": -0.4,
+    "total_adj": -1.0,
+    "reasons": [
+      "margin: fair-lines model fair -13.6 vs BKR -14",
+      "total: wind 19.2 km/h sustained / 35.3 gusts, 38F, open air (forecast Fri evening)"
+    ]
+  },
+  "sim_runs": [
+    {
+      "args": "--home-line -14 --total 42.5",
+      "away_cover_excl_push": 0.5,
+      "side_push": 0.026,
+      "under": 0.5,
+      "home_win_excl_tie": 0.851
+    },
+    {
+      "args": "--home-line -14 --total 42.5 --margin-adj -0.4 --total-adj -1.0",
+      "away_cover_excl_push": 0.512,
+      "under": 0.53,
+      "home_win_excl_tie": 0.844,
+      "mean_margin": 14.09,
+      "mean_total": 41.52
+    },
+    {
+      "args": "--home-line -13.5 --total 42.5 --margin-adj 0.1 --total-adj -1.0",
+      "home_cover": 0.503,
+      "away_cover": 0.497,
+      "under": 0.53
+    },
+    {
+      "args": "--home-line -14 --total 42.5 --margin-adj -1.2 (Willis-in scenario)",
+      "away_cover_excl_push": 0.537,
+      "home_win_excl_tie": 0.83
+    }
+  ],
+  "sources": [
+    "scratch/w15-game-synthesis-queue-sides.json (packet MIA@GB, built 2026-12-19T02:13:36Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+    "data/generated/props/bookmaker-live-2026-12-18-dolphins-at-packers.json (2026-12-19T02:05:29Z)",
+    "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z)",
+    "scratch/w15-qb-confirmations-1218.md (Andy-confirmed, 12/18 3:28 PM PT)",
+    "data/research-intel/review/2026-w15-weather-venue.json (2026-12-19T01:53:54Z)",
+    "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-12-17T18:08Z)",
+    "data/generated/team-dossiers/2026-w15/MIA.md, GB.md (2026-12-15)",
+    "NFL.com official injury report W15 MIA/GB, report_date 2026-12-18 (https://www.nfl.com/injuries/league/2026/reg15, via Firecrawl nfl-com injury_report)",
+    "packet: market.an_opener, supercontest_line, power_ratings, prediction_markets, secondary_matchups, splits (context only), pick_signals/article_selections/youtube_picks_approved (context only)"
+  ],
+  "ambiguities": [
+    "availability feed tags Willis event_type IR while summary/NFL.com say Questionable (known misclassification); dossier 12/15 lists Willis IR",
+    "AN primer total_open 44.5 vs openers file 42.5",
+    "fair-lines-w15-fri2 market_prices are DK-style (-106/-114), BKR is -108/-108",
+    "weather is max over kickoff+3h, Friday forecast; file labels materiality low despite 19.2 km/h",
+    "projected starters withhold Parsons pending confirmation; NFL.com shows no designation",
+    "McCord has no FTN QB table; QB delta relies on the fair-lines -1.5 adjustment",
+    "BKR posted no MIA QB props (QB uncertainty)"
+  ],
+  "delta_checklist": [
+    "Sun 8:30 AM PT inactives: Willis active and starting -> MIA edge 1.2 (still LEAN); Under stays PLAY unless wind also drops",
+    "BKR to GB -13.5 -> MIA lean gone (coin flip); MIA +15.5 or better -> spread PLAY",
+    "Total 42 still PLAY; 41.5 or lower -> LEAN; Sat/Sun forecast sustained wind < 15 km/h -> LEAN",
+    "Parsons surprise inactive -> shade +0.5 MIA and toward Over",
+    "MIA ML stays PASS absent a non-model reason"
+  ],
+  "gate_notes": [
+    "missing_inputs: none",
+    "roster_vet PASS, roster age 1.9h at queue build (slate totals INFO 1 / UNVERIFIED 2)",
+    "kickoff not passed (Sun 12/20 10:00 PT)",
+    "player statuses from qb_operator_notes + NFL.com official Friday report, not memory",
+    "Friday injury report: one web search was stale/noisy; official NFL.com injury feed used for both teams (report_date 2026-12-18)",
+    "secondary_matchups coverage notes carry stale coach names (Hafley as GB DC); ignored per rule 7",
+    "podcast picks files pending Andy review: unapproved context only",
+    "per-game BKR board (02:05:29Z) newer than gamelines raw (02:02:33Z); numbers identical"
+  ]
+}

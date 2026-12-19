@@ -1,0 +1,480 @@
+{
+ "game": "NE@KC",
+ "generated_at": "2026-12-19T02:55Z",
+ "packet_built_at": "2026-12-19T02:13:36Z",
+ "recommendations": [
+  {
+   "market": "player_prop",
+   "selection": "Patrick Mahomes pass TD UNDER",
+   "line": 1.5,
+   "price": -118,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.034,
+   "playable_to": null,
+   "model_prob_raw": null,
+   "model_prob": null,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "core_four": true,
+   "reasons": [
+    "Wind 37.7 km/h sustained, gusts 73.4 [packet weather]",
+    "KC team total U24.5 -124; Walker/short-game script",
+    "Judgment prob 58% raw, 55% shrunk vs 52.1% no-vig; not a calibrated model"
+   ],
+   "counter_case": "KC 24.5 implies ~3 TDs; Mahomes at home vs weak NE offense can throw 2 early before running clock.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Patrick Mahomes pass yds UNDER",
+   "line": 225.5,
+   "price": -117,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.025,
+   "playable_to": null,
+   "model_prob_raw": null,
+   "model_prob": null,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "core_four": false,
+   "reasons": [
+    "Wind caps deep shots to Worthy; KC leaning on run",
+    "57% raw, 54.5% shrunk vs 52.0% no-vig"
+   ],
+   "counter_case": "Garbage-time not expected; if NE scores early KC passes more. Mahomes mobile, limited by hamstring helps Under only slightly.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Rashee Rice receptions UNDER",
+   "line": 3.5,
+   "price": -136,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.032,
+   "playable_to": null,
+   "model_prob_raw": null,
+   "model_prob": null,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "core_four": true,
+   "reasons": [
+    "Christian Gonzalez expected to shadow Rice (unapproved podcast context, not counted)",
+    "Wind lowers volume; juice heavy",
+    "60% raw, 57.7% shrunk vs 55.4% no-vig"
+   ],
+   "counter_case": "Rice is a primary target in a short-passing script; heavy -136 price already reflects it.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Tommy DeVito pass yds UNDER",
+   "line": 165.5,
+   "price": -107,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.03,
+   "playable_to": null,
+   "model_prob_raw": null,
+   "model_prob": null,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "core_four": false,
+   "reasons": [
+    "Questionable chest/ribs, limited Thu/Fri [qb_operator_notes]",
+    "Wind; NE trailing could add volume",
+    "Void/reprice if Morton starts: no Morton row captured"
+   ],
+   "counter_case": "Trailing 2+ scores forces volume; checkdowns can pad yards.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json",
+   "qb_scenario": "DeVito only; Morton scenario unpriced (Under still favored, row needed)"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Tommy DeVito completions UNDER",
+   "line": 16.5,
+   "price": -108,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.02,
+   "playable_to": null,
+   "model_prob_raw": null,
+   "model_prob": null,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "core_four": false,
+   "reasons": [
+    "Same QB/wind logic as pass yds",
+    "56% raw, 53% shrunk vs 50.0% no-vig"
+   ],
+   "counter_case": "Short throws raise completions even when yards fall.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Kenneth Walker III carries OVER",
+   "line": 19.5,
+   "price": -101,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.025,
+   "playable_to": null,
+   "model_prob_raw": null,
+   "model_prob": null,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "core_four": false,
+   "reasons": [
+    "Named volume reason: KC -11 favorite, high wind pushes run-heavy script, Walker is RB1 [projected_starters]",
+    "55% raw, 52.5% shrunk vs 50.2% no-vig",
+    "One-notch-lower rung: Over 18.5 -148"
+   ],
+   "counter_case": "Pacheco/other KC backs may take clock-killing carries; blowout could rest Walker.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Rhamondre Stevenson rush yds UNDER",
+   "line": 45.5,
+   "price": -104,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.026,
+   "playable_to": null,
+   "model_prob_raw": null,
+   "model_prob": null,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "core_four": false,
+   "reasons": [
+    "Knee, limited Thu/Fri; Henderson designated to return and limited [sides file, nfl.com Fri]",
+    "NE a 11-pt dog; KC allows league-low points per drive at home",
+    "56% raw, 53.5% shrunk vs 50.9% no-vig"
+   ],
+   "counter_case": "Wind favors rushing; NE may run heavily with weak QB, and Stevenson could see 15+ carries.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Kenneth Walker III anytime TD",
+   "line": null,
+   "price": -226,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": true,
+   "reasons": [
+    "Candidate; wind favors rushing TDs / short targets; cash-eligible only under +350 (P6)"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Rhamondre Stevenson anytime TD",
+   "line": null,
+   "price": 140,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": true,
+   "reasons": [
+    "Candidate; wind favors rushing TDs / short targets; cash-eligible only under +350 (P6)"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Travis Kelce anytime TD",
+   "line": null,
+   "price": 219,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": true,
+   "reasons": [
+    "Candidate; wind favors rushing TDs / short targets; cash-eligible only under +350 (P6)"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Josh Downs anytime TD",
+   "line": null,
+   "price": 228,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": true,
+   "reasons": [
+    "Candidate; wind favors rushing TDs / short targets; cash-eligible only under +350 (P6)"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Rashee Rice anytime TD",
+   "line": null,
+   "price": 247,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": true,
+   "reasons": [
+    "Candidate; wind favors rushing TDs / short targets; cash-eligible only under +350 (P6)"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Corey Kiner anytime TD",
+   "line": null,
+   "price": 337,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": true,
+   "reasons": [
+    "Candidate list for 7e ATD 7-leg; team of Kiner/Johnson/Henry not verified here"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Emmett Johnson anytime TD",
+   "line": null,
+   "price": 379,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "PASS",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate list for 7e ATD 7-leg; team of Kiner/Johnson/Henry not verified here"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Hunter Henry anytime TD",
+   "line": null,
+   "price": 459,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "PASS",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate list for 7e ATD 7-leg; team of Kiner/Johnson/Henry not verified here"
+   ],
+   "counter_case": "TD props carry high variance; no model probability.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "first_td",
+   "selection": "Kenneth Walker III first TD",
+   "line": null,
+   "price": 324,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate for 8a First-TD parlay; promo-only"
+   ],
+   "counter_case": "Very high variance.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "first_td",
+   "selection": "Rhamondre Stevenson first TD",
+   "line": null,
+   "price": 661,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate for 8a First-TD parlay; promo-only"
+   ],
+   "counter_case": "Very high variance.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "first_td",
+   "selection": "Travis Kelce first TD",
+   "line": null,
+   "price": 748,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate for 8a First-TD parlay; promo-only"
+   ],
+   "counter_case": "Very high variance.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "first_td",
+   "selection": "Josh Downs first TD",
+   "line": null,
+   "price": 799,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate for 8a First-TD parlay; promo-only"
+   ],
+   "counter_case": "Very high variance.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "first_td",
+   "selection": "Rashee Rice first TD",
+   "line": null,
+   "price": 774,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate for 8a First-TD parlay; promo-only"
+   ],
+   "counter_case": "Very high variance.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  },
+  {
+   "market": "first_td",
+   "selection": "Emmett Johnson first TD",
+   "line": null,
+   "price": 1084,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "edge_prob": null,
+   "parlay_leg_ok": false,
+   "reasons": [
+    "Candidate for 8a First-TD parlay; promo-only"
+   ],
+   "counter_case": "Very high variance.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json"
+  }
+ ],
+ "adjustments": {
+  "margin_adj": null,
+  "total_adj": null,
+  "reasons": "Props pass; simulator not run (no calibrated joint model for props)"
+ },
+ "sim_runs": [],
+ "sources": [
+  "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json",
+  "scratch/w15-game-synthesis-queue-props.json packet NE@KC",
+  "reports/intel/games/2026-w15-game-NE_at_KC-sides.md (game script only)",
+  "data/generated/props/betonline-live-2026-12-19-patriots-at-chiefs.json (22 rows, no player props)",
+  "web search: nbcsportsboston, thefantasyfootballers headlines on DeVito (Questionable)"
+ ],
+ "ambiguities": [
+  "BetOnline Sunday props posted only for SEA@PHI, CHI@BUF, CIN@CAR; Bookmaker boards for JAX@HOU (~82 rows) and DEN@LV (~36 rows) are thin",
+  "NE QB open: DeVito Questionable, Morton backup; no Morton prop rows",
+  "Packet youtube_picks_approved is mislabeled: unapproved podcast context only",
+  "Conflicting web headline slugs (questionable vs doubtful) on DeVito; packet qb_operator_notes (Andy-confirmed) says Questionable",
+  "BetOnline has no NE@KC player props; all prices BKR"
+ ],
+ "delta_checklist": [
+  "Sat 12/19 official designations for DeVito/Stevenson/Douglas/Sneed",
+  "Mon wind forecast (props Unders weaken if sustained wind falls below ~24 km/h)",
+  "Inactives 3:45 PM PT Mon 12/21",
+  "If Morton starts: reprice all NE passing props, Mahomes Unders strengthen"
+ ],
+ "gate_notes": [
+  "roster_vet PASS age 1.9h; 2 UNVERIFIED, 1 INFO in totals",
+  "missing_inputs: betonline player-prop board thin (22 rows)",
+  "Kickoff Mon 12/21 17:15 PT not passed",
+  "Prior sides file read for script only"
+ ],
+ "pass": "props"
+}

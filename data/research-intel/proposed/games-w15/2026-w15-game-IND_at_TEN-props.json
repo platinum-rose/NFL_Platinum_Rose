@@ -1,0 +1,409 @@
+{
+ "game": "IND@TEN",
+ "generated_at": "2026-12-19T03:00:00Z",
+ "packet_built_at": "2026-12-19T02:13:36Z",
+ "recommendations": [
+  {
+   "market": "player_prop",
+   "selection": "Tyler Warren Over receptions",
+   "line": 4.5,
+   "price": 122,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:57.011Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.034,
+   "playable_to": "LEAN at +122; PLAY would need +135 or better",
+   "model_prob_raw": 0.5,
+   "model_prob": null,
+   "model_prob_shrunk_stated": 0.467,
+   "core_four": true,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "y (core-four receptions; +122)",
+   "standalone_preferred": "n",
+   "reasons": [
+    "TE room down: Ogletree and Mallory OUT, Warren plus newly signed H. Bryant only (named volume reason)",
+    "IND CBs Walley/Edwards Questionable; game script back-and-forth"
+   ],
+   "counter_case": "Warren 38.5 rec yds line implies ~4 catches typical; Under -144 is the market lean.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-colts-at-titans.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Laquon Treadwell Over receiving yards",
+   "line": 30.5,
+   "price": -107,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:57.011Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.017,
+   "playable_to": "LEAN to 30.5 -115",
+   "model_prob_raw": 0.54,
+   "model_prob": null,
+   "model_prob_shrunk_stated": 0.52,
+   "core_four": false,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "n (edge thin)",
+   "standalone_preferred": "n",
+   "reasons": [
+    "7 targets and 5-56 last week; 77.8% snap share; Pierce on IR and TE depth gone"
+   ],
+   "counter_case": "Low line already prices the role; Richardson passes 17-ish completions.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-colts-at-titans.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Cameron Ward Over passing TDs",
+   "line": 1.5,
+   "price": 104,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:57.011Z",
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.024,
+   "playable_to": "LEAN at +104; PASS at -115 or worse",
+   "model_prob_raw": 0.52,
+   "model_prob": null,
+   "model_prob_shrunk_stated": 0.496,
+   "core_four": true,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "y (core-four passing TDs; plus money)",
+   "standalone_preferred": "n",
+   "reasons": [
+    "IND CB1 Gardner on IR, Walley/Edwards Questionable",
+    "TEN 29.5% no-huddle, 20+ points 8 straight, Over 8 straight (packet dossier)"
+   ],
+   "counter_case": "TEN scoring may come via Pollard/rushing; Under 1.5 -121 is the cleaner juice.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-colts-at-titans.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Jonathan Taylor Over carries",
+   "line": 16.5,
+   "price": -104,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:57.011Z",
+   "tier": "LEAN",
+   "basis": "usage",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.03,
+   "playable_to": "LEAN to 16.5 -115",
+   "model_prob_raw": 0.55,
+   "model_prob": null,
+   "model_prob_shrunk_stated": 0.521,
+   "core_four": false,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "y (carries not core-four; rung 15.5 -204 for 3-4 leg)",
+   "standalone_preferred": "n",
+   "reasons": [
+    "31 carries last week; IND slight favorite so lead-protecting script",
+    "BKR also offers 17.5 at +104"
+   ],
+   "counter_case": "Richardson keeps ~8-10 carries; blowout or deficit script trims RB runs.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-colts-at-titans.json"
+  },
+  {
+   "market": "player_prop",
+   "selection": "Tony Pollard Under carries",
+   "line": 19.5,
+   "price": 104,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:04:57.011Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.024,
+   "playable_to": "LEAN at +104; PASS at -115 or worse",
+   "model_prob_raw": 0.52,
+   "model_prob": null,
+   "model_prob_shrunk_stated": 0.496,
+   "core_four": false,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": "n",
+   "standalone_preferred": "n",
+   "reasons": [
+    "Ankle injury (no designation Friday; limited info) plus TEN fast pass-heavy tempo",
+    "Under screened first per rule 15"
+   ],
+   "counter_case": "Pollard is the featured back and TEN may trail; 20+ carries is plausible if game stays close.",
+   "source": "data/generated/props/bookmaker-live-2026-12-18-colts-at-titans.json"
+  },
+  {
+   "market": "atd",
+   "selection": "Jonathan Taylor anytime TD",
+   "line": 0.5,
+   "price": -178,
+   "book": "DKP (reference only; no BKR/BOL ATD row captured)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "y for 7e ATD 7-leg (price under +350 cash cap; negative prices are poor value)",
+   "reasons": [
+    "Candidate list for 7e; DraftKings Predictions price not executable"
+   ],
+   "counter_case": "Price is reference only; confirm at Bookmaker before any ticket."
+  },
+  {
+   "market": "atd",
+   "selection": "Tony Pollard anytime TD",
+   "line": 0.5,
+   "price": -156,
+   "book": "DKP (reference only; no BKR/BOL ATD row captured)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "y for 7e ATD 7-leg (price under +350 cash cap; negative prices are poor value)",
+   "reasons": [
+    "Candidate list for 7e; DraftKings Predictions price not executable"
+   ],
+   "counter_case": "Price is reference only; confirm at Bookmaker before any ticket."
+  },
+  {
+   "market": "atd",
+   "selection": "Carnell Tate anytime TD",
+   "line": 0.5,
+   "price": 144,
+   "book": "DKP (reference only; no BKR/BOL ATD row captured)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "y for 7e ATD 7-leg (price under +350 cash cap; negative prices are poor value)",
+   "reasons": [
+    "Candidate list for 7e; DraftKings Predictions price not executable"
+   ],
+   "counter_case": "Price is reference only; confirm at Bookmaker before any ticket."
+  },
+  {
+   "market": "atd",
+   "selection": "Anthony Richardson anytime TD",
+   "line": 0.5,
+   "price": 156,
+   "book": "DKP (reference only; no BKR/BOL ATD row captured)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "y for 7e ATD 7-leg (price under +350 cash cap; negative prices are poor value)",
+   "reasons": [
+    "Candidate list for 7e; DraftKings Predictions price not executable"
+   ],
+   "counter_case": "Price is reference only; confirm at Bookmaker before any ticket."
+  },
+  {
+   "market": "atd",
+   "selection": "Tyler Warren anytime TD",
+   "line": 0.5,
+   "price": 233,
+   "book": "DKP (reference only; no BKR/BOL ATD row captured)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "y for 7e ATD 7-leg (price under +350 cash cap; negative prices are poor value)",
+   "reasons": [
+    "Candidate list for 7e; DraftKings Predictions price not executable"
+   ],
+   "counter_case": "Price is reference only; confirm at Bookmaker before any ticket."
+  },
+  {
+   "market": "atd",
+   "selection": "Gunnar Helm anytime TD",
+   "line": 0.5,
+   "price": 285,
+   "book": "DKP (reference only; no BKR/BOL ATD row captured)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "y for 7e ATD 7-leg (price under +350 cash cap; negative prices are poor value)",
+   "reasons": [
+    "Candidate list for 7e; DraftKings Predictions price not executable"
+   ],
+   "counter_case": "Price is reference only; confirm at Bookmaker before any ticket."
+  },
+  {
+   "market": "atd",
+   "selection": "Laquon Treadwell anytime TD",
+   "line": 0.5,
+   "price": 335,
+   "book": "DKP (reference only; no BKR/BOL ATD row captured)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "y for 7e ATD 7-leg (price under +350 cash cap; negative prices are poor value)",
+   "reasons": [
+    "Candidate list for 7e; DraftKings Predictions price not executable"
+   ],
+   "counter_case": "Price is reference only; confirm at Bookmaker before any ticket."
+  },
+  {
+   "market": "first_td",
+   "selection": "Jonathan Taylor first TD",
+   "line": 0.5,
+   "price": 376,
+   "book": "DKP (reference only)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "promo-only (8a First-TD parlay)",
+   "reasons": [
+    "Candidate for 8a"
+   ],
+   "counter_case": "First TD is a high-variance promo market; DKP price is reference only."
+  },
+  {
+   "market": "first_td",
+   "selection": "Tony Pollard first TD",
+   "line": 0.5,
+   "price": 426,
+   "book": "DKP (reference only)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "promo-only (8a First-TD parlay)",
+   "reasons": [
+    "Candidate for 8a"
+   ],
+   "counter_case": "First TD is a high-variance promo market; DKP price is reference only."
+  },
+  {
+   "market": "first_td",
+   "selection": "Carnell Tate first TD",
+   "line": 0.5,
+   "price": 900,
+   "book": "DKP (reference only)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "promo-only (8a First-TD parlay)",
+   "reasons": [
+    "Candidate for 8a"
+   ],
+   "counter_case": "First TD is a high-variance promo market; DKP price is reference only."
+  },
+  {
+   "market": "first_td",
+   "selection": "Anthony Richardson first TD",
+   "line": 0.5,
+   "price": 900,
+   "book": "DKP (reference only)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "expert",
+   "edge_prob": null,
+   "parlay_leg_ok": "promo-only (8a First-TD parlay)",
+   "reasons": [
+    "Candidate for 8a",
+    "Richardson +1200 is from unapproved podcast context (Erickson, BettingPros), DKP +900 now"
+   ],
+   "counter_case": "First TD is a high-variance promo market; DKP price is reference only."
+  },
+  {
+   "market": "first_td",
+   "selection": "Tyler Warren first TD",
+   "line": 0.5,
+   "price": 1150,
+   "book": "DKP (reference only)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "promo-only (8a First-TD parlay)",
+   "reasons": [
+    "Candidate for 8a"
+   ],
+   "counter_case": "First TD is a high-variance promo market; DKP price is reference only."
+  },
+  {
+   "market": "first_td",
+   "selection": "Gunnar Helm first TD",
+   "line": 0.5,
+   "price": 1567,
+   "book": "DKP (reference only)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "promo-only (8a First-TD parlay)",
+   "reasons": [
+    "Candidate for 8a"
+   ],
+   "counter_case": "First TD is a high-variance promo market; DKP price is reference only."
+  },
+  {
+   "market": "first_td",
+   "selection": "Laquon Treadwell first TD",
+   "line": 0.5,
+   "price": 1567,
+   "book": "DKP (reference only)",
+   "captured_at": "2026-12-19T01:48:28.275Z",
+   "tier": "LEAN",
+   "basis": "market",
+   "edge_prob": null,
+   "parlay_leg_ok": "promo-only (8a First-TD parlay)",
+   "reasons": [
+    "Candidate for 8a"
+   ],
+   "counter_case": "First TD is a high-variance promo market; DKP price is reference only."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": null,
+  "total_adj": null,
+  "reasons": "Props pass: no simulator run; props have no calibrated joint model"
+ },
+ "sim_runs": [],
+ "sources": [
+  "data/generated/props/bookmaker-live-2026-12-18-colts-at-titans.json",
+  "data/generated/props/draftkings-predictions-live-2026-12-18-colts-at-titans.json (reference only)",
+  "data/generated/props/betonline-live-2026-12-19-colts-at-titans.json (22 rows, no player props)",
+  "scratch/w15-game-synthesis-queue-props.json packet IND@TEN",
+  "reports/intel/games/2026-w15-game-IND_at_TEN-sides.md"
+ ],
+ "ambiguities": [
+  "BetOnline Sunday props are posted only for SEA@PHI, CHI@BUF and CIN@CAR; IND@TEN has only 22 BOL rows, none player props",
+  "Bookmaker boards for JAX@HOU (~82 rows) and DEN@LV (~36 rows) are thin (other games)",
+  "youtube_picks_approved is mislabeled this week: podcast/YouTube picks pending Andy's review; used only as unapproved podcast context",
+  "ATD/First-TD priced only on DraftKings Predictions (reference); no Bookmaker TD rows captured",
+  "Web search for final Friday injuries returned stale/prior-season pages; relied on team-site scrape in the sides report (12/18 6:15 PM PT)"
+ ],
+ "delta_checklist": [
+  "Inactives Sun ~8:30 AM PT (90 min before 10:00 PT kickoff)",
+  "If Walley AND Edwards inactive: Ward TD Over and Tate props firm; Treadwell/Warren usage unaffected",
+  "If Pollard limited/inactive: drop Pollard Under, Singleton/McGowan carries rise",
+  "Re-price all BKR rows Sunday AM"
+ ],
+ "gate_notes": [
+  "missing_inputs: betonline player-prop board thin/missing (22 rows)",
+  "roster_vet PASS (age 1.9h); 2 UNVERIFIED INFO totals, no IND/TEN players flagged per sides report",
+  "Kickoff not passed (Fri 12/18 evening)",
+  "QBs per qb_operator_notes: IND Richardson; TEN Cam Ward (normal starter)"
+ ],
+ "pass": "props"
+}

@@ -1,0 +1,164 @@
+{
+  "game": "NO@TB",
+  "pass": "sides",
+  "generated_at": "2026-12-19T02:20:00Z",
+  "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+  "recommendations": [
+    {
+      "market": "spread",
+      "selection": "TB -6.5",
+      "line": -6.5,
+      "price": -110,
+      "tier": "LEAN",
+      "basis": "model",
+      "fair_line": -7.5,
+      "edge_pts": 1.0,
+      "playable_to": "PLAY only at TB -4.5 or shorter; LEAN TB through -8; neutral -8.5; NO lean at -9+",
+      "model_prob_raw": 0.555,
+      "model_prob": 0.53,
+      "parlay_leg_ok": false,
+      "reasons": [
+        "Fair-lines script: model -9.3 / fair -7.9 / edge 1.4 (fair-lines-w15-fri2.json 02:13Z)",
+        "My view TB -8.5 after +0.75 NO for Bucky Irving OUT (not in model) and -0.25 for NO LB Werner OUT / Elliss Q",
+        "TB def EPA #6 vs NO TO margin -13 with backup QB Rattler (dossiers through W14)",
+        "-6.5 keeps the 7 (8.1% exact-7 in sim)",
+        "LEAN not cash parlay leg (S22); 2+ edge backtest W3-10 24-16 unproven"
+      ],
+      "counter_case": "TB offense EPA #24 and loses RB1; TB 2-5 home, 3-6 one-score; divisional road dog with pass-heavy backup QB is a backdoor profile; line held -6.5 through Irving news.",
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:52.828Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 11,
+      "standalone_preferred": false
+    },
+    {
+      "market": "total",
+      "selection": "Under 43",
+      "line": 43,
+      "price": -113,
+      "tier": "LEAN",
+      "basis": "market",
+      "fair_line": 42.5,
+      "edge_pts": 0.5,
+      "playable_to": "LEAN Under at 43+; neutral 42; Over lean at 41.5 or lower; PLAY review only if wind 15+ km/h",
+      "model_prob_raw": 0.531,
+      "model_prob": 0.521,
+      "parlay_leg_ok": false,
+      "reasons": [
+        "AN open 44.5 -> BKR 43 (-1.5) with Under juice (u-113/o-103); BetOnline u43 -115",
+        "TB loses most efficient rushing piece (Irving OUT, Gainwell IR)",
+        "Wind 12.9 km/h < 15: no Under PLAY by weather; Rattler QB downgrade already priced since W14",
+        "Model fair total 44.1 is not a reason (backtest 11-23)"
+      ],
+      "counter_case": "Both secondaries depleted (Winfield, Morrison / Emerson, Wright); Rattler INTs give short fields; NO last game 87 pts; league Overs 111-97; model fair total 44.1.",
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:52.828Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 11,
+      "standalone_preferred": false
+    },
+    {
+      "market": "moneyline",
+      "selection": "TB",
+      "line": null,
+      "price": -281,
+      "tier": "PASS",
+      "basis": "model",
+      "fair_line": null,
+      "edge_pts": null,
+      "playable_to": "LEAN at TB -255 or better",
+      "model_prob_raw": 0.751,
+      "model_prob": 0.732,
+      "parlay_leg_ok": false,
+      "reasons": [
+        "Shrunk win prob 73.2% vs -281 breakeven 73.75% (no-vig 71.4%)"
+      ],
+      "counter_case": "If Rattler's turnover rate holds TB's true win prob could exceed 75%, making -281 fair-plus.",
+      "book": "BKR",
+      "captured_at": "2026-12-19T02:05:52.828Z",
+      "edge_prob": null,
+      "supercontest_candidate": false,
+      "straight_up_winner": "TB",
+      "pool_confidence": 11,
+      "standalone_preferred": false
+    }
+  ],
+  "adjustments": {
+    "margin_adj": 2.0,
+    "total_adj": -1.0,
+    "reasons": [
+      "margin: model -9.3 (incl. -2.5 NO Rattler) +0.75 Irving OUT (TB) -0.25 NO LB losses, slight regression for TB #24 offense -> view TB -8.5 vs market -6.5",
+      "total: view 42 vs 43 on market drop 44.5->43 and TB run-game downgrade"
+    ]
+  },
+  "sim_runs": [
+    {
+      "label": "baseline",
+      "home_line": -6.5,
+      "total": 43,
+      "margin_adj": 0,
+      "total_adj": 0,
+      "home_cover": 0.5,
+      "under_excl_push": 0.5,
+      "home_win": 0.706
+    },
+    {
+      "label": "adjusted_bkr_and_sc",
+      "home_line": -6.5,
+      "total": 43,
+      "margin_adj": 2.0,
+      "total_adj": -1.0,
+      "home_cover": 0.555,
+      "under_excl_push": 0.531,
+      "home_win": 0.751,
+      "mean_margin": 8.97,
+      "mean_total": 42.02,
+      "exact_7": 0.081
+    }
+  ],
+  "sources": [
+    "scratch/w15-game-synthesis-queue-sides.json (packet NO@TB, built 2026-12-19T02:13:36Z)",
+    "data/generated/props/bookmaker-live-2026-12-18-saints-at-buccaneers.json (capturedAt 2026-12-19T02:05:52Z)",
+    "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+    "data/generated/props/betonline-live-2026-12-19-saints-at-buccaneers.json (01:49:08Z)",
+    "data/generated/props/draftkings-predictions-live-2026-12-18-saints-at-buccaneers.json (reference only, 01:48:28Z)",
+    "reports/intel/w15-model/fair-lines-w15-fri2.json (02:13:26Z)",
+    "data/generated/team-dossiers/2026-w15/NO.md, TB.md (built 2026-12-15)",
+    "data/odds/actionnetwork-openers-2026-w15.json via packet (AN open Sun 12/13 5:00 PM PT)",
+    "data/supercontest/week-15-lines.json via packet (12/17 23:31Z)",
+    "data/research-intel/review/2026-w15-weather-venue.json",
+    "scratch/w15-qb-confirmations-1218.md (Andy-confirmed, 3:28 PM PT)",
+    "https://thepewterplank.com/buccaneers-final-injury-report-alex-anzalone-returns-good-news-on-tykee-smith (12/18 21:05Z)",
+    "https://www.audacy.com/wwl/local-sports/saints/saints-bucs-final-injury-report (12/18 19:52Z)",
+    "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026 (headline)",
+    "scripts/intel/margin-simulator.mjs (selftest passed)"
+  ],
+  "ambiguities": [
+    "FTN through W12 (stale)",
+    "Jalen Moreno-Cropper Q in ESPN feed but absent from Saints Friday report - unverified",
+    "Jalen McMillan listed as TB target in secondary file but not in TB projected starters - unverified",
+    "power-ratings attribution says prior-season but shows 13 GP 2026; treated as current",
+    "Irving adjustment (0.75) is judgment; edge is model-led"
+  ],
+  "delta_checklist": [
+    "Sun 8:30 AM PT inactives: Anzalone (TB LB, Q) out -> ~0.25 to NO; Elliss (NO LB, Q) out -> ~0.25 to TB",
+    "TB -7 still LEAN TB; TB -4.5 or shorter = PLAY; TB -9+ flip to NO lean",
+    "Total 44+ firms Under lean; 42 neutral; 41.5 or lower Over lean",
+    "Wind 15+ km/h -> Under eligible for PLAY review",
+    "TB ML -255 or better -> LEAN"
+  ],
+  "gate_notes": [
+    "missing_inputs empty",
+    "roster_vet PASS, 1.9h at build; not rerun",
+    "kickoff future (Sun 12/20 10:00 PT)",
+    "Friday designations from one web search + two page reads (team/beat sources)",
+    "Podcast picks files pending Andy review: unapproved context only; spread/ML expert picks context_only (S6)",
+    "Splits and AN trends context only (S13)",
+    "Fair-lines market_total 42.5 (DK) vs BKR 43: priced from BKR",
+    "Secondary-matchup coverage notes carry stale coach/player names: ignored"
+  ]
+}

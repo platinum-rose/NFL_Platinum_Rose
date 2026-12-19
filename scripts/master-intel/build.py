@@ -612,6 +612,7 @@ def main():
     beo_source, beo = market_captures.beo_rows(W, D)
     if not beo: gaps.append(f'No parsed BEO boards (data/generated/props/beo-w{WW}.json).')
     yt = J(f'data/podcasts/youtube-extracted-picks-2026-w{WW}.json', {}) or {}
+    if yt: yt['analysis_notes'] = [n_ for n_ in yt.get('analysis_notes', []) if isinstance(n_, dict)]  # 2026-12-18 (Claude): W15 file holds extraction-log strings
     # Keep raw extraction evidence intact while honoring the dated editorial review.
     reviewed_urls = set()
     expert_review = J(f'reports/intel/expert-review-{a.season}-w{WW}.json', {}) or {}
@@ -840,6 +841,7 @@ def main():
     # analysis_notes (film study / matchup context, not bets) from the same digest: attach to a game when a named team is in it
     YTN = collections.defaultdict(list); YTN_GENERAL = []
     for n_ in (yt.get('analysis_notes', []) if yt else []):
+        if not isinstance(n_, dict): continue  # 2026-12-18 (Claude): W15 file holds extraction-log strings, not matchup notes
         hit = [gid_ for gid_, g_ in ids.items() if (set(n_.get('teams') or []) & {g_['visitor'], g_['home']})]
         if hit:
             for gid_ in hit: YTN[gid_].append(n_)

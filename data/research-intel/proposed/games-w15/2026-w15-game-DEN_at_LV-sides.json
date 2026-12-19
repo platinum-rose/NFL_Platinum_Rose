@@ -1,0 +1,155 @@
+{
+ "game": "DEN@LV",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:22:00Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "LV +7",
+   "line": 7.0,
+   "price": -108,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:08:35.907Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "LV +6.5",
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "LEAN at LV +7 (to -115); no edge at +6.5; PLAY only at LV +8.5 or better",
+   "model_prob_raw": 0.529,
+   "model_prob": 0.515,
+   "supercontest_candidate": false,
+   "straight_up_winner": "DEN",
+   "pool_confidence": 10,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines fri2 model line LV +6.0 / fair LV +6.5 vs BKR +7 (edge 0.5) [reports/intel/w15-model/fair-lines-w15-fri2.json 02:13Z]",
+    "DEN OLB Jonathon Cooper OUT (official Friday report, raiders.com 2026-12-18) reduces the pass rush against a sack-prone LV line",
+    "Brock Bowers has no designation and Kubiak expects more snaps [Rotowire 12/18 20:31Z, 22:24Z]",
+    "LV defense allows explosive plays (22.4% of plays 10+ yds, highest) -> backdoor-friendly at +7 [Sharp worksheet 12/17]",
+    "DEN 7-0 in one-score games; Pythag 7.49 wins vs 10 actual [DEN dossier]"
+   ],
+   "counter_case": "LV allowed 5-7 sacks in each of its last four games against a top-10 EPA defense that blitzes 34%; DEN won the W11 meeting 38-24; the market moved 2.5 pts toward DEN from the open; the 0.5 edge is model-only and one defensive score clears it."
+  },
+  {
+   "market": "total",
+   "selection": "Over 45",
+   "line": 45.0,
+   "price": -108,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:08:35.907Z",
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": "46.0 (my view); model fair_total 47.1 not used as a reason",
+   "edge_pts": 1.0,
+   "edge_prob": null,
+   "playable_to": "LEAN to o45.5; no lean at 46+; no PLAY trigger (no qualifying non-model Over reason)",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.516,
+   "supercontest_candidate": false,
+   "straight_up_winner": "DEN",
+   "pool_confidence": 10,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "LV defense: EPA/play allowed 0.100 (#30), 6.05 YPP allowed, TD on 31.9% of opponent possessions [LV dossier; Sharp worksheet]",
+    "Bowers back to a fuller role; DEN pass rusher Cooper OUT",
+    "Dome, no weather drag [data/research-intel/review/2026-w15-weather-venue.json]",
+    "BetOnline TD markets (game o4.5 TDs -155; DEN o2.5 -160) imply about 45-46"
+   ],
+   "counter_case": "DEN games average 44.2 total; DEN offense EPA #20; LV sack rate stalls drives; DEN plays BUF on Fri 12/25 on short rest and may run the ball once ahead; PFT projects 24-13 (37)."
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (DEN -310 / LV +263)",
+   "line": null,
+   "price": null,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:08:35.907Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": "DEN 72.5% / LV 27.5% (shrunk); no-vig DEN 73.3% / LV 26.7%",
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "LV ML only at +280 or better",
+   "model_prob_raw": 0.283,
+   "model_prob": 0.275,
+   "supercontest_candidate": false,
+   "straight_up_winner": "DEN",
+   "pool_confidence": 10,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk LV win 27.5% equals the +263 break-even; DEN -310 needs 75.6% vs 72.5%"
+   ],
+   "counter_case": "DEN is 10-3 and finishes close games (18 straight one-score wins per AN, context); LV needs a turnover-driven upset."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 1.0,
+  "total_adj": 1.0,
+  "reasons": [
+   "margin: model view LV +6.0 vs BKR +7 (+1.0); Cooper OUT +0.25 LV; Bowers fuller role +0.25 LV; LV sack vulnerability vs DEN blitz -0.5 LV; net +1.0",
+   "total: Bowers return, LV explosive/TD-rate leaks, dome, Cooper OUT; offset partly by LV sack-driven drive failures; net +1.0 (model fair total 47.1 not used)"
+  ]
+ },
+ "sim_runs": [
+  {
+   "cmd": "node scripts/intel/margin-simulator.mjs --selftest",
+   "result": "all self-tests passed"
+  },
+  {
+   "cmd": "--home-line 7 --total 45",
+   "home_cover_excl_push": 0.5,
+   "side_push": 0.0555,
+   "over_excl_push": 0.5,
+   "home_win_excl_tie": 0.261
+  },
+  {
+   "cmd": "--home-line 7 --total 45 --margin-adj 1.0 --total-adj 1.0",
+   "home_cover_excl_push": 0.5292,
+   "side_push": 0.0557,
+   "over_excl_push": 0.5313,
+   "home_win_excl_tie": 0.2833,
+   "note": "SC line = BKR line (+7); same run serves SuperContest"
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (packet DEN@LV, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-broncos-at-raiders.json (capturedAt 2026-12-19T02:08:35Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (header 2026-12-19T02:02:33Z)",
+  "data/generated/props/betonline-live-2026-12-19-broncos-at-raiders.json (2026-12-19T01:49:33Z)",
+  "data/generated/props/draftkings-predictions-live-2026-12-18-broncos-at-raiders.json (reference only, 01:48:28Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md",
+  "data/generated/team-dossiers/2026-w15/DEN.md, LV.md (built 2026-12-15)",
+  "data/research-intel/review/2026-w15-weather-venue.json",
+  "data/vault-seed/nflverse/schedules.csv (DEN W16 vs BUF Fri 12/25)",
+  "https://www.raiders.com/news/raiders-broncos-week-15-injury-report (2026-12-18 22:20Z)"
+ ],
+ "ambiguities": [
+  "AN primer total_open 40.5 conflicts with AN openers file 44.5; the file was used",
+  "secondary_matchups lists LV CB Chigozie Anusiem IR with a future publish time (2026-12-19T06:50Z); not on the Friday report; unverified, not used",
+  "secondary_matchups coach/receiver notes may be stale; ignored",
+  "FTN tables only run through W12",
+  "Look-ahead/short-rest angle (BUF Fri 12/25) is uncalibrated situational context"
+ ],
+ "delta_checklist": [
+  "Garett Bolles (illness, DNP Fri, no designation): if inactive, LV +7 firms (+0.5 LV) and the Over weakens slightly",
+  "Bech/Zuhn inactive: about -0.25 LV; lean holds",
+  "BKR LV +7.5 keeps the LEAN, +8.5 would make it a PLAY; DEN -6.5 removes the spread edge",
+  "Total 46+ kills the Over lean; 44.5 or lower strengthens it (still LEAN)",
+  "QB change (Nix/Mendoza not active): rerun",
+  "Inactives about 11:55 AM PT Sun 12/20"
+ ],
+ "gate_notes": [
+  "missing_inputs: none",
+  "roster_vet PASS, roster age 1.9h (slate totals INFO 1 / UNVERIFIED 2)",
+  "Kickoff not passed",
+  "Friday designations from raiders.com: DEN Cooper OUT, Bolles illness DNP Fri (no status); LV Bech/Zuhn/Luter/Pegues Q, Bowers no designation; packet availability feed lacked Bolles",
+  "Podcast/YouTube picks treated as unapproved context; expert sides and splits context only (S6/S13)",
+  "Spread edge 0.5 < 2.0 PLAY gate; Over has no qualifying non-model reason; both LEAN"
+ ]
+}

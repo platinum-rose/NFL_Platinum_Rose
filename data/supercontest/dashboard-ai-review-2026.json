@@ -7,7 +7,7 @@
     "loss": 0,
     "basis": "Five spread-only SuperContest picks at their frozen contest lines"
   },
-  "as_of_week": 13,
+  "as_of_week": 14,
   "weeks": [
     {
       "week": 1,
@@ -301,6 +301,23 @@
       "dashboard_why": "AI five from the W13 Saturday syntheses (reports/intel/supercontest-pitches-2026-w13.json): contest numbers inside fair on DET, JAX, SF, PIT, MIA. JAX (most injury-exposed pick) and MIA (+16.5 vs Denver) were the misses.",
       "amanda_why": "JAX +3.5 and CAR +6.5 lost (JAX 9-27 at CHI; CAR 17-30 at MIN); DET -5.5, SF -6.5 and SEA -6.5 covered.",
       "source": "data/supercontest/locked-card-week-13.json and supercontest-pitches-2026-w13.json graded via scripts/master-intel/sc_review.py against data/fantasy/boxscores ESPN Week 13 finals; graded by Claude Team 2 2026-12-12"
+    },
+    {
+      "week": 14,
+      "status": "graded_ai_only",
+      "ai_score": 3.0,
+      "official_score": null,
+      "ai_picks": [
+        "DET -9.5",
+        "MIA +16.5",
+        "CAR -5.5",
+        "TB +2.5",
+        "LV -3"
+      ],
+      "official_picks": [],
+      "review": "Dashboard AI five (W14 SC report, dist/nfl_week14_master_packet our_five) graded from the ESPN finals in reports/bets/season-recap/w14games.json: DET -9.5 loss (TEN 24-DET 31); MIA +16.5 win (CHI 29-MIA 23); CAR -5.5 win (NO 35-CAR 52); TB +2.5 win (TB 33-BAL 32); LV -3 loss (LAC 41-LV 18). The official Week 14 five was not frozen in the repo (locked-card-week-14.json missing), so there is no Amanda comparison. Added by Claude 12/18.",
+      "dashboard_why": "3-2 (3 pts)",
+      "amanda_why": "No frozen official five on file for Week 14."
     }
   ]
 }

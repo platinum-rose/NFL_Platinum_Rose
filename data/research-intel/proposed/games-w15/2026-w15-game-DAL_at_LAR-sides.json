@@ -1,0 +1,175 @@
+{
+ "game": "DAL@LAR",
+ "generated_at": "2026-12-19T02:20:00Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "LAR -3",
+   "line": -3,
+   "price": -122,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -3.75,
+   "edge_pts": 0.75,
+   "playable_to": "LEAN at -3/-3.5; no PLAY on current info (needs 2.0 pts on script AND adjusted fair, i.e. LAR -2 or better); price acceptable at -3 -115 or better / -3.5 -105; flips to DAL at -4.5 or worse",
+   "model_prob_raw": 0.543,
+   "model_prob": 0.537,
+   "supercontest_candidate": false,
+   "straight_up_winner": "LAR",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines script model LAR -6.2, fair -4.8, edge 1.8 vs BKR -3 (reports/intel/w15-model/fair-lines-w15-fri2.json 02:13Z)",
+    "Adjusted view LAR -4.5 after CB cluster (Wallace OUT, Watson IR), Stafford elbow, RT McClendon IR, DAL bye: fair -3.75, edge 0.75",
+    "LAR #4 defense EPA vs DAL #32 defense; LAR run game (Corum) vs DAL soft run D (dossiers W14)",
+    "Below 2.0-pt PLAY threshold; -122 price is above break-even (54.9% ex-push vs 53.7% shrunk) so the lean is directional only"
+   ],
+   "counter_case": "Market moved 3 pts off LAR (AN open -6); LAR scored 22 pts in two games with Stafford's UCL sprain and no Nacua/Adams; DAL rested off bye; all packet experts on DAL (context only); backdoor live at +3 in a 51.5 total.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:07:32.161Z",
+   "edge_prob": null,
+   "supercontest_note": "SuperContest LAR -3.5 fringe: cover 52.7% raw / 51.3% shrunk at contest line; not a top-5 side"
+  },
+  {
+   "market": "total",
+   "selection": "Under 51.5",
+   "line": 51.5,
+   "price": -108,
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": 51.0,
+   "edge_pts": 0.5,
+   "playable_to": "LEAN at 51.5; PLAY only on named trigger (Stafford downgrade/limited); fades below 50; consider Over at 49.5 or lower",
+   "model_prob_raw": 0.53,
+   "model_prob": 0.515,
+   "supercontest_candidate": null,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "LAR ball-control profile: 28.4 s/play, 31.6 TOP, 44% rush (FTN tempo through W12)",
+    "Stafford passing slump with right-elbow UCL sprain (20/34, 236, 0 TD, 2 INT at SF; packet news_notes)",
+    "LAR defense #4 EPA/play; LAR games average 41.6 combined points (LAR dossier)",
+    "Dome/canopy: no wind trigger, no QB change: LEAN only (model fair total 50.5 is not a reason)"
+   ],
+   "counter_case": "DAL games average 59.4 combined points; DAL defense #32; LAR missing CBs Wallace and Watson vs Lamb/Pickens; DAL off bye; LAR team total 27.5 implies a scoring rebound.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:07:32.161Z",
+   "edge_prob": null
+  },
+  {
+   "market": "moneyline",
+   "selection": "LAR ML",
+   "line": null,
+   "price": -185,
+   "tier": "PASS",
+   "basis": "market",
+   "fair_line": -176,
+   "edge_pts": null,
+   "playable_to": "No ML bet; LAR would need about -165 or better",
+   "model_prob_raw": 0.639,
+   "model_prob": 0.637,
+   "supercontest_candidate": null,
+   "straight_up_winner": "LAR",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Sim LAR win 63.9% raw vs no-vig 63.4%: 0.3-pt edge, no value at -185; DAL +167 also PASS"
+   ],
+   "counter_case": "DAL rested with the #2 offense; LAR recent offensive form and Garrett knee make -185 thin.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:07:32.161Z",
+   "edge_prob": null
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 1.5,
+  "total_adj": -1.0,
+  "margin_adj_vs_contest": 1.0,
+  "view_home_line": -4.5,
+  "view_total": 50.5,
+  "reasons": [
+   "CB cluster Wallace OUT + Watson IR vs DAL #2 pass offense: -0.6 to LAR (McDuffie playing)",
+   "Stafford elbow UCL sprain + three straight sub-200 pass-yard games, partly in data: -0.5",
+   "RT Warren McClendon Jr. IR (season): -0.3",
+   "DAL off W14 bye vs LAR off road divisional game: -0.3",
+   "Starting point: fair-lines script model LAR -6.2 -> view -4.5 = +1.5 vs BKR -3, +1.0 vs contest -3.5",
+   "Total: LAR ball-control + Stafford slump vs thin LAR secondary -> view 50.5 (-1.0)"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line -3 --total 51.5",
+   "home_cover_excl_push": 0.5,
+   "side_push": 0.0827,
+   "under": 0.5,
+   "home_win": 0.6013
+  },
+  {
+   "args": "--home-line -3 --total 51.5 --margin-adj 1.5 --total-adj -1.0",
+   "home_cover_excl_push": 0.543,
+   "side_push": 0.082,
+   "under": 0.5304,
+   "home_win": 0.6391
+  },
+  {
+   "args": "--home-line -3.5 --total 51.5 --margin-adj 1.0 --total-adj -1.0",
+   "home_cover_excl_push": 0.5267,
+   "side_push": 0.0,
+   "under": 0.5304,
+   "home_win": 0.6651
+  },
+  {
+   "args": "--home-line -3 --total 51.5 --margin-adj 3.2 --total-adj -1.0 (model-only reference)",
+   "home_cover_excl_push": 0.5913,
+   "side_push": 0.0803,
+   "under": 0.5304,
+   "home_win": 0.6805
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (DAL@LAR packet, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-cowboys-at-rams.json (capturedAt 2026-12-19T02:07:32Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "data/generated/props/betonline-live-2026-12-19-cowboys-at-rams.json (01:49:28Z)",
+  "data/generated/props/draftkings-predictions-live-2026-12-18-cowboys-at-rams.json (reference only, 01:48Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md (Fri 3:28 PM PT)",
+  "data/generated/team-dossiers/2026-w15/DAL.md, LAR.md (built 2026-12-15T20:46Z)",
+  "data/research-intel/review/2026-w15-weather-venue.json",
+  "https://www.therams.com/news/rams-injury-report-week-15-2026-vs-cowboys-omar-speights-and-josh-wallace-ruled-out-myles-garrett-questionable-but-expected-to-play-trent-mcduffie-good-to-go (12/18 1:20 PM PT)",
+  "https://www.espn.com/nfl/game/_/gameId/401873136 (cached 12/18 00:05Z)",
+  "scripts/intel/margin-simulator.mjs (selftest PASS)"
+ ],
+ "ambiguities": [
+  "LAR dossier venue says Melbourne Cricket Ground (dome) - data bug; SoFi per ESPN/team site/weather file",
+  "AN primer roof 'outdoor' vs SoFi canopy; weather moot",
+  "AN total open 51.5 (openers file) vs 53.5 (primer)",
+  "Availability feed lists Aaron Donald DT UNKNOWN for LAR - misclassification, ignored",
+  "FTN stale (LAR through W12, DAL through W13)",
+  "Garrett (knee) Q, expected to play - open until inactives"
+ ],
+ "delta_checklist": [
+  "Garrett inactive (~11:55 AM PT Sun): LAR lean to coin flip, stay off -3 -122; at -3.5+ flip to DAL",
+  "Stafford limited/elbow news: Under -> PLAY candidate (QB-downgrade rule); side toward DAL",
+  "BKR LAR -2.5 or -3 at -110 or better: price acceptable, still LEAN unless edge reaches 2.0",
+  "BKR -4 or worse: lean flips to DAL",
+  "Ferguson OUT: small LAR/Under nudge, no status change",
+  "Total 53+: Under lean strengthens; 49.5 or lower: re-evaluate toward Over"
+ ],
+ "gate_notes": [
+  "roster_vet PASS, age 1.9h at build",
+  "missing_inputs: none",
+  "kickoff not passed",
+  "qb_operator_notes empty for this game; operator confirmations file = normal starters (Dak, Stafford)",
+  "Friday designations: first WebSearch returned stale 2019/Thursday-cached pages; second (Firecrawl) search found therams.com 12/18 final report (Speights OUT, Wallace OUT, Garrett Q expected to play, McDuffie good to go); DAL Friday status from packet ESPN feed (Ferguson/Turpin/Mingo Q)",
+  "youtube_picks_approved entries (Simon Hunter DAL +3.5; Chris Welsh Mumpfield) treated as unapproved context per coordinator (files pending Andy review)",
+  "secondary_matchups coach names ignored (rule 7)",
+  "Report length ~1.9k words incl. tables (slightly over 1600 target)"
+ ],
+ "pass": "sides"
+}

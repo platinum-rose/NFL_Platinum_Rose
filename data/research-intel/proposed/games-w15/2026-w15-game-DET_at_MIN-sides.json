@@ -1,0 +1,170 @@
+{
+ "game": "DET@MIN",
+ "generated_at": "2026-12-19T02:20:03Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "DET +4.5",
+   "line": 4.5,
+   "price": -108,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "MIN -3.25",
+   "edge_pts": 1.25,
+   "edge_prob": null,
+   "playable_to": "PLAY at DET +5.5 or better; LEAN at +4.5/+4; thin LEAN at +3.5",
+   "model_prob_raw": 0.553,
+   "model_prob": 0.527,
+   "supercontest_candidate": true,
+   "straight_up_winner": "MIN",
+   "pool_confidence": 5,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines fri2 model line MIN -0.3 / fair -2.4 (edge 2.1) before matchup adjustments",
+    "My view MIN -2.0 after +1.0 MIN (DET OL: Sewell IR, Miller/Cochran OUT, C Mays out vs MIN 37% pressure/66.9% blitz; DET EPA/DB -0.433 under pressure), +0.5 MIN rest (TNF W14), +0.25 MIN DET secondary depletion",
+    "Fair MIN -3.25 vs BKR -4.5 = 1.25 pts, below 2.0 PLAY bar; margin mass at 3-4 makes the hook valuable",
+    "SuperContest line MIN -4.5 equals BKR; secondary SC candidate"
+   ],
+   "counter_case": "Depleted DET OL vs the most aggressive blitz in the league with 10 days prep; sacks/turnovers turn a 3-pt game into 10 (PFT 31-21); MIN 8-0 SU as favorite; line moved 1.5 vs 78% DET money.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:00.176Z"
+  },
+  {
+   "market": "total",
+   "selection": "Under 45",
+   "line": 45,
+   "price": -114,
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": 44.5,
+   "edge_pts": 0.5,
+   "edge_prob": null,
+   "playable_to": "LEAN only (dome, no QB downgrade => no Under PLAY path); price best at u45.5 or u45 -110 or better; -114 exceeds shrunk prob",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.522,
+   "supercontest_candidate": false,
+   "straight_up_winner": "MIN",
+   "pool_confidence": 5,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "DET OL vs MIN pass rush suppresses DET scoring (BKR DET team total 19.5)",
+    "MIN offense EPA/play #27, MIN games league-low 35.0 combined pts",
+    "Model fair total 43.6 noted but NOT a reason (rule)"
+   ],
+   "counter_case": "DET secondary depleted (Clark suspended, Harper out, Maddox IR, Rakestraw Q), Gibbs back, DET games avg 51.5; pressure turnovers create short fields; Myles Price returns.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:00.176Z"
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (DET +182 / MIN -201)",
+   "line": null,
+   "price": 182,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": "DET +169 (shrunk)",
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "n/a",
+   "model_prob_raw": 0.398,
+   "model_prob": 0.372,
+   "supercontest_candidate": false,
+   "straight_up_winner": "MIN",
+   "pool_confidence": 5,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk DET win 37.2% vs 35.5% break-even at +182 = +1.7 pp, too thin",
+    "SU pick MIN (shrunk win 62.8%)"
+   ],
+   "counter_case": "Goff 5-2 SU/ATS vs this blitz scheme; if DET protects, +182 is short of fair.",
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:00.176Z"
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -2.0,
+  "total_adj": -1.0,
+  "reasons": [
+   "Raw view MIN -2.0 vs market -4.5 = -2.5, soft-capped to -2.0 for sim",
+   "+1.0 MIN OL-vs-blitz matchup beyond the -1.0 DET adj already in fair-lines (C Mays out; 3 backup OL vs 37.0% pressure)",
+   "+0.5 MIN rest (10 days vs 7)",
+   "+0.25 MIN DET secondary (Clark susp, Harper out, Maddox IR, Rakestraw Q)",
+   "Total view 44: DET scoring suppressed, partly offset by DET secondary depletion and Gibbs return"
+  ]
+ },
+ "sim_runs": [
+  {
+   "args": "--home-line -4.5 --total 45",
+   "home_cover": 0.5,
+   "away_cover": 0.5,
+   "over_excl_push": 0.5,
+   "under_excl_push": 0.5,
+   "home_win_excl_tie": 0.652
+  },
+  {
+   "args": "--home-line -4.5 --total 45 --margin-adj -2.0 --total-adj -1.0",
+   "home_cover": 0.447,
+   "away_cover": 0.553,
+   "over_excl_push": 0.469,
+   "under_excl_push": 0.531,
+   "home_win_excl_tie": 0.602,
+   "median_margin": 3
+  },
+  {
+   "args": "--home-line -4.5 --total 45 --margin-adj -1.25 --total-adj -0.5",
+   "home_cover": 0.466,
+   "away_cover": 0.534,
+   "over_excl_push": 0.484,
+   "under_excl_push": 0.516,
+   "home_win_excl_tie": 0.621
+  },
+  {
+   "args": "SuperContest line -4.5 = BKR line; identical to runs above",
+   "note": "no separate run needed"
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (packet DET@MIN, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-lions-at-vikings.json (capturedAt 2026-12-19T02:09:00Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z)",
+  "data/odds/actionnetwork-openers-2026-w15.json (AN open 2026-12-14T01:13Z)",
+  "data/supercontest/week-15-lines.json (2026-12-17T23:31Z)",
+  "data/generated/team-dossiers/2026-w15/DET.md, MIN.md (2026-12-15)",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-12-17T18:08Z)",
+  "scratch/w15-qb-confirmations-1218.md (2026-12-18 15:28 PT)",
+  "data/research-intel/review/2026-w15-weather-venue.json (dome)",
+  "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season (official Friday report, 2026-12-18 1:10 PM CT)",
+  "packet news_notes/article_notes/pick_signals/an_primer/splits (context)"
+ ],
+ "ambiguities": [
+  "C Cade Mays status from one article note, not on Friday report (presumed IR)",
+  "youtube_picks_approved packet field vs operator note pending review: treated as unapproved context",
+  "Splits stale (2026-12-17T05:19Z), context only",
+  "secondary_matchups coach name (Aaron Glenn) stale, ignored",
+  "Dossier FTN tables thru W12/W13; W14 context file used for pressure splits"
+ ],
+ "delta_checklist": [
+  "Gibbs inactive (inactives ~3:50 PM PT Sun): DET edge to 0.75, still LEAN; total lean firms",
+  "Hockenson OUT: DET edge to 1.5",
+  "DET +5.5 available: upgrade spread to PLAY",
+  "DET +3.5 or worse: marginal LEAN; avoid in SC if alternatives",
+  "Total u45.5 or u45 at -110 or better improves lean; 46+ worth a standalone look (still LEAN by rule)",
+  "Another DET OL scratch (McLaughlin): reshade toward MIN, edge ~0.75"
+ ],
+ "gate_notes": [
+  "missing_inputs: none",
+  "roster_vet PASS (1.9 h at build)",
+  "kickoff not passed (Sun 12/20 17:20 PT)",
+  "QBs Goff/Cousins confirmed via dossier + operator note; an_primer home_qb_backup=true = Cousins promoted starter, no change",
+  "Friday designations from one web search: official vikings.com report",
+  "availability/latest.json quirks: Manu OUT with return-to-practice text; Pacheco concussion vs ankle",
+  "Priced on BKR total 45 (DK 44.5 in fair-lines market)",
+  "Podcast/YouTube picks unapproved context only; all expert sides context_only (S6), expert totals flag_only"
+ ],
+ "pass": "sides"
+}

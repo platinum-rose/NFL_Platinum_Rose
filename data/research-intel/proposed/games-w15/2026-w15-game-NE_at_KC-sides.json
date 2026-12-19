@@ -1,0 +1,191 @@
+{
+ "game": "NE@KC",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:35:00Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "KC -11",
+   "line": -11,
+   "price": -103,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -12.5,
+   "edge_pts": 1.5,
+   "edge_prob": null,
+   "playable_to": "LEAN at any price while DeVito starts; PLAY if Behren Morton named starter and KC <= -11.5 (Morton fair -13.75, edge 2.75)",
+   "model_prob_raw": 0.545,
+   "model_prob": 0.517,
+   "supercontest_candidate": true,
+   "straight_up_winner": "KC",
+   "pool_confidence": 15,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair KC -12.5 = halfway between BKR -11 and fair-lines model -14.0 (NE -4.5 Maye OUT) [reports/intel/w15-model/fair-lines-w15-fri2.json 02:13Z]",
+    "NE offense 1.70 pts/drive last 4 (27th), 15.9% drive TO rate vs KC league-low 1.23 pts/drive allowed at home [packet article_notes]",
+    "NE OL: Campbell/Moses/Pryor limited, Lomu DNP vs Spagnuolo blitz-heavy match zone [nfl.com/injuries Fri 12/18; packet secondary_matchups]",
+    "Morton scenario (DeVito Q, chest/ribs) adds ~2.5 pts to KC [qb_operator_notes]",
+    "Backtest note: 2+ pt edges W3-10 went 24-16, not proven; this edge is model-only and below 2.0 -> LEAN, not a cash parlay leg"
+   ],
+   "counter_case": "NE 2-1 with DeVito (35-10 @LAC, 26-24 BUF, 9-10 MIN); wind-suppressed 37 total makes 11 pts a huge share of scoring (dog-friendly, backdoor risk); Mahomes hamstring limits scrambling; KC kicker uncertainty in wind; AN trends (context only) KC 3-9 ATS as 7+ fav after allowing 30+."
+  },
+  {
+   "market": "total",
+   "selection": "Under 37",
+   "line": 37,
+   "price": -104,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "PLAY",
+   "basis": "news",
+   "fair_line": 36.0,
+   "edge_pts": 1.0,
+   "edge_prob": null,
+   "playable_to": "PLAY at 37 to -110; LEAN at 36.5 or lower, or if Monday forecast < 24 km/h sustained wind",
+   "model_prob_raw": 0.531,
+   "model_prob": 0.511,
+   "supercontest_candidate": false,
+   "straight_up_winner": "KC",
+   "pool_confidence": 15,
+   "parlay_leg_ok": true,
+   "standalone_preferred": false,
+   "reasons": [
+    "S22 Under gate met: Open-Meteo best_match/GFS 37.7 km/h sustained, gusts 71 at kickoff hour; ECMWF 27.4 km/h, gusts 55 (pulled ~6:30 PM PT 12/18; packet 37.7/73.4) [data/research-intel/review/2026-w15-weather-venue.json; api.open-meteo.com]",
+    "Wind-adjusted view 36.0 = model base 40 minus ~3-3.5 wind minus Morton-risk weight",
+    "Named QB downgrade risk: DeVito Q (chest/ribs) -> rookie Behren Morton if out [qb_operator_notes]",
+    "Model fair total 38.8 points Over and is NOT a reason (S22); the PLAY rests on weather",
+    "Shrunk prob 51.1% barely clears -104 break-even 51.0%: thin, forecast-dependent; parlay_leg_ok only after the Monday weather check"
+   ],
+   "counter_case": "KC 5-0 at home averaging 31.0 PPG (game totals 41/63/28/47/41); NE turnovers create short fields and defensive-score risk, so a KC 31-10 blowout beats 37; 57F not cold; ECMWF wind lower and a 3-day forecast can fade; league Overs 53.4% this year."
+  },
+  {
+   "market": "moneyline",
+   "selection": "KC ML",
+   "line": null,
+   "price": -647,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:09:21.090Z",
+   "tier": "PASS",
+   "basis": "market",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": "No play at any price shorter than about -500",
+   "model_prob_raw": 0.832,
+   "model_prob": 0.835,
+   "supercontest_candidate": false,
+   "straight_up_winner": "KC",
+   "pool_confidence": 15,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk 83.5% vs 86.6% implied at -647 (no-vig 83.9%): no edge either side",
+    "SU pick KC; second-shortest ML on slate -> confidence 15/16"
+   ],
+   "counter_case": "Upset path is KC turnovers in the wind plus an NE defensive game; ~17% fair vs +502 (16.6%) gives no value on NE either."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 1.5,
+  "total_adj": -1.0,
+  "reasons": [
+   "margin +1.5: fair KC -12.5 (halfway BKR -11 / model -14.0) vs BKR -11; SC run uses +2.0 vs -10.5",
+   "total -1.0: wind (27-38 km/h sustained, gusts 55-71) ~-3 to -3.5 off model base 40 plus Morton-risk weight -> view 36.0 vs 37",
+   "Morton scenario: margin +2.75, total -1.75"
+  ]
+ },
+ "sim_runs": [
+  {
+   "label": "baseline",
+   "home_line": -11,
+   "total": 37,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "home_cover_excl_push": 0.5,
+   "under_excl_push": 0.5,
+   "home_win": 0.804
+  },
+  {
+   "label": "DeVito view",
+   "home_line": -11,
+   "total": 37,
+   "margin_adj": 1.5,
+   "total_adj": -1.0,
+   "home_cover_excl_push": 0.545,
+   "under_excl_push": 0.531,
+   "home_win": 0.832
+  },
+  {
+   "label": "SuperContest",
+   "home_line": -10.5,
+   "total": 37,
+   "margin_adj": 2.0,
+   "total_adj": -1.0,
+   "home_cover_excl_push": 0.558,
+   "under_excl_push": 0.531,
+   "home_win": 0.84
+  },
+  {
+   "label": "Morton view",
+   "home_line": -11,
+   "total": 37,
+   "margin_adj": 2.75,
+   "total_adj": -1.75,
+   "home_cover_excl_push": 0.582,
+   "under_excl_push": 0.554,
+   "home_win": 0.853
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (packet NE@KC, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-patriots-at-chiefs.json (2026-12-19T02:09:21Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (2026-12-19T02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md (Fri 12/18 3:28 PM PT)",
+  "data/research-intel/review/2026-w15-weather-venue.json (2026-12-19T01:53:54Z)",
+  "api.open-meteo.com forecast best_match/gfs_seamless/ecmwf_ifs025, pulled ~2026-12-19T02:30Z",
+  "https://www.nfl.com/injuries/ (Week 15 Fri 12/18 practice report, fetched ~02:30Z)",
+  "https://nbcsportsboston.com/nfl/new-england-patriots/tommy-devito-rib-injury-status-questionable-vs-chiefs/819672/ (12/13)",
+  "data/supercontest/week-15-lines.json (2026-12-17T23:31Z)",
+  "data/odds/actionnetwork-openers-2026-w15.json",
+  "data/generated/team-dossiers/2026-w15/NE.md",
+  "data/generated/team-dossiers/2026-w15/KC.md",
+  "data/generated/team-profiles/team-power-ratings-2026.json",
+  "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json (2026-12-17)",
+  "data/secondary-matchups/secondary-matchup-vulnerability-2026-w15.json",
+  "data/intel/extracted/2026-w15-primer-intel.json"
+ ],
+ "ambiguities": [
+  "Packet projected_starters lists Drake Maye QB as known; he is OUT (fibula) - overridden by operator notes",
+  "availability feed lists Maye QUESTIONABLE (misclassification)",
+  "L'Jarius Sneed: packet treats as IR; nfl.com Fri report lists FULL participation - possible activation (+0.5 KC)",
+  "AN primer total_open 45.5 has no timestamp (likely pre-injury lookahead)",
+  "No FTN QB rows for DeVito/Morton; Morton -2.5 is judgment",
+  "Wind forecast is 3 days out; GFS and ECMWF differ by ~10 km/h sustained"
+ ],
+ "delta_checklist": [
+  "Sat 12/19 final injury report: DeVito Out/Doubtful -> spread PLAY KC to -11.5 (LEAN if market already -12+), Under strengthened",
+  "DeVito no designation -> LEAN KC / Under PLAY unchanged",
+  "Monday AM forecast: >=24 km/h sustained keeps Under PLAY; <15 km/h -> Under LEAN",
+  "Total 36.5 or lower -> Under LEAN",
+  "Sneed activated from IR -> +0.5 KC",
+  "Any Mahomes limitation -> KC LEAN weakens; Mahomes OUT -> fair ~-9.2, NE LEAN",
+  "Inactives 3:45 PM PT Mon 12/21: Stevenson, Henderson, Douglas, NE OL (Campbell, Moses, Pryor)"
+ ],
+ "gate_notes": [
+  "missing_inputs: none",
+  "roster_vet PASS (roster age 1.9 h at queue build)",
+  "kickoff not passed (Mon 12/21 17:15 PT)",
+  "Friday nfl.com report is practice status only for the MNF game; official game designations come Saturday 12/19",
+  "Fair-lines Mahomes-OUT scenario and KC dossier 'Mahomes Q' are stale: full practice, no designation (operator note)",
+  "secondary_matchups NE coverage note carries stale coach name (Jerod Mayo) - ignored; HC Mike Vrabel per dossier",
+  "youtube_picks_approved field treated as UNAPPROVED context per coordinator (files pending Andy's review); all side picks context_only (S6)",
+  "VSiN Cohen 'Over 39.5' is Vikings-Patriots (W14) - dropped; garbled Tuley '+4.5 it)' selection dropped",
+  "Device curl to Open-Meteo blocked (rc=56); weather verified through a web fetch of the same API",
+  "Report runs ~1,880 words counting tables and source tags (target 900-1,600)"
+ ]
+}

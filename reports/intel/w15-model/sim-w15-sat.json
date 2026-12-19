@@ -1,0 +1,732 @@
+{
+ "generated_at": "2026-12-18T19:05:32-08:00",
+ "version": 3,
+ "method": "Per-game synthesis passes (data/research-intel/proposed/games-w15/, scripts/intel/margin-simulator.mjs). market = Bookmaker Fri 12/18 6:00-6:09 PM PT capture; center = the synthesis fair line/total (market plus cited margin/total adjustments, shrunk); probabilities = the synthesis model_prob (shrunk toward 50%).",
+ "games": {
+  "SEA@PHI": {
+   "market_line": 11,
+   "market_total": 39,
+   "model_line": 13.1,
+   "model_total": 40.0,
+   "center_line": 13.1,
+   "center_total": 40.0,
+   "home_cover_xp": 0.476,
+   "away_cover_xp": 0.524,
+   "over_xp": 0.516,
+   "under_xp": 0.484,
+   "home_win": 0.158,
+   "prices": {
+    "spread": {
+     "PHI": [
+      11,
+      -109
+     ],
+     "SEA": [
+      -11,
+      -107
+     ]
+    },
+    "total": {
+     "Over": [
+      39,
+      -108
+     ],
+     "Under": [
+      39,
+      -108
+     ]
+    },
+    "moneyline": {
+     "PHI": 471,
+     "SEA": -599
+    }
+   },
+   "adjustments": {
+    "margin_adj": -2.0,
+    "total_adj": 1.0,
+    "reasons": [
+     "margin -2.0 vs BKR +11 (view SEA -13): fair-lines model 13.7 trimmed 0.7 for margin compression in a 39-total game; PHI CB outs roughly offset by SEA DEF outs (Lawrence, Pritchett, Okada)",
+     "margin -1.5 vs SC +11.5 (same view)",
+     "total +1.0 (view 40): PHI secondary depletion and both teams' season game-total medians well above 39, partly offset by the clock-killing script"
+    ]
+   }
+  },
+  "CHI@BUF": {
+   "market_line": -3.0,
+   "market_total": 56.5,
+   "model_line": -3.6,
+   "model_total": 55.5,
+   "center_line": -3.6,
+   "center_total": 55.5,
+   "home_cover_xp": 0.532,
+   "away_cover_xp": 0.468,
+   "over_xp": 0.47,
+   "under_xp": 0.53,
+   "home_win": 0.618,
+   "prices": {
+    "spread": {
+     "BUF": [
+      -3,
+      -122
+     ],
+     "CHI": [
+      3,
+      105
+     ]
+    },
+    "total": {
+     "Over": [
+      56.5,
+      -108
+     ],
+     "Under": [
+      56.5,
+      -108
+     ]
+    },
+    "moneyline": {
+     "BUF": -171,
+     "CHI": 154
+    }
+   },
+   "adjustments": {
+    "margin_adj": 1.2,
+    "total_adj": -2.0,
+    "reasons": [
+     "margin: model -3.9 vs BKR -3 (+0.9) plus ~+0.3 net injuries (CHI 2 CB + OT out vs BUF TE Latu) -> view BUF -4.2",
+     "total: -1.5 wind/gusts/cold (18.3 km/h, gusts 47, 27F); -1.0 partial weight to model base 49.7; +0.5 CHI depleted secondary -> view 54.5"
+    ]
+   }
+  },
+  "ATL@WAS": {
+   "market_line": -5,
+   "market_total": 41.5,
+   "model_line": -5.25,
+   "model_total": 41.0,
+   "center_line": -5.25,
+   "center_total": 41.0,
+   "home_cover_xp": 0.507,
+   "away_cover_xp": 0.493,
+   "over_xp": 0.485,
+   "under_xp": 0.515,
+   "home_win": 0.679,
+   "prices": {
+    "spread": {
+     "WAS": [
+      -5,
+      -108
+     ],
+     "ATL": [
+      5,
+      -108
+     ]
+    },
+    "total": {
+     "Over": [
+      41.5,
+      -108
+     ],
+     "Under": [
+      41.5,
+      -108
+     ]
+    },
+    "moneyline": {
+     "WAS": -233,
+     "ATL": 208
+    }
+   },
+   "adjustments": {
+    "margin_adj": 0.5,
+    "total_adj": -1.0,
+    "reasons": [
+     "+0.5 ATL offensive shortfall under Dalton (1.36 pts/drive last 9; <=17 six straight)",
+     "+0.3 ATL slot CB Bowman Jr. OUT vs Diggs slot",
+     "-0.3 WAS WR depletion (Aiyuk/Dyami Brown OUT, McLaurin IR, A. Williams Q) + DE Omenihu OUT",
+     "-1.0 total: run-heavy WAS plan with thin WRs; ATL offense floor"
+    ]
+   }
+  },
+  "BAL@PIT": {
+   "market_line": -2.5,
+   "market_total": 39,
+   "model_line": -3.25,
+   "model_total": 38.25,
+   "center_line": -3.25,
+   "center_total": 38.25,
+   "home_cover_xp": 0.525,
+   "away_cover_xp": 0.475,
+   "over_xp": 0.482,
+   "under_xp": 0.518,
+   "home_win": 0.581,
+   "prices": {
+    "spread": {
+     "PIT": [
+      -2.5,
+      -113
+     ],
+     "BAL": [
+      2.5,
+      -103
+     ]
+    },
+    "total": {
+     "Over": [
+      39,
+      -113
+     ],
+     "Under": [
+      39,
+      -103
+     ]
+    },
+    "moneyline": {
+     "PIT": -144,
+     "BAL": 129
+    }
+   },
+   "adjustments": {
+    "margin_adj": 1.5,
+    "total_adj": -1.5,
+    "reasons": [
+     "margin: view PIT -4.0 = fair-lines model -3.9 +0.3 (Hendrickson OUT, CBs Wiggins/Martin OUT after 12/15 adj) -0.2 (Boswell Q in wind; PIT CB SMB/Kent + LB Sawyer OUT); vs BKR -2.5 => +1.5",
+     "total: view 37.5 vs 39 => -1.5 (wind 18 km/h, gusts 47; two backup QBs; PIT RZ TD 36% and 31st pts/drive L3)"
+    ]
+   }
+  },
+  "CIN@CAR": {
+   "market_line": 3.0,
+   "market_total": 56.0,
+   "model_line": 2.7,
+   "model_total": 55.5,
+   "center_line": 2.7,
+   "center_total": 55.5,
+   "home_cover_xp": 0.497,
+   "away_cover_xp": 0.503,
+   "over_xp": 0.475,
+   "under_xp": 0.525,
+   "home_win": 0.387,
+   "prices": {
+    "spread": {
+     "CAR": [
+      3,
+      103
+     ],
+     "CIN": [
+      -3,
+      -118
+     ]
+    },
+    "total": {
+     "Over": [
+      56,
+      100
+     ],
+     "Under": [
+      56,
+      -116
+     ]
+    },
+    "moneyline": {
+     "CAR": 163,
+     "CIN": -179
+    }
+   },
+   "adjustments": {
+    "margin_adj": 0.6,
+    "total_adj": -1.0,
+    "reasons": [
+     "margin (home-positive vs BKR +3): model CAR +1.9 = +1.1; Lloyd + P. Jones OUT -0.5; Waller doubtful -0.2; Horn/Ekwonu return chance +0.2 net -> +0.6 (view CIN by 2.4)",
+     "total vs 56: -1.0 (view 55.0): Waller out, possible Horn/Ekwonu returns, +3.5 move already prices the shootout; model 53.6 is direction-only"
+    ]
+   }
+  },
+  "CLE@NYG": {
+   "market_line": -3,
+   "market_total": 41,
+   "model_line": -1.3,
+   "model_total": 40.0,
+   "center_line": -1.3,
+   "center_total": 40.0,
+   "home_cover_xp": 0.469,
+   "away_cover_xp": 0.531,
+   "over_xp": 0.49,
+   "under_xp": 0.51,
+   "home_win": 0.567,
+   "prices": {
+    "spread": {
+     "NYG": [
+      -3,
+      -102
+     ],
+     "CLE": [
+      3,
+      -114
+     ]
+    },
+    "total": {
+     "Over": [
+      41,
+      -113
+     ],
+     "Under": [
+      41,
+      -103
+     ]
+    },
+    "moneyline": {
+     "NYG": -152,
+     "CLE": 137
+    }
+   },
+   "adjustments": {
+    "margin_adj": -1.7,
+    "total_adj": -1.0,
+    "reasons": [
+     "margin_adj = fair-lines fair line (NYG -1.3) minus BKR -3; no extra judgment (NYG Mauigoa OUT + CLE pass rush roughly offsets CLE Judkins/Hall OUT)",
+     "total_adj -1.0 matchup judgment: CLE road scoring and CLE defense vs NYG leaky TD rate; the fair-lines model's +1.0 over is not a reason (backtest rule)"
+    ]
+   }
+  },
+  "IND@TEN": {
+   "market_line": 1.0,
+   "market_total": 48,
+   "model_line": 0.8,
+   "model_total": 48.2,
+   "center_line": 0.8,
+   "center_total": 48.2,
+   "home_cover_xp": 0.504,
+   "away_cover_xp": 0.496,
+   "over_xp": 0.5,
+   "under_xp": 0.5,
+   "home_win": 0.475,
+   "prices": {
+    "spread": {
+     "TEN": [
+      1,
+      -107
+     ],
+     "IND": [
+      -1,
+      -109
+     ]
+    },
+    "total": {
+     "Over": [
+      48,
+      -103
+     ],
+     "Under": [
+      48,
+      -113
+     ]
+    },
+    "moneyline": {
+     "TEN": 104,
+     "IND": -117
+    }
+   },
+   "adjustments": {
+    "margin_adj": 0.4,
+    "total_adj": 1.0,
+    "sc_margin_adj": -2.1,
+    "reasons": [
+     "margin +0.4 home: view IND -0.6 vs BKR IND -1 (Richardson +1.0; IND CB/EDGE -1.3; TEN T.Jones +0.1)",
+     "total +1.0: IND CB depletion + Key OUT + TEN pace, partly offset by wind 16 km/h and IND slow tempo",
+     "SC -2.1 vs home-line -1.5: same view; above the 2.0 soft cap because it reflects the 2.5-pt real market move; within the 3.0 hard cap"
+    ]
+   }
+  },
+  "JAX@HOU": {
+   "market_line": -4.0,
+   "market_total": 40.0,
+   "model_line": -1.9,
+   "model_total": 39.0,
+   "center_line": -1.9,
+   "center_total": 39.0,
+   "home_cover_xp": 0.475,
+   "away_cover_xp": 0.525,
+   "over_xp": 0.484,
+   "under_xp": 0.516,
+   "home_win": 0.62,
+   "prices": {
+    "spread": {
+     "HOU": [
+      -4,
+      -110
+     ],
+     "JAX": [
+      4,
+      -106
+     ]
+    },
+    "total": {
+     "Over": [
+      40,
+      -108
+     ],
+     "Under": [
+      40,
+      -108
+     ]
+    },
+    "moneyline": {
+     "HOU": -200,
+     "JAX": 180
+    }
+   },
+   "adjustments": {
+    "margin_adj": -2.0,
+    "total_adj": -1.0,
+    "reasons": [
+     "margin: view HOU +0.2 (model +0.4, JAX short week -0.5, HOU Ingram/Klein OUT +0.3); fair -1.9 vs BKR -4 = 2.1 toward JAX, run at soft cap -2.0",
+     "total: judgment view 39 (Ewers start, run-first JAX, HOU offense slump); model fair 41.4 not used per backtest rule"
+    ]
+   }
+  },
+  "MIA@GB": {
+   "market_line": -14,
+   "market_total": 42.5,
+   "model_line": -13.6,
+   "model_total": 41.5,
+   "center_line": -13.6,
+   "center_total": 41.5,
+   "home_cover_xp": 0.494,
+   "away_cover_xp": 0.506,
+   "over_xp": 0.479,
+   "under_xp": 0.521,
+   "home_win": 0.862,
+   "prices": {
+    "spread": {
+     "GB": [
+      -14,
+      -108
+     ],
+     "MIA": [
+      14,
+      -108
+     ]
+    },
+    "total": {
+     "Over": [
+      42.5,
+      -103
+     ],
+     "Under": [
+      42.5,
+      -113
+     ]
+    },
+    "moneyline": {
+     "GB": -1006,
+     "MIA": 704
+    }
+   },
+   "adjustments": {
+    "margin_adj": -0.4,
+    "total_adj": -1.0,
+    "reasons": [
+     "margin: fair-lines model fair -13.6 vs BKR -14",
+     "total: wind 19.2 km/h sustained / 35.3 gusts, 38F, open air (forecast Fri evening)"
+    ]
+   }
+  },
+  "NO@TB": {
+   "market_line": -6.5,
+   "market_total": 43,
+   "model_line": -7.5,
+   "model_total": 42.5,
+   "center_line": -7.5,
+   "center_total": 42.5,
+   "home_cover_xp": 0.53,
+   "away_cover_xp": 0.47,
+   "over_xp": 0.479,
+   "under_xp": 0.521,
+   "home_win": 0.732,
+   "prices": {
+    "spread": {
+     "TB": [
+      -6.5,
+      -110
+     ],
+     "NO": [
+      6.5,
+      -106
+     ]
+    },
+    "total": {
+     "Over": [
+      43,
+      -103
+     ],
+     "Under": [
+      43,
+      -113
+     ]
+    },
+    "moneyline": {
+     "TB": -281,
+     "NO": 239
+    }
+   },
+   "adjustments": {
+    "margin_adj": 2.0,
+    "total_adj": -1.0,
+    "reasons": [
+     "margin: model -9.3 (incl. -2.5 NO Rattler) +0.75 Irving OUT (TB) -0.25 NO LB losses, slight regression for TB #24 offense -> view TB -8.5 vs market -6.5",
+     "total: view 42 vs 43 on market drop 44.5->43 and TB run-game downgrade"
+    ]
+   }
+  },
+  "NYJ@ARI": {
+   "market_line": 5.5,
+   "market_total": 43.5,
+   "model_line": 5.2,
+   "model_total": 44.7,
+   "center_line": 5.2,
+   "center_total": 44.7,
+   "home_cover_xp": 0.505,
+   "away_cover_xp": 0.495,
+   "over_xp": 0.534,
+   "under_xp": 0.466,
+   "home_win": 0.312,
+   "prices": {
+    "spread": {
+     "ARI": [
+      5.5,
+      -106
+     ],
+     "NYJ": [
+      -5.5,
+      -110
+     ]
+    },
+    "total": {
+     "Over": [
+      43.5,
+      -107
+     ],
+     "Under": [
+      43.5,
+      -109
+     ]
+    },
+    "moneyline": {
+     "ARI": 216,
+     "NYJ": -246
+    }
+   },
+   "adjustments": {
+    "margin_adj": 0.5,
+    "total_adj": 2.3,
+    "reasons": [
+     "margin_adj +0.5 (home-positive) vs BKR +5.5: model base ARI +5.8 minus ~0.8 of the 1.5 Beck-Q penalty, since Slovis is the confirmed starter coming off 309/3TD; view ARI +5.0",
+     "margin_adj -0.5 vs SC +4.5: same ARI +5.0 view expressed vs the contest line",
+     "total_adj +2.3: fair-lines base_total 45.8 minus 43.5; exceeds 2.0 soft cap (under 3.0 hard cap); reported for transparency, not a reason for the total"
+    ]
+   }
+  },
+  "DAL@LAR": {
+   "market_line": -3,
+   "market_total": 51.5,
+   "model_line": -3.75,
+   "model_total": 51.0,
+   "center_line": -3.75,
+   "center_total": 51.0,
+   "home_cover_xp": 0.537,
+   "away_cover_xp": 0.463,
+   "over_xp": 0.485,
+   "under_xp": 0.515,
+   "home_win": 0.637,
+   "prices": {
+    "spread": {
+     "LAR": [
+      -3,
+      -122
+     ],
+     "DAL": [
+      3,
+      105
+     ]
+    },
+    "total": {
+     "Over": [
+      51.5,
+      -108
+     ],
+     "Under": [
+      51.5,
+      -108
+     ]
+    },
+    "moneyline": {
+     "LAR": -185,
+     "DAL": 167
+    }
+   },
+   "adjustments": {
+    "margin_adj": 1.5,
+    "total_adj": -1.0,
+    "margin_adj_vs_contest": 1.0,
+    "view_home_line": -4.5,
+    "view_total": 50.5,
+    "reasons": [
+     "CB cluster Wallace OUT + Watson IR vs DAL #2 pass offense: -0.6 to LAR (McDuffie playing)",
+     "Stafford elbow UCL sprain + three straight sub-200 pass-yard games, partly in data: -0.5",
+     "RT Warren McClendon Jr. IR (season): -0.3",
+     "DAL off W14 bye vs LAR off road divisional game: -0.3",
+     "Starting point: fair-lines script model LAR -6.2 -> view -4.5 = +1.5 vs BKR -3, +1.0 vs contest -3.5",
+     "Total: LAR ball-control + Stafford slump vs thin LAR secondary -> view 50.5 (-1.0)"
+    ]
+   }
+  },
+  "DEN@LV": {
+   "market_line": 7.0,
+   "market_total": 45.0,
+   "model_line": 6.5,
+   "model_total": 46.0,
+   "center_line": 6.5,
+   "center_total": 46.0,
+   "home_cover_xp": 0.515,
+   "away_cover_xp": 0.485,
+   "over_xp": 0.516,
+   "under_xp": 0.484,
+   "home_win": 0.275,
+   "prices": {
+    "spread": {
+     "LV": [
+      7,
+      -108
+     ],
+     "DEN": [
+      -7,
+      -108
+     ]
+    },
+    "total": {
+     "Over": [
+      45,
+      -108
+     ],
+     "Under": [
+      45,
+      -108
+     ]
+    },
+    "moneyline": {
+     "LV": 263,
+     "DEN": -310
+    }
+   },
+   "adjustments": {
+    "margin_adj": 1.0,
+    "total_adj": 1.0,
+    "reasons": [
+     "margin: model view LV +6.0 vs BKR +7 (+1.0); Cooper OUT +0.25 LV; Bowers fuller role +0.25 LV; LV sack vulnerability vs DEN blitz -0.5 LV; net +1.0",
+     "total: Bowers return, LV explosive/TD-rate leaks, dome, Cooper OUT; offset partly by LV sack-driven drive failures; net +1.0 (model fair total 47.1 not used)"
+    ]
+   }
+  },
+  "DET@MIN": {
+   "market_line": -4.5,
+   "market_total": 45,
+   "model_line": -3.25,
+   "model_total": 44.5,
+   "center_line": -3.25,
+   "center_total": 44.5,
+   "home_cover_xp": 0.473,
+   "away_cover_xp": 0.527,
+   "over_xp": 0.478,
+   "under_xp": 0.522,
+   "home_win": 0.628,
+   "prices": {
+    "spread": {
+     "MIN": [
+      -4.5,
+      -108
+     ],
+     "DET": [
+      4.5,
+      -108
+     ]
+    },
+    "total": {
+     "Over": [
+      45,
+      -102
+     ],
+     "Under": [
+      45,
+      -114
+     ]
+    },
+    "moneyline": {
+     "MIN": -201,
+     "DET": 182
+    }
+   },
+   "adjustments": {
+    "margin_adj": -2.0,
+    "total_adj": -1.0,
+    "reasons": [
+     "Raw view MIN -2.0 vs market -4.5 = -2.5, soft-capped to -2.0 for sim",
+     "+1.0 MIN OL-vs-blitz matchup beyond the -1.0 DET adj already in fair-lines (C Mays out; 3 backup OL vs 37.0% pressure)",
+     "+0.5 MIN rest (10 days vs 7)",
+     "+0.25 MIN DET secondary (Clark susp, Harper out, Maddox IR, Rakestraw Q)",
+     "Total view 44: DET scoring suppressed, partly offset by DET secondary depletion and Gibbs return"
+    ]
+   }
+  },
+  "NE@KC": {
+   "market_line": -11,
+   "market_total": 37,
+   "model_line": -12.5,
+   "model_total": 36.0,
+   "center_line": -12.5,
+   "center_total": 36.0,
+   "home_cover_xp": 0.517,
+   "away_cover_xp": 0.483,
+   "over_xp": 0.489,
+   "under_xp": 0.511,
+   "home_win": 0.835,
+   "prices": {
+    "spread": {
+     "KC": [
+      -11,
+      -103
+     ],
+     "NE": [
+      11,
+      -113
+     ]
+    },
+    "total": {
+     "Over": [
+      37,
+      -112
+     ],
+     "Under": [
+      37,
+      -104
+     ]
+    },
+    "moneyline": {
+     "KC": -647,
+     "NE": 502
+    }
+   },
+   "adjustments": {
+    "margin_adj": 1.5,
+    "total_adj": -1.0,
+    "reasons": [
+     "margin +1.5: fair KC -12.5 (halfway BKR -11 / model -14.0) vs BKR -11; SC run uses +2.0 vs -10.5",
+     "total -1.0: wind (27-38 km/h sustained, gusts 55-71) ~-3 to -3.5 off model base 40 plus Morton-risk weight -> view 36.0 vs 37",
+     "Morton scenario: margin +2.75, total -1.75"
+    ]
+   }
+  }
+ },
+ "recs": [],
+ "supercontest": [],
+ "contest_rank": []
+}

@@ -1,0 +1,216 @@
+{
+ "game": "NYJ@ARI",
+ "pass": "sides",
+ "generated_at": "2026-12-19T02:25:00Z",
+ "packet_built_at": "2026-12-19T02:13:36.461006+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "ARI +5.5",
+   "line": 5.5,
+   "price": -106,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:06:29.286Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "ARI +5.2",
+   "edge_pts": 0.3,
+   "edge_prob": null,
+   "playable_to": "LEAN at ARI +5.5 or better; PLAY only at ARI +7.5; neutral +5; flips to NYJ at +4.5",
+   "model_prob_raw": 0.514,
+   "model_prob": 0.505,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NYJ",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-lines model base ARI +5.8 incl. Beck-Q -1.5 adj; Slovis confirmed starter (309 yds/3 TD W13) restores ~half -> view ARI +5.0, fair +5.2 [fair-lines-w15-fri2.json 02:13Z; qb confirmations 12/18]",
+    "NYJ red-zone TD rate 40%, OC Reich 'underperformed' (ESPN 12/17): FG-heavy NYJ drives keep margin inside 6",
+    "ARI off bye; Allgeier 29-141 W13; Love (Q, LP all week) possible return"
+   ],
+   "counter_case": "ARI #31 power (-141 diff), overperforming Pythag/one-score luck; Slovis one-game sample; -6 TO margin with backup QB; market moved 2 pts to NYJ after Slovis named."
+  },
+  {
+   "market": "total",
+   "selection": "Over 43.5",
+   "line": 43.5,
+   "price": -107,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:06:29.286Z",
+   "tier": "LEAN",
+   "basis": "matchup",
+   "fair_line": 44.7,
+   "edge_pts": 1.2,
+   "edge_prob": null,
+   "playable_to": "LEAN to 44; neutral 44.5-45; Under lean at 45.5+",
+   "model_prob_raw": 0.57,
+   "model_prob": 0.534,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NYJ",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "ARI allows 2.94 pts/drive at home (31st); ARI home games avg 51.8 combined (Sharp Football worksheet 12/17)",
+    "ARI starting FS Wingard on IR -> deep_pass_boost; S Wydett Williams Jr. Q (DNP Fri)",
+    "Roof game, no weather suppression. Fair total 44.7 noted but not a reason (backtest rule)"
+   ],
+   "counter_case": "Total fell 45.5->43.5; ARI backup QB; NYJ red-zone FGs; NYJ away games avg 43 combined."
+  },
+  {
+   "market": "moneyline",
+   "selection": "NYJ (SU) / ML PASS",
+   "line": null,
+   "price": -246,
+   "book": "BKR",
+   "captured_at": "2026-12-19T02:06:29.286Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": "ARI win 31.0%",
+   "edge_pts": 0.0,
+   "edge_prob": null,
+   "playable_to": "No ML play; ARI +260 or better would be needed for value",
+   "model_prob_raw": 0.684,
+   "model_prob": 0.688,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NYJ",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Sim ARI win (ex-tie) 31.6% raw vs no-vig 30.8%: no edge at -246/+216"
+   ],
+   "counter_case": "ARI 31% upset path: bye rest, Slovis hot hand, home shootouts (39-38 vs PHI)."
+  },
+  {
+   "market": "spread",
+   "selection": "NYJ -4.5 (SuperContest line)",
+   "line": -4.5,
+   "price": null,
+   "book": "SuperContest",
+   "captured_at": "2026-12-17T23:31:08.000Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "NYJ -5.2",
+   "edge_pts": 0.7,
+   "edge_prob": null,
+   "playable_to": "Contest side only; not a candidate (edge < 2.0)",
+   "model_prob_raw": 0.5135,
+   "model_prob": 0.507,
+   "supercontest_candidate": false,
+   "straight_up_winner": "NYJ",
+   "pool_confidence": 9,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Contest line 1 pt cheaper on NYJ than BKR -5.5; fair NYJ -5.2 -> 0.7 pts of value on NYJ at the contest number"
+   ],
+   "counter_case": "Same as ARI-side case: thin edge; ARI +4.5 backed by Makinen (context only)."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 0.5,
+  "total_adj": 2.3,
+  "reasons": [
+   "margin_adj +0.5 (home-positive) vs BKR +5.5: model base ARI +5.8 minus ~0.8 of the 1.5 Beck-Q penalty, since Slovis is the confirmed starter coming off 309/3TD; view ARI +5.0",
+   "margin_adj -0.5 vs SC +4.5: same ARI +5.0 view expressed vs the contest line",
+   "total_adj +2.3: fair-lines base_total 45.8 minus 43.5; exceeds 2.0 soft cap (under 3.0 hard cap); reported for transparency, not a reason for the total"
+  ]
+ },
+ "sim_runs": [
+  {
+   "home_line": 5.5,
+   "total": 43.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "home_cover": 0.5,
+   "over": 0.5,
+   "home_win_excl_tie": 0.3044
+  },
+  {
+   "home_line": 5.5,
+   "total": 43.5,
+   "margin_adj": 0.3,
+   "total_adj": 1.2,
+   "home_cover": 0.5081,
+   "over": 0.5364,
+   "home_win_excl_tie": 0.3115
+  },
+  {
+   "home_line": 5.5,
+   "total": 43.5,
+   "margin_adj": 0.5,
+   "total_adj": 2.3,
+   "home_cover": 0.5136,
+   "over": 0.5695,
+   "home_win_excl_tie": 0.3162
+  },
+  {
+   "home_line": 4.5,
+   "total": 43.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "home_cover": 0.5,
+   "over": 0.5,
+   "home_win_excl_tie": 0.3259
+  },
+  {
+   "home_line": 4.5,
+   "total": 43.5,
+   "margin_adj": -0.7,
+   "total_adj": 1.2,
+   "home_cover": 0.4811,
+   "over": 0.5364,
+   "home_win_excl_tie": 0.3093
+  },
+  {
+   "home_line": 4.5,
+   "total": 43.5,
+   "margin_adj": -0.5,
+   "total_adj": 2.3,
+   "home_cover": 0.4865,
+   "over": 0.5695,
+   "home_win_excl_tie": 0.314
+  }
+ ],
+ "sources": [
+  "scratch/w15-game-synthesis-queue-sides.json (packet NYJ@ARI, built 2026-12-19T02:13:36Z)",
+  "data/generated/props/bookmaker-live-2026-12-18-jets-at-cardinals.json (capturedAt 2026-12-19T02:06:29Z)",
+  "data/generated/props/bookmaker-gamelines-2026-12-18-week15.raw.txt (2026-12-19T02:02:33Z)",
+  "reports/intel/w15-model/fair-lines-w15-fri2.json (generated 2026-12-19T02:13:26Z)",
+  "scratch/w15-qb-confirmations-1218.md (Fri 12/18 3:28 PM PT)",
+  "data/generated/team-dossiers/2026-w15/NYJ.md, ARI.md (built 2026-12-15)",
+  "data/research-intel/review/2026-w15-weather-venue.json",
+  "data/supercontest/week-15-lines.json (2026-12-17T23:31Z)",
+  "https://www.azcardinals.com/team/injury-report/week/reg-15 (Friday 12/18 report, both teams)",
+  "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-friday-12-18-2026",
+  "scripts/intel/margin-simulator.mjs (selftest PASS)"
+ ],
+ "ambiguities": [
+  "AN primer total_open 40.5 conflicts with packet AN opener total 45.5 (12/14 02:58Z); used packet opener",
+  "projected_starters lists Brissett/Josh Johnson/Beck as ARI QBs; operator note (Slovis) governs",
+  "Dossier lists Jeremiyah Love as IR; official Friday report = Questionable (LP Wed-Fri)",
+  "fair-lines market_prices (o-102/u-117, +199/-240) older than BKR 02:06Z; priced off BKR",
+  "James Conner absent from official report; FantasyPros lists OUT (12/17)",
+  "FTN stale (NYJ W12, ARI W13); weather row null (roof)"
+ ],
+ "delta_checklist": [
+  "Inactives 11:35 AM PT Sun 12/20: Love active -> nudge ARI/Over; Wydett Williams Jr. out -> firmer Over; Max Mitchell (NYJ OT) out -> firmer ARI, softer Over",
+  "Spread: ARI +6 firms LEAN; ARI +7.5 = PLAY threshold; +5 neutral; +4.5 or lower flips lean to NYJ",
+  "Total: 45+ drop Over lean (45.5+ Under lean); 43 or lower firms Over lean",
+  "QB: any Beck start / Slovis limitation -> re-run with Beck-Q adj (fair ~ARI +5.7)"
+ ],
+ "gate_notes": [
+  "missing_inputs empty",
+  "roster_vet PASS (1.9h; slate totals INFO 1 / UNVERIFIED 2)",
+  "kickoff not passed (Sun 12/20 13:05 PT)",
+  "QB facts from qb_operator_notes (Andy-confirmed: NYJ Geno Smith, ARI Kedon Slovis)",
+  "Final Friday injury reports pulled from team sites (both teams)",
+  "secondary_matchups coverage notes carry stale coach/player names (Gannon, Saleh, Gardner, Reed); ignored per rule 7",
+  "Web result on Garrett Wilson shutdown is dated Friday Dec 19 (2025 calendar); Wilson played W14 2026 and is not on W15 report; not applied",
+  "Podcast pick files pending Andy review: treated as unapproved context only",
+  "Simulator total_adj 2.3 > 2.0 soft cap",
+  "Report length ~1800 wc words including tables/markup (target 900-1600 prose)"
+ ]
+}
