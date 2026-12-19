@@ -86,3 +86,9 @@ New inputs: reports/cfb-bowls/antigravity-cfb-intel-20261218.md (generated 21:20
 
 ### Exposure / status
 - Unchanged: 1 play live (Boca Under, $10). TTU conditional now most likely resolves to NO side play. Iowa-Tenn total lean withdrawn. Nothing placed or logged by Claude.
+
+## CFB-2 RESOLVED — Sat 12/19 ~3:10 PM PT (final CFP "Game Day" report, posted 5:00 PM CT)
+- Castellanos: **available** (dropped off the report; WR Simmons also off). TTU still out WR Jones, WR Lee Jr., LB Ash, OL Zambrano; Miami out WR Moore, RB Brown, DB Frederique Jr.
+- Prices: DK MIA -7.5 / 61.5. Kalshi TTU +9.5 = 52c (-116 net), +7.5 = 50c; Under 62.5 53c. BKR not readable (capture Chrome on 9222 closed); BKR was TTU +8 at 18:14 Fri.
+- **SIDE: PLAY 1u TEXAS TECH +9.5 (Kalshi, -116)** — or any book at +8.5 or better. At +9.5 both ratings sit on TTU's side (FPI MIA -8.5, Massey MIA -3; comp MIA -5.7 -> edge 3.8). Below +8.5: LEAN only. Note: same side as TTU +9.5 already inside Andy's BKR 743353593; combined exposure far inside R11-1 ($60).
+- **TOTAL: no bet.** Wind now N 14 km/h (under the S22 15 km/h gate), no QB downgrade; QB-in Over stays a model-only LEAN (Massey 63 vs 61.5); market moved 64.5 -> 61.5 toward the Under.

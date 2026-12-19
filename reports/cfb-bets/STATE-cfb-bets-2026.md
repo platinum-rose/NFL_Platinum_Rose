@@ -39,6 +39,9 @@ Scratch/test leftovers (deletes are blocked in the VM shell): data/cfb-bets/_scr
   - IND@BYU live 18:05 PT: BYU 21-7, 9:34 2Q.
 - Saturday check-in (send_later, fires 3:05 PM PT 12/19 into the 12/17-18 build chat): resolve CFB-2 at the final CFP report. Note Andy already holds TTU +9.5 inside 743353593.
 
+## Sat 12/19 3:10 PM PT — CFB-2 resolved
+- Final CFP report: Castellanos available. PLAY 1u TTU +9.5 (Kalshi 52c, -116) or +8.5+ anywhere; total no bet (wind 14 km/h, under gate). BKR 9222 Chrome was closed (no BKR read). Not logged to the ledger (needs Andy's OK).
+
 ## Open items
 - Andy: say what he places (then update CFB-n status); OK to note the CFB-3 Iowa Over withdrawal in the ledger?
 - Sat ~3:00 PM PT: run `node scripts/cfb-bets/cfb-availability.mjs --cfp` (or --watch from ~2:30) and resolve CFB-2 against BKR/DK/Kalshi.
