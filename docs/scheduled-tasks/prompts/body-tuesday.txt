@@ -1,0 +1,8 @@
+TUESDAY (start of week N; week N-1 just finished).
+- Schedule: games ingested, duplicate count, and how many week-N games had live odds vs ESPN fallback.
+- nflverse + Supabase: weekly/seasonal row counts and whether week N-1 is now present (the Tuesday step 2 must say ok; if step 3 says "Skipped" the stats are stale - flag it).
+- Usage locks: which week they were built from (must be N-1) and the lock candidates in data/projected-starters/2026/manual/week-usage-locks.json - list the notable new locks (player, team, role).
+- Projected starters: manual vs estimated counts, teams needing a manual depth chart (anything > 0 is an action item).
+- Opening odds: credits remaining (from .nfl/receipts/game-odds-ingest-*.json, the newest one), events/rows written, line movements. If the Supabase connector is available you may run ONE read-only SELECT on game_odds_snapshots for the latest captured_at to list each week-N game's DraftKings spread and total; otherwise use public/schedule.json.
+- Roster audit: any team-assignment conflicts.
+- Credits: warn if TheOddsAPI remaining < 60.
