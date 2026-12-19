@@ -58,6 +58,14 @@ function teamHits(t, text) {
   return n;
 }
 function tagGames(title, text) {
+  // Headline first: if the title names both teams of a game (or one team + its bowl), tag only those games.
+  // (12/18: Action Network sidebars put CFP teams near the top of unrelated pages, over-tagging IU@BYU.)
+  const titleGames = games.filter((g) => !g.tbd && (() => {
+    const [ta, tb] = g.teams.map((t) => teamHits(t, title || ''));
+    const bowlKey = (g.bowl.match(/(\w+) Bowl\b/) || [])[1];
+    return (ta >= 1 && tb >= 1) || ((ta >= 1 || tb >= 1) && bowlKey && new RegExp(`\\b${esc(bowlKey)} Bowl`, 'i').test(title || ''));
+  })()).map((g) => g.id);
+  if (titleGames.length) return titleGames;
   const head = (title || '') + '\n' + (text || '').slice(0, 6000);
   const out = [];
   for (const g of games) {
@@ -71,7 +79,8 @@ function tagGames(title, text) {
     const ta = teamHits(g.teams[0], title || ''), tb = teamHits(g.teams[1], title || '');
     const bowlKey = (g.bowl.match(/([A-Z][A-Za-z&.' ]+ Bowl)/) || [])[1];
     const bowlHit = bowlKey && new RegExp(esc(bowlKey.replace(/^.*?\b(\w+ Bowl)$/, '$1')), 'i').test(head);
-    if ((a >= 1 && b >= 1) || ((ta >= 1 || tb >= 1) && (a + b) >= 2) || (bowlHit && (a + b) >= 1)) out.push(g.id);
+    // Body-only evidence must beat a single sidebar link ("BYU vs. Indiana Picks"): 2+ mentions of each team.
+    if ((a >= 2 && b >= 2) || ((ta >= 1 || tb >= 1) && (a + b) >= 3) || (bowlHit && (a + b) >= 2)) out.push(g.id);
   }
   return out;
 }

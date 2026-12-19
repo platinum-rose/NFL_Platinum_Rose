@@ -2,23 +2,23 @@
 
 Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `scripts/intel/archive_week_articles.mjs`; classified by `scripts/intel/classify_week_articles.py`. Window starts Mon 2026-12-14 04:00 UTC. "SB chars" is what Supabase holds; 20,000 means the stored body was cut off. Only Week 15 previews and team news feed the report; recaps, general and out-of-window articles are kept for reference.
 
-**550 articles:** Week 15 preview / picks 257 · Team news 120 · Week 14 recap 95 · General / evergreen 74 · Out of window 4
+**560 articles:** Week 15 preview / picks 262 · Team news 121 · Week 14 recap 96 · General / evergreen 77 · Out of window 4
 
 | Source | Week 15 preview / picks | Team news | Week 14 recap | General / evergreen | Out of window | Total |
 |---|---|---|---|---|---|---|
-| ESPN NFL | 102 | 48 | 30 | 39 | 0 | 219 |
+| ESPN NFL | 103 | 49 | 31 | 39 | 0 | 222 |
 | Pro Football Talk | 56 | 35 | 8 | 7 | 0 | 106 |
 | Rotowire NFL | 14 | 30 | 26 | 5 | 0 | 75 |
 | Action Network | 21 | 1 | 12 | 5 | 4 | 43 |
 | PFF | 14 | 4 | 13 | 5 | 0 | 36 |
 | Sharp Football | 19 | 0 | 0 | 1 | 0 | 20 |
+| Twitter/X Bookmarks (Personal) | 7 | 2 | 1 | 9 | 0 | 19 |
 | VSiN | 17 | 0 | 0 | 0 | 0 | 17 |
-| Twitter/X Bookmarks (Personal) | 4 | 2 | 1 | 6 | 0 | 13 |
-| BettingPros | 6 | 0 | 5 | 0 | 0 | 11 |
+| BettingPros | 7 | 0 | 5 | 0 | 0 | 12 |
 | Twitter/X Bookmarks (Personal) (linked article) | 3 | 0 | 0 | 6 | 0 | 9 |
 | Walter Football | 1 | 0 | 0 | 0 | 0 | 1 |
 
-## Week 15 preview / picks (257)
+## Week 15 preview / picks (262)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -49,6 +49,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | BettingPros | 2026-12-17 | [NFL Thursday Night Football Betting Primer: 49ers versus Chargers](https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-49ers-versus-chargers/) |  | 14512 | 12468 | r.jina.ai markdown | title names a Week 15 matchup |
 | BettingPros | 2026-12-17 | [NFL Week 15 Picks, Predictions and Parlays](https://www.bettingpros.com/articles/nfl-week-15-picks-predictions-and-parlays/) |  | 14475 | 10495 | r.jina.ai markdown | title names Week 15 |
 | BettingPros | 2026-12-17 | [NFL Thursday Night Football Player Props & Bets: 49ers vs. Chargers](https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-49ers-vs-chargers-week-15-2026/) |  | 5292 | 3836 | r.jina.ai markdown | title names a Week 15 matchup |
+| BettingPros | 2026-12-18 | [NFL Betting Primer, Picks & Predictions: Week 15 (2026)](https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/) |  | 65969 | 54391 | r.jina.ai markdown | title names Week 15 |
 | ESPN NFL | 2026-12-14 | [Early bets for Week 15: Two dogs, two favorites to take before the lines move](https://www.espn.com/espn/betting/story/_/id/50780332/nfl-week-15-betting-odds-props-early-picks-predictions) |  | 7975 | 7975 | supabase body | title names Week 15 |
 | ESPN NFL | 2026-12-14 | [NFL odds for every game: Vikings, Bills are small home favorites in big matchups](https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals) |  | 9297 | 9297 | supabase body | text mentions Week 15 6x vs Week 14 2x |
 | ESPN NFL | 2026-12-14 | [Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals](https://www.espn.com/nfl/story/_/id/50782310/panthers-rule-top-lb-devin-lloyd-groin-sunday) |  | 6063 | 6063 | supabase body | title names a Week 15 matchup |
@@ -151,6 +152,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-18 | [Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine](https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine) |  | 12159 | 12159 | supabase body | text mentions Week 15 5x vs Week 14 1x |
 | ESPN NFL | 2026-12-18 | [Rams' McVay downplays speculation over his future: 'There's no news there'](https://www.espn.com/nfl/story/_/id/50820509/rams-mcvay-downplays-speculation-future-la) |  | 6343 | 6343 | supabase body | text mentions Week 15 5x vs Week 14 0x |
 | ESPN NFL | 2026-12-18 | [Micah Parsons puts Packers' recent struggles on the players, not coaches](https://www.espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches) |  | 7158 | 7158 | supabase body | text mentions Week 15 5x vs Week 14 0x |
+| ESPN NFL | 2026-12-18 | [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active) |  | 13297 | 13297 | supabase body | title names Week 15 |
 | PFF | 2026-12-15 | [Fantasy Football Week 15: Fantasy-friendly offenses to target](https://www.pff.com/news/fantasy-football-week-15-fantasy-friendly-offenses-to-target/) |  | 6945 | 0 | r.jina.ai markdown | title names Week 15 |
 | PFF | 2026-12-16 | [Blake Corum is taking over the Rams' backfield — and no NFL running back has been more eff](https://www.pff.com/news/nfl-blake-corum-rams-running-back-breakout/) |  | 15717 | 8529 | r.jina.ai markdown | text mentions Week 15 1x vs Week 14 0x |
 | PFF | 2026-12-17 | [Fantasy Football Week 15: Passing game matchups to target](https://www.pff.com/news/fantasy-football-week-15-passing-game-matchups-to-target/) |  | 8394 | 1950 | r.jina.ai markdown | title names Week 15 |
@@ -258,6 +260,9 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | Twitter/X Bookmarks (Personal) | 2026-12-15 | [🎯NFL WEEK 15 SPOT BETS TO KNOW🎯](https://x.com/CoversJLo/status/2132861111103815821) |  | 1898 | 0 | tweet text (title + summary) | title names Week 15 |
 | Twitter/X Bookmarks (Personal) | 2026-12-16 | [The $1700 Way Too Early Parlay for Week 15: https://t.co/WVnKILdvJY](https://x.com/salbets_/status/2133254075693089258) |  | 136 | 0 | tweet text (title + summary) | title names Week 15 |
 | Twitter/X Bookmarks (Personal) | 2026-12-17 | [[1/5] 3 NFL Picks that I'm OBSESSED with for 49ers vs Chargers on Thursday. ](https://x.com/AnalyticsPicks/status/2133389813411971222) |  | 1431 | 0 | tweet text (title + summary) | title names a Week 15 matchup |
+| Twitter/X Bookmarks (Personal) | 2026-12-17 | [[1/2] the matchups that WILL decide Week 15's biggest games:](https://x.com/SharpFootball/status/2133678825892401447) |  | 857 | 0 | tweet text (title + summary) | title names Week 15 |
+| Twitter/X Bookmarks (Personal) | 2026-12-17 | [Sharp action this week on NFL Week 15 odds at @CaesarsSports:](https://x.com/PatrickE_Vegas/status/2133683886836355294) |  | 219 | 0 | tweet text (title + summary) | title names Week 15 |
+| Twitter/X Bookmarks (Personal) | 2026-12-18 | [[1/2] This is my official $3,050 touchdown parlay for Week 15:](https://x.com/salbets_/status/2133924503352672493) |  | 320 | 0 | tweet text (title + summary) | title names Week 15 |
 | Twitter/X Bookmarks (Personal) (linked article) | 2026-12-15 | [Saints vs Buccaneers Game Overview, Stats, Injuries, Records - NFL Game on December 20, 20](https://www.covers.com/sport/football/nfl/matchup/380121) |  | 18024 | 18024 | supabase body | title names a Week 15 matchup |
 | Twitter/X Bookmarks (Personal) (linked article) | 2026-12-15 | [Broncos vs Raiders Game Overview, Stats, Injuries, Records - NFL Game on December 20, 2026](https://www.covers.com/sport/football/nfl/matchup/380129) |  | 17951 | 17951 | supabase body | title names a Week 15 matchup |
 | Twitter/X Bookmarks (Personal) (linked article) | 2026-12-15 | [Colts vs Titans Game Overview, Stats, Injuries, Records - NFL Game on December 20, 2026](https://www.covers.com/sport/football/nfl/matchup/380122) |  | 18126 | 18126 | supabase body | title names a Week 15 matchup |
@@ -280,7 +285,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | VSiN | 2026-12-18 | [NFL Player Prop Bets for Week 15 from Adam Burke](https://vsin.com/nfl/nfl-player-prop-bets-for-week-15-from-adam-burke/) | The Books | 12156 | 14561 | r.jina.ai markdown | title names Week 15 |
 | Walter Football | 2026-12-17 | [NFL Picks Against the Spread: Week 15, 2026 - Early Games](http://walterfootball.com/nflpicks2026_15early.php) |  | 19079 | 11018 | r.jina.ai markdown | title names Week 15 |
 
-## Team news (120)
+## Team news (121)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -288,7 +293,6 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-14 | [Sam Darnold breaks out with 5 TDs as Seahawks tout 'remarkable' display by QB](https://www.espn.com/nfl/story/_/id/50777334/seahawks-sam-darnold-breaks-5-tds-vs-giants) |  | 8555 | 8555 | supabase body | SEA news |
 | ESPN NFL | 2026-12-14 | [Seahawks' Ty Okada gets 'really great news' on knee, could return this season](https://www.espn.com/nfl/story/_/id/50782339/seahawks-ty-okada-bone-not-ligament-injury-knee) |  | 5887 | 5887 | supabase body | SEA news |
 | ESPN NFL | 2026-12-14 | [Lions right tackle Miller to miss six weeks with knee injury](https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury) |  | 5772 | 5772 | supabase body | DET news |
-| ESPN NFL | 2026-12-14 | [Patriots release 6th-year defensive tackle Christian Barmore](https://www.espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore) |  | 5211 | 5211 | supabase body | NE news |
 | ESPN NFL | 2026-12-14 | [NFL suspends Lions safety Chuck Clark one game without pay](https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game) |  | 6205 | 6205 | supabase body | DET news |
 | ESPN NFL | 2026-12-14 | [Chargers release pass rusher Bud Dupree, finally granting his request](https://www.espn.com/nfl/story/_/id/50782497/source-chargers-releasing-pass-rusher-bud-dupree) |  | 4535 | 4535 | supabase body | LAC news |
 | ESPN NFL | 2026-12-14 | [Sources: Colts CB Sauce Gardner's neck injury to end his season](https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season) |  | 4845 | 4845 | supabase body | IND news |
@@ -333,6 +337,8 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-18 | [Ravens to place Trey Hendrickson (elbow) on IR](https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir) |  | 7015 | 7015 | supabase body | BAL news |
 | ESPN NFL | 2026-12-18 | [Bengals RB Samaje Perine questionable with hip injury](https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury) |  | 5866 | 5866 | supabase body | CIN news |
 | ESPN NFL | 2026-12-18 | [49ers' Mike Evans, Deebo Samuel likely not out long term](https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term) |  | 5947 | 5947 | supabase body | SF news |
+| ESPN NFL | 2026-12-18 | [What has gone wrong with the Steelers offense?](https://www.espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense) |  | 2301 | 2301 | supabase body | PIT story |
+| ESPN NFL | 2026-12-18 | [Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process](https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process) |  | 8297 | 8297 | supabase body | LV news |
 | PFF | 2026-12-14 | [Seahawks QB Sam Darnold trending in right direction as 2026 postseason race heats up](https://www.pff.com/news/seahawks-qb-sam-darnold-trending-in-right-direction-as-2026-postseason-race-heats-up/) |  | 14942 | 7631 | r.jina.ai markdown | SEA news |
 | PFF | 2026-12-15 | [Panthers running back Chuba Hubbard delivering critical bounce-back season to spur likely ](https://www.pff.com/news/panthers-running-back-chuba-hubbard-delivering-critical-bounce-back-season-to-spur-likely-nfc-south-title/) |  | 13999 | 7179 | r.jina.ai markdown | CAR story |
 | PFF | 2026-12-17 | [Jaxon Smith-Njigba’s pursuit of Calvin Johnson’s receiving record is even more impressive ](https://www.pff.com/news/nfl-jaxon-smith-njigba-calvin-johnson-receiving-record/) |  | 11310 | 5687 | r.jina.ai markdown | SEA story |
@@ -405,7 +411,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | Twitter/X Bookmarks (Personal) | 2026-12-15 | [Another possibility: The Lions still have three divisional road games left ](https://x.com/MikeGarrigan23/status/2132641545471811710) |  | 1240 | 0 | tweet text (title + summary) | DET story |
 | Twitter/X Bookmarks (Personal) | 2026-12-17 | [Quentin Johnston is going off tonight…](https://x.com/CodyBrownBets/status/2133580426706849925) |  | 3142 | 0 | tweet text (title + summary) | LAC story |
 
-## Week 14 recap (95)
+## Week 14 recap (96)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -444,6 +450,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | ESPN NFL | 2026-12-14 | [Source: LB Devin Bush, Bears' second-leading tackler, has torn ACL](https://www.espn.com/nfl/story/_/id/50781175/source-bears-lb-devin-bush-torn-acl) |  | 5833 | 5833 | supabase body | text mentions Week 14 5x vs Week 15 1x |
 | ESPN NFL | 2026-12-14 | [Steelers-Jaguars betting preview: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50673125/nfl-week-14-odds-cowboys-seahawks-betting-preview-props) |  | 8530 | 8530 | supabase body | title names a Week 14 matchup |
 | ESPN NFL | 2026-12-14 | [Source: Eagles' Jalyx Hunt has broken hand, putting status in question](https://www.espn.com/nfl/story/_/id/50782230/source-eagles-pass-rusher-jalyx-hunt-broken-hand) |  | 5074 | 5074 | supabase body | text mentions Week 14 5x vs Week 15 2x |
+| ESPN NFL | 2026-12-14 | [Patriots release 6th-year defensive tackle Christian Barmore](https://www.espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore) |  | 5211 | 5211 | supabase body | text mentions Week 14 5x vs Week 15 2x |
 | ESPN NFL | 2026-12-14 | [TD of the year? How Luther Burden III thrilled Bears fans](https://www.espn.com/nfl/story/_/id/50781519/bears-caleb-williams-touchdown-pass-luther-burden) |  | 9233 | 9233 | supabase body | text mentions Week 14 4x vs Week 15 2x |
 | ESPN NFL | 2026-12-14 | [Kansas City Chiefs lament penalty disparity in loss to Cincinnati Bengals](https://www.espn.com/nfl/story/_/id/50782656/chiefs-penalties-bengals-loss-andy-reid) |  | 7833 | 7833 | supabase body | title names a Week 14 matchup |
 | ESPN NFL | 2026-12-14 | [Source: Eagles' chief medical officer takes leave amid Hurts investigation](https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave) |  | 7107 | 7107 | supabase body | text mentions Week 14 5x vs Week 15 2x |
@@ -505,7 +512,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | Rotowire NFL | 2026-12-18 | [Ladd McConkey: Three catches, fumble in loss](https://www.rotowire.com//football/player/ladd-mcconkey-17724) |  | 11462 | 11462 | supabase body | recap wording in the title |
 | Twitter/X Bookmarks (Personal) | 2026-12-12 | [[1/6] 3 NFL Picks that I LOVE for the Week 14 NFL slate:](https://x.com/GBERGFF/status/2131722488686243901) |  | 1232 | 0 | tweet text (title + summary) | title names Week 14 |
 
-## General / evergreen (74)
+## General / evergreen (77)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -571,12 +578,15 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w15/` by `s
 | Rotowire NFL | 2026-12-16 | [Kyle Pitts: Limited Wednesday](https://www.rotowire.com//football/player/kyle-pitts-15265) |  | 15786 | 15786 | supabase body | no Week 15 game named |
 | Rotowire NFL | 2026-12-16 | [Harold Fannin: Limited in Wednesday's practice](https://www.rotowire.com//football/player/harold-fannin-18472) |  | 10258 | 10258 | supabase body | no Week 15 game named |
 | Sharp Football | 2026-12-18 | [NFL Prediction Market Promos: Best Offers for Trading on the 2026 Season](https://www.sharpfootballanalysis.com/prediction-markets/nfl-prediction-market-apps/) |  | 12884 | 6446 | r.jina.ai markdown | fantasy/general topic |
+| Twitter/X Bookmarks (Personal) | 2026-12-15 | [I've got your Christmas NFL parlays covered 🎄](https://x.com/thepropdealer/status/2132947907255103771) |  | 173 | 0 | tweet text (title + summary) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) | 2026-12-16 | [[1/2] In case you didn't follow the NFL today:](https://x.com/YanPeronn/status/2133040894878101587) |  | 1764 | 0 | tweet text (title + summary) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) | 2026-12-16 | [My +EV process, since a lot of people ask how I decide what's actually a good number:](https://x.com/C0llins_Billy/status/2133268876624605208) |  | 994 | 0 | tweet text (title + summary) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) | 2026-12-16 | [[1/6] 3 NFL Picks I love for Thursday](https://x.com/thepropguru_/status/2133298622171357629) |  | 1584 | 0 | tweet text (title + summary) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) | 2026-12-17 | [Dave Tuley (@ViewFromVegas) shares his "dog or pass" best bets for this week's NFL action.](https://x.com/VSiNLive/status/2133384121150009845) |  | 265 | 0 | tweet text (title + summary) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) | 2026-12-17 | [[1/5] This might sound crazy but…](https://x.com/xamSportsHQ/status/2133444580800401514) |  | 2294 | 0 | tweet text (title + summary) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) | 2026-12-17 | [[1/12] A lot of sports analytics tools cost hundreds of dollars a year.](https://x.com/Rusty_Bill/status/2133634853371621790) |  | 4442 | 0 | tweet text (title + summary) | no Week 15 game named |
+| Twitter/X Bookmarks (Personal) | 2026-12-18 | [[1/2] 🚨 Fantasy Football News Updates You Need to Know](https://x.com/RotoWireNFL/status/2133714284215423026) |  | 2090 | 0 | tweet text (title + summary) | fantasy/general topic |
+| Twitter/X Bookmarks (Personal) | 2026-12-18 | [🏈 NFL Gameweek 15’s Top Anytime TD Projections.](https://x.com/JimmySportPicks/status/2133901037648122025) |  | 183 | 0 | tweet text (title + summary) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) (linked article) | 2026-12-16 | [Elite VIP Access](https://www.winible.com/checkout/1584310431395106832?pid=1584310431416078353&a=8C7235&wsl=bdhd7p3l&c=TPG) |  | 20000 | 20000 | supabase body (TRUNCATED at 20,000) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) (linked article) | 2026-12-17 | [VIP Discord Access](https://www.winible.com/s/pwt4f3ud) |  | 20000 | 20000 | supabase body (TRUNCATED at 20,000) | no Week 15 game named |
 | Twitter/X Bookmarks (Personal) (linked article) | 2026-12-17 | [Polymarket — ANALYTICS / Polymarket](https://polymarket-app.onelink.me/S8ac/pidtvg0f) |  | 6246 | 6246 | supabase body | no Week 15 game named |

@@ -21,7 +21,10 @@
   "x:SharpFootball:2133678825892401447": "matchup podcast video ZPsxXnbMzp8 -> Antigravity Friday prompt",
   "art:pff-atd-w15": "PFF W15 anytime TD bets: body not captured (only page chrome) - 3 picks unread",
   "art:an-kolodziej-sat": "AN NFL Saturday +440 ATD (SEA@PHI) player hidden behind PRO",
-  "art:espn-clay-atd": "ESPN Clay top ATD table not parsed (table image/format)"
+  "art:espn-clay-atd": "ESPN Clay top ATD table not parsed (table image/format)",
+  "pod:bp-snf-dupe": "BettingPros SNF YouTube (mHoLS8ajXOQ) = same episode as the publisher transcript; extracted here, drop from Antigravity",
+  "pod:an-playground": "Brandon Anderson (excluded)",
+  "pod:mts-picks": "Move the Sticks W15 picks/confidence: straight-up picks only (context, not extracted)"
  },
  "props": [
   {
@@ -2208,6 +2211,1029 @@
     ],
     "positive_correlations": []
    }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__josh_downs__receiving_yards_over__bp_erickson",
+   "player": "Josh Downs",
+   "team": "KC",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "41.5",
+   "side": "over",
+   "price": "-114",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer official prop + podcast parlay leg)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "Season-high snaps/route share last week; parlayed with Downs ATD (+317)",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "KC_offense",
+     "NE@KC"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__josh_downs__anytime_td_over__bp_erickson",
+   "player": "Josh Downs",
+   "team": "KC",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+240",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer + podcast)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "Official prop; podcast parlay leg",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "KC_offense",
+     "NE@KC"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__justice_hill__receptions_over__bp_erickson",
+   "player": "Justice Hill",
+   "team": "BAL",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "2.5",
+   "side": "over",
+   "price": "-155",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer official prop)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "PIT allows most RB receptions (5.6/g)",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "BAL_offense",
+     "BAL@PIT"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__breece_hall__rush_attempts_under__bp_erickson",
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "category": "rush_attempts",
+   "category_label": "Rush Attempts",
+   "stat_type": "rushing",
+   "line": "11.5",
+   "side": "under",
+   "price": "-113",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer official prop)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "Braelon Allen leads the split last 2 games (~52/48), 13+ carries in 3 straight",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "rush_attempts",
+     "NYJ_offense",
+     "NYJ@ARI"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__brock_bowers__receiving_yards_over__bp_erickson",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "61.5",
+   "side": "over",
+   "price": "-115",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer official prop)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "DEN allows 8th-most TE yards (60+/g); 26% target rate from Mendoza",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "LV_offense",
+     "DEN@LV"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__george_pickens__receptions_under__bp_erickson",
+   "player": "George Pickens",
+   "team": "DAL",
+   "category": "receptions",
+   "category_label": "Receptions",
+   "stat_type": "receiving",
+   "line": "5.5",
+   "side": "under",
+   "price": "-130",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer, Smart Money tool)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "Under in 4 of last 6 incl last 2; over once in 5 road games; sharps on the under",
+   "tier": 2,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 2: Supporting Pick",
+   "weight": 0.75,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receptions",
+     "DAL_offense",
+     "DAL@LAR"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__brian_thomas_jr__receiving_yards_over__bp_erickson",
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "7.5",
+   "side": "over",
+   "price": "-111",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "Lowest yardage line of the year; Ewers at QB may help; 3-0 over when line under 13",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "JAX_offense",
+     "JAX@HOU"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__anthony_richardson_sr__first_td_over__bp_erickson",
+   "player": "Anthony Richardson Sr.",
+   "team": "IND",
+   "category": "first_td",
+   "category_label": "First TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+1200",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros primer)",
+   "source_url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+   "rationale": "First TD scorer longshot",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "first_td",
+     "IND_offense",
+     "IND@TEN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__eli_stowers__anytime_td_over__bp_pod",
+   "player": "Eli Stowers",
+   "team": "PHI",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+1200",
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros podcast \"D-Gen special\")",
+   "source_url": null,
+   "rationale": "12-1 anytime TD longshot",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "PHI_offense",
+     "SEA@PHI"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__jahmyr_gibbs__anytime_td_over__bp_pod",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "Andrew Erickson (BettingPros podcast Polymarket pick, 61%)",
+   "source_url": null,
+   "rationale": "Anytime TD at 61% on Polymarket",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "DET_offense",
+     "DET@MIN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__jameson_williams__longest_reception_over__bp_snf",
+   "player": "Jameson Williams",
+   "team": "DET",
+   "category": "longest_reception",
+   "category_label": "Longest Reception",
+   "stat_type": "receiving",
+   "line": "21.5",
+   "side": "over",
+   "price": "-125",
+   "book": null,
+   "analyst": "BettingPros Podcast SNF Lions-Vikings (publisher transcript 12/18)",
+   "source_url": null,
+   "rationale": "SNF best bet; parlay-friendly",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "longest_reception",
+     "DET_offense",
+     "DET@MIN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__aaron_jones__receiving_yards_over__bp_snf",
+   "player": "Aaron Jones",
+   "team": "MIN",
+   "category": "receiving_yards",
+   "category_label": "Receiving Yards",
+   "stat_type": "receiving",
+   "line": "12.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "BettingPros Podcast SNF Lions-Vikings (publisher transcript 12/18)",
+   "source_url": null,
+   "rationale": "SNF best bet (both hosts)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "receiving_yards",
+     "MIN_offense",
+     "DET@MIN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__saquon_barkley__anytime_td_over__an_tdshow",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+200",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "PHI_offense",
+     "SEA@PHI"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__cooper_kupp__anytime_td_over__an_tdshow",
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "SEA_offense",
+     "SEA@PHI"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__sam_roush__anytime_td_over__an_tdshow",
+   "player": "Sam Roush",
+   "team": "CHI",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+320",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "CHI_offense",
+     "CHI@BUF"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__khalil_shakir__anytime_td_over__an_tdshow",
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+270",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "BUF_offense",
+     "CHI@BUF"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__pat_freiermuth__anytime_td_over__an_tdshow",
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+320",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "PIT_offense",
+     "BAL@PIT"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__mark_andrews__anytime_td_over__an_tdshow",
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+550",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "BAL_offense",
+     "BAL@PIT"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__jack_endries__anytime_td_over__an_tdshow",
+   "player": "Jack Endries",
+   "team": "CIN",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+550",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "CIN_offense",
+     "CIN@CAR"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__bryce_young__anytime_td_over__an_tdshow",
+   "player": "Bryce Young",
+   "team": "CAR",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+1050",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "CAR_offense",
+     "CIN@CAR"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__jalen_mcmillan__anytime_td_over__an_tdshow",
+   "player": "Jalen McMillan",
+   "team": "TB",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+400",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "TB_offense",
+     "NO@TB"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__malik_willis__anytime_td_over__an_tdshow",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+425",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "MIA_offense",
+     "MIA@GB"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__parker_washington__anytime_td_over__an_tdshow",
+   "player": "Parker Washington",
+   "team": "JAX",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "JAX_offense",
+     "JAX@HOU"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__anthony_richardson_sr__anytime_td_over__an_tdshow",
+   "player": "Anthony Richardson Sr.",
+   "team": "IND",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "IND_offense",
+     "IND@TEN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__mason_taylor__anytime_td_over__an_tdshow",
+   "player": "Mason Taylor",
+   "team": "NYJ",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+425",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "NYJ_offense",
+     "NYJ@ARI"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__bo_nix__anytime_td_over__an_tdshow",
+   "player": "Bo Nix",
+   "team": "DEN",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+475",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "DEN_offense",
+     "DEN@LV"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__brock_bowers__anytime_td_over__an_tdshow",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "LV_offense",
+     "DEN@LV"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__amon_ra_st_brown__anytime_td_over__an_tdshow",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": null,
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "DET_offense",
+     "DET@MIN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__jordan_addison__anytime_td_over__an_tdshow",
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+200",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "MIN_offense",
+     "DET@MIN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__aaron_jones__anytime_td_over__an_tdshow",
+   "player": "Aaron Jones",
+   "team": "MIN",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+170",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "MIN_offense",
+     "DET@MIN"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__romeo_doubs__anytime_td_over__an_tdshow",
+   "player": "Romeo Doubs",
+   "team": "NE",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+650",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "NE_offense",
+     "NE@KC"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__hunter_henry__anytime_td_over__an_tdshow",
+   "player": "Hunter Henry",
+   "team": "NE",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+600",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "NE_offense",
+     "NE@KC"
+    ],
+    "positive_correlations": []
+   }
+  },
+  {
+   "id": "prop__manual_pod_w15fri__travis_kelce__anytime_td_over__an_tdshow",
+   "player": "Travis Kelce",
+   "team": "KC",
+   "category": "anytime_td",
+   "category_label": "Anytime TD",
+   "stat_type": "scoring",
+   "line": "0.5",
+   "side": "over",
+   "price": "+230",
+   "book": null,
+   "analyst": "Action Network NFL Touchdown Show W15 (Gilles Gallant + co-host; publisher transcript 12/17)",
+   "source_url": null,
+   "rationale": "Touchdown Show anytime TD pick (ASR transcript; speaker split approximate)",
+   "tier": 3,
+   "week": 15,
+   "source_article_id": null,
+   "flag": null,
+   "tier_label": "Tier 3: Depth Pick",
+   "weight": 0.4,
+   "source_lane": "claude_hand_extract",
+   "parlay_utility": {
+    "role": "Hand-extracted",
+    "synergy_tags": [
+     "anytime_td",
+     "KC_offense",
+     "NE@KC"
+    ],
+    "positive_correlations": []
+   }
   }
  ],
  "updates": [
@@ -2216,6 +3242,7 @@
   "2026-12-17 Thu ~3:15 PM PT Claude Team 2 (article-intel pass): archive refresh +62 (452 indexed); +4 SF@LAC props from BettingPros TNF primer, VSiN Daily Opta, AN Polymarket (all tier 3). AN props article (Carty/Ziefel/Koerner) and Gilles Gallant ATDs already present via AN feed.",
   "2026-12-17 Thu ~3:25 PM PT Claude Team 2 (article-intel pass): +16 other-game props from VSiN Zach Cohen best bets (Freiermuth tier 2), BettingPros W15 Best Bets column, VSiN First TD predictions",
   "2026-12-18 Fri ~3:45 PM PT Claude Team 2 (X bookmarks pass 5y): 6 new bookmarks ingested by twitter:bookmarks (Gemini blanked); +1 prop (Chase Brown 2+ TD, Sal Bets); Everson sharp-action list = context; Sharp Football video queued to Antigravity",
-  "2026-12-18 Fri ~4:15 PM PT Claude Team 2 (article pass 6, 108 new articles): +19 props from Sharp Football props (3, tier 2), VSiN Burke (3), ESPN betting preview (10 incl. Walder bold Nabers u30), VSiN Cohen (Shavers), PFF SGP (Rattler 250+, Tyson 80+)"
+  "2026-12-18 Fri ~4:15 PM PT Claude Team 2 (article pass 6, 108 new articles): +19 props from Sharp Football props (3, tier 2), VSiN Burke (3), ESPN betting preview (10 incl. Walder bold Nabers u30), VSiN Cohen (Shavers), PFF SGP (Rattler 250+, Tyson 80+)",
+  "2026-12-18 Fri ~4:50 PM PT Claude Team 2 (sweep 2): +33 props from free publisher transcripts (BettingPros Ep.1179 + SNF ep, AN Touchdown Show) and the BettingPros W15 Betting Primer (Erickson official props)"
  ]
 }
