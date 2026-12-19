@@ -3,6 +3,7 @@
 
 ## Current Pick Up Here
 
+- **PICK UP HERE (Sat 2026-12-19 ~2:15 PM PT, Claude Team 2): `handoffs/2026-12-19-1415-claude-h2c2-fantasy-hedge-stacks-START-HERE.md`.** Next task: fantasy-opponent hedge stacks. Also lists Saturday placements, live tickets, open grading, BEO DEF capture fix, Saturday delta build.
 - **SCHEDULED-TASK FAILOVER (Sat 2026-12-19 ~12:45 AM PT, for the OTHER Claude team): `docs/scheduled-tasks/CLAUDE_SCHEDULED_TASKS_FAILOVER.md`** (also DEV project doc `claude/scheduled-tasks-failover-2026-12-19-START-HERE.md`). Create the 8 recurring + 1 one-shot failover copies listed there on your account (same prompts, +30 min, with a did-the-primary-run guard) so nothing is lost if this team is offline.
 - **PICK UP HERE (H2C2, Fri 2026-12-18 ~8:00 PM PT, for Claude Team 2): `handoffs/2026-12-18-2000-claude-h2c2-team2-briefing-w15-friday-build.md`.** W15 Friday Master Intel + SuperContest build done and gated (roster, SC format, layout lock PASS); Saturday games, Saturday delta run, NE QB and needs-Andy items in its §0/§6. Snapshot: `reports/handoff-snapshots/2026-12-18-h2c2-w15-friday-build/`. Resume prompt: briefing §9.
 - Superseded, kept for history: `handoffs/2026-12-18-1900-claude-h2c2-w15-master-intel-sc-build.md` (the brief this build executed). The auto-generated sections below date from 2026-12-05 and are stale.
