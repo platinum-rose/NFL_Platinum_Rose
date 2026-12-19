@@ -3408,7 +3408,7 @@ document.addEventListener('click', (e) => {{
     // Other page anchor navigation (ignore hash routes like #/props or #/bookmarks)
     if (href.startsWith('#') && !href.startsWith('#/') && href !== '#' && href !== '#executive-board') {{
       e.preventDefault();
-      history.pushState(null, '', href);
+      try {{ history.pushState(null, '', href); }} catch (err) {{}}  // sandboxed previews (about:srcdoc) block pushState
       openTargetDetails(href);
     }}
   }}
