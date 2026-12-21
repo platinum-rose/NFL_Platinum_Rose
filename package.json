@@ -140,6 +140,7 @@
     "props:defense:grade": "python scripts/grade_defensive_boards.py",
     "props:defense:run": "node scripts/props/defense-boards-run.mjs",
     "props:defense:register": "powershell -ExecutionPolicy Bypass -File scripts/props/register-defense-cron.ps1",
+    "lines:dkp": "node scripts/props/dkp-public-lines.mjs --compare",
     "props:dkp:launch": "powershell -ExecutionPolicy Bypass -File scripts/props/launch-dkp-browser.ps1",
     "rundkprops": "node scripts/props/dkp-event-feed-capture.mjs --keep-raw",
     "dkp": "node scripts/props/dkp-event-feed-capture.mjs --keep-raw",
