@@ -3,7 +3,11 @@
 // WAS/LAR canonical, md present with through_week header, matchups reference real dossiers.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const tag = (process.argv.find((a) => a.startsWith('--tag=')) || '--tag=2026-w06').split('=')[1];
+// 2026-12-22: --week=N (what weekly_team_refresh.py passes) was ignored and every run validated the default 2026-w06 set.
+const weekArg = process.argv.find((a) => a.startsWith('--week='));
+const tagArg = process.argv.find((a) => a.startsWith('--tag='));
+if (!weekArg && !tagArg) { console.error('usage: validate-team-dossiers.mjs --week=N | --tag=2026-wNN'); process.exit(2); }
+const tag = tagArg ? tagArg.split('=')[1] : `2026-w${String(parseInt(weekArg.split('=')[1], 10)).padStart(2, '0')}`;
 const dir = path.join(ROOT, 'data/generated/team-dossiers', tag);
 const errs = []; const warn = [];
 const J = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));

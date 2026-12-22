@@ -108,12 +108,24 @@ def main():
               run(['node', 'scripts/build-regression-signals.js', '--season', '2026', '--week', str(N)]),
               run([PY, 'scripts/build-team-standings.py', '--week', str(N), '--season', '2026'])])
     if not ok: print('ERROR: a team-profile builder failed; dossiers not rebuilt.'); sys.exit(1)
-    # 5. dossiers
-    run(['node', 'scripts/build-team-dossiers.mjs', f'--week={N + 1}'])
-    run(['node', 'scripts/validate-team-dossiers.mjs', f'--week={N + 1}'])
-    out = f'data/generated/team-dossiers/2026-w{N + 1:02d}'
+    # 5. dossiers (2026-12-22: gated on the operator-confirmed slate, which Andy confirms after the 10:00 Tuesday run;
+    #    a missing/unconfirmed slate is a wait state, not a failure)
+    W2 = f'{N + 1:02d}'; slate = f'data/generated/team-dossiers/w{W2}-slate.json'
+    try: confirmed = bool(json.load(open(slate, encoding='utf-8')).get('operator_confirmed'))
+    except (OSError, ValueError): confirmed = False
+    if not confirmed:
+        print(f'== Dossiers: WAITING on slate confirmation ({slate} missing or not operator_confirmed). Team inputs through week {N} are refreshed.')
+        print(f'   Next: draft + confirm the W{N + 1} slate, then: python3 scripts/intel/fetch-espn-status.py --out data/research-intel/source-evidence/espn-status-w{W2}.json;'
+              f' node scripts/build-team-dossiers.mjs --week={N + 1}; node scripts/validate-team-dossiers.mjs --week={N + 1}')
+        sys.exit(0)
+    status = f'data/research-intel/source-evidence/espn-status-w{W2}.json'
+    if not os.path.exists(status):  # without it every dossier's availability section is missing (224 validator errors on W16)
+        run([PY, 'scripts/intel/fetch-espn-status.py', '--out', status])
+    built = run(['node', 'scripts/build-team-dossiers.mjs', f'--week={N + 1}'])
+    valid = run(['node', 'scripts/validate-team-dossiers.mjs', f'--week={N + 1}'])
+    out = f'data/generated/team-dossiers/2026-w{W2}'
     n = len(glob.glob(f'{out}/*.json'))
-    print(f'== Dossiers: {n} team json files in {out}')
-    sys.exit(0 if n >= 28 else 1)
+    print(f'== Dossiers: {n} team json files in {out}; build {"ok" if built else "FAILED"}; validation {"ok" if valid else "FAILED"}')
+    sys.exit(0 if built and valid and n >= 28 else 1)
 
 if __name__ == '__main__': main()
