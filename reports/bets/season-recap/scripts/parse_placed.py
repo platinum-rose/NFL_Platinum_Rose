@@ -20,9 +20,10 @@ def parse_leg(l):
     if mk=='open_slot': return None
     if '(CFB)' in gm: return dict(kind='cfb',label=sel,game=gm,fixed=l.get('status'))
     if mk in ('moneyline','spread','total','alternate_total_points','team_total'):
-        if mk=='moneyline': return dict(kind='ml',team=team_of(sel),line=None,game=gm,label=sel)
+        hf=1 if re.search(r'\b1H\b|\b(1st|first) half\b',sel,re.I) else None  # 2026-12-22: 1H sides
+        if mk=='moneyline': return dict(kind='ml',team=team_of(sel),line=None,game=gm,label=sel,half=hf)
         if mk=='spread':
-            m=re.search(r'([+-]\d+(?:\.\d+)?)',sel); return dict(kind='spread',team=team_of(sel),line=float(m.group(1)),game=gm,label=sel)
+            m=re.search(r'([+-]\d+(?:\.\d+)?)',sel); return dict(kind='spread',team=team_of(sel),line=float(m.group(1)),game=gm,label=sel,half=hf)
         if mk=='team_total':
             m=re.search(r'(Under|Over)\s*(\d+(?:\.\d+)?)',sel); return dict(kind='team_total',team=team_of(sel),line=float(m.group(2)),dir=m.group(1).lower(),game=gm,label=sel)
         m=re.search(r'\b(Under|Over|u|o)\s*(\d+(?:\.\d+)?)',sel,re.I)  # 2026-11-04: BKR 'TOTAL u52 (...)' crashed the parser
@@ -72,7 +73,7 @@ def grade_spec(s):
     if k=='dst_td':
         g=game_by_str(s.get('game')) or game_for_team(s['team']); n=dst_tds(g,FIX.get(s['team'],s['team']))
         return dict(result='W' if n>=1 else 'L',actual=f"{s['team']} D/ST TD {n:g}",margin=n-1,game=f"{g['away']}@{g['home']}")
-    return grade_side(k,s.get('team'),s.get('line'),s.get('game') or None,s.get('dir'))
+    return grade_side(k,s.get('team'),s.get('line'),s.get('game') or None,s.get('dir'),half=s.get('half'))
 if __name__=='__main__':
     bad=0
     for w in w3:

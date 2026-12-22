@@ -204,7 +204,8 @@ def norm_leg(l, w):
     if key == 'atd' and need and need >= 2: key = 'tds'
     if key == 'atd' and need is None and dirn != 'under': need = 1
     if key == 'tds' and need is None and dirn != 'under': need = 2
-    return dict(kind=kind, key=key, dir=dirn, need=need, line=line, player=l.get('player'),
+    half = 1 if key in ('ml', 'spread') and re.search(r'\b1H\b|\b(1st|first) half\b', sel, re.I) else None  # 2026-12-22: 1H sides
+    return dict(kind=kind, key=key, dir=dirn, need=need, line=line, half=half, player=l.get('player'),
                 team=T(l.get('team')) if l.get('team') else None, game=gm, sel=sel, price=l.get('price'), dec=dec(l.get('price')))
 
 
@@ -263,8 +264,9 @@ def grade(n, g):
     if k in ('spread', 'ml', 'team_total'):
         tm = team_of(n, g)
         if not tm: return None, 'team not resolved', None
-        opp = [x for x in g['score'] if x != tm][0]; mg = g['score'][tm] - g['score'][opp]
-        txt = f"{tm} {int(g['score'][tm])}-{int(g['score'][opp])}"
+        sc = g['half'] if n.get('half') == 1 and k in ('ml', 'spread') else g['score']  # 2026-12-22: 1H sides on the first-half score
+        opp = [x for x in g['score'] if x != tm][0]; mg = sc[tm] - sc[opp]
+        txt = ('1H ' if sc is not g['score'] else '') + f"{tm} {int(sc[tm])}-{int(sc[opp])}"
         if k == 'ml': return ('WON' if mg > 0 else ('PUSH' if mg == 0 else 'LOST')), txt, mg
         if k == 'spread':
             v = mg + (n['line'] or 0); return ('WON' if v > 0 else ('PUSH' if v == 0 else 'LOST')), txt, v

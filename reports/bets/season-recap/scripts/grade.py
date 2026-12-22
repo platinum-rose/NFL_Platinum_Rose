@@ -106,11 +106,13 @@ def grade_prop(player,key,thr,dirn,gamestr=None):
     else: hit=a<thr; margin=thr-a  # thr is the under line (e.g. 19.5 -> a<19.5)
     return dict(result='W' if hit else 'L',actual=a,margin=margin,game=f"{g['away']}@{g['home']}",pname=pn)
 def final(g): return int(g['away_score']),int(g['home_score'])
-def grade_side(kind,team,line,gamestr=None,dirn=None,total=None):
+def grade_side(kind,team,line,gamestr=None,dirn=None,total=None,half=None):
     team=FIX.get(team,team) if team else team
     g=game_by_str(gamestr) if gamestr else game_for_team(team)
     if g is None: return dict(result='pending',actual=None)
     a,h=final(g); A,Hm=g['away'],g['home']
+    if half==1:  # 2026-12-22: 1H moneyline/spread legs graded on the first-half score (W15 SEA/KC 1H ML were graded full game)
+        a=int(sum(num(v) for v in (g.get('away_ls') or [])[:2])); h=int(sum(num(v) for v in (g.get('home_ls') or [])[:2]))
     if kind in ('total',):
         t=a+h
         if dirn=='under': r='W' if t<line else ('P' if t==line else 'L'); m=line-t

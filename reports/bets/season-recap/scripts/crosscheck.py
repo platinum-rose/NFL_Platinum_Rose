@@ -43,7 +43,18 @@ def legs_for(week):
                 yield src, t['id'], t, l, str(l.get('leg_num') or i + 1)
     for pr in ai_record.load_proposals(week):
         for i, l in enumerate(pr['legs']):
+            errs = ai_record.validate_leg(l)
+            if errs:  # malformed AI leg: report it, don't crash the whole post-mortem
+                print(f"   WARN skipped invalid AI leg {pr['id']}#{i + 1}: {'; '.join(errs)}", file=sys.stderr)
+                continue
             yield 'ai_record', pr['id'], dict(id=pr['id'], week=week, game_title=pr.get('title')), ai_record.to_ledger_leg(l), str(i + 1)
+
+
+def later_week(l, week):
+    """Week number of the leg's game when it is after `week` (from game_id 'nfl_2026_2_w16_...' or a '(W16)' tag), else None."""
+    import re
+    m = re.search(r'_w(\d+)_', l.get('game_id') or '') or re.search(r'\(W(\d+)\+?\)', l.get('selection') or '')
+    return int(m.group(1)) if m and int(m.group(1)) > int(week) else None
 
 
 def check(week):
@@ -66,6 +77,9 @@ def check(week):
         if a == 'CFB': st = 'CFB'  # college legs are graded from the ticket, not the NFL box
         if a and b and a != b: issue, sev = f'graders disagree: recap {a} vs lib {b}', 'BLOCK'
         elif st in ('WON', 'LOST', 'PUSH') and a and a != st: issue, sev = f'recap {a} vs stored {st}', 'BLOCK'
+        elif a is None and b is None and st in ('', None, 'PENDING', 'OPEN') and later_week(l, week):
+            # 2026-12-22: futures-hedge tickets carry legs on later weeks' games (W15 tickets with W16 legs); not gradable yet, not a grader fault
+            issue, sev = f'later-week leg (W{later_week(l, week)}), still pending', 'WARN'
         elif a is None and b is None:
             # a settled stored status stands in for exotic markets (teasers, cross-week SGP legs, longest reception)
             issue, sev = ('neither grader can grade; stored status used', 'WARN') if st in ('WON', 'LOST', 'PUSH') else ('neither grader can grade', 'BLOCK' if src == 'placed' else 'WARN')
