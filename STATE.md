@@ -86,3 +86,31 @@ Updated: Fri 2026-12-18 ~1:05 PM PT (Claude Team 2; lane B TNF settlement). Bran
 ### 2026-12-19 ~14:15 PT: Saturday session closed (Claude Team 2) -> handoffs/2026-12-19-1415-claude-h2c2-fantasy-hedge-stacks-START-HERE.md
 - Ledger (Andy approved/reported): 742945715 graded WIN $74.59 (Indiana +10.5); BYU/LSU legs WON on 743353593/743357437. Logged Saturday slips: BEO 1025495104 SEA@PHI SGP8 $10 (official); DKP 8-pick Sat $10 (+20% boost, off bankroll); DKP 8-pick SEA@PHI $10 (+30% boost, off bankroll); DKP 2-pick SEA -9.5/O39.5 $29.88 (OFFICIAL by Andy's instruction). Live tracker shows cross-week unsettled + 48 h graded (fb4fba28).
 - BEO Prop Shop DEF capture broken (UI change + signed API headers, 403). Next: fantasy-opponent hedge stacks (fresh session); grade Saturday legs after finals; Saturday delta build tonight.
+
+### 2026-12-21 ~11:30 PT: W15 Sat/Sun settled, W16 prep started (Claude Team 2)
+- Settled (Andy asked to wrap W15): reconcile-settlement.mjs --week 15 wrote 27 settlements (bak .bak-claude-20261221-w15settle); by hand: BEO 1025495104 LOSS (Elliott PAT WON 2/2 XP, ESPN 401873125), 743425569 TTU +11.5 WON (MIA 35-33). Open-spot guard 0 before/after.
+- Only W15 winner: DKP 7-pick Sun morning (Young/Burrow/Love 2+ TD, Ewers INT, Tuten/Chase/Hubbard ATD) +$195.82 (off bankroll). Alejandro split DKP 7-pick SNF/MNF LOST (he owes $4.985).
+- DKP 2-pick SEA -9.5/O39.5 flagged counts_against_bankroll=true (Andy said official). Bankroll W15 -$359.91 on 23 counted (+$61.01 exempt); season -$654.45.
+- Still open: 743308668 (5/5 won, 2 open spots), 743425569 (KC ML MNF + 2 open), 743497830 (KC 1H ML MNF, W16 LAR +6 / CAR -2, 2 open), 730737412 legacy (MIN +4 WON, 1 open), 731063264 legacy (1 open).
+- W16 schedule (ESPN): opener HOU@PHI Thu 12/24 5:15 PM PT (no Wednesday game); Fri 12/25 GB@CHI 10:00, BUF@DEN 1:30, LAR@SEA 5:15; Sat 12/26 CIN@IND 1:30, WAS@MIN 5:00; Sun 12/27 slate; Mon 12/28 NYG@DET. BKR public W16 opening lines: data/odds/bkr-public/nfl/bkr-public-nfl-2026-12-21-1114.json (SF@KC not posted; NE@NYJ suspended).
+- Capture Chromes BEO 9223 + DKP 9224 hung since 12/20 (CDP connect timeout) - need restart.
+
+### 2026-12-21 ~12:20 PT: pre-MNF pass (Claude Team 2, fresh session)
+- Ledger: 10 already-final legs were still PENDING on the four open-spot tickets; graded WON from ESPN finals (743308668 x4, 743425569 x4, 743497830 DET@MIN O50, 730737412 MIN +4). Ticket statuses unchanged (all PENDING). Bak .bak-claude-20261221-w15legs. Guard 0.
+- MNF still to grade: KC ML (743425569), KC 1H ML (743497830), SC KC -10.5. Session check-in scheduled 8:45 PM PT.
+- W16 weather (early forecast): data/research-intel/review/2026-w16-weather-venue.json (script scratch/w16/weather_w16.py). HOU@PHI HIGH (rain 86%/6.5 mm, wind 20 gust 46 km/h); GB@CHI moderate (gust 44); BUF@DEN, LAR@SEA low. Refresh before any card.
+- PHI QB: Milton high-ankle sprain, likely out for the season; McKee in line to start Thu (NFL.com 12/20-21; not yet announced by the team in what was read).
+- Capture Chromes at 12:30 PM: BKR 9222, BEO 9223 and DKP 9224 all connect (9224 was down at 12:15, relaunched).
+- 12/21 ~1:00 PM: NEW signed-out DKP game-lines poller `npm run lines:dkp` (scripts/props/dkp-public-lines.mjs, tests/unit/dkpPublicLines.test.js; output data/odds/dkp-public/nfl/, gitignored). Not scheduled; not yet read by the model or price_movement. DKP 9224 relaunched, signed in; HOU@PHI feed captured (507 rows).
+- 12/21 ~1:06 PM: Task Scheduler job NFL_Public_Lines_Sync registered (BKR + DKP public lines, daily 7:45/11:45/15:45/19:45; log logs/public-lines.log); test run exit 0. FDP 5-leg SGC NE@KC $11.84 -> $224.09 logged (01A29A69; bankroll exempt; bak -fdpmnf), browser tracker rebuilt for W15. Also in the ledger from another session: BKR 743517835 (NE 1H +6.5 has an MNF leg tonight).
+- 12/21 ~2:25 PM: MNF NE@KC stack proposals S1-S4 -> reports/bets/2026-w15-mnf-stacks.md + ai-proposals/2026-w15.json. DKP + BEO props current (2:13 PM); BKR capture failed: signed out. BEO master gate fails only on slate size (304 < 500); NE@KC rows are in betonline-movement-2026-12-21-week15.json.
+- 12/21 4:42 PM: logged DKP 6-pick NE@KC $10 -> $210.20 (+10% boost; proposal A2; bankroll exempt; bak -dkp6mnf). Tracker rebuilt.
+- 12/21 4:52 PM: logged DKP 6-pick moonshot NE@KC $10 -> $1,453.20 (+10% boost; Andy-built; bankroll exempt; bak -dkp6mnf2).
+- 12/21 5:05 PM: logged BEO 1026129534 8-leg SGP NE@KC $6.04 to win $2,832.76 (assumed cash/official; bak -beo8mnf; rule flags: 8 cash legs, Walker + Douglas on 3 tickets).
+- 12/21 5:14 PM: logged DKP 6-pick NE@KC $10 -> $267.40 (+30% boost; Andy-built; bankroll exempt; bak -dkp6mnf3).
+- 12/21 5:45 PM: BetOnline free bowl pick'em sheet -> reports/cfb-bowls/beo-bowl-pickem-picks-2026-12-21.md (33 games, SU + ATS; format unconfirmed, needs Andy's login; first kickoff Tue 12/22 10:30 AM PT).
+- 12/21 5:41 PM: logged BKR 743534818 $15 open parlay (KC 1H -2 live -125 + 2 open spots; +556, returns $98.40; official; bak -bkr743534818). Settle tonight's 1H leg with the other MNF legs.
+- 12/21 5:50 PM: BEO bowl contest = ATS, 27 games from Sat 12/26 (24 posted); sheet updated to contest lines, 2 pick changes (VT -1.5, USC PK). Re-check opt-outs Fri 12/25.
+- 12/21 5:55 PM: BEO bowl contest: CFP semis (Thu 1/14, Fri 1/15 4:30 PM PT) + final (Mon 1/25 4:30 PM PT) are TBD on the site; scheduled reminders set for Wed 1/13 and Fri 1/22 10:00 AM PT.
+- 12/21 6:05 PM: BEO Christmas pick'em sheet -> reports/cfb-bowls/beo-christmas-pickem-picks-2026-12-21.md (16 picks). Bowl opt-out recheck reminder set Fri 12/25 9:30 AM PT.
+- 12/21 6:15 PM: session wrapped -> handoffs/2026-12-21-1815-claude-h2c2-w15-postmortem-w16-prep-START-HERE.md. MNF NOT settled yet; the old session's check-in runs 8:45 PM PT and will log the result here.
