@@ -46,10 +46,5 @@ Holka HOU ML is a copied prediction-market trade in a sponsor video, not his bet
 6. Antigravity Pass 2 prompt Thu/Fri for the Sat-Mon games.
 7. Andy (admin PowerShell): re-point the Kalshi scheduled task python (see STATE 12/23 1:00 PM).
 
-## Not committed (this lane)
-scripts/props/cron-bkr-scrape.mjs (BKR_CDP_PORT), scripts/intel/refresh_nflverse_plays.py (new), scripts/intel/weekly_team_refresh.py, scripts/build-team-dossiers.mjs, reports/intel/w16-model/, reports/intel/article-archive-2026-w16.md, reports/intel/antigravity-w16-pass1-podcast-article-sweep.md, agents/dev/ANTIGRAVITY_W16_PASS1_PODCAST_SWEEP.md, this handoff, STATE.md. Other sessions' uncommitted: agents/research-intel-ingest.js, agents/twitter-bookmarks-agent.js.
-
-## UPDATE Wed 12/23 1:05 PM PT (Claude Team 2, NCAAB/CFB + pools lane)
-- **Pools W16:** market-only sheet in `reports/bets/2026-w16-pool-picks-proposal-2026-12-23.md` (DK via ESPN 12:55 PM; card `reports/pickem/2026-w16-pickem.md`, plan `data/pickem/plan-2026-w16.json`). Duma/Yahoo 1-16: HOU 16, CIN 15, MIN 14, NO 13, DET 12, LAC 11, JAX 10, SEA 9, SF 8, CHI 7, BUF 6, CAR 5, BAL 4, LV 3, TB 2, NYJ 1; CBS = all favorites. Not entered (Andy enters). Fold in the fair-line notes above before Sunday: Burrow Q (CIN 15 is at risk), Lawrence Q (JAX 10), MIA fair edge (LAC 11 is only 64.7%). Duma standings last captured W12, so the W13-16 Quattro position is unknown; capture W15 before any leverage. Yahoo option: NE at 1 (cost ~0.1).
-- **New placed ticket 743594479** (BKR, $15, +6028, 2 open spots): Boise +4.5, Marquette/Butler U148, Idaho +23, Seton Hall +9, UTSA/AF U54.5. Logged in user-placed-wagers; charged to the **Futures budget** (Andy confirmed 12:35 PM) and listed in andy-portfolio-ledger `futures_hedge_stacks` (open tickets 743567420, 743594479). Grade its legs from finals tonight (Boise 12:30, AF 2:45, MU/Butler 3:00, Idaho + SHU 5:00 PT). Settlement guard: never a win while open spots are unfilled.
-- 12/22 stacks: all six charged to Futures (-$61.29 so far); 743567420 alive on its 2 open spots.
+## Git
+This lane's work is committed and pushed (5a0adb83 + the handoff commit after it) on claude/w5-prop-cards-2026-10-11. Uncommitted, owned by another session: agents/research-intel-ingest.js, agents/twitter-bookmarks-agent.js.

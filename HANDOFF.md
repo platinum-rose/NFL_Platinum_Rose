@@ -3,6 +3,7 @@
 
 ## Current Pick Up Here
 
+- **PICK UP HERE (Wed 2026-12-23 ~12:55 PM PT, Claude Team 2, W16 card lane): `handoffs/2026-12-23-1255-claude-w16-intake-fairlines-START-HERE.md`.** Intake done, fair lines v0 built; next: SC lines, synthesis OK, HOU@PHI + Christmas proposals.
 - **PICK UP HERE (Mon 2026-12-21 ~6:15 PM PT, Claude Team 2): `handoffs/2026-12-21-1815-claude-h2c2-w15-postmortem-w16-prep-START-HERE.md`.** Next: confirm MNF is settled, W15 post-mortem, W16 prep (Thu HOU@PHI + Christmas card due Thursday AM).
 - **PICK UP HERE (Sat 2026-12-19 ~2:15 PM PT, Claude Team 2): `handoffs/2026-12-19-1415-claude-h2c2-fantasy-hedge-stacks-START-HERE.md`.** Next task: fantasy-opponent hedge stacks. Also lists Saturday placements, live tickets, open grading, BEO DEF capture fix, Saturday delta build.
 - **SCHEDULED-TASK FAILOVER (Sat 2026-12-19 ~12:45 AM PT, for the OTHER Claude team): `docs/scheduled-tasks/CLAUDE_SCHEDULED_TASKS_FAILOVER.md`** (also DEV project doc `claude/scheduled-tasks-failover-2026-12-19-START-HERE.md`). Create the 8 recurring + 1 one-shot failover copies listed there on your account (same prompts, +30 min, with a did-the-primary-run guard) so nothing is lost if this team is offline.

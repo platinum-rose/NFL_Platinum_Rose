@@ -22,7 +22,8 @@ Guard (`python3 scripts/check-open-spot-settles.py`) before and after. Back up t
 | DKP #3 (off) | $10 -> $267.40 | Mahomes 200+, Henry 3+ rec, Walker TD, Kelce 4+ rec, Downs 30+ yds, Douglas 30+ yds |
 | BEO 1026129534 (cash, official) | $6.04 to win $2,832.76 | Bolton 8+ T+A, Douglas 2+ rec + TD, DeVito INT, Walker 3+ rec + TD, Emmett Johnson TD, Downs 30+ yds |
 - A tied half on the KC 1H ML needs Bookmaker's rule: flag it, don't guess. A lost leg settles the whole ticket as a loss. Never settle a win with an unfilled open spot.
-- SuperContest W15: 2-2 with KC -10.5 left (IND, CLE lost; LAR, DET won).
+- SuperContest W15: FINAL 2-3 (LAR, DET won; IND, CLE, KC -10.5 lost).
+- **DONE, do not re-settle.** 12/21 8:50 PM: MNF SETTLED. NE 23, KC 20 FINAL (1H KC 14-13; ESPN 401873139). Another session graded the 4 BKR tickets at 8:35 PM (checked, correct): 743425569 LOSS -$15, 743534818 LOSS -$15; 743497830 (KC 1H ML WON) and 743517835 (NE 1H +6.5 WON) stay open for W16. This session applied 5 prop losses via reconcile-settlement (bak .bak-claude-20261221-mnf): BEO 1026129534 -$6.04 (official); FDP 01A29A69 -$11.84 and 3 DKP -$10 each (off bankroll). SuperContest W15 FINAL 2-3 (KC -10.5 lost). Official bankroll: W15 -$395.95 on 26 counted, season -$690.49 on 370. Open-spot guard 0. Trackers rebuilt. Still open: 743308668 (all 5 legs won, 2 open spots), 743497830, 743517835, 730737412, 731063264. To do in the post-mortem: grade the w15-mnf-dkp-* proposals. No Supabase sync, nothing committed.
 - Before MNF: W15 -$359.91 on 23 counted, season -$654.45 (`node scripts/lib/bankroll.mjs --week 15`).
 
 Also open, no MNF leg: 743308668 (5/5 won, 2 open, $25 -> $622.80); legacy, off bankroll: 731063264 and 730737412 (1 open each).
@@ -35,6 +36,7 @@ Also open, no MNF leg: 743308668 (5/5 won, 2 open, $25 -> $622.80); legacy, off 
 3. **Partner statements** (`scripts/settlements/partner_*`). Alejandro: running balance incl. last season's carry; he owes $4.985 on the lost DKP 7-pick SNF/MNF. Amanda if she has tickets.
 4. **End-of-week capture**: Yahoo, pick'em, SuperContest to the vault.
 5. **W16 intake**: availability, weather refresh, lines, articles, Antigravity podcast sweep (Tue + Wed; Andy runs).
+   - **FTN first (Tue):** 12/21 8:20 PM: FTN Stats iQ checked (dry run, nothing saved): 9223 tab open and SIGNED IN, 39/39 tables, but FTN has 0 of the 12 Sunday 12/20 games (24 teams at GP 13/14; Thu + Sat games are in). Retry Tue: `node scripts/ftn-stats-iq-capture.mjs --week 16 --dry-run`, then the real run once the GP check passes with NE@KC in. Last week Sunday was in by Tue 12/15 7:29 PM, MNF by Thu 12/17 10:08 AM. If Sunday is in but MNF is not: --allow-incomplete --context-out <a W16 preMNF file>, never the latest context.
 6. **Wed**: fair lines (FTN EPA model), then the game synthesis. It is Claude agent sessions (one per game per pass), so it uses Andy's account usage. **Andy said it isn't needed until Wednesday: ask again then**, suggested scope HOU@PHI, GB@CHI, BUF@DEN, LAR@SEA (8 sessions). Do not run `agents/portfolio-synthesize.js` (API billing).
 7. **Futures review**: `handoffs/2026-12-20-futures-hedge-review-w16-PROMPT.md`, with this correction: **Andy decided 12/21 not to fill the existing legacy open-spot tickets yet. In W16 he is building NEW open parlays that hedge the futures; open spots are saved for W17-W18.** Legacy spots still need fill-or-kill by mid-January.
 8. **Thu AM**: card for HOU@PHI + Christmas.
@@ -54,12 +56,12 @@ Also open, no MNF leg: 743308668 (5/5 won, 2 open, $25 -> $622.80); legacy, off 
 - Live tracker: `node scripts/generate-live-tracker.mjs --week N`; the 4567 server is off (`node scripts/toolbox-app-server.mjs --open`).
 
 ## 6. BetOnline contests (free, Andy enters)
-- **Christmas pick'em** (16 picks, locks ~Fri 12/25 9:00 AM PT): `reports/cfb-bowls/beo-christmas-pickem-picks-2026-12-21.md`. NBA lines match August openers. **Recheck Thu 12/24 evening for injuries: offered, Andy hasn't answered, no reminder set.**
+- **Christmas pick'em** (16 picks, locks ~Fri 12/25 9:00 AM PT): `reports/cfb-bowls/beo-christmas-pickem-picks-2026-12-21.md`. NBA lines match August openers. Recheck scheduled Thu 12/24 6:00 PM PT.
 - **College bowl pick'em** (27 games ATS from Sat 12/26 9:00 AM PT): `reports/cfb-bowls/beo-bowl-pickem-picks-2026-12-21.md`. Reminders set: Fri 12/25 9:30 AM (opt-outs), Wed 1/13 (semis), Fri 1/22 (final), 10:00 AM PT.
 - Entry of either contest is not confirmed.
 
 ## 7. Needs Andy
-1. Bookmaker sign-in (9222). 2. W16 SuperContest lines when posted. 3. Git push (unpushed commits on `claude/w5-prop-cards-2026-10-11`). 4. Wed: OK for the synthesis and its scope. 5. Christmas contest recheck, yes or no. 6. Confirm the FDP ticket and three DKP tickets are solo.
+1. Bookmaker sign-in (9222). (12/21 8:12 PM: BKR W16 capture DONE: data/generated/props/bookmaker-live-2026-12-21-week16.json (14 games, 1,673 rows; 0 unparsed) + bookmaker-gamelines-2026-12-21-week16.raw.txt. Player props/TDs only on HOU@PHI, GB@CHI, BUF@DEN, LAR@SEA; the other 10 are game-level markets only (ARI@NO lines only, 10 rows). NE@NYJ and SF@KC not on the board yet: rerun after they post. Ran from the 9223 window: env BKR_CDP_PORT=9223 (new option in cron-bkr-scrape.mjs, default 9222, uncommitted, bak .bak-claude-20261221-port) with --board-url = the WEEK 16 tab URL, now saved in diagnostics/bkr-nfl-board-url.json. 9222 is still signed out, so the default run fails until Andy signs in there; Bookmaker sessions expire quickly.) 2. W16 SuperContest lines: available Wed 12/23 (Andy). 3. Git push: DONE by Andy 12/21 8:01 PM (09577bb2..58188ede). 4. Wed: OK for the synthesis and its scope. (Answered 12/21: all tickets from tonight are solo; Christmas recheck scheduled.)
 
 ## 8. Guardrails (binding)
 - No wagers, account actions, contest entries, Supabase writes, paid API calls, TheOddsAPI, publication or push without Andy's per-action OK. `add-placed-wager.mjs` syncs to Supabase: log tickets by editing the ledger JSON (back up first, keep formatting).
