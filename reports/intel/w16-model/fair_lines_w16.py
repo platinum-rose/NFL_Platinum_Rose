@@ -9,7 +9,7 @@ SHRINK = 0.50
 HFA = 1.5
 CAP = 24
 TOTAL_ADJ_SHARE = 0.6
-ADJ = {  # W16 WEDNESDAY v0 (Claude Team 2, 12/23). espn-status-w16-20261223-1240.json + PBP thru W15. Re-verify Thu/Fri/Sat.
+ADJ = {  # W16 WEDNESDAY v0 (Claude Team 2, 12/23). espn-status-w16-20261223-1325.json + PBP thru W15. Re-verify Thu/Fri/Sat.
     # QB rule (as W15): starter qb_epa/dropback regressed to -0.08 with weight n/(n+200), minus team qb_epa/dropback, x ~20 pts;
     # partial credit when he already started recent games (they are in the team numbers).
     'NE':  (-3.5, 'DeVito (177 db -0.02) for Maye OUT: rule -3.2; Henderson, Lomu IR'),
@@ -24,7 +24,7 @@ ADJ = {  # W16 WEDNESDAY v0 (Claude Team 2, 12/23). espn-status-w16-20261223-124
     'DET': (-1.0, 'CARRIED: Sewell IR + OTs Miller, Cochran, Manu OUT'),
     'BAL': (-1.0, 'CARRIED: Brissett for Lamar IR: rule -1.6, started W12-15'),
     'NYG': (-0.5, 'CARRIED: McCarthy: rule -0.8, started W12-15'),
-    'PHI': (-1.0, 'NEW: McKee (143 db -0.12) for Milton: rule -0.6; Barkley, Carter Q'),
+    'PHI': (-1.5, 'McKee (143 db -0.12) for Milton: rule -0.6; Barkley to IR 12/23 (125 car -0.03 EPA vs about -0.13 for Shipley/Pierce/Bigsby; extra -0.5, judgment); Carter DNP Mon-Tue'),
     'ARI': (-1.5, 'Beck (47 db -0.30): rule -1.1; RB Love, C Froholdt IR'),
     'LV':  (-1.5, 'NEW: Mendoza (187 db -0.03); Cousins (now MIN) built part of the team number: rule -2.9, partial. W14-15 runs did not carry this'),
 }
@@ -72,7 +72,7 @@ def ols(x):
     return b, st.correlation([x[t] for t in ts], [net_ppg[t] for t in ts])
 K_DVOA, R_DVOA = ols(dvoa); K_YPP, R_YPP = ols(net_ypp)
 
-MKT_P = os.path.join(R, os.environ.get('MKT_FILE', 'dk-lines-2026-12-23-1237.json')); MKT = json.load(open(MKT_P))
+MKT_P = os.path.join(R, os.environ.get('MKT_FILE', 'dk-lines-2026-12-23-1312.json')); MKT = json.load(open(MKT_P))
 S = {f"{fix.get(g['visitor'], g['visitor'])}@{fix.get(g['home'], g['home'])}": g for g in json.load(open('public/schedule.json', encoding='utf-8')) if g['week'] == 16}
 import re
 BKR_P = (sorted(glob.glob('data/generated/props/bookmaker-gamelines-*-week16.raw.txt')) or [None])[-1]; BKR = {}
@@ -158,9 +158,9 @@ meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(
             scenarios={k: [dict(pts=p, label=l) for p, l in v] for k, v in SCEN.items()},
             srs={t: round(v, 2) for t, v in sorted(srs.items(), key=lambda kv: -kv[1])},
             inputs=dict(team_weeks='data/archive/2026/season/team-weeks.csv', ftn=ftn_dir, ftn_note=FTN_NOTE, market=f"{MKT['source']} {MKT['captured_at']} ({os.path.basename(MKT_P)})",
-                        dk_crosscheck='market is DK itself (ESPN scoreboard 12/23 12:37 PM PT)', bkr_crosscheck=BKR_P, sc=sc_p,
+                        dk_crosscheck='market is DK itself (ESPN scoreboard; see market.captured_at)', bkr_crosscheck=BKR_P, sc=sc_p,
                         podcasts=(DIGP if DIG['picks'] else 'none staged for W16 (Antigravity sweep = Andy)'), qb_epa='data/nflverse/2026/play_by_play_2026.csv.gz (thru W15)',
-                        availability='data/research-intel/source-evidence/espn-status-w16-20261223-1240.json'),
+                        availability='data/research-intel/source-evidence/espn-status-w16-20261223-1325.json'),
             sim='scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with DK no-vig')
 json.dump(dict(meta=meta, games=rows), open(os.path.join(R, os.environ.get('OUT_NAME', 'fair-lines-w16-wed.json') if FTN_METRIC == 'epa' else 'fair-lines-w16-dvoa.json'), 'w'), indent=1)
 print(json.dumps(meta['calibration']), 'SRS weeks', meta['srs_weeks'], 'FTN', ftn_dir)

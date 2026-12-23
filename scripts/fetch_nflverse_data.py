@@ -120,8 +120,10 @@ def _save_csv(df: "pd.DataFrame", path: Path, label: str) -> None:  # noqa: F821
 _NFLVERSE_BASE = (
     "https://github.com/nflverse/nflverse-data/releases/download"
 )
-_NFLDATA_GAMES_CSV = (
-    "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+# Schedules + scores: the nflverse release asset, then the nfldata repo copy it is built from.
+_SCHEDULE_CSVS = (
+    f"{_NFLVERSE_BASE}/schedules/games.csv",
+    "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
 )
 
 
@@ -163,18 +165,24 @@ class _Cache:
 
     def schedules(self) -> "pd.DataFrame":  # noqa: F821
         if self._schedules is None:
-            try:
-                import nfl_data_py as nfl
-            except ModuleNotFoundError:
-                # nfl_data_py is archived and unavailable on current Python releases.
-                # This public CSV is the maintained source behind the schedules release;
-                # keep the selected years so downstream callers retain the old contract.
-                import pandas as pd
-                _log("nfl_data_py unavailable; using nflverse public games.csv fallback")
-                schedules = pd.read_csv(_NFLDATA_GAMES_CSV, low_memory=False)
-                self._schedules = schedules[schedules["season"].isin(self._years)].copy()
+            # 2026-12-23: read the CSV directly, never nfl.import_schedules(). The archived nfl_data_py still
+            # installed in .venv requests http://www.habitatring.com/games.csv, which now returns 404, so the
+            # weekly refresh failed there while pythons without the package worked.
+            import pandas as pd
+            errors = []
+            for url in _SCHEDULE_CSVS:
+                try:
+                    schedules = pd.read_csv(url, low_memory=False)
+                    picked = schedules[schedules["season"].isin(self._years)].copy()
+                    if picked.empty:
+                        raise ValueError(f"no rows for seasons {self._years}")
+                    self._schedules = picked
+                    break
+                except Exception as exc:
+                    errors.append(f"{url}: {exc}")
+                    _log(f"schedules source failed, trying next: {url}: {str(exc)[:80]}")
             else:
-                self._schedules = nfl.import_schedules(self._years)
+                raise RuntimeError("all schedule sources failed: " + " | ".join(errors))
         return self._schedules
 
 

@@ -2,26 +2,36 @@
 
 Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `scripts/intel/archive_week_articles.mjs`; classified by `scripts/intel/classify_week_articles.py`. Window starts Mon 2026-12-21 04:00 UTC. "SB chars" is what Supabase holds; 20,000 means the stored body was cut off. Only Week 16 previews and team news feed the report; recaps, general and out-of-window articles are kept for reference.
 
-**218 articles:** Week 16 preview / picks 62 · Team news 63 · Week 15 recap 72 · General / evergreen 21 · Out of window 0
+**322 articles:** Week 16 preview / picks 113 · Team news 85 · Week 15 recap 84 · General / evergreen 39 · Out of window 1
 
 | Source | Week 16 preview / picks | Team news | Week 15 recap | General / evergreen | Out of window | Total |
 |---|---|---|---|---|---|---|
-| ESPN NFL | 40 | 18 | 17 | 10 | 0 | 85 |
-| Rotowire NFL | 7 | 25 | 20 | 2 | 0 | 54 |
-| Pro Football Talk | 7 | 19 | 16 | 3 | 0 | 45 |
-| PFF | 0 | 1 | 11 | 0 | 0 | 12 |
-| Action Network | 2 | 0 | 4 | 4 | 0 | 10 |
+| ESPN NFL | 60 | 24 | 18 | 18 | 0 | 120 |
+| Pro Football Talk | 12 | 30 | 17 | 5 | 0 | 64 |
+| Rotowire NFL | 7 | 30 | 20 | 4 | 0 | 61 |
+| Action Network | 11 | 0 | 12 | 8 | 0 | 31 |
+| Sharp Football | 14 | 0 | 0 | 1 | 0 | 15 |
+| PFF | 2 | 1 | 12 | 0 | 0 | 15 |
+| VSiN | 6 | 0 | 0 | 0 | 0 | 6 |
 | BettingPros | 0 | 0 | 4 | 2 | 0 | 6 |
-| VSiN | 3 | 0 | 0 | 0 | 0 | 3 |
-| Sharp Football | 2 | 0 | 0 | 0 | 0 | 2 |
+| Twitter/X Bookmarks (Personal) | 0 | 0 | 1 | 1 | 1 | 3 |
 | Walter Football | 1 | 0 | 0 | 0 | 0 | 1 |
 
-## Week 16 preview / picks (62)
+## Week 16 preview / picks (113)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
 | Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/patriots-vs-chiefs-anytime-touchdown-props-for-nfl-monday-night-football) | Gilles Gallant | 5366 | 5155 | direct html | text mentions Week 16 1x vs Week 15 1x |
 | Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/new-england-patriots-vs-kansas-city-chiefs-prediction-pick-odds-nfl-monday-night-football-december-21) | Stuckey | 9494 | 8552 | direct html | text mentions Week 16 1x vs Week 15 0x |
+| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2026-live-nfl-quarterback-power-rankings-every-qbs-value-against-the-spread) | Sean Koerner | 4195 | 3773 | direct html | text mentions Week 16 3x vs Week 15 0x |
+| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2026-nfl-contract-incentives-milestones-tracker-player-props-odds) | Evan Abrams | 4498 | 4369 | direct html | text mentions Week 16 3x vs Week 15 1x |
+| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2026-nfl-contract-incentives-milestones-tracker) | Evan Abrams | 18007 | 17549 | direct html | text mentions Week 16 3x vs Week 15 1x |
+| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/bookbias-nfl-public-betting-database-qbs-coaches-teams) | Evan Abrams | 4093 | 3832 | direct html | text mentions Week 16 3x vs Week 15 0x |
+| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-betting-primer-trends-stats-systems-for-every-game) | Evan Abrams | 4297 | 4125 | direct html | text mentions Week 16 5x vs Week 15 0x |
+| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-machine-live-td-odds-trends-and-more) | Gilles Gallant | 4916 | 4457 | direct html | text mentions Week 16 4x vs Week 15 0x |
+| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/nfl/fanatics-fair-play-brings-holiday-sack-full-of-payouts) | Andrew Caley | 4584 | 4399 | direct html | text mentions Week 16 3x vs Week 15 0x |
+| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-power-rankings-week-16-buffalo-bills-rise-as-luckiest) | Nick Giffen | 3577 | 3451 | direct html | text mentions Week 16 6x vs Week 15 1x |
+| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-week-16-luck-rankings-picks-3-luck-based-games-to-consider) | Nick Giffen | 2968 | 2850 | direct html | text mentions Week 16 5x vs Week 15 0x |
 | ESPN NFL | 2026-12-21 | [Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills](https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals) |  | 9157 | 9157 | supabase body | title names Week 16 |
 | ESPN NFL | 2026-12-21 | [What happened to the Raiders' offense in the 4th quarter against Denver?](https://www.espn.com/nfl/story/_/id/50848644/las-vegas-raiders-broncos-mendoza-offense-fall-short) |  | 6315 | 6315 | supabase body | text mentions Week 16 3x vs Week 15 3x |
 | ESPN NFL | 2026-12-21 | [Early bets for Week 16: 3 favorites to take before lines move](https://www.espn.com/espn/betting/story/_/id/50845526/nfl-week-16-betting-odds-props-early-picks-predictions) |  | 4253 | 4253 | supabase body | title names Week 16 |
@@ -62,6 +72,28 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | ESPN NFL | 2026-12-22 | [Why these Dolphins DEs are great IDP streaming options in Week 16](https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16) |  | 2272 | 2272 | supabase body | title names Week 16 |
 | ESPN NFL | 2026-12-22 | [Why Saints and Chargers are top Week 16 defense streaming picks](https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks) |  | 2266 | 2266 | supabase body | title names Week 16 |
 | ESPN NFL | 2026-12-23 | [What went wrong -- again -- for Cowboys' defense in 2026?](https://www.espn.com/nfl/story/_/id/50859047/dallas-cowboys-defense-schottenheimer-parker-pettine) |  | 13807 | 13807 | supabase body | text mentions Week 16 6x vs Week 15 2x |
+| ESPN NFL | 2026-12-23 | [How renting a theater has become a Bengals holiday tradition](https://www.espn.com/nfl/story/_/id/50860455/bengals-orlando-brown-movies-holiday-spirit) |  | 7837 | 7837 | supabase body | text mentions Week 16 4x vs Week 15 2x |
+| ESPN NFL | 2026-12-23 | [Vikings' offensive struggles put spotlight on Kevin O'Connell](https://www.espn.com/nfl/story/_/id/50858631/minnesota-vikings-kevin-oconnell-kirk-cousins-offense) |  | 11189 | 11189 | supabase body | text mentions Week 16 6x vs Week 15 2x |
+| ESPN NFL | 2026-12-23 | [Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype](https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed) |  | 11186 | 11186 | supabase body | title names a Week 16 matchup |
+| ESPN NFL | 2026-12-23 | [Can Packers avoid another embarrassing loss to Bears at Soldier Field?](https://www.espn.com/nfl/story/_/id/50861731/packers-bears-soldier-field-loss-nfc-north-playoffs) |  | 8847 | 8847 | supabase body | title names a Week 16 matchup |
+| ESPN NFL | 2026-12-23 | [Can Sam Darnold, Seahawks' offense stay hot in pivotal matchup vs. Rams?](https://www.espn.com/nfl/story/_/id/50861825/nfl-seattle-seahawks-sam-darnold-offense-rams-week-16) |  | 11582 | 11582 | supabase body | title names a Week 16 matchup |
+| ESPN NFL | 2026-12-23 | [Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits](https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026) |  | 29462 | 29462 | supabase body (TRUNCATED at 20,000) | text mentions Week 16 6x vs Week 15 2x |
+| ESPN NFL | 2026-12-23 | [NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing](https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026) |  | 24948 | 24948 | supabase body (TRUNCATED at 20,000) | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Can the Seahawks finish off the Rams' playoff hopes?](https://www.espn.com/video/clip/_/id/50866472/can-seahawks-finish-rams-playoff-hopes) |  | 2257 | 2257 | supabase body | title names a Week 16 matchup |
+| ESPN NFL | 2026-12-23 | [What will be the key in the Bills-Broncos showdown?](https://www.espn.com/video/clip/_/id/50866534/what-key-bills-broncos-showdown) |  | 2254 | 2254 | supabase body | title names a Week 16 matchup |
+| ESPN NFL | 2026-12-23 | [Bhayshul Tuten's Week 16 fantasy preview](https://www.espn.com/video/clip/_/id/50866469/bhayshul-tuten-week-16-fantasy-preview) |  | 2181 | 2181 | supabase body | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Omarion Hampton's Week 16 fantasy preview](https://www.espn.com/video/clip/_/id/50866590/omarion-hampton-week-16-fantasy-preview) |  | 2184 | 2184 | supabase body | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Why Peter Schrager could see Packers-Bears getting a little chippy](https://www.espn.com/video/clip/_/id/50866711/why-peter-schrager-see-packers-bears-getting-little-chippy) |  | 2299 | 2299 | supabase body | title names a Week 16 matchup |
+| ESPN NFL | 2026-12-23 | [Juwan Johnson's Week 16 fantasy preview](https://www.espn.com/video/clip/_/id/50866768/juwan-johnson-week-16-fantasy-preview) |  | 2180 | 2180 | supabase body | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Rashee Rice's Week 16 fantasy preview](https://www.espn.com/video/clip/_/id/50866710/rashee-rice-week-16-fantasy-preview) |  | 2175 | 2175 | supabase body | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Harrison Wallace III's Week 16 fantasy preview](https://www.espn.com/video/clip/_/id/50866993/harrison-wallace-iii-week-16-fantasy-preview) |  | 2134 | 2134 | supabase body | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Sources: Cowboys TE Jake Ferguson has season-ending surgery](https://www.espn.com/nfl/story/_/id/50867378/sources-cowboys-te-jake-ferguson-season-ending-surgery) |  | 5550 | 5550 | supabase body | text mentions Week 16 6x vs Week 15 2x |
+| ESPN NFL | 2026-12-23 | [Get ready for Giants vs. Lions on Monday Night Football](https://www.espn.com/video/clip/_/id/50867740/get-ready-giants-vs-lions-monday-night-football) |  | 2203 | 2203 | supabase body | title names a Week 16 matchup |
+| ESPN NFL | 2026-12-23 | [Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16](https://www.espn.com/video/clip/_/id/50867885/why-matt-bowen-sees-gunnar-helm-fantasy-starter-week-16) |  | 2229 | 2229 | supabase body | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order](https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances) |  | 8132 | 8132 | supabase body | title names Week 16 |
+| ESPN NFL | 2026-12-23 | [Cowboys TE Jake Ferguson has season-ending surgery](https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery) |  | 5509 | 5509 | supabase body | text mentions Week 16 5x vs Week 15 2x |
+| PFF | 2026-12-23 | [Fantasy Football Week 16: Fantasy-friendly offenses to target](https://www.pff.com/news/fantasy-football-week-16-fantasy-friendly-offenses-to-target/) |  | 8205 | 2090 | r.jina.ai markdown | title names Week 16 |
+| PFF | 2026-12-23 | [2027 NFL head-coaching decisions: What every AFC team facing questions should do](https://www.pff.com/news/2027-nfl-head-coaching-decisions-what-every-afc-team-facing-questions-should-do/) |  | 28367 | 18361 | r.jina.ai markdown | text mentions Week 16 1x vs Week 15 0x |
 | Pro Football Talk | 2026-12-21 | [Report: Carson Beck is expected to start for Cardinals vs. Saints in Week 16](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-carson-beck-is-expected-to-start-for-cardinals-vs-saints-in-week-16) |  | 3635 | 3635 | supabase body | title names Week 16 |
 | Pro Football Talk | 2026-12-22 | [PFT's Week 16 2026 NFL power rankings - NBC Sports](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-16-2026-nfl-power-rankings) |  | 69943 | 5774 | r.jina.ai markdown | title names Week 16 |
 | Pro Football Talk | 2026-12-22 | [Report: Chase Brown's Week 16 status in doubt due to ankle sprain](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chase-browns-week-16-status-in-doubt-due-to-ankle-sprain) |  | 3511 | 3511 | supabase body | title names Week 16 |
@@ -69,6 +101,11 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Pro Football Talk | 2026-12-22 | [Texans are out of contention, but in prime time next two weeks vs. Eagles and Packers](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-out-of-contention-but-in-prime-time-next-two-weeks-vs-eagles-and-packers) |  | 4088 | 4088 | supabase body | title names a Week 16 matchup |
 | Pro Football Talk | 2026-12-22 | [NFL Playoff Picture 2026: Bills, 49ers can clinch No. 1 seeds in Week 16](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-bills-49ers-can-clinch-no-1-seeds-in-week-16) |  | 4620 | 4620 | supabase body | title names Week 16 |
 | Pro Football Talk | 2026-12-22 | [Jacoby Brissett will start at QB for Ravens against Browns in Week 16](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacoby-brissett-will-start-at-qb-for-ravens-against-browns-in-week-16) |  | 4030 | 4030 | supabase body | title names Week 16 |
+| Pro Football Talk | 2026-12-23 | [Steelers, Patriots, Browns are all underdogs in Week 16 as playoff race heats up](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-patriots-browns-are-all-underdogs-in-week-16-as-playoff-race-heats-up) |  | 4018 | 4018 | supabase body | title names Week 16 |
+| Pro Football Talk | 2026-12-23 | [Texans-Eagles tickets on Christmas Eve are as cheap as $19](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-eagles-tickets-on-christmas-eve-are-as-cheap-as-19) |  | 4091 | 4091 | supabase body | title names a Week 16 matchup |
+| Pro Football Talk | 2026-12-23 | [Jim Harbaugh on draft implications of playing Dolphins: We want to win, like every game](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-on-draft-implications-of-playing-dolphins-we-want-to-win-like-every-game) |  | 3945 | 3945 | supabase body | title names players/coaches from a Week 16 matchup |
+| Pro Football Talk | 2026-12-23 | [Carnell Tate won't practice Wednesday, "iffy" to play against Raiders](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-wont-practice-wednesday-iffy-to-play-against-raiders) |  | 3584 | 3584 | supabase body | title names players/coaches from a Week 16 matchup |
+| Pro Football Talk | 2026-12-23 | [Tommy DeVito named the AFC offensive player of the week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-named-the-afc-offensive-player-of-the-week) |  | 3713 | 3713 | supabase body | text mentions Week 16 1x vs Week 15 0x |
 | Rotowire NFL | 2026-12-21 | [Tyler Shough: Remaining out for Week 16](https://www.rotowire.com//football/player/tyler-shough-17037) |  | 9192 | 9192 | supabase body | title names Week 16 |
 | Rotowire NFL | 2026-12-21 | [Carson Beck: Locked in for Week 16 start](https://www.rotowire.com//football/player/carson-beck-19287) |  | 7544 | 7544 | supabase body | title names Week 16 |
 | Rotowire NFL | 2026-12-22 | [Amon-Ra St. Brown: Status murky for Week 16](https://www.rotowire.com//football/player/amon-ra-st-brown-15332) |  | 15829 | 15829 | supabase body | title names Week 16 |
@@ -78,12 +115,27 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Rotowire NFL | 2026-12-23 | [Joe Burrow: Deemed limited to open Week 16 prep](https://www.rotowire.com//football/player/joe-burrow-14442) |  | 17530 | 17530 | supabase body | title names Week 16 |
 | Sharp Football | 2026-12-22 | [Week 16 Fantasy Football Waiver Wire: Top Pickups & Adds](https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-16-2026/) |  | 16909 | 14407 | r.jina.ai markdown | title names Week 16 |
 | Sharp Football | 2026-12-22 | [Texans vs. Eagles Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/texans-eagles-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 15746 | 20455 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-22 | [Packers vs. Bears Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/packers-bears-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 24809 | 28095 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-22 | [Bills vs. Broncos Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/bills-broncos-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 22634 | 25874 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-22 | [Rams vs. Seahawks Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/rams-seahawks-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 19892 | 23395 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-22 | [Bengals vs. Colts Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/bengals-colts-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 17689 | 21146 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-22 | [Commanders vs. Vikings Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/commanders-vikings-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 15882 | 19521 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-23 | [Week 16 NFL Best Bets: Against the Spread & Game Total Picks](https://www.sharpfootballanalysis.com/betting/best-bets-picks-nfl-week-16-2026/) |  | 9195 | 8523 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-23 | [Week 16 NFL Player Props: Best Prop Bets & Predictions](https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-16-2026/) |  | 7817 | 7212 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-23 | [Browns vs. Ravens Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/browns-ravens-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 10198 | 13869 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-23 | [Patriots vs. Jets Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/patriots-jets-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 9107 | 12758 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-23 | [Panthers vs. Steelers Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/panthers-steelers-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 10816 | 14392 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-23 | [Buccaneers vs. Falcons Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/buccaneers-falcons-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 9071 | 12756 | r.jina.ai markdown | title names Week 16 |
+| Sharp Football | 2026-12-23 | [Chargers vs. Dolphins Fantasy Football Worksheet, Week 16](https://www.sharpfootballanalysis.com/fantasy/chargers-dolphins-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/) |  | 11259 | 14834 | r.jina.ai markdown | title names Week 16 |
 | VSiN | 2026-12-21 | [NFL Odds Week 16: Schedule, Line Moves, and Matchups](https://vsin.com/nfl/nfl-odds-week-16-schedule-line-moves-and-matchups/) | The Books | 18807 | 20811 | r.jina.ai markdown | title names Week 16 |
 | VSiN | 2026-12-21 | [NFL Week 16 Betting Hub: Picks, Odds, and Previews](https://vsin.com/nfl/nfl-week-16-betting-hub-picks-odds-and-previews/) | The Books | 11123 | 12112 | r.jina.ai markdown | title names Week 16 |
 | VSiN | 2026-12-22 | [Texans vs. Eagles Predictions: Week 16 Thursday Night Football odds, picks, and player pro](https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/) | The Books | 12637 | 14394 | r.jina.ai markdown | title names Week 16 |
+| VSiN | 2026-12-23 | [NFL Survivor Pool Week 16 Picks](https://vsin.com/nfl/nfl-survivor-pool-week-16-picks/) | The Books | 15337 | 17461 | r.jina.ai markdown | title names Week 16 |
+| VSiN | 2026-12-23 | [NFL First Touchdown Scorer Predictions for Week 16](https://vsin.com/nfl/nfl-first-touchdown-scorer-predictions-for-week-16/) | The Books | 18872 | 20759 | r.jina.ai markdown | title names Week 16 |
+| VSiN | 2026-12-23 | [Packers vs. Bears Predictions: Week 16 Christmas Day odds, picks, and player props](https://vsin.com/nfl/packers-vs-bears-predictions-week-16-christmas-day-odds-picks-and-player-props/) | The Books | 11961 | 14307 | r.jina.ai markdown | title names Week 16 |
 | Walter Football | 2026-12-22 | [NFL Picks Against the Spread: Week 16, 2026 - Early Games](http://walterfootball.com/nflpicks2026_16early.php) |  | 17688 | 3300 | r.jina.ai markdown | title names Week 16 |
 
-## Team news (63)
+## Team news (85)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
@@ -104,7 +156,13 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | ESPN NFL | 2026-12-22 | [Colts' CJ Allen, Grover Stewart to IR, done for season](https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season) |  | 4426 | 4426 | supabase body | IND news |
 | ESPN NFL | 2026-12-22 | [Taylor defends leaving Bengals starters in blowout despite RB Brown's injury](https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury) |  | 6328 | 6328 | supabase body | CIN news |
 | ESPN NFL | 2026-12-22 | [Bears' Colston Loveland practices for first time since Thanksgiving knee injury](https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice) |  | 6777 | 6777 | supabase body | CHI news |
-| ESPN NFL | 2026-12-23 | [How renting a theater has become a Bengals holiday tradition](https://www.espn.com/nfl/story/_/id/50860455/bengals-orlando-brown-movies-holiday-spirit) |  | 0 | 0 | not fetched | CIN story |
+| ESPN NFL | 2026-12-23 | [Do the Chiefs have an Andy Reid problem?](https://www.espn.com/video/clip/_/id/50866576/do-chiefs-andy-reid-problem) |  | 2221 | 2221 | supabase body | KC story |
+| ESPN NFL | 2026-12-23 | [Why Jaylen Warren is no longer a fantasy starter](https://www.espn.com/video/clip/_/id/50867130/why-jaylen-warren-no-longer-fantasy-starter) |  | 2187 | 2187 | supabase body | PIT news |
+| ESPN NFL | 2026-12-23 | [Sources: Eagles QB Joe Milton's season over due to high ankle sprain](https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury) |  | 5413 | 5413 | supabase body | PHI news |
+| ESPN NFL | 2026-12-23 | [Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons](https://www.espn.com/nfl/story/_/id/50867411/buccaneers-place-lt-tristan-wirfs-dt-vita-vea-ir) |  | 5535 | 5535 | supabase body | TB news |
+| ESPN NFL | 2026-12-23 | [Cardinals confident RB Jeremiyah Love will be activated Thursday](https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday) |  | 5749 | 5749 | supabase body | ARI news |
+| ESPN NFL | 2026-12-23 | [Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension](https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension) |  | 5598 | 5598 | supabase body | LV news |
+| ESPN NFL | 2026-12-23 | [Lions' Campbell: It's unlikely center Mays returns, Sewell's timeline unclear](https://www.espn.com/nfl/story/_/id/50868628/mays-unlikely-return-season-lions-campbell-says) |  | 5455 | 5455 | supabase body | DET news |
 | PFF | 2026-12-21 | [How the Raiders' change at quarterback has exposed the importance of pocket management](https://www.pff.com/news/nfl-fernando-mendoza-raiders-pressure-sack-rate/) |  | 15838 | 9162 | r.jina.ai markdown | LV news |
 | Pro Football Talk | 2026-12-21 | [Lions take 24-17 lead with D.J. Reed pick-six in fourth quarter - NBC Sports](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-take-24-17-lead-with-d-j-reed-pick-six-in-fourth-quarter) |  | 18578 | 3609 | r.jina.ai markdown | DET story |
 | Pro Football Talk | 2026-12-21 | [With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point) |  | 4510 | 4510 | supabase body | DAL story |
@@ -125,6 +183,17 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Pro Football Talk | 2026-12-22 | [Tanner McKee will start at quarterback for the Eagles on Thursday](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tanner-mckee-will-start-at-quarterback-for-the-eagles-on-thursday) |  | 3841 | 3841 | supabase body | PHI news |
 | Pro Football Talk | 2026-12-22 | [Dan Campbell: Amon-Ra St. Brown received good news on rib injury, especially for playoffs](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-amon-ra-st-brown-received-good-news-on-rib-injury-especially-for-playoffs) |  | 4063 | 4063 | supabase body | DET news |
 | Pro Football Talk | 2026-12-22 | [Patriots don't expect Drake Maye to practice this week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-dont-expect-drake-maye-to-practice-this-week) |  | 3879 | 3879 | supabase body | NE news |
+| Pro Football Talk | 2026-12-23 | [Joe Burrow: These are all playoff games now, we've got to go win them](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-these-are-all-playoff-games-now-weve-got-to-go-win-them) |  | 4499 | 4499 | supabase body | CIN story |
+| Pro Football Talk | 2026-12-23 | [Trevor Lawrence set to practice Wednesday, remains in concussion protocol](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-set-to-practice-wednesday-remains-in-concussion-protocol) |  | 3631 | 3631 | supabase body | JAX news |
+| Pro Football Talk | 2026-12-23 | [Bryce Young named NFC offensive player of the week for second time](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bryce-young-named-nfc-offensive-player-of-the-week-for-second-time) |  | 3687 | 3687 | supabase body | CAR story |
+| Pro Football Talk | 2026-12-23 | [Chase Young earns first career NFC defensive player of the week award](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-young-earns-first-career-nfc-defensive-player-of-the-week-award) |  | 3864 | 3864 | supabase body | NO story |
+| Pro Football Talk | 2026-12-23 | [Travis Hunter named the AFC defensive player of the week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-named-the-afc-defensive-player-of-the-week) |  | 3806 | 3806 | supabase body | JAX story |
+| Pro Football Talk | 2026-12-23 | [Jets LB Kingsley Enagbare named the AFC special teams player of the week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-lb-kingsley-enagbare-named-the-afc-special-teams-player-of-the-week) |  | 3560 | 3560 | supabase body | NYJ story |
+| Pro Football Talk | 2026-12-23 | [With four FGs, Jason Myers wins NFC special teams player of the week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-four-fgs-jason-myers-wins-nfc-special-teams-player-of-the-week) |  | 3541 | 3541 | supabase body | SEA story |
+| Pro Football Talk | 2026-12-23 | [Ben Roethlisberger offers (jokingly, we think) to coach the Steelers](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-roethlisberger-offers-jokingly-we-think-to-coach-the-steelers) |  | 4506 | 4506 | supabase body | PIT story |
+| Pro Football Talk | 2026-12-23 | [Bucky Irving remains out of practice, Bucs hope he's back at facility soon](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-remains-out-of-practice-bucs-hope-hes-back-at-facility-soon) |  | 3835 | 3835 | supabase body | TB news |
+| Pro Football Talk | 2026-12-23 | [Aidan O'Connell, Raiders agree to three-year extension](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aidan-oconnell-raiders-agree-to-three-year-extension) |  | 3663 | 3663 | supabase body | LV news |
+| Pro Football Talk | 2026-12-23 | [Fred Warner, Mike Evans, Deebo Samuel among 49ers who won't practice on Wednesday](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fred-warner-mike-evans-deebo-samuel-among-49ers-who-wont-practice-on-wednesday) |  | 4371 | 4371 | supabase body | SF news |
 | Rotowire NFL | 2026-12-21 | [Kyren Williams: Finds end zone as No. 2 option in backfield](https://www.rotowire.com//football/player/kyren-williams-15807) |  | 14162 | 14162 | supabase body | LAR story |
 | Rotowire NFL | 2026-12-21 | [Jahmyr Gibbs: Racks up 152 yards, two TDs in return](https://www.rotowire.com//football/player/jahmyr-gibbs-16808) |  | 12977 | 12977 | supabase body | DET news |
 | Rotowire NFL | 2026-12-21 | [Jordan Addison: Rounds into form with 91 rec yards, TD](https://www.rotowire.com//football/player/jordan-addison-16895) |  | 13244 | 13244 | supabase body | MIN story |
@@ -150,15 +219,28 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Rotowire NFL | 2026-12-23 | [Samaje Perine: Limited Tuesday due to hip issue](https://www.rotowire.com//football/player/samaje-perine-11698) |  | 17265 | 17265 | supabase body | CIN story |
 | Rotowire NFL | 2026-12-23 | [Zach Charbonnet: Deemed DNP for Tuesday walkthrough](https://www.rotowire.com//football/player/zach-charbonnet-16897) |  | 13361 | 13361 | supabase body | SEA story |
 | Rotowire NFL | 2026-12-23 | [Davante Adams: Listed as limited Tuesday](https://www.rotowire.com//football/player/davante-adams-9455) |  | 24515 | 24515 | supabase body (TRUNCATED at 20,000) | LAR story |
+| Rotowire NFL | 2026-12-23 | [Malik Willis: Set to start Sunday's game](https://www.rotowire.com//football/player/malik-willis-15872) |  | 10769 | 10769 | supabase body | MIA news |
+| Rotowire NFL | 2026-12-23 | [Jaylen Wright: Set to log limited practice](https://www.rotowire.com//football/player/jaylen-wright-17800) |  | 11323 | 11323 | supabase body | MIA news |
+| Rotowire NFL | 2026-12-23 | [Jake Ferguson: Undergoes season-ending knee surgery](https://www.rotowire.com//football/player/jake-ferguson-15947) |  | 13140 | 13140 | supabase body | DAL news |
+| Rotowire NFL | 2026-12-23 | [Mike Evans: Not practicing Wednesday](https://www.rotowire.com//football/player/mike-evans-9253) |  | 25953 | 25953 | supabase body (TRUNCATED at 20,000) | SF story |
+| Rotowire NFL | 2026-12-23 | [TreVeyon Henderson: Missing from practice Wednesday](https://www.rotowire.com//football/player/treveyon-henderson-18517) |  | 10461 | 10461 | supabase body | NE news |
 
-## Week 15 recap (72)
+## Week 15 recap (84)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/chicago-bears-vs-buffalo-bills-prediction-pick-odds-nfl-week-15-december-19) | John Lanfranca | 9785 | 9433 | direct html | text mentions Week 15 2x vs Week 16 0x |
 | Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-predictions-week-15-picks-expert-best-bets) | Action Network Staff | 19523 | 18298 | direct html | text mentions Week 15 4x vs Week 16 0x |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/indianapolis-colts-vs-tennessee-titans-prediction-pick-odds-nfl-week-15-december-20) | Doug Kezirian | 8308 | 7912 | direct html | text mentions Week 15 4x vs Week 16 0x |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/baltimore-ravens-vs-pittsburgh-steelers-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 8789 | 8323 | direct html | text mentions Week 15 3x vs Week 16 0x |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/atlanta-falcons-vs-washington-commanders-prediction-pick-odds-nfl-week-15-december-20) | Evan Abrams | 8135 | 7756 | direct html | text mentions Week 15 4x vs Week 16 0x |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/cincinnati-bengals-vs-carolina-panthers-prediction-pick-odds-nfl-week-15-december-20) | Evan Abrams | 8358 | 7943 | direct html | text mentions Week 15 3x vs Week 16 0x |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/new-orleans-saints-vs-tampa-bay-buccaneers-prediction-pick-odds-nfl-week-15-december-20) | John Lanfranca | 9412 | 9115 | direct html | text mentions Week 15 4x vs Week 16 0x |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/denver-broncos-vs-las-vegas-raiders-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 9006 | 8576 | direct html | text mentions Week 15 2x vs Week 16 0x |
 | Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/chiefs-vs-patriots-odds-picks-parlay-for-monday-night-football) | Frank Ammirante | 6004 | 5645 | direct html | text mentions Week 15 3x vs Week 16 1x |
 | Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2027-super-bowl-odds-49ers-lead-super-bowl-lxi-polymarket-prices-post-week-15-update) | Logan Martinez | 17815 | 16977 | direct html | text mentions Week 15 3x vs Week 16 0x |
 | Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2027-nfl-mvp-odds-brock-purdy-leads-polymarket-prices-post-week-15-update) | Logan Martinez | 15054 | 14217 | direct html | text mentions Week 15 2x vs Week 16 0x |
+| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/news/kalshi-nfl-power-rankings-week-16-playoff-predictions) | Ian Undery | 7749 | 7488 | direct html | text mentions Week 15 4x vs Week 16 2x |
 | BettingPros | 2026-12-21 | [Best NFL Player Props: Monday Night Football (Patriots vs. Chiefs)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-patriots-vs-chiefs-week-15-2026/) |  | 5538 | 3430 | r.jina.ai markdown | title names a Week 15 matchup |
 | BettingPros | 2026-12-21 | [Patriots vs. Chiefs: NFL Monday Night Football Same Game Parlay](https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-same-game-parlay-week-15-2026/) |  | 8053 | 5839 | r.jina.ai markdown | title names a Week 15 matchup |
 | BettingPros | 2026-12-21 | [NFL Monday Night Football Anytime & First TD Scorers: Patriots vs. Chiefs](https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-anytime-first-td-scorers-week-15-2026/) |  | 8390 | 6815 | r.jina.ai markdown | title names a Week 15 matchup |
@@ -180,6 +262,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | ESPN NFL | 2026-12-22 | [DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race](https://www.espn.com/video/clip/_/id/50854866/devito-pats-storm-back-stun-chiefs-stay-afc-playoff-race) |  | 2266 | 2266 | supabase body | title names a Week 15 matchup |
 | ESPN NFL | 2026-12-22 | [Patriots beat the Chiefs 23-20 on DeVito-to-Henry TD pass with 8 seconds left in wild come](http://www.espn.com/nfl/recap?gameId=401873139) |  | 4930 | 4930 | supabase body | title names a Week 15 matchup |
 | ESPN NFL | 2026-12-22 | [Patriots shock Chiefs with late TD, improve playoff chances](https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf) |  | 9467 | 9467 | supabase body | title names a Week 15 matchup |
+| ESPN NFL | 2026-12-23 | [Chuba Hubbard stars in week 15 with fifth 2+ touchdown game in six](https://www.espn.com/espn/story/_/id/50865356/chuba-hubbard-stars-week-15-fifth-2+-touchdown-game-six) |  | 9634 | 9634 | supabase body | title names Week 15 |
 | PFF | 2026-12-20 | [NFL scores and recaps for every Week 15 game](https://www.pff.com/news/nfl-scores-and-recaps-for-every-week-15-game-3/) |  | 12738 | 2840 | r.jina.ai markdown | title names Week 15 |
 | PFF | 2026-12-20 | [NFL Week 15 Recap: Detroit Lions 27, Minnesota Vikings 24](https://www.pff.com/news/nfl-week-15-recap-detroit-lions-27-minnesota-vikings-24/) |  | 7003 | 1263 | r.jina.ai markdown | title names Week 15 |
 | PFF | 2026-12-21 | [Jacksonville Jaguars’ retooled defense fuels division-clinching win over Houston Texans, l](https://www.pff.com/news/jacksonville-jaguars-retooled-defense-fuels-division-clinching-win-over-houston-texans-late-season-run/) |  | 16047 | 8435 | r.jina.ai markdown | title names a Week 15 matchup |
@@ -190,6 +273,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | PFF | 2026-12-22 | [NFL Week 15 Recap: New England Patriots 23, Kansas City Chiefs 20](https://www.pff.com/news/nfl-week-15-recap-new-england-patriots-23-kansas-city-chiefs-20/) |  | 7065 | 1287 | r.jina.ai markdown | title names Week 15 |
 | PFF | 2026-12-22 | [Grading all 32 NFL first-round rookies after Week 15](https://www.pff.com/news/grading-all-32-nfl-first-round-rookies-after-week-15/) |  | 31224 | 17440 | r.jina.ai markdown | title names Week 15 |
 | PFF | 2026-12-22 | [Rams superstar Myles Garrett assembling most dominant pass-rushing season in PFF history](https://www.pff.com/news/rams-superstar-myles-garrett-assembling-most-dominant-pass-rushing-season-in-pff-history/) |  | 15012 | 8589 | r.jina.ai markdown | text mentions Week 15 3x vs Week 16 0x |
+| PFF | 2026-12-22 | [NFL Week 15 statistical review: New England Patriots vs. Kansas City Chiefs](https://www.pff.com/news/nfl-week-15-statistical-review-new-england-patriots-vs-kansas-city-chiefs/) |  | 8254 | 1789 | r.jina.ai markdown | title names Week 15 |
 | PFF | 2026-12-22 | [Offensive Line Spotlight: John Michael Schmitz Jr. makes the most of his second chance in ](https://www.pff.com/news/nfl-offensive-line-spotlight-john-michael-schmitz/) |  | 12973 | 5785 | r.jina.ai markdown | text mentions Week 15 6x vs Week 16 0x |
 | Pro Football Talk | 2026-12-21 | [Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. ](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-patriots-qb-tommy-devito-wr-demario-douglas-officially-active-vs-chiefs) |  | 3902 | 3902 | supabase body | title names a Week 15 matchup |
 | Pro Football Talk | 2026-12-22 | [Monday Night Football: Tommy DeVito, Patriots pull out dramatic 23-20 win over Chiefs](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-tommy-devito-patriots-pull-out-dramatic-23-20-win-over-chiefs) |  | 5374 | 5374 | supabase body | title names a Week 15 matchup |
@@ -207,6 +291,7 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Pro Football Talk | 2026-12-22 | [Bo Nix has eight game-winning drives this season, tied for the most in NFL history](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-has-eight-game-winning-drives-this-season-tied-for-the-most-in-nfl-history) |  | 4566 | 4566 | supabase body | text mentions Week 15 2x vs Week 16 0x |
 | Pro Football Talk | 2026-12-22 | [Cowboys-Rams draws much larger audience for CBS than Bears-Bills](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rams-draws-much-larger-audience-for-cbs-than-bears-bills) |  | 4310 | 4310 | supabase body | title names a Week 15 matchup |
 | Pro Football Talk | 2026-12-23 | [Tommy DeVito's father: Message to "tone it done" came from me](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devitos-father-message-to-tone-it-done-came-from-me) |  | 5662 | 5662 | supabase body | text mentions Week 15 2x vs Week 16 0x |
+| Pro Football Talk | 2026-12-23 | [Kirk Cousins, Andre Cisco and Josh Downs on pace to play 18 games this season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-andre-cisco-and-josh-downs-on-pace-to-play-18-games-this-season) |  | 4762 | 4762 | supabase body | text mentions Week 15 2x vs Week 16 0x |
 | Rotowire NFL | 2026-12-21 | [Dak Prescott: Sneaks in three TDs in Sunday's loss](https://www.rotowire.com//football/player/dak-prescott-11008) |  | 22937 | 22937 | supabase body (TRUNCATED at 20,000) | text mentions Week 15 2x vs Week 16 0x |
 | Rotowire NFL | 2026-12-21 | [Blake Corum: Tramples Dallas in Week 15 win](https://www.rotowire.com//football/player/blake-corum-17690) |  | 11946 | 11946 | supabase body | title names Week 15 |
 | Rotowire NFL | 2026-12-21 | [Reggie Virgil: Tallies another TD in Week 15](https://www.rotowire.com//football/player/reggie-virgil-19445) |  | 8740 | 8740 | supabase body | title names Week 15 |
@@ -227,11 +312,16 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Rotowire NFL | 2026-12-22 | [Tommy DeVito: Leads momentous comeback win](https://www.rotowire.com//football/player/tommy-devito-16797) |  | 9412 | 9412 | supabase body | text mentions Week 15 8x vs Week 16 0x |
 | Rotowire NFL | 2026-12-22 | [Mack Hollins: Notches five catches in Week 15](https://www.rotowire.com//football/player/mack-hollins-11861) |  | 14391 | 14391 | supabase body | title names Week 15 |
 | Rotowire NFL | 2026-12-22 | [Drake Maye: Could be back for Week 18](https://www.rotowire.com//football/player/drake-maye-17673) |  | 11220 | 11220 | supabase body | text mentions Week 15 8x vs Week 16 0x |
+| Twitter/X Bookmarks (Personal) | 2026-12-21 | [[1/6] Patriots vs. Chiefs on Monday Night Football has 20+ mph Arrowhead winds and 3 mispr](https://x.com/dyna_ryan/status/2135065834493972905) |  | 2081 | 0 | tweet text (title + summary) | title names a Week 15 matchup |
 
-## General / evergreen (21)
+## General / evergreen (39)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
+| Action Network | 2026-12-19 | [Right Arrow](https://www.actionnetwork.com/nfl/seattle-seahawks-vs-philadelphia-eagles-prediction-pick-odds-nfl-week-15-december-19) | Doug Kezirian | 9091 | 8646 | direct html | no Week 16 game named |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/bears-vs-bills-picks-props-odds-predictions-for-week-15-dec-19) | Action Network Staff | 12762 | 12275 | direct html | no Week 16 game named |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/cleveland-browns-vs-new-york-giants-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 9624 | 9172 | direct html | no Week 16 game named |
+| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/new-york-jets-vs-arizona-cardinals-prediction-pick-odds-nfl-week-15-december-20) | Doug Ziefel | 9126 | 8750 | direct html | no Week 16 game named |
 | Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/the-nfl-naughty-or-nice-list-which-players-and-teams-get-fined-and-flagged-the-most) | Ben Mendelowitz | 12317 | 11414 | direct html | no Week 16 game named |
 | Action Network | 2026-12-21 | [Better Collective Logo](https://www.actionnetwork.com/cards/nfl-playoff-odds-week-15-shedeur-sanders-browns) |  | 1731 | 0 | direct html | no Week 16 game named |
 | Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/ncaaf/arch-manning-2027-nfl-draft-declare) | Ian Undery | 7354 | 7155 | direct html | no Week 16 game named |
@@ -248,13 +338,28 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | ESPN NFL | 2026-12-22 | [Steve Smith Sr. believes Pickens needs to leave Dallas](https://www.espn.com/video/clip/_/id/50857826/steve-smith-sr-believes-pickens-needs-leave-dallas) |  | 2255 | 2255 | supabase body | no Week 16 game named |
 | ESPN NFL | 2026-12-22 | [Stephen A Smith: Mahomes is in a situation where he can no longer be the hero](https://www.espn.com/video/clip/_/id/50858313/mahomes-situation-where-no-longer-hero) |  | 2356 | 2356 | supabase body | TV/talk-show commentary |
 | ESPN NFL | 2026-12-22 | [Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs](https://www.espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs) |  | 2251 | 2251 | supabase body | no Week 16 game named |
+| ESPN NFL | 2026-12-23 | [Fantasy football matchup ranks: Tucker in favorable spot; Corum faces tough test](https://www.espn.com/fantasy/football/story/_/id/50861209/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te) |  | 9990 | 9990 | supabase body | fantasy/general topic |
+| ESPN NFL | 2026-12-23 | [Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills](https://www.espn.com/video/clip/_/id/50867119/why-stephen-dismiss-mahomes-chiefs-comes-bills) |  | 2242 | 2242 | supabase body | TV/talk-show commentary |
+| ESPN NFL | 2026-12-23 | [Can fantasy managers bench Bryce Young despite hot stretch?](https://www.espn.com/video/clip/_/id/50867122/can-fantasy-managers-bench-bryce-young-hot-stretch) |  | 2220 | 2220 | supabase body | fantasy/general topic |
+| ESPN NFL | 2026-12-23 | [Why Mike Clay is staying away from Patrick Mahomes in fantasy this week](https://www.espn.com/video/clip/_/id/50867127/why-mike-clay-staying-away-patrick-mahomes-fantasy-week) |  | 2255 | 2255 | supabase body | fantasy/general topic |
+| ESPN NFL | 2026-12-23 | [Stephen A.: Cowboys' shortcomings are Jerry Jones' fault](https://www.espn.com/video/clip/_/id/50867278/cowboys-shortcomings-jerry-jones-fault) |  | 2209 | 2209 | supabase body | TV/talk-show commentary |
+| ESPN NFL | 2026-12-23 | [J.J. Watt reveals the problem with the Chiefs to McAfee](https://www.espn.com/video/clip/_/id/50867743/jj-watt-reveals-problem-chiefs-mcafee) |  | 2203 | 2203 | supabase body | TV/talk-show commentary |
+| ESPN NFL | 2026-12-23 | [Why Joe Buck cannot wait to watch Charlie Becker in the NFL](https://www.espn.com/video/clip/_/id/50868032/why-joe-buck-cannot-wait-watch-charlie-becker-nfl) |  | 2217 | 2217 | supabase body | no Week 16 game named |
+| ESPN NFL | 2026-12-23 | [Should fantasy managers bench Bryce Young despite hot stretch?](https://www.espn.com/video/clip/_/id/50867122/should-fantasy-managers-bench-bryce-young-hot-stretch) |  | 2226 | 2226 | supabase body | fantasy/general topic |
 | Pro Football Talk | 2026-12-21 | [Dan Quinn explains late timeout that set up Falcons' game-winning touchdown](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-explains-late-timeout-that-set-up-falcons-game-winning-touchdown) |  | 4452 | 4452 | supabase body | no Week 16 game named |
 | Pro Football Talk | 2026-12-21 | [Jeff Hafley: I don't think it's fair to ask players about tanking for a higher draft pick ](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeff-hafley-i-dont-think-its-fair-to-ask-players-about-tanking-for-a-higher-draft-pick) |  | 69693 | 4868 | r.jina.ai markdown | fantasy/general topic |
 | Pro Football Talk | 2026-12-21 | [LSU S Ty Benefield declares for the NFL Draft](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lsu-s-ty-benefield-declares-for-the-nfl-draft) |  | 3473 | 3473 | supabase body | fantasy/general topic |
+| Pro Football Talk | 2026-12-23 | [Joe Milton's high-ankle sprain will sideline him for the rest of the season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-miltons-high-ankle-sprain-will-sideline-him-for-the-rest-of-the-season) |  | 3641 | 3641 | supabase body | no Week 16 game named |
+| Pro Football Talk | 2026-12-23 | [Steelers sign Cooper Rush to practice squad, Dean Lowry to 53-man roster](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-cooper-rush-to-practice-squad-dean-lowry-to-53-man-roster) |  | 3860 | 3860 | supabase body | no Week 16 game named |
 | Rotowire NFL | 2026-12-21 | [Justin Jefferson: Scores second TD since Cousins' return](https://www.rotowire.com//football/player/justin-jefferson-14509) |  | 16938 | 16938 | supabase body | no Week 16 game named |
 | Rotowire NFL | 2026-12-22 | [DeVonta Smith: Estimated as full participant](https://www.rotowire.com//football/player/devonta-smith-15406) |  | 14921 | 14921 | supabase body | no Week 16 game named |
+| Rotowire NFL | 2026-12-23 | [Ollie Gordon: To be limited in Wednesday's practice](https://www.rotowire.com//football/player/ollie-gordon-18450) |  | 10300 | 10300 | supabase body | no Week 16 game named |
+| Rotowire NFL | 2026-12-23 | [Deebo Samuel: No practice Wednesday](https://www.rotowire.com//football/player/deebo-samuel-13429) |  | 18500 | 18500 | supabase body | no Week 16 game named |
+| Sharp Football | 2026-12-23 | [Best NFL Betting Sites in 2026: Ranking the Top Football Sportsbooks](https://www.sharpfootballanalysis.com/sportsbook/nfl-betting-sites/) |  | 59977 | 50866 | r.jina.ai markdown | no Week 16 game named |
+| Twitter/X Bookmarks (Personal) | 2026-12-22 | [#GBvsCHI officiating crew cheat sheet ](https://x.com/nflrefstats1/status/2135494544179466458) |  | 2385 | 0 | tweet text (title + summary) | no Week 16 game named |
 
-## Out of window (0)
+## Out of window (1)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
+| Twitter/X Bookmarks (Personal) | 2026-12-19 | [⚠️ NFL Injury News & Notes ⚠️](https://x.com/Fantasy4Casts/status/2134113336522362904) |  | 5820 | 0 | tweet text (title + summary) | published 2026-12-19 (window starts 2026-12-21) |
