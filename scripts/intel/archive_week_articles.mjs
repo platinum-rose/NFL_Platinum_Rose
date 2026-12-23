@@ -51,7 +51,8 @@ function jina(url) {
 function direct(url) {
   let html;
   try { html = execFileSync('curl', ['-sS', '-L', '-m', '45', '-A', UA, '-H', 'Accept: text/html', url], { maxBuffer: 40 * 1024 * 1024 }).toString('utf8'); } catch { return null; }
-  const title = (html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '';
+  // og:title or the <head> title only: inline SVG icons carry their own <title> ("Right Arrow") and used to win here.
+  const title = (html.match(/<meta[^>]+property=["']og:title["'][^>]*content=["']([^"']+)/i) || (html.split(/<\/head>/i)[0] || '').match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '';
   let body = (html.match(/<article[\s\S]*?<\/article>/i) || html.match(/<main[\s\S]*?<\/main>/i) || [html])[0];
   body = body.replace(/<(script|style|nav|header|footer|aside|form|svg|noscript)[^>]*>[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<h([1-4])[^>]*>/gi, (m, n) => '\n\n' + '#'.repeat(Number(n)) + ' ').replace(/<\/h[1-4]>/gi, '\n')

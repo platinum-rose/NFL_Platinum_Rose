@@ -2,14 +2,14 @@
 
 Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `scripts/intel/archive_week_articles.mjs`; classified by `scripts/intel/classify_week_articles.py`. Window starts Mon 2026-12-21 04:00 UTC. "SB chars" is what Supabase holds; 20,000 means the stored body was cut off. Only Week 16 previews and team news feed the report; recaps, general and out-of-window articles are kept for reference.
 
-**322 articles:** Week 16 preview / picks 113 · Team news 85 · Week 15 recap 84 · General / evergreen 39 · Out of window 1
+**322 articles:** Week 16 preview / picks 110 · Team news 86 · Week 15 recap 90 · General / evergreen 35 · Out of window 1
 
 | Source | Week 16 preview / picks | Team news | Week 15 recap | General / evergreen | Out of window | Total |
 |---|---|---|---|---|---|---|
 | ESPN NFL | 60 | 24 | 18 | 18 | 0 | 120 |
 | Pro Football Talk | 12 | 30 | 17 | 5 | 0 | 64 |
 | Rotowire NFL | 7 | 30 | 20 | 4 | 0 | 61 |
-| Action Network | 11 | 0 | 12 | 8 | 0 | 31 |
+| Action Network | 8 | 1 | 18 | 4 | 0 | 31 |
 | Sharp Football | 14 | 0 | 0 | 1 | 0 | 15 |
 | PFF | 2 | 1 | 12 | 0 | 0 | 15 |
 | VSiN | 6 | 0 | 0 | 0 | 0 | 6 |
@@ -17,21 +17,18 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Twitter/X Bookmarks (Personal) | 0 | 0 | 1 | 1 | 1 | 3 |
 | Walter Football | 1 | 0 | 0 | 0 | 0 | 1 |
 
-## Week 16 preview / picks (113)
+## Week 16 preview / picks (110)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
-| Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/patriots-vs-chiefs-anytime-touchdown-props-for-nfl-monday-night-football) | Gilles Gallant | 5366 | 5155 | direct html | text mentions Week 16 1x vs Week 15 1x |
-| Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/new-england-patriots-vs-kansas-city-chiefs-prediction-pick-odds-nfl-monday-night-football-december-21) | Stuckey | 9494 | 8552 | direct html | text mentions Week 16 1x vs Week 15 0x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2026-live-nfl-quarterback-power-rankings-every-qbs-value-against-the-spread) | Sean Koerner | 4195 | 3773 | direct html | text mentions Week 16 3x vs Week 15 0x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2026-nfl-contract-incentives-milestones-tracker-player-props-odds) | Evan Abrams | 4498 | 4369 | direct html | text mentions Week 16 3x vs Week 15 1x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2026-nfl-contract-incentives-milestones-tracker) | Evan Abrams | 18007 | 17549 | direct html | text mentions Week 16 3x vs Week 15 1x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/bookbias-nfl-public-betting-database-qbs-coaches-teams) | Evan Abrams | 4093 | 3832 | direct html | text mentions Week 16 3x vs Week 15 0x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-betting-primer-trends-stats-systems-for-every-game) | Evan Abrams | 4297 | 4125 | direct html | text mentions Week 16 5x vs Week 15 0x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-machine-live-td-odds-trends-and-more) | Gilles Gallant | 4916 | 4457 | direct html | text mentions Week 16 4x vs Week 15 0x |
-| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/nfl/fanatics-fair-play-brings-holiday-sack-full-of-payouts) | Andrew Caley | 4584 | 4399 | direct html | text mentions Week 16 3x vs Week 15 0x |
-| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-power-rankings-week-16-buffalo-bills-rise-as-luckiest) | Nick Giffen | 3577 | 3451 | direct html | text mentions Week 16 6x vs Week 15 1x |
-| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-week-16-luck-rankings-picks-3-luck-based-games-to-consider) | Nick Giffen | 2968 | 2850 | direct html | text mentions Week 16 5x vs Week 15 0x |
+| Action Network | 2026-12-22 | [2026 NFL Contract Incentives & Milestones Tracker: Player Props & Odds](https://www.actionnetwork.com/nfl/2026-nfl-contract-incentives-milestones-tracker-player-props-odds) | Evan Abrams | 4498 | 4369 | direct html | text mentions Week 16 3x vs Week 15 1x |
+| Action Network | 2026-12-22 | [2026 NFL Contract Incentives & Milestones Tracker](https://www.actionnetwork.com/nfl/2026-nfl-contract-incentives-milestones-tracker) | Evan Abrams | 18007 | 17549 | direct html | text mentions Week 16 3x vs Week 15 1x |
+| Action Network | 2026-12-22 | [BookBias: The NFL Public Betting Database for QBs, Coaches & Teams](https://www.actionnetwork.com/nfl/bookbias-nfl-public-betting-database-qbs-coaches-teams) | Evan Abrams | 4093 | 3832 | direct html | text mentions Week 16 3x vs Week 15 0x |
+| Action Network | 2026-12-22 | [NFL Betting Primer: Trends, Stats, Systems for Every Game](https://www.actionnetwork.com/nfl/nfl-betting-primer-trends-stats-systems-for-every-game) | Evan Abrams | 4297 | 4125 | direct html | text mentions Week 16 5x vs Week 15 0x |
+| Action Network | 2026-12-22 | [NFL Anytime Touchdown Machine: Live TD Odds, Trends and More](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-machine-live-td-odds-trends-and-more) | Gilles Gallant | 4916 | 4457 | direct html | text mentions Week 16 4x vs Week 15 0x |
+| Action Network | 2026-12-23 | [Fanatics Fair Play Brings Holiday Sack Full of Payouts](https://www.actionnetwork.com/nfl/fanatics-fair-play-brings-holiday-sack-full-of-payouts) | Andrew Caley | 4584 | 4399 | direct html | text mentions Week 16 3x vs Week 15 0x |
+| Action Network | 2026-12-23 | [NFL Power Rankings Week 16: Bills Rise to the Top as Luckiest](https://www.actionnetwork.com/nfl/nfl-power-rankings-week-16-buffalo-bills-rise-as-luckiest) | Nick Giffen | 3577 | 3451 | direct html | title names Week 16 |
+| Action Network | 2026-12-23 | [NFL Week 16 Luck Rankings Picks: 3 Luck-Based Games to Consider](https://www.actionnetwork.com/nfl/nfl-week-16-luck-rankings-picks-3-luck-based-games-to-consider) | Nick Giffen | 2968 | 2850 | direct html | title names Week 16 |
 | ESPN NFL | 2026-12-21 | [Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills](https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals) |  | 9157 | 9157 | supabase body | title names Week 16 |
 | ESPN NFL | 2026-12-21 | [What happened to the Raiders' offense in the 4th quarter against Denver?](https://www.espn.com/nfl/story/_/id/50848644/las-vegas-raiders-broncos-mendoza-offense-fall-short) |  | 6315 | 6315 | supabase body | text mentions Week 16 3x vs Week 15 3x |
 | ESPN NFL | 2026-12-21 | [Early bets for Week 16: 3 favorites to take before lines move](https://www.espn.com/espn/betting/story/_/id/50845526/nfl-week-16-betting-odds-props-early-picks-predictions) |  | 4253 | 4253 | supabase body | title names Week 16 |
@@ -135,10 +132,11 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | VSiN | 2026-12-23 | [Packers vs. Bears Predictions: Week 16 Christmas Day odds, picks, and player props](https://vsin.com/nfl/packers-vs-bears-predictions-week-16-christmas-day-odds-picks-and-player-props/) | The Books | 11961 | 14307 | r.jina.ai markdown | title names Week 16 |
 | Walter Football | 2026-12-22 | [NFL Picks Against the Spread: Week 16, 2026 - Early Games](http://walterfootball.com/nflpicks2026_16early.php) |  | 17688 | 3300 | r.jina.ai markdown | title names Week 16 |
 
-## Team news (85)
+## Team news (86)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
+| Action Network | 2026-12-21 | [NFL Playoff Odds: Browns Slide After Sanders’ Three Turnovers](https://www.actionnetwork.com/cards/nfl-playoff-odds-week-15-shedeur-sanders-browns) |  | 1731 | 0 | direct html | CLE story |
 | ESPN NFL | 2026-12-21 | [Lions' Amon-Ra St. Brown ruled out in second half with ribs injury](https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings) |  | 5366 | 5366 | supabase body | DET news |
 | ESPN NFL | 2026-12-21 | [Should fantasy managers officially be out on Jayden Daniels?](https://www.espn.com/video/clip/_/id/50849269/should-fantasy-managers-officially-jayden-daniels) |  | 2192 | 2192 | supabase body | WAS news |
 | ESPN NFL | 2026-12-21 | [Sources: Jaguars' Van Lanen has fractured ankle, hopes to return in playoffs](https://www.espn.com/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle) |  | 4542 | 4542 | supabase body | JAX news |
@@ -225,22 +223,28 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Rotowire NFL | 2026-12-23 | [Mike Evans: Not practicing Wednesday](https://www.rotowire.com//football/player/mike-evans-9253) |  | 25953 | 25953 | supabase body (TRUNCATED at 20,000) | SF story |
 | Rotowire NFL | 2026-12-23 | [TreVeyon Henderson: Missing from practice Wednesday](https://www.rotowire.com//football/player/treveyon-henderson-18517) |  | 10461 | 10461 | supabase body | NE news |
 
-## Week 15 recap (84)
+## Week 15 recap (90)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/chicago-bears-vs-buffalo-bills-prediction-pick-odds-nfl-week-15-december-19) | John Lanfranca | 9785 | 9433 | direct html | text mentions Week 15 2x vs Week 16 0x |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/nfl-predictions-week-15-picks-expert-best-bets) | Action Network Staff | 19523 | 18298 | direct html | text mentions Week 15 4x vs Week 16 0x |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/indianapolis-colts-vs-tennessee-titans-prediction-pick-odds-nfl-week-15-december-20) | Doug Kezirian | 8308 | 7912 | direct html | text mentions Week 15 4x vs Week 16 0x |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/baltimore-ravens-vs-pittsburgh-steelers-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 8789 | 8323 | direct html | text mentions Week 15 3x vs Week 16 0x |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/atlanta-falcons-vs-washington-commanders-prediction-pick-odds-nfl-week-15-december-20) | Evan Abrams | 8135 | 7756 | direct html | text mentions Week 15 4x vs Week 16 0x |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/cincinnati-bengals-vs-carolina-panthers-prediction-pick-odds-nfl-week-15-december-20) | Evan Abrams | 8358 | 7943 | direct html | text mentions Week 15 3x vs Week 16 0x |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/new-orleans-saints-vs-tampa-bay-buccaneers-prediction-pick-odds-nfl-week-15-december-20) | John Lanfranca | 9412 | 9115 | direct html | text mentions Week 15 4x vs Week 16 0x |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/denver-broncos-vs-las-vegas-raiders-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 9006 | 8576 | direct html | text mentions Week 15 2x vs Week 16 0x |
-| Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/chiefs-vs-patriots-odds-picks-parlay-for-monday-night-football) | Frank Ammirante | 6004 | 5645 | direct html | text mentions Week 15 3x vs Week 16 1x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2027-super-bowl-odds-49ers-lead-super-bowl-lxi-polymarket-prices-post-week-15-update) | Logan Martinez | 17815 | 16977 | direct html | text mentions Week 15 3x vs Week 16 0x |
-| Action Network | 2026-12-22 | [Right Arrow](https://www.actionnetwork.com/nfl/2027-nfl-mvp-odds-brock-purdy-leads-polymarket-prices-post-week-15-update) | Logan Martinez | 15054 | 14217 | direct html | text mentions Week 15 2x vs Week 16 0x |
-| Action Network | 2026-12-23 | [Right Arrow](https://www.actionnetwork.com/news/kalshi-nfl-power-rankings-week-16-playoff-predictions) | Ian Undery | 7749 | 7488 | direct html | text mentions Week 15 4x vs Week 16 2x |
+| Action Network | 2026-12-19 | [Seahawks vs Eagles Predictions, Odds, Picks, NFL Inactives](https://www.actionnetwork.com/nfl/seattle-seahawks-vs-philadelphia-eagles-prediction-pick-odds-nfl-week-15-december-19) | Doug Kezirian | 9091 | 8646 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-20 | [Bears vs Bills Predictions, Odds, Picks, Week 15 NFL Inactives](https://www.actionnetwork.com/nfl/chicago-bears-vs-buffalo-bills-prediction-pick-odds-nfl-week-15-december-19) | John Lanfranca | 9785 | 9433 | direct html | title names Week 15 |
+| Action Network | 2026-12-20 | [Bears vs Bills Props, Same-Game Parlay Picks, Predictions, Odds](https://www.actionnetwork.com/nfl/bears-vs-bills-picks-props-odds-predictions-for-week-15-dec-19) | Action Network Staff | 12762 | 12275 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-20 | [NFL Predictions, Week 15 Picks: Spread Bet for Monday Night Football](https://www.actionnetwork.com/nfl/nfl-predictions-week-15-picks-expert-best-bets) | Action Network Staff | 19523 | 18298 | direct html | title names Week 15 |
+| Action Network | 2026-12-20 | [Browns vs Giants Predictions, Odds, Picks, Inactives](https://www.actionnetwork.com/nfl/cleveland-browns-vs-new-york-giants-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 9624 | 9172 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-20 | [Colts vs Titans Prediction, Picks, NFL Week 15 Odds](https://www.actionnetwork.com/nfl/indianapolis-colts-vs-tennessee-titans-prediction-pick-odds-nfl-week-15-december-20) | Doug Kezirian | 8308 | 7912 | direct html | title names Week 15 |
+| Action Network | 2026-12-20 | [Ravens vs Steelers Predictions, Odds, Spread Pick, Week 15 Inactives](https://www.actionnetwork.com/nfl/baltimore-ravens-vs-pittsburgh-steelers-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 8789 | 8323 | direct html | title names Week 15 |
+| Action Network | 2026-12-20 | [Commanders vs Falcons Prediction, Picks, NFL Week 15 Odds](https://www.actionnetwork.com/nfl/atlanta-falcons-vs-washington-commanders-prediction-pick-odds-nfl-week-15-december-20) | Evan Abrams | 8135 | 7756 | direct html | title names Week 15 |
+| Action Network | 2026-12-20 | [Bengals vs Panthers Predictions, Odds, Week 15 Picks, NFL Inactives](https://www.actionnetwork.com/nfl/cincinnati-bengals-vs-carolina-panthers-prediction-pick-odds-nfl-week-15-december-20) | Evan Abrams | 8358 | 7943 | direct html | title names Week 15 |
+| Action Network | 2026-12-20 | [Buccaneers vs Saints Prediction, Picks, NFL Week 15 Odds](https://www.actionnetwork.com/nfl/new-orleans-saints-vs-tampa-bay-buccaneers-prediction-pick-odds-nfl-week-15-december-20) | John Lanfranca | 9412 | 9115 | direct html | title names Week 15 |
+| Action Network | 2026-12-20 | [Jets vs Cardinals Prediction, Odds, Picks, NFL Inactives](https://www.actionnetwork.com/nfl/new-york-jets-vs-arizona-cardinals-prediction-pick-odds-nfl-week-15-december-20) | Doug Ziefel | 9126 | 8750 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-20 | [Broncos vs Raiders Prediction, Odds, Spread Pick, Week 15 Inactives](https://www.actionnetwork.com/nfl/denver-broncos-vs-las-vegas-raiders-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 9006 | 8576 | direct html | title names Week 15 |
+| Action Network | 2026-12-21 | [Chiefs vs Patriots Odds, Picks, Parlay for Monday Night Football](https://www.actionnetwork.com/nfl/chiefs-vs-patriots-odds-picks-parlay-for-monday-night-football) | Frank Ammirante | 6004 | 5645 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-21 | [Patriots vs Chiefs Anytime Touchdown Props for NFL Monday Night Football](https://www.actionnetwork.com/nfl/patriots-vs-chiefs-anytime-touchdown-props-for-nfl-monday-night-football) | Gilles Gallant | 5366 | 5155 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-21 | [Patriots vs Chiefs Props, Monday Night Football Parlay Picks, Predictions, Odds](https://www.actionnetwork.com/nfl/patriots-vs-chiefs-picks-props-odds-predictions-monday-night-football-dec-21) | Action Network Staff | 14342 | 13665 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-21 | [Patriots vs Chiefs Prediction, Pick Odds for NFL Monday Night Football on December 21](https://www.actionnetwork.com/nfl/new-england-patriots-vs-kansas-city-chiefs-prediction-pick-odds-nfl-monday-night-football-december-21) | Stuckey | 9494 | 8552 | direct html | title names a Week 15 matchup |
+| Action Network | 2026-12-22 | [2027 Super Bowl Odds: 49ers Lead Super Bowl LXI Prices at 32% on Polymarket (Post-Week 15 ](https://www.actionnetwork.com/nfl/2027-super-bowl-odds-49ers-lead-super-bowl-lxi-polymarket-prices-post-week-15-update) | Logan Martinez | 17815 | 16977 | direct html | title names Week 15 |
+| Action Network | 2026-12-22 | [2027 NFL MVP Odds: Brock Purdy Extends Lead to 84% on Polymarket (Post-Week 15 Update)](https://www.actionnetwork.com/nfl/2027-nfl-mvp-odds-brock-purdy-leads-polymarket-prices-post-week-15-update) | Logan Martinez | 15054 | 14217 | direct html | title names Week 15 |
 | BettingPros | 2026-12-21 | [Best NFL Player Props: Monday Night Football (Patriots vs. Chiefs)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-patriots-vs-chiefs-week-15-2026/) |  | 5538 | 3430 | r.jina.ai markdown | title names a Week 15 matchup |
 | BettingPros | 2026-12-21 | [Patriots vs. Chiefs: NFL Monday Night Football Same Game Parlay](https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-same-game-parlay-week-15-2026/) |  | 8053 | 5839 | r.jina.ai markdown | title names a Week 15 matchup |
 | BettingPros | 2026-12-21 | [NFL Monday Night Football Anytime & First TD Scorers: Patriots vs. Chiefs](https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-anytime-first-td-scorers-week-15-2026/) |  | 8390 | 6815 | r.jina.ai markdown | title names a Week 15 matchup |
@@ -314,18 +318,14 @@ Full text saved locally (gitignored) under `data/intel/articles/2026-w16/` by `s
 | Rotowire NFL | 2026-12-22 | [Drake Maye: Could be back for Week 18](https://www.rotowire.com//football/player/drake-maye-17673) |  | 11220 | 11220 | supabase body | text mentions Week 15 8x vs Week 16 0x |
 | Twitter/X Bookmarks (Personal) | 2026-12-21 | [[1/6] Patriots vs. Chiefs on Monday Night Football has 20+ mph Arrowhead winds and 3 mispr](https://x.com/dyna_ryan/status/2135065834493972905) |  | 2081 | 0 | tweet text (title + summary) | title names a Week 15 matchup |
 
-## General / evergreen (39)
+## General / evergreen (35)
 
 | Source | Published | Title | Author | Local chars | SB chars | Via | Why this class |
 |---|---|---|---|---|---|---|---|
-| Action Network | 2026-12-19 | [Right Arrow](https://www.actionnetwork.com/nfl/seattle-seahawks-vs-philadelphia-eagles-prediction-pick-odds-nfl-week-15-december-19) | Doug Kezirian | 9091 | 8646 | direct html | no Week 16 game named |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/bears-vs-bills-picks-props-odds-predictions-for-week-15-dec-19) | Action Network Staff | 12762 | 12275 | direct html | no Week 16 game named |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/cleveland-browns-vs-new-york-giants-prediction-pick-odds-nfl-week-15-december-20) | Stuckey | 9624 | 9172 | direct html | no Week 16 game named |
-| Action Network | 2026-12-20 | [Right Arrow](https://www.actionnetwork.com/nfl/new-york-jets-vs-arizona-cardinals-prediction-pick-odds-nfl-week-15-december-20) | Doug Ziefel | 9126 | 8750 | direct html | no Week 16 game named |
-| Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/the-nfl-naughty-or-nice-list-which-players-and-teams-get-fined-and-flagged-the-most) | Ben Mendelowitz | 12317 | 11414 | direct html | no Week 16 game named |
-| Action Network | 2026-12-21 | [Better Collective Logo](https://www.actionnetwork.com/cards/nfl-playoff-odds-week-15-shedeur-sanders-browns) |  | 1731 | 0 | direct html | no Week 16 game named |
-| Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/ncaaf/arch-manning-2027-nfl-draft-declare) | Ian Undery | 7354 | 7155 | direct html | no Week 16 game named |
-| Action Network | 2026-12-21 | [Right Arrow](https://www.actionnetwork.com/nfl/patriots-vs-chiefs-picks-props-odds-predictions-monday-night-football-dec-21) | Action Network Staff | 14342 | 13665 | direct html | no Week 16 game named |
+| Action Network | 2026-12-21 | [The NFL Naughty or Nice List: Which Players and Teams Get Fined and Flagged the Most?](https://www.actionnetwork.com/nfl/the-nfl-naughty-or-nice-list-which-players-and-teams-get-fined-and-flagged-the-most) | Ben Mendelowitz | 12317 | 11414 | direct html | no Week 16 game named |
+| Action Network | 2026-12-21 | [Arch Manning’s NFL Future: Why 2027 Draft Speculation Is Heating Up](https://www.actionnetwork.com/ncaaf/arch-manning-2027-nfl-draft-declare) | Ian Undery | 7354 | 7155 | direct html | fantasy/general topic |
+| Action Network | 2026-12-22 | [2026 Live NFL Quarterback Power Rankings: Every QB’s Value Against the Spread](https://www.actionnetwork.com/nfl/2026-live-nfl-quarterback-power-rankings-every-qbs-value-against-the-spread) | Sean Koerner | 4195 | 3773 | direct html | fantasy/general topic |
+| Action Network | 2026-12-23 | [49ers Lead Kalshi NFL Power Rankings as Lions Surge and Browns Slide](https://www.actionnetwork.com/news/kalshi-nfl-power-rankings-week-16-playoff-predictions) | Ian Undery | 7749 | 7488 | direct html | fantasy/general topic |
 | BettingPros | 2026-12-22 | [Toledo vs. Georgia Southern Cure Bowl Picks & Predictions: Tuesday (12/22)](https://www.bettingpros.com/articles/toledo-vs-georgia-southern-cure-bowl-picks-predictions-tuesday-12-22-2026/) |  | 6209 | 4732 | r.jina.ai markdown | no Week 16 game named |
 | BettingPros | 2026-12-22 | [Arizona State vs. Washington Independence Bowl Picks & Predictions: Tuesday (12/22)](https://www.bettingpros.com/articles/arizona-state-vs-washington-independence-bowl-picks-predictions-tuesday-12-22-2026/) |  | 6357 | 4878 | r.jina.ai markdown | no Week 16 game named |
 | ESPN NFL | 2026-12-21 | [Rex Ryan: Cowboys are the most undisciplined team in the league](https://www.espn.com/video/clip/_/id/50848291/cowboys-most-undisciplined-team-league) |  | 2199 | 2199 | supabase body | TV/talk-show commentary |

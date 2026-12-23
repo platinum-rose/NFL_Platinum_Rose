@@ -111,6 +111,36 @@ qb_text = ''
 if a.qb_notes and os.path.exists(a.qb_notes):
     qb_text = open(a.qb_notes, encoding='utf-8').read(); src['qb_notes'] = {'path': a.qb_notes, 'mtime_utc': mtime(a.qb_notes)}
 
+# 2026-12-23 (Claude Team 2, W16 audit): hand-read article picks, the Action Network expert feed, outside ratings and
+# this week's fair lines ride along as labelled context; the archive index is used to reject other weeks' picks.
+HAND = use('hand_article_picks', f'data/intel/extracted/{S}-w{WW}-article-picks.json') or {}
+ANX = use('an_expert_feed', f'data/research-intel/action-network-picks/an-expert-picks-{S}-week{W}.json') or {}
+EXT = use('external_ratings', f'data/intel/extracted/{S}-w{WW}-external-ratings.json') or {}
+ARCH = use('article_archive', f'data/intel/articles/{S}-w{WW}/index.json') or {}
+_fl = [f for f in glob.glob(f'reports/intel/w{WW}-model/fair-lines*.json')]
+FAIR = use('fair_lines', max(_fl, key=os.path.getmtime) if _fl else f'reports/intel/w{WW}-model/fair-lines.json') or {}
+SIMS = use('margin_sims', f'reports/intel/w{WW}-model/margin-sims-w{WW}.json') or {}
+_kos = [g.get('kickoff_utc') for g in (openers.get('games') or {}).values() if g.get('kickoff_utc')]
+_first = min(_kos) if _kos else None
+_MON = {'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12, 'jan': 1}
+_BLOB = re.compile(r'Catch Rate|Per Route Run|Broken Tackle|% Snaps|of \$\d|Get \$\d|minimum of', re.I)
+def this_week(url, title=''):
+    """False when an article is clearly about another week, a college game or a game already played."""
+    u, t = str(url or '').lower(), str(title or '').lower()
+    if ((ARCH.get(url) or {}).get('class')) in ('prior_week_recap', 'out_of_window'): return False
+    if re.search(r'bowl-picks|college-football|/ncaaf?/', u) or re.search(r'\bbowl picks\b', t): return False
+    for txt, pat in ((u, r'week-(\d+)'), (t, r'week (\d+)')):
+        wk = {int(x) for x in re.findall(pat, txt)}
+        if wk and W not in wk: return False
+    m = re.search(r'(sep|oct|nov|dec|jan)[a-z]*-(\d{1,2})(?:$|[-/?])', u)
+    if m and _first:
+        y = S + 1 if m.group(1) == 'jan' else S
+        try:
+            if datetime(y, _MON[m.group(1)], int(m.group(2)), 23, 59, tzinfo=timezone.utc) < datetime.fromisoformat(_first.replace('Z', '+00:00')): return False
+        except ValueError: pass
+    return True
+rejected = {'signals': 0, 'article_selections': 0}
+
 # team nick map
 nick = {ab: (t.get('team_nick') or ab) for ab, t in (av.get('teams') or {}).items()}
 
@@ -219,6 +249,8 @@ for g in slate.get('games', []):
     if not PRIMER: missing.append('Action Network primer (python3 scripts/intel/primer_feed.py --week N)')
     p['youtube_dropped'] = [{'game': r.get('game'), 'speaker': r.get('speaker'), 'reason': r.get('drop_reason') or r.get('reason')} for r in yt.get('dropped', []) if r.get('game') == M]
     sig = [r for r in pull.get('signals', []) if mentions(' '.join(str(r.get(k, '')) for k in ('team_or_market', 'lean', 'rationale')), A) or mentions(' '.join(str(r.get(k, '')) for k in ('team_or_market', 'lean', 'rationale')), H)]
+    _keep = [r for r in sig if this_week(r.get('event_ref')) and str(r.get('team_or_market') or '') != str(r.get('lean') or '') or (this_week(r.get('event_ref')) and len(str(r.get('lean') or '')) <= 45)]
+    rejected['signals'] += len(sig) - len(_keep); sig = _keep
     p['pick_signals'] = [{k: (trim(v, 500) if isinstance(v, str) else v) for k, v in r.items()} for r in sig][:60]
     notes = [r for r in pull.get('notes', []) if mentions((r.get('title') or '') + ' ' + (r.get('summary') or ''), A) or mentions((r.get('title') or '') + ' ' + (r.get('summary') or ''), H)]
     notes = sorted(notes, key=lambda r: r.get('published_at') or '', reverse=True)
@@ -229,7 +261,10 @@ for g in slate.get('games', []):
         _seen.add(key); _n.append(r)
     notes = _n
     p['news_notes'] = [{'source': r.get('source'), 'title': r.get('title'), 'summary': trim(r.get('summary'), 350), 'published_at': r.get('published_at'), 'url': r.get('url')} for r in notes][:50]
-    p['article_selections'] = [{k: r.get(k) for k in ('item_id', 'teams', 'market', 'selection', 'side', 'line', 'price', 'book', 'analyst', 'tier', 'tier_label', 'evidence_status', 'source_article_id')} for r in team_rows_for_game((art.get('tiered_picks') or []) + (art.get('analyst_selections') or []), A, H)]
+    _all = team_rows_for_game((art.get('tiered_picks') or []) + (art.get('analyst_selections') or []), A, H)
+    _sel = [r for r in _all if this_week((r.get('source') or {}).get('url'), (r.get('source') or {}).get('title')) and not _BLOB.search(str(r.get('selection') or ''))]
+    rejected['article_selections'] += len(_all) - len(_sel)
+    p['article_selections'] = [{k: r.get(k) for k in ('item_id', 'teams', 'market', 'selection', 'side', 'line', 'price', 'book', 'analyst', 'tier', 'tier_label', 'evidence_status', 'source_article_id')} for r in _sel]
     for r in p['article_selections']: r['weight'] = source_weight(r.get('analyst'), r.get('market'), r.get('selection'), r.get('tier_label'))
     _an, _seen = [], set()
     for r in team_rows_for_game(art.get('analysis_notes'), A, H, max_teams=2):
@@ -239,7 +274,16 @@ for g in slate.get('games', []):
         if key in _seen: continue
         _seen.add(key); _an.append(r)
     p['article_notes'] = [{k: (trim(r.get(k), 400) if isinstance(r.get(k), str) else r.get(k)) for k in ('item_id', 'note_type', 'teams', 'players', 'topic', 'text', 'summary', 'source_article_id')} for r in _an][:25]
-    p['props_intel_articles'] = [r for r in (ppi.get('props') or []) if r.get('team') in (A, H)]
+    p['hand_article_picks'] = [dict(r, weight=source_weight(r.get('person'), r.get('market'), r.get('side'), r.get('outlet'))) for r in (HAND.get('rows') or []) if r.get('game') == M]
+    _anp = ANX.get('picks') or {}; _anp = list(_anp.values()) if isinstance(_anp, dict) else _anp
+    p['an_expert_feed'] = [dict({k: r.get(k) for k in ('expert', 'play', 'type', 'value', 'odds', 'units', 'created_at')}, weight='context_only: Action Network (S6)')
+                           for r in _anp if '@'.join(_ab(x) for x in str(r.get('game') or '').split('@')) == M]
+    p['external_ratings'] = dict((EXT.get('games') or {}).get(M) or {}, note=EXT.get('note')) if EXT else None
+    p['fair_line_model'] = next((r for r in (FAIR.get('games') or []) if r.get('game') == M), None)
+    p['margin_sim'] = next((r for r in (SIMS.get('runs') or []) if r.get('game') == M), None)
+    if not p['fair_line_model']: missing.append('fair-line model row')
+    if not p['margin_sim']: missing.append('margin simulation row')
+    p['props_intel_articles'] = [r for r in (ppi.get('props') or []) if r.get('team') in (A, H) and this_week(r.get('source_url'))]
 
     # props boards (paths only; agent reads them)
     pa, ph = (nick.get(A) or A).lower(), (nick.get(H) or H).lower()
@@ -275,6 +319,11 @@ q = {'schema': 'game_synthesis_queue_v2', 'season': S, 'week': W, 'pass': a.pass
      'sources': src, 'game_count': len(packets), 'games': [p['matchup'] for p in packets], 'packets': packets}
 with open(out, 'w', encoding='utf-8') as f:
     json.dump(q, f, indent=1, default=str)
+print('rejected as other-week, college or stat-table rows:', rejected)
+_miss = [f"{k} ({v.get('path')})" for k, v in src.items() if v.get('missing')]
+if _miss: print('WARNING missing source files (their packet sections are EMPTY):', '; '.join(_miss))
+_empty = [k for k in ('pick_signals', 'news_notes', 'an_expert_feed', 'youtube_picks_approved', 'an_primer', 'article_selections') if packets and not any(p.get(k) for p in packets)]
+if _empty: print('WARNING sections empty in EVERY packet:', _empty)
 sizes = {p['matchup']: len(json.dumps(p, default=str)) // 1024 for p in packets}
 print(f'wrote {out}: {len(packets)} packets; KB per packet {sizes}')
 for p in packets:
