@@ -151,6 +151,12 @@ const TRACKED_ACCOUNTS_ID_CACHE_PATH = path.join(ROOT, '.nfl', 'cache', 'twitter
 const TWITTER_AUTH_TOKEN = process.env.PLATINUM_ROSE_TWITTER_AUTH_TOKEN || process.env.PERSONAL_TWITTER_AUTH_TOKEN;
 const TWITTER_CT0 = process.env.PLATINUM_ROSE_TWITTER_CT0 || process.env.PERSONAL_TWITTER_CT0;
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+// 2026-12-23: Gemini (Vision OCR + text pick extraction) is OPT-IN. Andy's
+// 12/15 rule is no Gemini API calls; the 12/23 Wednesday cadence also hit
+// HTTP 402 (prepaid credits depleted) on every call. Bookmarks still ingest
+// as notes without it. Re-enable with --gemini or TWITTER_BOOKMARKS_GEMINI=on.
+const GEMINI_ENABLED = Boolean(GEMINI_API_KEY)
+  && (argv.includes('--gemini') || process.env.TWITTER_BOOKMARKS_GEMINI === 'on');
 const SUPABASE_URL = process.env.SUPABASE_URL;
 const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
 const IS_TEST_ENV = process.env.NODE_ENV === 'test' || Boolean(process.env.VITEST);
@@ -513,7 +519,7 @@ export async function fetchTrackedAccountTweets(maxPerAccount = 15) {
 }
 
 export async function analyzeTweetImageWithGeminiVision(imageUrl) {
-  if (!GEMINI_API_KEY) return null;
+  if (!GEMINI_ENABLED) return null;
 
   try {
     const imgResp = await fetch(imageUrl);
@@ -585,7 +591,7 @@ export async function analyzeTweetImageWithGeminiVision(imageUrl) {
 
 // Structured picks from the tweet/thread text (see agents/lib/tweet-pick-signals.js).
 export async function extractTweetPicksWithGemini(text, author) {
-  if (!GEMINI_API_KEY || !text) return [];
+  if (!GEMINI_ENABLED || !text) return [];
   const model = process.env.GEMINI_EXTRACTION_MODEL || 'gemini-3.6-flash';
   try {
     const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`, {
@@ -896,7 +902,9 @@ export async function processBookmarkedTweet(bm, opts = {}) {
 
   // Vision OCR analysis for attached tweet images / prop stack graphics
   let visionAnalysis = null;
-  if (bm.media_urls && bm.media_urls.length > 0) {
+  if (bm.media_urls && bm.media_urls.length > 0 && !GEMINI_ENABLED) {
+    console.log(`  [vision] ${bm.media_urls.length} media attachment(s); Gemini OCR off (opt-in: --gemini).`);
+  } else if (bm.media_urls && bm.media_urls.length > 0) {
     console.log(`  [vision] Found ${bm.media_urls.length} media attachment(s). Running Gemini Vision OCR...`);
     // Threads often carry one graphic per tweet -- read up to 6, merge their props.
     for (const imgUrl of bm.media_urls.slice(0, 6)) {

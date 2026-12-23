@@ -148,28 +148,37 @@ const FEEDS = [
     // bodyOnlyFeedCheck below, which skips the content-type gate for this
     // feed and relies solely on the <rss|<feed|<rdf:RDF> body-content
     // check that already guards every feed.
-    url: 'https://r.jina.ai/https://www.actionnetwork.com/nfl/feed',
+    // 2026-12-23: r.jina.ai now returns an empty 200 for this feed (every run
+    // since ~Sep 20 failed 'not a parseable RSS/Atom feed' and kept the agent
+    // exiting 1). The direct URL returns valid RSS (55 items) from the
+    // laptop with curl + browser UA, so try direct first and keep the proxy
+    // only as a fallback (for GitHub-hosted runners, which AN IP-blocks).
+    url: 'https://www.actionnetwork.com/nfl/feed',
     confidence: 0.74,
     source_type: 'betting',
     fetchMethod: 'curl',
-    // r.jina.ai has its OWN Cloudflare bot-mitigation in front of it,
-    // separate from Action Network's. A curl request that sends a
-    // browser-like User-Agent (the fetchViaCurl default) trips r.jina.ai's
-    // own challenge and gets back a 403 "cf-mitigated: challenge" HTML
-    // page -- confirmed by direct side-by-side test, 2026-09-02: identical
-    // request with -A <browser UA> => 403, identical request with no -A
-    // flag at all => clean 200 with the real RSS body intact (12 items).
-    // curlUA: null tells fetchViaCurl to omit the -A flag entirely.
-    curlUA: null,
-    // 2026-10-30: r.jina.ai began converting the RSS to Markdown (XML tags
-    // stripped), so every run failed "Response is not a parseable RSS/Atom
-    // feed" and Action Network articles stopped reaching research_intel_notes.
-    // `X-Return-Format: text` makes the reader return the original body with
-    // the <rss>/<item> XML intact (verified live: 200, 15 items). The direct
-    // URL also returns valid RSS again from residential networks, but GitHub
-    // runners were IP-blocked, so the proxy stays.
-    curlHeaders: ['X-Return-Format: text'],
-    bodyOnlyFeedCheck: true,
+    fallback: {
+      url: 'https://r.jina.ai/https://www.actionnetwork.com/nfl/feed',
+      // Historical notes for the proxy route:
+        // r.jina.ai has its OWN Cloudflare bot-mitigation in front of it,
+        // separate from Action Network's. A curl request that sends a
+        // browser-like User-Agent (the fetchViaCurl default) trips r.jina.ai's
+        // own challenge and gets back a 403 "cf-mitigated: challenge" HTML
+        // page -- confirmed by direct side-by-side test, 2026-09-02: identical
+        // request with -A <browser UA> => 403, identical request with no -A
+        // flag at all => clean 200 with the real RSS body intact (12 items).
+        // curlUA: null tells fetchViaCurl to omit the -A flag entirely.
+        curlUA: null,
+        // 2026-10-30: r.jina.ai began converting the RSS to Markdown (XML tags
+        // stripped), so every run failed "Response is not a parseable RSS/Atom
+        // feed" and Action Network articles stopped reaching research_intel_notes.
+        // `X-Return-Format: text` makes the reader return the original body with
+        // the <rss>/<item> XML intact (verified live: 200, 15 items). The direct
+        // URL also returns valid RSS again from residential networks, but GitHub
+        // runners were IP-blocked, so the proxy stays.
+        curlHeaders: ['X-Return-Format: text'],
+        bodyOnlyFeedCheck: true,
+    },
   },
   {
     // BettingPros: /nfl/news/feed/ returns HTML; /feed/ is valid RSS but
@@ -604,7 +613,17 @@ function maxBodyCharsFor(source) {
   return FEEDS.find((f) => f.source === source)?.maxBodyChars || BODY_MAX_CHARS;
 }
 
+// 2026-12-23: per-feed fallback route (feed.fallback overrides url/headers/
+// UA/checks). Used when the primary route is not 'available'.
 async function fetchFeed(feed) {
+  const primary = await fetchFeedOnce(feed);
+  if (primary.status === 'available' || !feed.fallback) return primary;
+  const viaFallback = await fetchFeedOnce({ ...feed, ...feed.fallback, fallback: undefined });
+  if (viaFallback.status === 'available') return viaFallback;
+  return { ...primary, reason: `${primary.reason}; fallback: ${viaFallback.reason}` };
+}
+
+async function fetchFeedOnce(feed) {
   try {
     let httpStatus, contentType, xml;
 
