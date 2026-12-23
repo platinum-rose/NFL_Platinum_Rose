@@ -64,7 +64,7 @@ A5 line-move check: compare each SPOKEN side/total line to public/schedule.json;
 
 ========== PART B: ARTICLE REFRESH ==========
 B1 node agents/research-intel-ingest.js  (record feeds polled, new, duplicates, failures/403s)
-B2 node scripts/build-article-intel-review.js --since 2026-12-20T08:00:00.000Z
+B2 node scripts/build-article-intel-review.js --since 2026-12-22T08:00:00.000Z
 B3 node scripts/build-player-props-intel.js
 B4 confirm both review files have a generated_at from this run; list analyst selections by game. No hand edits.
 

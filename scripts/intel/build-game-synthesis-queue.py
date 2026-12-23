@@ -124,7 +124,9 @@ _kos = [g.get('kickoff_utc') for g in (openers.get('games') or {}).values() if g
 _first = min(_kos) if _kos else None
 _MON = {'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12, 'jan': 1}
 _BLOB = re.compile(r'Catch Rate|Per Route Run|Broken Tackle|% Snaps|of \$\d|Get \$\d|minimum of', re.I)
-def this_week(url, title=''):
+_NOTE = {r.get('url'): r for r in (pull.get('notes') or []) if r.get('url')}
+_tue = datetime(2026, 9, 8, 8, tzinfo=timezone.utc).timestamp() + (W - 1) * 7 * 86400   # Tuesday 08:00Z that opens week W (2026)
+def this_week(url, title='', published=None):
     """False when an article is clearly about another week, a college game or a game already played."""
     u, t = str(url or '').lower(), str(title or '').lower()
     if ((ARCH.get(url) or {}).get('class')) in ('prior_week_recap', 'out_of_window'): return False
@@ -132,6 +134,13 @@ def this_week(url, title=''):
     for txt, pat in ((u, r'week-(\d+)'), (t, r'week (\d+)')):
         wk = {int(x) for x in re.findall(pat, txt)}
         if wk and W not in wk: return False
+    # No week named anywhere: anything published before this week's Tuesday was about last week's games.
+    _t = t or str((_NOTE.get(url) or {}).get('title') or (ARCH.get(url) or {}).get('title') or '').lower()
+    pub = published or (ARCH.get(url) or {}).get('published') or (_NOTE.get(url) or {}).get('published_at')
+    if pub and S == 2026 and not re.search(rf'week[- ]{W}\b', u + ' ' + _t):
+        try:
+            if datetime.fromisoformat(str(pub).replace('Z', '+00:00')).timestamp() < _tue: return False
+        except (ValueError, TypeError): pass
     m = re.search(r'(sep|oct|nov|dec|jan)[a-z]*-(\d{1,2})(?:$|[-/?])', u)
     if m and _first:
         y = S + 1 if m.group(1) == 'jan' else S
@@ -262,7 +271,7 @@ for g in slate.get('games', []):
     notes = _n
     p['news_notes'] = [{'source': r.get('source'), 'title': r.get('title'), 'summary': trim(r.get('summary'), 350), 'published_at': r.get('published_at'), 'url': r.get('url')} for r in notes][:50]
     _all = team_rows_for_game((art.get('tiered_picks') or []) + (art.get('analyst_selections') or []), A, H)
-    _sel = [r for r in _all if this_week((r.get('source') or {}).get('url'), (r.get('source') or {}).get('title')) and not _BLOB.search(str(r.get('selection') or ''))]
+    _sel = [r for r in _all if this_week((r.get('source') or {}).get('url'), (r.get('source') or {}).get('title'), (r.get('source') or {}).get('published_at')) and not _BLOB.search(str(r.get('selection') or ''))]
     rejected['article_selections'] += len(_all) - len(_sel)
     p['article_selections'] = [{k: r.get(k) for k in ('item_id', 'teams', 'market', 'selection', 'side', 'line', 'price', 'book', 'analyst', 'tier', 'tier_label', 'evidence_status', 'source_article_id')} for r in _sel]
     for r in p['article_selections']: r['weight'] = source_weight(r.get('analyst'), r.get('market'), r.get('selection'), r.get('tier_label'))
