@@ -237,7 +237,12 @@ function ftnSec(team) {
     }
   }
   const gps = Object.values(gpSeen);
-  const tw = gps.length ? Math.max(...gps) : null;
+  // FTN reports games played, not a week. All of this team's games in = through the completed week; otherwise one week older per missing game.
+  // Team tables only: a QB's GP can include games for another team.
+  const teamGps = Object.entries(gpSeen).filter(([k]) => k.startsWith('team-')).map(([, v]) => v);
+  const played = standBy[team]?.games ?? null;
+  const gpNow = teamGps.length ? Math.min(...teamGps) : null;
+  const tw = gpNow == null ? (gps.length ? Math.max(...gps) : null) : played == null ? gpNow : Math.min(DONE, DONE - (played - gpNow));
   return {
     source: srcRef('ftn')[0], through_week: tw, status: statusFor(tw), use_policy: SRC.ftn.use,
     team_tables: tables, qb1: qb, player_depth: 'qb1_only (schema decision A); other player rows intentionally omitted until roster gate',
@@ -452,6 +457,7 @@ function renderMd(d) {
   L.push(`## Efficiency (nflverse, through W${d.data_quality.efficiency_nflverse.through_week}, ${d.data_quality.efficiency_nflverse.status}) [Source: ${sourceRegistry.analytic.path}, ${sourceRegistry.regression.path}]`);
   L.push(`EPA/play off ${f(a.off_epa_per_play, 3)} (#${f(a.off_epa_rank)}) · def ${f(a.def_epa_per_play, 3)} (#${f(a.def_epa_rank)}) · EPA/dropback ${f(a.epa_per_dropback, 3)} · CPOE ${f(a.cpoe, 2)} · neutral pass rate ${f(a.neutral_pass_rate, 3)} · sack rate allowed ${f(a.sack_rate_allowed, 3)} / generated ${f(a.sack_rate_generated, 3)}`);
   L.push(`Pythag win% ${f(r.pythag_win_pct, 3)} (${f(r.pythag_wins)} exp wins, delta ${f(r.pythag_win_delta)}, rank ${f(r.pythag_win_delta_rank)}) · one-score ${r.one_score_record ? `${r.one_score_record.wins}-${r.one_score_record.losses}${r.one_score_record.ties ? '-' + r.one_score_record.ties : ''}` : 'n/a'}`);
+  if (a.motion_rate != null) L.push(`FTN charting (run/pass plays): motion ${f(a.motion_rate, 3)} · play-action ${f(a.play_action_rate, 3)} · no-huddle ${f(a.no_huddle_rate, 3)}`);
   L.push(`Unavailable in source (null, not imputed): ${d.efficiency_nflverse.unavailable_in_source.map((x) => x.split('.')[1]).filter((v, i, arr) => arr.indexOf(v) === i).join(', ') || 'none'}.`);
   L.push('');
   L.push(`## FTN Stats iQ (team tables; through W${f(ft.through_week)}, ${ft.status}; statistical context only) [Source: ${sourceRegistry.ftn.path}, generated ${sourceRegistry.ftn.generated_at}]`);
@@ -463,7 +469,7 @@ function renderMd(d) {
   L.push('');
   const sc = d.scheme_context.coaching.fields;
   L.push(`## Scheme context (${sourceRegistry.coaching.status}; historical context only, stale after ${d.scheme_context.coaching.stale_after})`);
-  L.push(`HC ${f(sc.head_coach)} · neutral pass rate ${f(sc.neutral_pass_rate, 3)} · sample ${f(sc.sample_start)} → ${f(sc.sample_end)} (${f(sc.games_sample)}g) · 4th-down, shotgun, no-huddle, play-action, motion, pace: ${['fourth_down_aggression_rate', 'shotgun_rate', 'no_huddle_rate', 'play_action_rate', 'motion_rate', 'pace_seconds_per_play'].every((k) => sc[k] == null) ? 'unavailable (null in source)' : 'see JSON'}`);
+  L.push(`HC ${f(sc.head_coach)} · neutral pass rate ${f(sc.neutral_pass_rate, 3)} · sample ${f(sc.sample_start)} → ${f(sc.sample_end)} (${f(sc.games_sample)}g) · 4th-down, shotgun, no-huddle, play-action, motion, pace (this source): ${['fourth_down_aggression_rate', 'shotgun_rate', 'no_huddle_rate', 'play_action_rate', 'motion_rate', 'pace_seconds_per_play'].every((k) => sc[k] == null) ? 'unavailable (null in source)' : 'see JSON'}`);
   L.push(`Secondary-matchup context is manual_review_capped and keyed to source Week ${d.scheme_context.secondary_matchup.source_week} — ${d.scheme_context.secondary_matchup.status}. See ${team_json(d.team)}.`);
   L.push('');
   L.push(...renderStep3(d));

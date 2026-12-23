@@ -10,6 +10,8 @@ Steps (each logged; a later step runs only if the earlier ones left usable input
  2. games.csv: append missing completed 2026 REG games (weeks <= N) from that fetch, else from cached ESPN finals
     (data/fantasy/boxscores/espn-*.json). Never edits existing rows. Backup first.
  3. team_stats.csv: append missing 2026 team-week rows (weeks <= N) from the fetch. Backup first. Warn if week N is still missing.
+ 3b. scripts/intel/refresh_nflverse_plays.py: 2026 play-by-play, snap counts, FTN charting; replaces the 2026 rows of the
+    charting copy used for motion / play-action / no-huddle. A failure is a WARN.
  4. Builders: power ratings, analytics / coaching / regression snapshots (--week N), standings (--week N).
  5. Team dossiers for week N+1 (scripts/build-team-dossiers.mjs) + validation. Exit 1 if fewer than 2 files per team."""
 import argparse, csv, datetime, glob, json, os, shutil, subprocess, sys, zoneinfo
@@ -23,10 +25,10 @@ def current_week():
     w1 = datetime.datetime(2026, 9, 8, tzinfo=datetime.timezone.utc)
     return max(1, min(18, 1 + (datetime.datetime.now(datetime.timezone.utc) - w1).days // 7))
 
-def run(cmd):
+def run(cmd, lines=2):
     print('  $', ' '.join(cmd), flush=True)
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=600)
-    tail = (r.stdout or '').strip().splitlines()[-2:] + (r.stderr or '').strip().splitlines()[-2:]
+    tail = (r.stdout or '').strip().splitlines()[-lines:] + (r.stderr or '').strip().splitlines()[-2:]
     for t in tail:
         if 'UNDICI' not in t and 'trace-warnings' not in t: print('    ' + t)
     return r.returncode == 0
@@ -101,6 +103,10 @@ def main():
     weeks = {int(r['week']) for r in trows + tadd if r.get('season') == '2026' and r.get('week', '').isdigit()}
     print(f'  team_stats.csv: +{len(tadd)} rows; 2026 weeks present: {min(weeks)}-{max(weeks)}')
     if N not in weeks: print(f'  WARN: no team_stats rows for week {N} yet (nflverse lag); snapshots will use what exists. Re-run Wed/Thu.')
+    # 3b. play-by-play, snaps, FTN charting + the charting copy the analytics builder joins (2026-12-22). Not fatal: the builder
+    #     still runs on what is there.
+    if not run([PY, 'scripts/intel/refresh_nflverse_plays.py', '--week', str(N)] + (['--no-fetch'] if a.no_fetch else []), 8):
+        print('  WARN: play-level refresh incomplete; motion / play-action / no-huddle may be stale. Re-run: python scripts/intel/refresh_nflverse_plays.py --week ' + str(N))
     # 4. builders
     ok = all([run(['node', 'scripts/build-power-ratings.js', '--season', '2026']),
               run(['node', 'scripts/build-team-analytics-snapshots.js', '--season', '2026', '--week', str(N)]),

@@ -19,6 +19,8 @@ const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const NFL_GAME_PATH_PREFIX = '/en/sports/football/nfl/game-lines/';
 const LOCK_PATH = path.join(REPO_ROOT, '.chrome-bkr', 'bkr-scraper.lock');
+// BKR_CDP_PORT: read from another capture Chrome when Bookmaker is signed in there (e.g. 9223). Default 9222; only 9222 is auto-launched.
+const CDP_PORT = Number(process.env.BKR_CDP_PORT) || 9222;
 
 function calculateNflWeek(date = new Date()) {
   const w1Tuesday = new Date('2026-09-08T00:00:00Z');
@@ -29,7 +31,7 @@ function calculateNflWeek(date = new Date()) {
 
 async function isCdpAvailable() {
   try {
-    const res = await fetch('http://127.0.0.1:9222/json/version', { signal: AbortSignal.timeout(2000) });
+    const res = await fetch(`http://127.0.0.1:${CDP_PORT}/json/version`, { signal: AbortSignal.timeout(2000) });
     return res.ok;
   } catch {
     return false;
@@ -422,8 +424,8 @@ async function run() {
   if (!lockToken) return;
   try {
     await ensureChromeRunning();
-    console.log('🔌 Connecting to browser via CDP (http://127.0.0.1:9222)...');
-    const browser = await chromium.connectOverCDP('http://127.0.0.1:9222');
+    console.log(`🔌 Connecting to browser via CDP (http://127.0.0.1:${CDP_PORT})...`);
+    const browser = await chromium.connectOverCDP(`http://127.0.0.1:${CDP_PORT}`);
     const ctx = browser.contexts()[0] || await browser.newContext();
     const page = await ctx.newPage(); // never reuse or navigate an operator tab
     let capture;

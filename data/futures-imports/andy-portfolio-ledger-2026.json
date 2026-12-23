@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "season": 2026,
   "as_of": "2026-12-10",
-  "last_updated": "2026-12-10",
-  "last_update_note": "2026-12-10 14:45: $17.39 Bills free-bet cash deployed on 1023086560 (SF-KC +900, bankroll-exempt); all promo funding now deployed. | 2026-12-10: BEO promo pot beo-promos-2026-11-20 ($49.45 incl. +$2.86 free slots) deployed on ticket 1023085078 (SF-KC $35 @+900, SF-BUF $14.45 @+750, bankroll-exempt); Kalshi bonus marked spent (11/26 combo + 11/29 Jeanty hedge). | 2026-12-03: futures-endgame M1 reconciliation (Andy 2026-12-03 22:15 PT (futures-endgame M1 sign-off)): added missing GB SB cash ticket 996867475; flagged promo-funded tickets bankroll-exempt; added Kalshi DET SB and BUF–CHI positions; confirmed $17.39 BEO free-bet cash and $25.01 Kalshi bonus (exp 12/14); refreshed open_parlays from BKR paste. Backup: *.bak-claude-20261203-futures-m1.",
+  "last_updated": "2026-12-23",
+  "last_update_note": "Added 743594479 (12/23 OPEN card, $15) to futures_hedge_stacks (pending).",
   "units": {
     "futures_usd": 20,
     "in_season_usd": 10
@@ -1134,9 +1134,7 @@
     "availability_confirmed_at": "2026-12-03T21:37:00-08:00",
     "eligible_as_required_hedge_resource": true,
     "current_equity_usd": null,
-    "confirmed_rules": [
-      "Two-spot tickets: one side + one total only; no two sides or two totals (Andy, 2026-10-28 21:40 PT). Each two-spot ticket carries at most one hedge side; fill its total before conference weekend."
-    ],
+    "confirmed_rules": [],
     "pending_rule_checks": [
       "side and total from the same game allowed",
       "whether an open spot may be left unfilled",
@@ -1165,12 +1163,132 @@
       ]
     },
     "policy": "Live and actionable per Andy (2026-10-28); count as playoff hedge equity, respecting each ticket's usage_rule in open-parlays-2026.json. Do not fill or close any slot without Andy's explicit per-action approval. Equity = risk x completed-leg decimal odds. Planning detail: reports/bets/2026-w08-futures-review.md (Open parlays as hedge equity).",
-    "current_equity_note": "Recompute in futures-endgame M3 (old 1070.36 figure was from 10-28)."
+    "current_equity_note": "Recompute in futures-endgame M3 (old 1070.36 figure was from 10-28).",
+    "retracted_rules": [
+      {
+        "retracted_at": "2026-12-16T12:27:00-08:00",
+        "by": "Andy",
+        "note": "A side/total composition limit on two-spot tickets was recorded here in error (not Andy's rule) and deleted. Open spots take any sides."
+      }
+    ]
   },
   "week1_inseason_bets": {
     "schema_version": "1.0",
     "season": 2026,
     "week": 1,
     "note": "MIGRATED 2026-09-13 to data/official-picks/user-placed-wagers-2026.json, the single source of truth for all placed wagers. This file (futures-imports/) is a staging/import location for raw sportsbook exports, not the wager ledger -- do not log new Week 1 (or any in-season) tickets here going forward. The 3 tickets formerly stored in this key are now ticket ids bet_20260909_dkp_ne_sea_w1_combo, bet_20260909_bm_738444813_2team, and bet_20260906_bm_738317559_2team in the master ledger."
+  },
+  "futures_hedge_stacks": {
+    "description": "In-season BKR OPEN-slot parlays built to assist futures-portfolio hedging. Andy 2026-12-23: their results are charged to the Futures budget, not the season-long bankroll. Source of truth for each ticket: data/official-picks/user-placed-wagers-2026.json (charged_to_budget = futures).",
+    "tickets": [
+      {
+        "ticket_number": "743551804",
+        "date": "2026-12-22",
+        "book": "Bookmaker",
+        "stake_usd": 10,
+        "odds_american": "+7888",
+        "result": "loss",
+        "profit_usd": -10,
+        "lost_legs": [
+          "Stony Brook ML"
+        ],
+        "placed_wager_id": "bet_20261222_bkr_743551804_hybrid_pru59p5_sbml_colgp15_ucrucla_u154p5_depu142_gasoml_afaml_open2",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 12:13 AM PT"
+      },
+      {
+        "ticket_number": "743552182",
+        "date": "2026-12-22",
+        "book": "Bookmaker",
+        "stake_usd": 6.29,
+        "odds_american": "+9227",
+        "result": "loss",
+        "profit_usd": -6.29,
+        "lost_legs": [
+          "Wyoming ML",
+          "Wofford ML"
+        ],
+        "placed_wager_id": "bet_20261222_bkr_743552182_hybrid_cureu52p5_kanu155_usfml_washml_uriml_wyoml_woffml_open2",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 12:13 AM PT"
+      },
+      {
+        "ticket_number": "743565428",
+        "date": "2026-12-22",
+        "book": "Bookmaker",
+        "stake_usd": 10,
+        "odds_american": "+7906",
+        "result": "loss",
+        "profit_usd": -10,
+        "lost_legs": [
+          "Creighton +5",
+          "Arizona State +11"
+        ],
+        "placed_wager_id": "bet_20261222_bkr_743565428_rebuild_novau146_chatto148p5_sjsuo149_depu141p5_creighp5_afaml_asup11_open1",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 12:13 AM PT"
+      },
+      {
+        "ticket_number": "743571079",
+        "date": "2026-12-22",
+        "book": "Bookmaker",
+        "stake_usd": 10,
+        "odds_american": "+14329",
+        "result": "loss",
+        "profit_usd": -10,
+        "lost_legs": [
+          "Under 143.5"
+        ],
+        "placed_wager_id": "bet_20261222_bkr_743571079_late_sutahp16_ucdsea_u143p5_lehaub_u150p5_pacml_alstp24_washml_smuml_open2",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 12:13 AM PT"
+      },
+      {
+        "ticket_number": "743575106",
+        "date": "2026-12-22",
+        "book": "Bookmaker",
+        "stake_usd": 25,
+        "odds_american": "+2540",
+        "result": "loss",
+        "profit_usd": -25,
+        "lost_legs": [
+          "Under 147.5"
+        ],
+        "placed_wager_id": "bet_20261222_bkr_743575106_latenight_unlvml_wsum4_csunm4_pacsac_u147p5_wmuusc_u150_afaml_open1",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 12:13 AM PT"
+      },
+      {
+        "ticket_number": "743567420",
+        "date": "2026-12-22",
+        "book": "Bookmaker",
+        "stake_usd": 10,
+        "odds_american": "+7053",
+        "result": "pending",
+        "profit_usd": null,
+        "status_note": "7/7 locked legs WON; 2 open spots unfilled (fill with NFL futures-hedge sides W17-W18). Locked value $196.26; $715.27 if both fills win at -110.",
+        "placed_wager_id": "bet_20261222_bkr_743567420_evening_usfml_miaohml_sjupsu_u149p5_stanml_evanp11_washml_drakeml_open2",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 11:59 AM PT"
+      },
+      {
+        "ticket_number": "743594479",
+        "date": "2026-12-23",
+        "book": "Bookmaker",
+        "stake_usd": 15,
+        "odds_american": "+6028",
+        "result": "pending",
+        "profit_usd": null,
+        "status_note": "5 locked legs pending (12/23 NCAAB x4 + Armed Forces U54.5); 2 open spots for NFL futures-hedge sides W17-W18.",
+        "placed_wager_id": "bet_20261223_bkr_743594479_boisep4p5_mubutu148_idahop23_shup9_afu54p5_open2",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 12:35 PM PT"
+      }
+    ],
+    "total_charged_usd": -61.29,
+    "open_tickets": [
+      "743567420",
+      "743594479"
+    ]
   }
 }
