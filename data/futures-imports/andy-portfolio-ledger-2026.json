@@ -3,7 +3,7 @@
   "season": 2026,
   "as_of": "2026-12-10",
   "last_updated": "2026-12-23",
-  "last_update_note": "Added 743594479 (12/23 OPEN card, $15) to futures_hedge_stacks (pending).",
+  "last_update_note": "743600037 settled lost (-10, MU/Butler U147).",
   "units": {
     "futures_usd": 20,
     "in_season_usd": 10
@@ -1277,18 +1277,30 @@
         "book": "Bookmaker",
         "stake_usd": 15,
         "odds_american": "+6028",
-        "result": "pending",
-        "profit_usd": null,
-        "status_note": "5 locked legs pending (12/23 NCAAB x4 + Armed Forces U54.5); 2 open spots for NFL futures-hedge sides W17-W18.",
+        "result": "lost",
+        "profit_usd": -15,
+        "status_note": "Boise State +4.5 lost (73-61). Reloaded as 743600037.",
         "placed_wager_id": "bet_20261223_bkr_743594479_boisep4p5_mubutu148_idahop23_shup9_afu54p5_open2",
         "charged_to": "futures_budget",
         "decided_by": "Andy 2026-12-23 12:35 PM PT"
+      },
+      {
+        "ticket_number": "743600037",
+        "date": "2026-12-23",
+        "book": "Bookmaker",
+        "stake_usd": 10,
+        "odds_american": "+11392",
+        "result": "lost",
+        "profit_usd": -10,
+        "status_note": "Marquette/Butler Under 147 lost (157); AF Under 54 won.",
+        "placed_wager_id": "bet_20261223_bkr_743600037_reload_afu54_friscou46_mubutu147_shup9_idahop23_seladayu143p5_open2",
+        "charged_to": "futures_budget",
+        "decided_by": "Andy 2026-12-23 12:35 PM PT standing call for these stacks"
       }
     ],
-    "total_charged_usd": -61.29,
+    "total_charged_usd": -86.29,
     "open_tickets": [
-      "743567420",
-      "743594479"
+      "743567420"
     ]
   }
 }
