@@ -1,0 +1,188 @@
+{
+ "game": "GB@CHI",
+ "pass": "sides",
+ "generated_at": "2026-12-24T00:44:53+00:00",
+ "packet_built_at": "2026-12-24T00:37:49.372153+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "GB +3",
+   "line": 3,
+   "price": 105,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:22:59.638Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -2.8,
+   "edge_pts": 0.2,
+   "edge_prob": null,
+   "playable_to": "LEAN at +3 or better; no PLAY unless edge reaches 2.0",
+   "model_prob_raw": 0.506,
+   "model_prob": 0.489,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "CHI",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "parlay_leg_note": "LEAN is never a cash parlay leg",
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair line CHI -2.8 vs Bookmaker CHI -3 [fair_line_model]",
+    "Yards per play favors GB; EPA is even; SRS favors CHI",
+    "Adjusted sim 50.6% ex-push against a 48.8% break-even at +105"
+   ],
+   "counter_case": "CHI 6-1 at home with a run game that fits the GB run defense; edge is only 0.2 and +3 gives up the hook other books offer."
+  },
+  {
+   "market": "total",
+   "selection": "Under 48.5",
+   "line": 48.5,
+   "price": -113,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:22:59.638Z",
+   "tier": "PLAY",
+   "basis": "news",
+   "fair_line": 47.0,
+   "edge_pts": 1.5,
+   "edge_prob": null,
+   "playable_to": "PLAY to 48; LEAN at 47.5",
+   "model_prob_raw": 0.545,
+   "model_prob": 0.528,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "CHI",
+   "pool_confidence": 7,
+   "parlay_leg_ok": true,
+   "parlay_leg_note": "only at 48 or higher after a price recheck",
+   "standalone_preferred": false,
+   "reasons": [
+    "Forecast wind 24.7 km/h, gusts 52.9 km/h [packet weather]; three other forecast readings all exceed the 15 km/h gate",
+    "Outdoor games 2015-2025 with 12-17 mph wind went 222-152 Under the closing total [games-full-1999-2026.csv]",
+    "DraftKings total already moved 48.5 to 47.5"
+   ],
+   "counter_case": "Top two offenses in 20+ yard plays; 18+ mph games with totals of 46+ went 15-10 Over; shrunk probability 52.8% is just under the 53.1% break-even."
+  },
+  {
+   "market": "moneyline",
+   "selection": "No bet (GB +155 / CHI -170)",
+   "line": null,
+   "price": 155,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:22:59.638Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": null,
+   "model_prob_raw": 0.416,
+   "model_prob": 0.4,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "CHI",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "parlay_leg_note": "no edge worth a leg",
+   "standalone_preferred": false,
+   "reasons": [
+    "GB 40.0% shrunk against a 39.2% break-even; CHI has no edge at -170"
+   ],
+   "counter_case": "A GB win is live at about 40%, and the wind raises variance."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -0.2,
+  "total_adj": -1.5,
+  "reasons": [
+   "Margin: fair CHI -2.8 vs line -3; no extra injury adjustment, offsets judged even",
+   "Total: scoring base 47.6 less 2.0 for wind, halfway to Bookmaker 48.5"
+  ],
+  "scenarios": [
+   {
+    "if_": "Watson out",
+    "points_to": "CHI",
+    "pts": 1.0,
+    "effect": "lean flips to CHI -3; Under stronger"
+   },
+   {
+    "if_": "Jacobs out",
+    "points_to": "CHI",
+    "pts": 0.5,
+    "effect": "near coin flip, slight CHI lean at -3"
+   },
+   {
+    "if_": "Thieneman and Bryant both out",
+    "points_to": "GB",
+    "pts": 1.0,
+    "effect": "edge about 1.2 on GB +3, still LEAN; Under weaker"
+   }
+  ]
+ },
+ "sim_runs": [
+  {
+   "home_line": -3,
+   "total": 48.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "home_cover": 0.4587,
+   "away_cover": 0.4587,
+   "push": 0.0827,
+   "over": 0.5,
+   "under": 0.5,
+   "home_win": 0.6013
+  },
+  {
+   "home_line": -3,
+   "total": 48.5,
+   "margin_adj": -0.2,
+   "total_adj": -1.5,
+   "home_cover": 0.4534,
+   "away_cover": 0.4639,
+   "push": 0.0827,
+   "over": 0.4545,
+   "under": 0.5455,
+   "home_win": 0.5962
+  }
+ ],
+ "price_flags": [
+  {
+   "book": "DraftKings",
+   "captured_at": "2026-12-24T00:33:27+00:00",
+   "spread": "CHI -3.5 (-101) / GB +3.5 (-119)",
+   "total": "47.5 (o-115 / u-104)",
+   "moneyline": "CHI -174 / GB +146"
+  }
+ ],
+ "sources": [
+  "scratch/w16-game-synthesis-queue-sides.json",
+  "data/generated/props/bookmaker-live-2026-12-23-packers-at-bears.json",
+  "reports/intel/w16-model/dk-lines-2026-12-23-1633.json",
+  "reports/intel/w16-model/fair_lines_w16.py",
+  "data/generated/team-dossiers/2026-w16/GB.md",
+  "data/generated/team-dossiers/2026-w16/CHI.md",
+  "data/nflverse/2026/play_by_play_2026.csv.gz",
+  "data/vault-seed/nflverse/games-full-1999-2026.csv",
+  "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+  "https://bleachernation.com/bears/2026/12/23/bears-packers-christmas-2",
+  "https://www.nflweather.com/games/2026/week-16/packers-at-bears",
+  "https://mysportsweather.com/nfl",
+  "https://www.sharpfootballanalysis.com/fantasy/packers-bears-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
+ ],
+ "ambiguities": [
+  "Wind forecasts range from 11 to 20 mph",
+  "Final injury designations due Thursday 12/24",
+  "secondary_matchups is stale on Thieneman and Lewis and on coach names",
+  "Primer opening total 47.5 vs opener file 48.5"
+ ],
+ "delta_checklist": [
+  "Thursday final report: Watson, Jacobs, Thieneman, Bryant activation, Gordon",
+  "Bookmaker total: PLAY at 48+, LEAN at 47.5 or lower",
+  "Friday wind under 15 km/h drops the Under to LEAN",
+  "Inactives 8:30 AM PT Friday"
+ ],
+ "gate_notes": [
+  "roster_vet missing; players checked against the ESPN roster file",
+  "SuperContest lines missing: no line yet",
+  "Bookmaker capture 1:22 PM PT is older than DraftKings 4:33 PM PT; total moved a point"
+ ]
+}

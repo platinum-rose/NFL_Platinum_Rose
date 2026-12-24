@@ -1,0 +1,150 @@
+{
+ "game": "HOU@PHI",
+ "pass": "sides",
+ "generated_at": "2026-12-24T00:45:39Z",
+ "packet_built_at": "2026-12-24T00:37:49.372153+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "HOU -7",
+   "line": -7,
+   "price": -118,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:22:36.593Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -7.9,
+   "edge_pts": 0.9,
+   "edge_prob": null,
+   "playable_to": "PLAY only at HOU -5.5 or better; LEAN through HOU -7.5; flips to PHI lean at HOU -8.5",
+   "model_prob_raw": 0.526,
+   "model_prob": 0.525,
+   "supercontest_candidate": false,
+   "straight_up_winner": "HOU",
+   "pool_confidence": 14,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Fair-line model HOU -8.9, halfway to market HOU -7.9; edge 0.9, under the 2.0 PLAY gate",
+    "PHI offense EPA/play rank 31 and defense rank 28; HOU 15 and 12 (through W15)",
+    "Direction only: break-even at -118 is 54.1% against a 52.5% shrunk cover; DraftKings -113 is cheaper"
+   ],
+   "counter_case": "HOU scored 10, 19, 10 in its last three and is 2-8 in one-score games; 7 points is large against a 35.5 total in rain; Koerner number (6.9, context only) is below 7.",
+   "status": "LEAN"
+  },
+  {
+   "market": "total",
+   "selection": "Under 35.5",
+   "line": 35.5,
+   "price": -108,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:22:36.593Z",
+   "tier": "PLAY",
+   "basis": "news",
+   "fair_line": 34.0,
+   "edge_pts": 1.5,
+   "edge_prob": null,
+   "playable_to": "35.5 at -109; LEAN at 35 or lower, or if wind falls below 15 km/h",
+   "model_prob_raw": 0.545,
+   "model_prob": 0.523,
+   "supercontest_candidate": false,
+   "straight_up_winner": null,
+   "pool_confidence": null,
+   "parlay_leg_ok": false,
+   "standalone_preferred": true,
+   "reasons": [
+    "Wind 18.2 km/h (gusts 37.4), 100% rain chance, 4.3 mm in the kickoff hour: passes the 15 km/h Under gate",
+    "McKee replaces Milton (small downgrade); Barkley on IR",
+    "2022-26 closing-total base rates: wind 11+ mph outdoors 94-71 Under, totals 38 or less 63-47 Under"
+   ],
+   "counter_case": "Total already fell from 37.5 to 35.5; fair-lines model total is 39.6 (Over by 4.1, not a reason under the rules); PHI allows 26.1 per game and is short at corner. Edge over break-even is under 1 point of probability.",
+   "status": "PLAY"
+  },
+  {
+   "market": "moneyline",
+   "selection": "PASS (HOU straight up)",
+   "line": null,
+   "price": -360,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:22:36.593Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": null,
+   "playable_to": null,
+   "model_prob_raw": 0.758,
+   "model_prob": 0.758,
+   "supercontest_candidate": false,
+   "straight_up_winner": "HOU",
+   "pool_confidence": 14,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Sim HOU win 75.8% equals the no-vig Bookmaker price (75.8%): no edge either way"
+   ],
+   "counter_case": "PHI +301 pays if low scoring and rain produce a one-score coin flip; HOU is 2-8 in one-score games.",
+   "status": "PASS"
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -0.9,
+  "total_adj": -1.5,
+  "reasons": [
+   "Margin -0.9 is the fair-lines model shrunk halfway; its PHI -1.5 covers McKee, Barkley and Carter. No extra side adjustment.",
+   "Total -1.5 is my separate view versus market for wind, rain and McKee; the model total contains no weather input."
+  ]
+ },
+ "sim_runs": [
+  {
+   "home_line": 7,
+   "total": 35.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "away_cover_excl_push": 0.5,
+   "under": 0.5,
+   "home_win_excl_tie": 0.261,
+   "side_push": 0.0555
+  },
+  {
+   "home_line": 7,
+   "total": 35.5,
+   "margin_adj": -0.9,
+   "total_adj": -1.5,
+   "away_cover_excl_push": 0.5264,
+   "under": 0.545,
+   "home_win_excl_tie": 0.2417,
+   "side_push": 0.0551
+  }
+ ],
+ "sources": [
+  "scratch/w16-game-synthesis-queue-sides.json packet HOU@PHI (built 2026-12-24T00:37:49.372153+00:00)",
+  "reports/intel/w16-model/dk-lines-2026-12-23-1633.json (DraftKings, 2026-12-24T00:33:27Z)",
+  "data/generated/props/bookmaker-live-2026-12-23-texans-at-eagles.json (2026-12-23T21:22:36.593Z)",
+  "data/generated/team-dossiers/2026-w16/HOU.md",
+  "data/generated/team-dossiers/2026-w16/PHI.md",
+  "data/nfl-rosters/espn-full-rosters-latest.json (2026-12-24T00:35:16Z)",
+  "data/nflverse/2022-2026 play_by_play",
+  "https://www.teamrankings.com/nfl/matchup/texans-eagles-week-16-2026/injuries",
+  "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026"
+ ],
+ "ambiguities": [
+  "Action Network total open is 37.5 in market, 38.5 in the primer block",
+  "Primer system tag says HOU opened as an underdog; conflicts with the HOU -8 open",
+  "PHI coverage note names a coordinator the dossier does not confirm; ignored",
+  "Bookmaker capture is about 3 hours older than DraftKings"
+ ],
+ "delta_checklist": [
+  "Inactives 3:45 PM PT Thu 12/24: Carter, Jonathan Jones, Ringo, Dell",
+  "Wind below 15 km/h: Under becomes LEAN",
+  "Total 35 or lower: LEAN",
+  "HOU -5.5 or better: PLAY; HOU -8.5: PHI lean",
+  "Any QB scratch: rerun"
+ ],
+ "gate_notes": [
+  "roster_vet missing: named players hand checked in the ESPN roster file",
+  "SuperContest lines missing: no line yet",
+  "YouTube picks pending Andy's review; most predate the Barkley IR",
+  "Under PLAY rests on the wind gate; spread is model-only LEAN"
+ ]
+}

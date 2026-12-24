@@ -1,0 +1,223 @@
+{
+ "game": "BUF@DEN",
+ "generated_at": "2026-12-24T00:46:20Z",
+ "packet_built_at": "2026-12-24T00:37:49Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "BUF",
+   "line": -3,
+   "price": -107,
+   "book": "BKR",
+   "captured_at": "2026-12-23T21:23:22.256Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -4.05,
+   "edge_pts": 1.05,
+   "edge_prob": null,
+   "playable_to": "LEAN to -3 -115; PLAY only at -2.5 with Denver injuries confirmed",
+   "model_prob_raw": 0.53,
+   "model_prob": 0.515,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "BUF",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Blended model fair BUF -3.6 before adjustments (BUF SRS #2 vs DEN #13; 6.09 vs 4.89 yards per play)",
+    "DEN RT McGlinchey limited with a high ankle sprain; LBs Singleton and Cooper DNP Tue and Wed (-1.0 to Denver)",
+    "BKR -107 is the best captured price on BUF -3 (DK -112, BetOnline -116)"
+   ],
+   "counter_case": "DEN 6-0 at home and 8-0 in one-score games; BUF 22 giveaways; a 3-point win only pushes",
+   "parlay_leg_note": "A LEAN is never a cash parlay leg",
+   "status": "LEAN"
+  },
+  {
+   "market": "total",
+   "selection": "Over",
+   "line": 52.5,
+   "price": -107,
+   "book": "BKR",
+   "captured_at": "2026-12-23T21:23:22.256Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 53.2,
+   "edge_pts": 0.7,
+   "edge_prob": null,
+   "playable_to": "52.5 -112",
+   "model_prob_raw": 0.521,
+   "model_prob": 0.51,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "BUF",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Denver front seven depleted: Singleton and Cooper DNP both days, DTs Jones, Roach and Onyedim DNP Wed (illness)",
+    "Mild, dry, wind 12.6 km/h, so no weather brake"
+   ],
+   "counter_case": "Up 2 points from the AN open; McGlinchey injury hurts Denver offense; model total 50.7 disagrees (not used as a reason)",
+   "parlay_leg_note": "A LEAN is never a cash parlay leg",
+   "status": "LEAN"
+  },
+  {
+   "market": "moneyline",
+   "selection": "BUF",
+   "line": null,
+   "price": -166,
+   "book": "BKR",
+   "captured_at": "2026-12-23T21:23:22.256Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": null,
+   "edge_pts": null,
+   "edge_prob": 0.0,
+   "playable_to": "-155",
+   "model_prob_raw": 0.639,
+   "model_prob": 0.624,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "BUF",
+   "pool_confidence": 7,
+   "parlay_leg_ok": false,
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk 62.4% equals the 62.4% break-even at -166"
+   ],
+   "counter_case": "If all Denver questionables sit, -166 turns slightly positive",
+   "status": "PASS"
+  }
+ ],
+ "adjustments": {
+  "margin_adj": -1.05,
+  "total_adj": 0.7,
+  "raw_home_adj": -1.0,
+  "reasons": [
+   "McGlinchey -0.5",
+   "Singleton and Cooper -0.5",
+   "DT illness 0 until designations",
+   "Rousseau 0 if active",
+   "Raw model BUF -5.1 after adjustment, halved toward market = BUF -4.05",
+   "Total +1.4 for Denver front seven, halved to +0.7"
+  ]
+ },
+ "sim_runs": [
+  {
+   "label": "baseline",
+   "home_line": 3,
+   "total": 52.5,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "away_cover": 0.4587,
+   "home_cover": 0.4587,
+   "push": 0.0827,
+   "over": 0.5,
+   "away_win_ex_tie": 0.6131
+  },
+  {
+   "label": "adjusted",
+   "home_line": 3,
+   "total": 52.5,
+   "margin_adj": -1.05,
+   "total_adj": 0.7,
+   "away_cover": 0.4864,
+   "home_cover": 0.4312,
+   "push": 0.0823,
+   "over": 0.5213,
+   "away_win_ex_tie": 0.6394
+  },
+  {
+   "label": "all Denver questionables out, Rousseau in",
+   "home_line": 3,
+   "total": 52.5,
+   "margin_adj": -1.75,
+   "total_adj": 1.2,
+   "away_cover": 0.5051,
+   "home_cover": 0.4131,
+   "push": 0.0818,
+   "over": 0.5364,
+   "away_win_ex_tie": 0.6566
+  },
+  {
+   "label": "Denver healthy, Rousseau out",
+   "home_line": 3,
+   "total": 52.5,
+   "margin_adj": -0.15,
+   "total_adj": 0.3,
+   "away_cover": 0.4626,
+   "home_cover": 0.4547,
+   "push": 0.0827,
+   "over": 0.5091,
+   "away_win_ex_tie": 0.6168
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "base",
+   "fair_line": -4.05,
+   "edge_pts": 1.05,
+   "status": "LEAN"
+  },
+  {
+   "name": "all Denver questionables out, Rousseau in",
+   "fair_line": -4.75,
+   "edge_pts": 1.75,
+   "status": "LEAN; PLAY at -2.5"
+  },
+  {
+   "name": "Denver healthy, Rousseau out",
+   "fair_line": -3.15,
+   "edge_pts": 0.15,
+   "status": "LEAN (bare)"
+  }
+ ],
+ "dk_check": {
+  "path": "reports/intel/w16-model/dk-lines-2026-12-23-1633.json",
+  "captured": "2026-12-23 4:33 PM PT",
+  "spread_home": 3.0,
+  "away_spread_odds": -112,
+  "home_spread_odds": -107,
+  "total": 52.5,
+  "over": -108,
+  "under": -111,
+  "ml_away": -176,
+  "ml_home": 148
+ },
+ "sources": [
+  "scratch/w16-game-synthesis-queue-sides.json",
+  "data/generated/props/bookmaker-gamelines-2026-12-23-week16.raw.txt",
+  "data/generated/props/bookmaker-live-2026-12-23-bills-at-broncos.json",
+  "reports/intel/w16-model/dk-lines-2026-12-23-1633.json",
+  "data/generated/props/betonline-live-2026-12-23-week16.pregate.raw.txt",
+  "data/generated/team-dossiers/2026-w16/BUF.md",
+  "data/generated/team-dossiers/2026-w16/DEN.md",
+  "scratch/w16/nflverse/snap_counts_2026.csv",
+  "https://denverbroncos.com/team/injury-report",
+  "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/alex-singleton-jonathon-cooper-remain-out-of-broncos-practice",
+  "https://www.sharpfootballanalysis.com/fantasy/bills-broncos-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/",
+  "https://statyx.io/blog/nfl-christmas-game-plan-where-all-six-offenses-can-win-ubj0pi"
+ ],
+ "ambiguities": [
+  "Final designations due Thu 12/24",
+  "BKR price predates the DT illness report",
+  "Statyx and FTN blitz rates for Denver differ (50.9% W11-15 vs 35.6% season)",
+  "Zane Durant shown on IR but practised in full"
+ ],
+ "delta_checklist": [
+  "Thu designations: McGlinchey, Singleton, Cooper, Jones, Roach, Onyedim, Rousseau",
+  "BUF -2.5 with all Denver absences confirmed = PLAY; -3.5 = leave",
+  "Over can rise to PLAY if Singleton, Cooper and two DTs are out at 52.5 or lower; drop at 53.5",
+  "Wind 15+ km/h opens the Under gate",
+  "Recapture BKR"
+ ],
+ "gate_notes": [
+  "roster_vet missing; ESPN roster file used",
+  "SuperContest lines missing; candidate false, no line yet",
+  "No final injury designations",
+  "YouTube picks pending Andy review",
+  "Spread edge under 2.0 at -3 in every scenario"
+ ],
+ "pass": "sides"
+}

@@ -1,0 +1,192 @@
+{
+ "game": "LAR@SEA",
+ "pass": "sides",
+ "generated_at": "2026-12-24T00:46:04Z",
+ "packet_built_at": "2026-12-24T00:37:49.372153+00:00",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "SEA -4",
+   "line": -4,
+   "price": 100,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:23:44.935Z",
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": -4.6,
+   "edge_pts": 0.6,
+   "edge_prob": null,
+   "playable_to": "LEAN to -4; no lean at -4.5; PLAY needs SEA -2.5",
+   "model_prob_raw": 0.516,
+   "model_prob": 0.5,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "SEA",
+   "pool_confidence": 10,
+   "parlay_leg_ok": "n - a LEAN is never a cash parlay leg",
+   "standalone_preferred": false,
+   "reasons": [
+    "Model line SEA -5.8, fair -4.6 (halfway to DK -3.5), including LAR -2.0 for Nacua, Adams, McClendon [fair-lines-w16-wed4.json]",
+    "SEA SRS 6.66 vs LAR 3.46; SEA allows 4.22 yards per play vs LAR 5.06 [power ratings; dossiers W15]",
+    "DK SEA -3.5 -106 at 4:33 PM PT gives 1.1 points of edge, still a LEAN"
+   ],
+   "counter_case": "Model-only, small edge; margin of 3 (14.7%) loses; line has moved toward LAR; Charbonnet and Jobe trending out; if Nelson is also out with Garrett in, fair is about -3.8 and the lean flips to LAR +4."
+  },
+  {
+   "market": "total",
+   "selection": "Under 40",
+   "line": 40,
+   "price": -103,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:23:44.935Z",
+   "tier": "LEAN",
+   "basis": "news",
+   "fair_line": 39.3,
+   "edge_pts": 0.7,
+   "edge_prob": null,
+   "playable_to": "PLAY at u40.5 -105 or better if refreshed forecast is still 15+ km/h; LEAN at 40; no lean at 39",
+   "model_prob_raw": 0.522,
+   "model_prob": 0.505,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "SEA",
+   "pool_confidence": 10,
+   "parlay_leg_ok": "n - LEAN",
+   "standalone_preferred": false,
+   "reasons": [
+    "Wind 17.1 km/h, gusts 36.4 km/h, 43F, open-air [2026-w16-weather-venue.json 12/24 00:35Z]",
+    "Lowest two dropback rates since W10; pace 25th and 29th [Sharp Football 12/22]",
+    "LAR without Nacua and Adams",
+    "Model fair total 40.4 NOT used as a reason"
+   ],
+   "counter_case": "SEA has scored 25+ in three straight; LAR defense EPA +0.15 allowed W13-15; Garrett limited; wind clears the gate by only 2 km/h.",
+   "gate_status": "Under gate met (wind 17.1 km/h vs 15 threshold) but held at LEAN: shrunk 50.5% is below the 50.7% break-even at -103"
+  },
+  {
+   "market": "moneyline",
+   "selection": "SEA ML",
+   "line": null,
+   "price": -178,
+   "book": "Bookmaker",
+   "captured_at": "2026-12-23T21:23:44.935Z",
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": -179,
+   "edge_pts": null,
+   "edge_prob": 0.001,
+   "playable_to": "no playable price; LAR +162 also PASS",
+   "model_prob_raw": 0.655,
+   "model_prob": 0.641,
+   "supercontest_candidate": false,
+   "supercontest_note": "no line yet",
+   "straight_up_winner": "SEA",
+   "pool_confidence": 10,
+   "parlay_leg_ok": "n - no edge",
+   "standalone_preferred": false,
+   "reasons": [
+    "Shrunk win probability 64.1% vs 64.0% break-even at -178"
+   ],
+   "counter_case": "LAR rushing efficiency and Stafford in a must-win game."
+  }
+ ],
+ "adjustments": {
+  "margin_adj": 0.6,
+  "total_adj": -0.7,
+  "reasons": [
+   "margin: packet fair SEA -4.6 minus BKR -4; LAR -2.0 already inside, not counted twice",
+   "total: judgment for wind, pace and missing LAR receivers"
+  ],
+  "extra_not_applied": [
+   {
+    "scenario": "Garrett OUT",
+    "model_pts_home": 1.0,
+    "fair_home_line": -5.1
+   },
+   {
+    "scenario": "Charbonnet and Jobe OUT; Garrett and Nelson IN",
+    "model_pts_home": -0.6,
+    "fair_home_line": -4.3
+   },
+   {
+    "scenario": "Charbonnet, Jobe and Nelson OUT; Garrett IN",
+    "model_pts_home": -1.6,
+    "fair_home_line": -3.8
+   }
+  ]
+ },
+ "sim_runs": [
+  {
+   "home_line": -4,
+   "total": 40,
+   "margin_adj": 0,
+   "total_adj": 0,
+   "home_cover_excl_push": 0.5,
+   "under_excl_push": 0.5,
+   "home_win_excl_tie": 0.641
+  },
+  {
+   "home_line": -4,
+   "total": 40,
+   "margin_adj": 0.6,
+   "total_adj": -0.7,
+   "home_cover_excl_push": 0.516,
+   "under_excl_push": 0.522,
+   "home_win_excl_tie": 0.655
+  },
+  {
+   "home_line": -3.5,
+   "total": 40.5,
+   "margin_adj": 1.1,
+   "total_adj": 0,
+   "home_cover_excl_push": 0.529,
+   "under_excl_push": 0.5,
+   "home_win_excl_tie": 0.656,
+   "note": "DraftKings line"
+  }
+ ],
+ "other_prices": [
+  {
+   "book": "DraftKings",
+   "captured_at": "2026-12-24T00:33:27+00:00",
+   "spread": "SEA -3.5 -106 / LAR +3.5 -113",
+   "total": "40.5 o-107 u-112",
+   "moneyline": "SEA -201 / LAR +168"
+  }
+ ],
+ "sources": [
+  "data/generated/props/bookmaker-live-2026-12-23-rams-at-seahawks.json",
+  "reports/intel/w16-model/dk-lines-2026-12-23-1633.json",
+  "reports/intel/w16-model/fair-lines-w16-wed4.json",
+  "data/generated/team-dossiers/2026-w16/LAR.md",
+  "data/generated/team-dossiers/2026-w16/SEA.md",
+  "data/research-intel/review/2026-w16-weather-venue.json",
+  "data/nflverse/2026/play_by_play_2026.csv.gz",
+  "data/nflverse/2026/snap_counts_2026.csv",
+  "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+  "https://sports.yahoo.com/nfl/articles/seahawks-rams-wednesday-injury-report-230931040.html",
+  "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
+  "https://www.si.com/nfl/rams/onsi/rams-seahawks-injury-report-davante-adams-byron-young-week-16",
+  "https://www.therams.com/news/injury-updates-warren-mcclendon-jr-out-for-remainder-of-2026-season-after-sustaining-ruptured-tricep-latest-on-davante-adams-entering-week-15-cowboys",
+  "https://www.therams.com/news/rams-injury-report-week-15-2026-vs-cowboys-omar-speights-and-josh-wallace-ruled-out-myles-garrett-questionable-but-expected-to-play-trent-mcduffie-good-to-go",
+  "https://tgftp.nws.noaa.gov/data/forecasts/state/wa/waz331.txt"
+ ],
+ "ambiguities": [
+  "LAR edge Byron Young (thigh) Wednesday status not found; absent from operator notes",
+  "Garrett workload if active",
+  "Rain: packet 14% vs NWS table issued 12/19 with 70-80%",
+  "secondary_matchups lists Okada out; availability has him a full participant Tuesday"
+ ],
+ "delta_checklist": [
+  "Thursday designations: Garrett, Nelson, Charbonnet, Jobe, Byron Young",
+  "Recapture Bookmaker (prices predate the Adams ruling)",
+  "SEA -2.5 = PLAY; SEA -4.5 = no lean",
+  "Refresh weather Friday; under 15 km/h closes the Under gate",
+  "Inactives about 3:45 PM PT Friday"
+ ],
+ "gate_notes": [
+  "roster_vet missing; names checked against ESPN roster file",
+  "SuperContest line missing",
+  "BKR capture 1:23 PM PT predates the Adams ruling (2:44 PM PT)",
+  "YouTube picks pending Andy's review"
+ ]
+}
