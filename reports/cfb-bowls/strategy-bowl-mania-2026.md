@@ -33,3 +33,10 @@ Proposal only; Andy enters every pick. Rivals' unlocked picks are hidden until l
 | S5a + SDSU, Army, Penn St, Virginia | 832 | 12.9% | 33.2% |
 
 This replaces the 10% to 14% estimate in review-20261223.md, which treated every rival as an average group member. Assumes the four favorite-players keep taking favorites (~96%), and that rivals do not adapt late.
+
+## Update 12/23 7:10 PM PT: pool pays the top 3 (Andy)
+Re-optimized for payout (split unknown; tested 60/25/15 and 50/30/20). S5a stands for the 12/24 and 12/26 games.
+- Tulane over Wyoming: P(1st) 11.3% -> 12.0%, top 3 unchanged at 36.6%.
+- UNLV stays: San Diego State raises P(1st) to 12.8% but cuts top 3 to 36.0%; payout value is a wash.
+- Saturday upsets (Pitt, Illinois, Central Michigan, Minnesota) all lower payout value. Keep all five favorites.
+- QBs: UCF Barnett confirmed; Northwestern Marchiol expected (Chiles not expected to play). DK lines unchanged at 7:00 PM.
