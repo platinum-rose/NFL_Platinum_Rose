@@ -1,6 +1,6 @@
 # RIP field: RIP Super Spreadsheet 2026
 
-Captured 2026-12-23 18:11:49 PT by `scripts/pickem/rip-field-capture.mjs` (ESPN gambit-api, public). 33 entries. ESPN shows picks on locked games only. Nothing submitted.
+Captured 2026-12-23 18:40:39 PT by `scripts/pickem/rip-field-capture.mjs` (ESPN gambit-api, public). 33 entries. ESPN shows picks on locked games only. Nothing submitted.
 
 ## Standings
 
@@ -76,7 +76,7 @@ Captured 2026-12-23 18:11:49 PT by `scripts/pickem/rip-field-capture.mjs` (ESPN 
 | 25 | 12-26 16:30 | Minnesota vs UCF | 136 / -162 | 53.6 / 46.4 |
 | 26 | 12-28 11:00 | Army vs Virginia Tech | 110 / -130 | 18.7 / 81.3 |
 | 27 | 12-28 14:00 | Duke vs Arizona | 170 / -205 | 6 / 94 |
-| 28 | 12-29 11:00 | East Carolina vs South Carolina | 470 / -650 | 6.6 / 93.4 |
+| 28 | 12-29 11:00 | East Carolina vs South Carolina | 470 / -650 | 6.5 / 93.5 |
 | 29 | 12-29 14:30 | Oklahoma State vs Clemson | 114 / -135 | 59.4 / 40.6 |
 | 30 | 12-29 18:00 | Houston vs Oregon | 140 / -166 | 22 / 78 |
 | 31 | 12-30 08:30 | Louisville vs Auburn | 220 / -270 | 12 / 88 |
