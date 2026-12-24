@@ -1,44 +1,44 @@
 # RIP field: RIP Super Spreadsheet 2026
 
-Captured 2026-12-23 18:40:39 PT by `scripts/pickem/rip-field-capture.mjs` (ESPN gambit-api, public). 33 entries. ESPN shows picks on locked games only. Nothing submitted.
+Captured 2026-12-24 12:14:21 PT by `scripts/pickem/rip-field-capture.mjs` (ESPN gambit-api, public). 33 entries. ESPN shows picks on locked games only. Nothing submitted.
 
 ## Standings
 
 | Rank | Entry | Score | vs us | W-L | Points still live | Max | Biggest chips left | Missed locks |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Siddflippy | 434 | +27 | 13-3 | 613 | 1047 | 45, 42, 39, 35, 34, 33 |  |
-| 2 | **Fat Lazy Andy (us)** | 407 | 0 | 13-3 | 634 | 1041 | 46, 44, 42, 40, 35, 34 |  |
-| 3 | Amit Kachalia | 406 | -1 | 11-5 | 627 | 1033 | 43, 42, 35, 34, 33, 32 |  |
-| 4 | Matt in AZ | 398 | -9 | 13-3 | 672 | 1070 | 44, 43, 41, 40, 36, 35 |  |
-| 5 | Lane Kiffin Guac Party | 392 | -15 | 12-4 | 676 | 1068 | 38, 37, 36, 35, 34, 33 |  |
-| 6 | Adam's 1st Entry | 375 | -32 | 13-3 | 710 | 1085 | 45, 43, 41, 37, 36, 35 |  |
-| 7 | David's 1st Entry | 363 | -44 | 13-3 | 690 | 1053 | 45, 44, 43, 42, 41, 40 |  |
-| 8 | PortalPick$ | 346 | -61 | 14-2 | 768 | 1114 | 46, 44, 43, 41, 38, 37 |  |
-| 9 | Policare1 | 344 | -63 | 13-3 | 712 | 1056 | 44, 43, 42, 39, 38, 37 |  |
-| 10 | Gary's 1st Entry | 340 | -67 | 12-3 | 733 | 1073 | 47, 45, 44, 43, 40, 38 | 1 |
-| 11 | UCSBallers | 337 | -70 | 10-5 | 736 | 1073 | 46, 44, 43, 40, 39, 38 | 1 |
-| 12 | Bowl this! | 321 | -86 | 12-4 | 719 | 1040 | 46, 45, 42, 39, 38, 37 |  |
-| 13 | Kyle's 1st Entry | 304 | -103 | 10-6 | 734 | 1038 | 46, 45, 44, 43, 42, 40 |  |
-| 14 | I Opt Out | 287 | -120 | 11-5 | 727 | 1014 | 44, 42, 41, 39, 38, 37 |  |
-| 15 | That’s a Load of Bowl | 284 | -123 | 13-3 | 809 | 1093 | 45, 44, 43, 42, 40, 39 |  |
-| 16 | David's 1st Entry | 275 | -132 | 13-3 | 820 | 1095 | 47, 46, 45, 44, 43, 40 |  |
-| 17 | Ronnie's 1st Entry | 274 | -133 | 9-7 | 806 | 1080 | 47, 46, 45, 44, 42, 40 |  |
-| 18 | Go Ducks | 258 | -149 | 11-5 | 848 | 1106 | 47, 46, 45, 44, 43, 39 |  |
-| 19 | Corey's 1st Entry | 257 | -150 | 10-6 | 843 | 1100 | 44, 43, 42, 41, 39, 38 |  |
-| 20 | Javi's 1st Entry | 250 | -157 | 9-7 | 809 | 1059 | 47, 45, 44, 43, 41, 40 |  |
-| 21 | Andrew Bolton (AB) | 249 | -158 | 9-7 | 790 | 1039 | 47, 46, 45, 42, 41, 39 |  |
-| 22 | Tibbs Toss Up Entry | 238 | -169 | 12-4 | 865 | 1103 | 45, 44, 43, 42, 41, 40 |  |
-| 23 | Burke's 1st Entry | 229 | -178 | 10-6 | 784 | 1013 | 45, 44, 43, 42, 41, 38 |  |
-| 24 | Ball Skills | 226 | -181 | 13-3 | 871 | 1097 | 46, 45, 43, 42, 40, 39 |  |
-| 25 | Pablo's 1st Entry | 221 | -186 | 9-7 | 813 | 1034 | 47, 46, 45, 44, 39, 38 |  |
-| 26 | Robert's 1st Entry | 218 | -189 | 8-8 | 834 | 1052 | 47, 43, 42, 41, 40, 39 |  |
-| 27 | Ran’Deez Nuts | 213 | -194 | 12-4 | 826 | 1039 | 46, 45, 41, 40, 39, 38 |  |
-| 28 | RUN THE DAMN BALL | 187 | -220 | 11-5 | 908 | 1095 | 46, 45, 43, 42, 41, 40 |  |
-| 29 | TMW’s Donation | 166 | -241 | 10-6 | 900 | 1066 | 46, 45, 44, 43, 41, 40 |  |
-| 30 | pete's 1st  | 142 | -265 | 7-9 | 825 | 967 | 47, 46, 42, 41, 40, 39 |  |
-| 31 | Frank's 1st Entry | 90 | -317 | 10-6 | 992 | 1082 | 47, 46, 45, 44, 43, 42 |  |
-| 32 | Guy's 1st Entry | 88 | -319 | 10-6 | 992 | 1080 | 47, 46, 45, 44, 43, 42 |  |
-| 33 | aaron's 1st Entry | 0 | -407 | 0-0 | 957 | 957 | 47, 46, 45, 44, 43, 42 | 18 |
+| 1 | Siddflippy | 434 | +25 | 13-5 | 581 | 1015 | 45, 42, 39, 35, 34, 33 |  |
+| 2 | Amit Kachalia | 421 | +12 | 13-5 | 612 | 1033 | 43, 42, 35, 34, 33, 32 |  |
+| 3 | Matt in AZ | 416 | +7 | 14-4 | 617 | 1033 | 44, 43, 41, 40, 36, 35 |  |
+| 4 | **Fat Lazy Andy (us)** | 409 | 0 | 14-4 | 614 | 1023 | 46, 44, 42, 40, 35, 34 |  |
+| 5 | Lane Kiffin Guac Party | 398 | -11 | 13-5 | 663 | 1061 | 38, 37, 36, 35, 34, 33 |  |
+| 6 | Adam's 1st Entry | 375 | -34 | 13-5 | 693 | 1068 | 45, 43, 41, 37, 36, 35 |  |
+| 7 | David's 1st Entry | 363 | -46 | 13-5 | 671 | 1034 | 45, 44, 43, 42, 41, 40 |  |
+| 8 | PortalPick$ | 358 | -51 | 15-3 | 738 | 1096 | 46, 44, 43, 41, 38, 37 |  |
+| 9 | UCSBallers | 350 | -59 | 11-6 | 699 | 1049 | 46, 44, 43, 40, 39, 38 | 1 |
+| 10 | Policare1 | 344 | -65 | 13-5 | 673 | 1017 | 44, 43, 42, 39, 38, 37 |  |
+| 11 | Gary's 1st Entry | 340 | -69 | 12-5 | 719 | 1059 | 47, 45, 44, 43, 40, 38 | 1 |
+| 12 | Bowl this! | 321 | -88 | 12-6 | 679 | 1000 | 46, 45, 42, 39, 38, 37 |  |
+| 13 | Kyle's 1st Entry | 304 | -105 | 10-8 | 682 | 986 | 46, 45, 44, 43, 42, 40 |  |
+| 14 | That’s a Load of Bowl | 288 | -121 | 14-4 | 758 | 1046 | 45, 44, 43, 42, 40, 39 |  |
+| 15 | I Opt Out | 287 | -122 | 11-7 | 720 | 1007 | 44, 42, 41, 39, 38, 37 |  |
+| 16 | Go Ducks | 277 | -132 | 13-5 | 829 | 1106 | 47, 46, 45, 44, 43, 39 |  |
+| 17 | David's 1st Entry | 275 | -134 | 13-5 | 802 | 1077 | 47, 46, 45, 44, 43, 40 |  |
+| 18 | Ronnie's 1st Entry | 274 | -135 | 9-9 | 785 | 1059 | 47, 46, 45, 44, 42, 40 |  |
+| 19 | Tibbs Toss Up Entry | 273 | -136 | 13-5 | 816 | 1089 | 45, 44, 43, 42, 41, 40 |  |
+| 20 | Corey's 1st Entry | 269 | -140 | 11-7 | 791 | 1060 | 44, 43, 42, 41, 39, 38 |  |
+| 21 | Andrew Bolton (AB) | 252 | -157 | 10-8 | 769 | 1021 | 47, 46, 45, 42, 41, 39 |  |
+| 22 | Javi's 1st Entry | 250 | -159 | 9-9 | 785 | 1035 | 47, 45, 44, 43, 41, 40 |  |
+| 23 | Ball Skills | 244 | -165 | 14-4 | 812 | 1056 | 46, 45, 43, 42, 40, 39 |  |
+| 24 | Robert's 1st Entry | 237 | -172 | 9-9 | 780 | 1017 | 47, 43, 42, 41, 40, 39 |  |
+| 24 | Burke's 1st Entry | 237 | -172 | 11-7 | 769 | 1006 | 45, 44, 43, 42, 41, 38 |  |
+| 26 | Pablo's 1st Entry | 233 | -176 | 10-8 | 790 | 1023 | 47, 46, 45, 44, 39, 38 |  |
+| 27 | Ran’Deez Nuts | 218 | -191 | 13-5 | 793 | 1011 | 46, 45, 41, 40, 39, 38 |  |
+| 28 | RUN THE DAMN BALL | 198 | -211 | 12-6 | 853 | 1051 | 46, 45, 43, 42, 41, 40 |  |
+| 29 | TMW’s Donation | 188 | -221 | 11-7 | 867 | 1055 | 46, 45, 44, 43, 41, 40 |  |
+| 30 | pete's 1st  | 142 | -267 | 7-11 | 811 | 953 | 47, 46, 42, 41, 40, 39 |  |
+| 31 | Frank's 1st Entry | 108 | -301 | 11-7 | 957 | 1065 | 47, 46, 45, 44, 43, 42 |  |
+| 32 | Guy's 1st Entry | 106 | -303 | 11-7 | 957 | 1063 | 47, 46, 45, 44, 43, 42 |  |
+| 33 | aaron's 1st Entry | 0 | -409 | 0-0 | 938 | 938 | 47, 46, 45, 44, 43, 42 | 19 |
 
 ## Locked games: field split
 
@@ -60,37 +60,37 @@ Captured 2026-12-23 18:40:39 PT by `scripts/pickem/rip-field-capture.mjs` (ESPN 
 | 14 | Radiance Technologies Independence Bowl | Arizona State 0 (-) | Washington ✓ 32 (31.4) | Washington 30 CORRECT | 32/33 | -0.5 |
 | 15 | AWM New Orleans Bowl | Louisiana ✓ 24 (13.2) | Jacksonville State 8 (10.5) | Louisiana 14 CORRECT | 24/33 | +4.4 |
 | 16 | Lockheed Martin Armed Forces Bowl | UTSA 7 (8.1) | Air Force ✓ 25 (24.1) | Air Force 39 CORRECT | 25/33 | +20.7 |
-| 17 | San Diego County Credit Union Poinsettia Bowl | Stanford 4 (6.5) | Oregon State 28 (20.1) | Stanford 2 UNDECIDED | 4/33 | pending |
-| 18 | Frisco Bowl | Liberty 14 (12) | New Mexico 18 (13.6) | Liberty 18 UNDECIDED | 14/33 | pending |
+| 17 | San Diego County Credit Union Poinsettia Bowl | Stanford ✓ 4 (6.5) | Oregon State 28 (20.1) | Stanford 2 CORRECT | 4/33 | +1.2 |
+| 18 | Frisco Bowl | Liberty 14 (12) | New Mexico ✓ 18 (13.6) | Liberty 18 INCORRECT | 14/33 | -7.4 |
+| 19 | Isleta New Mexico Bowl | Wyoming 24 (17.3) | Tulane 8 (11) | Tulane 8 UNDECIDED | 8/33 | pending |
 
 ## Unlocked games: line and ESPN public % (confidence format, national)
 
 | # | Lock PT | Game | ML | Public % |
 |---|---|---|---|---|
-| 19 | 12-24 11:30 | Wyoming vs Tulane | -122 / 102 | 78.5 / 21.5 |
-| 20 | 12-24 16:00 | San Diego State vs UNLV | 130 / -155 | 9.5 / 90.5 |
-| 21 | 12-26 09:00 | Virginia vs Northwestern | 120 / -142 | 23.5 / 76.5 |
-| 22 | 12-26 11:00 | James Madison vs Pittsburgh | -198 / 164 | 82.3 / 17.7 |
-| 23 | 12-26 12:30 | Illinois vs North Carolina | 195 / -238 | 25.9 / 74.1 |
-| 24 | 12-26 14:30 | Marshall vs Central Michigan | -175 / 145 | 77.5 / 22.5 |
-| 25 | 12-26 16:30 | Minnesota vs UCF | 136 / -162 | 53.6 / 46.4 |
-| 26 | 12-28 11:00 | Army vs Virginia Tech | 110 / -130 | 18.7 / 81.3 |
-| 27 | 12-28 14:00 | Duke vs Arizona | 170 / -205 | 6 / 94 |
+| 20 | 12-24 16:00 | San Diego State vs UNLV | 180 / -218 | 9 / 91 |
+| 21 | 12-26 09:00 | Virginia vs Northwestern | 120 / -142 | 23.4 / 76.6 |
+| 22 | 12-26 11:00 | James Madison vs Pittsburgh | -218 / 180 | 82.4 / 17.6 |
+| 23 | 12-26 12:30 | Illinois vs North Carolina | 205 / -250 | 25.7 / 74.3 |
+| 24 | 12-26 14:30 | Marshall vs Central Michigan | -175 / 145 | 77.7 / 22.3 |
+| 25 | 12-26 16:30 | Minnesota vs UCF | 136 / -162 | 53.5 / 46.5 |
+| 26 | 12-28 11:00 | Army vs Virginia Tech | 110 / -130 | 18.9 / 81.1 |
+| 27 | 12-28 14:00 | Duke vs Arizona | 180 / -218 | 5.9 / 94.1 |
 | 28 | 12-29 11:00 | East Carolina vs South Carolina | 470 / -650 | 6.5 / 93.5 |
-| 29 | 12-29 14:30 | Oklahoma State vs Clemson | 114 / -135 | 59.4 / 40.6 |
-| 30 | 12-29 18:00 | Houston vs Oregon | 140 / -166 | 22 / 78 |
+| 29 | 12-29 14:30 | Oklahoma State vs Clemson | 114 / -135 | 59.3 / 40.7 |
+| 30 | 12-29 18:00 | Houston vs Oregon | 140 / -166 | 21.9 / 78.1 |
 | 31 | 12-30 08:30 | Louisville vs Auburn | 220 / -270 | 12 / 88 |
-| 32 | 12-30 12:00 | Penn State vs Kentucky | 130 / -155 | 11.8 / 88.2 |
-| 33 | 12-30 16:30 | Miami vs Utah | -120 / 100 | 26.6 / 73.4 |
+| 32 | 12-30 12:00 | Penn State vs Kentucky | 136 / -162 | 11.8 / 88.2 |
+| 33 | 12-30 16:30 | Miami vs Utah | -120 / 100 | 26.7 / 73.3 |
 | 34 | 12-31 09:00 | Florida vs Nebraska | -148 / 124 | 82.3 / 17.7 |
-| 35 | 12-31 11:00 | SMU vs UCLA | 164 / -198 | 12 / 88 |
-| 36 | 12-31 12:45 | USC vs Ole Miss | -118 / -102 | 65.4 / 34.6 |
-| 37 | 12-31 16:30 | Baylor vs Missouri | 130 / -155 | 8.9 / 91.1 |
-| 38 | 01-01 09:00 | Iowa vs Notre Dame | 300 / -380 | 16.1 / 83.9 |
-| 39 | 01-01 13:00 | BYU vs Georgia | 600 / -900 | 6.2 / 93.8 |
-| 40 | 01-01 17:00 | Texas vs Wake Forest | -166 / 140 | 51.6 / 48.4 |
-| 41 | 01-02 09:00 | Oklahoma vs Wisconsin | -162 / 136 | 84.9 / 15.1 |
-| 42 | 01-02 12:30 | Memphis vs Louisiana Tech | -325 / 260 | 43.5 / 56.5 |
+| 35 | 12-31 11:00 | SMU vs UCLA | 164 / -198 | 11.9 / 88.1 |
+| 36 | 12-31 12:45 | USC vs Ole Miss | -118 / -102 | 65.5 / 34.5 |
+| 37 | 12-31 16:30 | Baylor vs Missouri | 130 / -155 | 8.8 / 91.2 |
+| 38 | 01-01 09:00 | Iowa vs Notre Dame | 300 / -380 | 16 / 84 |
+| 39 | 01-01 13:00 | BYU vs Georgia | 600 / -900 | 6.1 / 93.9 |
+| 40 | 01-01 17:00 | Texas vs Wake Forest | -166 / 140 | 52 / 48 |
+| 41 | 01-02 09:00 | Oklahoma vs Wisconsin | -155 / 130 | 84.9 / 15.1 |
+| 42 | 01-02 12:30 | Memphis vs Louisiana Tech | -325 / 260 | 43.9 / 56.1 |
 | 43 | 01-02 13:30 | Ohio vs North Dakota State | 310 / -395 | 5.6 / 94.4 |
 | 44 | 01-02 16:30 | Iowa State vs LSU | 225 / -278 | 9.6 / 90.4 |
 | 45 | 01-14 16:30 | Rose Bowl Winner vs Peach Bowl Winner | - / - | 16.2 / 83.8 |

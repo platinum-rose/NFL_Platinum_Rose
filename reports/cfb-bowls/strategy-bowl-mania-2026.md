@@ -40,3 +40,14 @@ Re-optimized for payout (split unknown; tested 60/25/15 and 50/30/20). S5a stand
 - UNLV stays: San Diego State raises P(1st) to 12.8% but cuts top 3 to 36.0%; payout value is a wash.
 - Saturday upsets (Pitt, Illinois, Central Michigan, Minnesota) all lower payout value. Keep all five favorites.
 - QBs: UCF Barnett confirmed; Northwestern Marchiol expected (Chiles not expected to play). DK lines unchanged at 7:00 PM.
+
+## Update 12/24 12:20 PM PT: S5b (now 4th, 409)
+Liberty's loss put us behind, and Adam broke pattern with Tulane, so rule 3's cheap flips now pay. 300,000 runs, payout 60/25/15:
+| Card | P(1st) | P(top 3) |
+|---|---|---|
+| S4e (as entered) | 5.6% | 23.3% |
+| S5a | 8.5% | 28.8% |
+| **S5b** | 9.7% | 29.1% |
+- UNLV 7 -> 12 (line moved -3 to -5.5); San Diego State is off.
+- Army (10) and Penn State (5) replace Virginia Tech and Kentucky. Lock 12/28 and 12/30; recheck after Saturday.
+- A wider flip set (adds Wisconsin, Ole Miss, Nebraska) reaches 11.6% for first but drops top 3 to 28.1%.
