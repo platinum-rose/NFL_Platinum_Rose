@@ -11,6 +11,10 @@
  * --card. Alerts (since previous snapshot / since open): favorite flip, no-vig move ≥ 4 pp (prev) or ≥ 8 pp (open),
  * spread move ≥ 1.5, and PIVOT when a current card pick drops below 50% or the re-run card changes a pick / moves its
  * points by ≥ 3. Writes reports/cfb-bowls/line-monitor-latest.md and appends data/pickem/odds/monitor/alerts.jsonl.
+ * CFP rows (fix 2026-12-25): quarterfinal/semifinal/final lines and results are matched by bowl name, and title odds come from
+ * ESPN's free futures feed (DraftKings) -> data/pickem/odds/monitor/title-odds-latest.json. Public % comes from the latest
+ * rip-field capture when there is one. Defaults: --card = newest cfb-bowl-mania-2026-card-s*.json; --force (flips) and --pts
+ * (last three CFP games) are read from that card. A points PIVOT also needs the pick's win % to have moved >= 3 pp since the card.
  * No submissions, no paid calls, no ledger/Supabase writes, no git. Ends with the CFB bets lane NWS weather step (--no-weather to skip).
  */
 import fs from 'node:fs';
@@ -21,10 +25,14 @@ const argv = process.argv.slice(2);
 const arg = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] != null && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const has = (k) => argv.includes(`--${k}`);
 const basePath = arg('base', 'data/pickem/odds/cfb-bowl-mania-2026-espn-ml-public-20261210-0020pt.json');
-const cardPath = arg('card', 'data/pickem/cfb-bowl-mania-2026-card-s4e.json'); // card of record (S4 as entered, verified 12/15 17:40)
-const field = arg('field', '27');
-const force = arg('force', '37:Baylor,15:Louisiana,29:Clemson,17:Stanford');
-const pts = arg('pts', '45:44,46:4,47:24');
+const newestCard = () => fs.readdirSync('data/pickem').filter(f => /^cfb-bowl-mania-2026-card-s\w+\.json$/.test(f))
+  .map(f => `data/pickem/${f}`).sort((x, y) => fs.statSync(y).mtimeMs - fs.statSync(x).mtimeMs)[0];
+const cardPath = arg('card', newestCard());
+const cardPicks = cardPath && fs.existsSync(cardPath) ? JSON.parse(fs.readFileSync(cardPath, 'utf8')).picks : [];
+const field = arg('field', '33');
+const openPicks = cardPicks.filter(c => new Date(c.lock_pt) > new Date());
+const force = arg('force', openPicks.filter(c => c.flip).map(c => `${c.n}:${c.pick}`).join(','));
+const pts = arg('pts', openPicks.filter(c => [45, 46, 47].includes(c.n)).map(c => `${c.n}:${c.pts}`).join(','));
 const DIR = 'data/pickem/odds/monitor';
 const URL = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?seasontype=3&week=1&groups=80&limit=200';
 
@@ -48,6 +56,7 @@ const events = (api.events || []).map(e => {
     return { name: t.location, display: t.displayName, short: t.shortDisplayName, abbr: t.abbreviation, keys: [t.location, t.displayName, t.shortDisplayName, t.name].map(norm) }; };
   const ml = o.moneyline || {}, sp = o.pointSpread || {}, tot = o.total || {};
   return { espn_id: e.id, date: e.date, bowl: (c.notes || [])[0]?.headline || e.name, provider: o.provider?.name || null, details: o.details || null,
+    done: !!e.status?.type?.completed, winner: e.status?.type?.completed ? (c.competitors.find(x => x.winner)?.homeAway ?? null) : null,
     home: side('home'), away: side('away'),
     ml: { home: { open: ml.home?.open?.odds ?? null, cur: ml.home?.close?.odds ?? null }, away: { open: ml.away?.open?.odds ?? null, cur: ml.away?.close?.odds ?? null } },
     spread_home: { open: sp.home?.open?.line ?? null, cur: sp.home?.close?.line ?? null },
@@ -62,13 +71,28 @@ fs.writeFileSync(snapFile, JSON.stringify({ source: URL, captured_pt: ptIso, n_e
 // Map Bowl Mania games (pick-page names) to API events.
 const base = JSON.parse(fs.readFileSync(basePath, 'utf8'));
 const findEv = (t1, t2) => events.find(ev => { const k = [...ev.home.keys, ...ev.away.keys]; return k.includes(norm(t1)) && k.includes(norm(t2)); });
+// CFP rows whose teams were unknown on the pick page: match by bowl name; side1 = the teams that can fill team1.
+const CFP = { 33: ['Fiesta Bowl', ['Texas Tech', 'Miami']], 38: ['Cotton Bowl', ['Iowa', 'Tennessee']], 39: ['Peach Bowl', ['Indiana', 'BYU']], 40: ['Rose Bowl', ['Boise State', 'Texas']],
+  45: ['Orange Bowl', ['Boise State', 'Texas', 'Wake Forest']], 46: ['Sugar Bowl', ['Iowa', 'Tennessee', 'Notre Dame']],
+  47: ['National Championship', ['Iowa', 'Tennessee', 'Notre Dame', 'Texas Tech', 'Miami', 'Utah']] };
+const cfpEvent = (n) => { const [bowl, side1] = CFP[n]; const ev = events.find(e => e.bowl.includes(bowl) && /Playoff/i.test(e.bowl)); if (!ev) return null;
+  const h = side1.includes(ev.home.name), a = side1.includes(ev.away.name); return h === a ? null : { ev, t1home: h, name1: h ? ev.home.name : ev.away.name }; };
+// Public % (confidence format) from the latest rip-field capture, by game number.
+const ripPath = 'data/pickem/rip-field/latest.json';
+const rip = fs.existsSync(ripPath) ? JSON.parse(fs.readFileSync(ripPath, 'utf8')) : null;
+const pubFor = (n, team1) => { const x = rip?.games?.find(q => q.n === n); if (!x) return null; const w1 = (s) => norm(String(s).split(' ')[0]);
+  const i = x.sides.findIndex(q => (n >= 45 ? w1(q.name) === w1(team1) : norm(q.name) === norm(team1))); return i < 0 ? null : [x.sides[i].public_pct, x.sides[1 - i].public_pct]; };
 const alerts = []; const rows = [];
 const merged = { ...base, source: `${base.source} + ML from ESPN public API (DraftKings) ${ptIso} PT`, captured_pt: `${ptIso}-08:00`, note: 'public % from base pick-page read; ML/no-vig from ESPN API where matched', games: [] };
-for (const g of base.games) {
-  const ev = g.ml1 != null ? findEv(g.team1, g.team2) : null;
+for (const g0 of base.games) {
+  const cfp = CFP[g0.n] ? cfpEvent(g0.n) : null;
+  const g = cfp && g0.n < 45 ? { ...g0, team1: cfp.name1 } : g0;
+  const ev = cfp ? cfp.ev : g.ml1 != null ? findEv(g.team1, g.team2) : null;
   const out = { ...g };
+  const pub = pubFor(g.n, g.team1); if (pub) [out.pub1, out.pub2] = pub;
   if (ev) {
-    const t1home = ev.home.keys.includes(norm(g.team1));
+    const t1home = cfp ? cfp.t1home : ev.home.keys.includes(norm(g.team1));
+    if (ev.winner) out.winner = (ev.winner === 'home') === t1home ? 1 : 2;
     const ml1 = t1home ? ev.ml.home.cur : ev.ml.away.cur, ml2 = t1home ? ev.ml.away.cur : ev.ml.home.cur;
     const o1 = t1home ? ev.ml.home.open : ev.ml.away.open, o2 = t1home ? ev.ml.away.open : ev.ml.home.open;
     if (ml1 && ml2) { const p1 = novig(ml1, ml2); Object.assign(out, { ml1, ml2, novig_p1: r3(p1), novig_p2: r3(1 - p1) }); }
@@ -86,11 +110,26 @@ for (const g of base.games) {
     if (pPrev != null && pNow != null && Math.abs(pNow - pPrev) >= 0.04) A('MOVE_PREV', `${g.team1} ${r3(pPrev)} -> ${r3(pNow)} since last run`);
     if (pOpen != null && pNow != null && Math.abs(pNow - pOpen) >= 0.08) A('MOVE_OPEN', `${g.team1} ${r3(pOpen)} -> ${r3(pNow)} since open`);
     if (sPrev != null && sNow != null && Math.abs(sNow - sPrev) >= 1.5) A('SPREAD_PREV', `${ev.home.name} ${sPrev} -> ${sNow} since last run`);
-  } else if (g.ml1 != null) alerts.push({ ts: ptIso, n: g.n, bowl: g.bowl, type: 'UNMATCHED', msg: `${g.team1} vs ${g.team2} not in API (kept pick-page ML)` });
+  } else if (g.ml1 != null && new Date(`${/1\/\d/.test(g.date.split(' ')[1]) && !/^1[0-2]\//.test(g.date.split(' ')[1]) ? 2027 : 2026}-${g.date.split(' ')[1].split('/').map(x => x.padStart(2, '0')).join('-')}T${g.lock_pt}:00-08:00`) > now) alerts.push({ ts: ptIso, n: g.n, bowl: g.bowl, type: 'UNMATCHED', msg: `${g.team1} vs ${g.team2} not in API (kept pick-page ML)` });
   merged.games.push(out);
 }
 const mergedPath = path.join(DIR, 'card-input-latest.json');
 fs.writeFileSync(mergedPath, JSON.stringify(merged, null, 1));
+
+// Title odds: ESPN futures feed (DraftKings). On any failure keep the last saved file and say so.
+const titlePath = path.join(DIR, 'title-odds-latest.json');
+const TEAM_ID = { 61: 'GA', 87: 'ND', 251: 'TEX', 2390: 'MIA', 154: 'WAKE', 254: 'UTAH', 2633: 'TEN', 84: 'IND', 2294: 'IOWA', 2641: 'TTU', 252: 'BYU', 68: 'BOIS' };
+const FUT_URL = 'https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/2026/futures?limit=50';
+let titleNote = '';
+try {
+  const r = await fetch(FUT_URL, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const f = (await r.json()).items?.find(i => /national championship winner/i.test(i.displayName || ''))?.futures?.[0];
+  const odds = {}; for (const b of f?.books || []) { const k = TEAM_ID[b.team?.$ref?.match(/teams\/(\d+)/)?.[1]]; if (k && ip(b.value)) odds[k] = b.value; }
+  if (!Object.keys(odds).length) throw new Error('no teams in the feed');
+  fs.writeFileSync(titlePath, JSON.stringify({ source: `ESPN futures feed (${f.provider?.name || '?'})`, url: FUT_URL, published_utc: now.toISOString(), read_pt: ptIso, odds }, null, 1));
+  titleNote = `${f.provider?.name || '?'} via ESPN, ${ptIso} PT`;
+} catch (e) { titleNote = `FEED FAILED (${e.message}); using ${fs.existsSync(titlePath) ? `saved odds from ${JSON.parse(fs.readFileSync(titlePath, 'utf8')).read_pt} PT` : 'the 12/7 file'}`;
+  alerts.push({ ts: ptIso, n: 47, bowl: 'CFP NC', type: 'TITLE_ODDS', msg: titleNote }); }
 
 // Re-run the card on current lines and diff against the current card.
 const pivots = [];
@@ -101,7 +140,7 @@ if (!has('no-card')) {
     const lk = Object.fromEntries(JSON.parse(fs.readFileSync(cardPath, 'utf8')).picks.filter(c => new Date(c.lock_pt) <= now).map(c => [String(c.n), { team: c.pick, confidence: c.pts }]));
     const lp = path.join(DIR, 'locked-latest.json'); fs.writeFileSync(lp, JSON.stringify(lk, null, 1)); lockedArgs.push('--locked', lp);
   }
-  execFileSync(process.execPath, ['scripts/pickem/cfb-bowl-card.mjs', '--espn', mergedPath, '--captured', `${ptIso} (ESPN API DK)`, '--field', field, '--force', force, '--pts', pts, '--tag', 'monitor', ...lockedArgs], { stdio: 'pipe' });
+  execFileSync(process.execPath, ['scripts/pickem/cfb-bowl-card.mjs', '--espn', mergedPath, '--captured', `${ptIso} (ESPN API DK)`, '--field', field, '--force', force, '--pts', pts, '--tag', 'monitor', ...(fs.existsSync(titlePath) ? ['--futures', titlePath] : []), ...lockedArgs].filter((x, i, a) => !(x === '' || ((x === '--force' || x === '--pts') && a[i + 1] === ''))), { stdio: 'pipe' });
   if (fs.existsSync(cardPath)) {
     const cur = JSON.parse(fs.readFileSync(cardPath, 'utf8')).picks, nxt = JSON.parse(fs.readFileSync('data/pickem/cfb-bowl-mania-2026-card-monitor.json', 'utf8')).picks;
     const lockedNow = (iso) => new Date(iso) <= now;
@@ -109,14 +148,14 @@ if (!has('no-card')) {
       const r = rows.find(x => x.n === c.n); const pPick = r && r.p1_now != null ? (c.pick === r.team1 ? r.p1_now : 1 - r.p1_now) : null;
       if (pPick != null && pPick < 0.5 && !c.flip) pivots.push({ n: c.n, bowl: c.bowl, why: `card pick ${c.pick} now ${r3(pPick)} (below 50%)` });
       if (m.pick !== c.pick) pivots.push({ n: c.n, bowl: c.bowl, why: `re-run card picks ${m.pick} instead of ${c.pick}` });
-      else if (Math.abs(m.pts - c.pts) >= 3) pivots.push({ n: c.n, bowl: c.bowl, why: `${c.pick} points ${c.pts} -> ${m.pts}` }); }
+      else if (Math.abs(m.pts - c.pts) >= 3 && Math.abs(m.p - c.p) >= 0.03) pivots.push({ n: c.n, bowl: c.bowl, why: `${c.pick} win % ${Math.round(100 * c.p)} -> ${Math.round(100 * m.p)} since the card; points ${c.pts} -> ${m.pts}` }); }
     for (const p of pivots) alerts.push({ ts: ptIso, n: p.n, bowl: p.bowl, type: 'PIVOT', msg: p.why });
   }
 }
 fs.appendFileSync(path.join(DIR, 'alerts.jsonl'), alerts.map(a => JSON.stringify(a)).join('\n') + (alerts.length ? '\n' : ''));
 
 const pc = (x) => (x == null ? '—' : `${Math.round(x * 100)}%`);
-const L = [`# Bowl Mania line monitor — ${ptIso} PT`, '', `Source: ESPN public scoreboard API (provider: ${events.find(e => e.provider)?.provider || '?'}), ${events.length} FBS postseason events. Previous snapshot: ${prevFile || 'none'}. Card compared: ${cardPath}. Proposal data only; nothing submitted.`, ''];
+const L = [`# Bowl Mania line monitor — ${ptIso} PT`, '', `Source: ESPN public scoreboard API (provider: ${events.find(e => e.provider)?.provider || '?'}), ${events.length} FBS postseason events. Previous snapshot: ${prevFile || 'none'}. Title odds: ${titleNote}. Card compared: ${cardPath}. Proposal data only; nothing submitted.`, ''];
 L.push(`## Pivots (${pivots.length})`, ...(pivots.length ? pivots.map(p => `- #${p.n} ${p.bowl}: ${p.why}`) : ['- none']), '');
 const other = alerts.filter(a => a.type !== 'PIVOT');
 L.push(`## Line alerts (${other.length})`, ...(other.length ? other.map(a => `- #${a.n} ${a.bowl} [${a.type}] ${a.msg}`) : ['- none']), '');

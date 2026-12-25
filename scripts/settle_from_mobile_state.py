@@ -12,6 +12,8 @@ run to specific ticket numbers.
 Not auto-settled, but reported:
   * cashed parlays with a pushed or void leg (the payout needs per-leg prices)
   * any ticket with a CHECK leg
+  * any parlay with an unfilled open spot, unless a leg has already LOST
+    (it is still live at the book; Andy 2026-12-24: it stays PENDING)
 """
 import argparse
 import json
@@ -27,6 +29,15 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--apply", action="store_true")
 ap.add_argument("--only", default="")
 a = ap.parse_args()
+
+
+def unfilled_open_spots(w):
+    """Open spots still unfilled on a ledger ticket. Same test as check-open-spot-settles.py, plus the open_spots count."""
+    legs = w.get("legs") or []
+    unfilled = sum(1 for l in legs if l.get("market") == "open_slot" or str(l.get("status")).upper() == "OPEN")
+    return unfilled or int(w.get("open_spots") or 0)
+
+
 only = {s.strip() for s in a.only.split(",") if s.strip()}
 
 raw = WAGERS.read_text(encoding="utf-8")
@@ -58,6 +69,11 @@ for t in state["tickets"]:
         continue
     if summ["kind"] == "rr" and any(l["status"] in ("LIVE", "PENDING") for l in legs):
         print(f"SKIP {no}: round robin still has combos in play")
+        continue
+
+    # A burnt ticket has a LOST leg and settles as a loss as usual; anything else with an open spot is still live.
+    if t["state"] == "cashed" and unfilled_open_spots(w):
+        print(f"SKIP {no}: {unfilled_open_spots(w)} open spot(s) unfilled; still live at the book, stays PENDING")
         continue
 
     stake = float(w.get("stake_usd") or 0)

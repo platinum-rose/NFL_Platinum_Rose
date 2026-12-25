@@ -14,3 +14,12 @@ Contest lines pasted by Andy 5:53 PM. First game Fri 12/25 9:00 AM PT. NBA lines
 | DEN@GS | GS +2.5 | +1.3 / +2.5 | Under 238.5 | 230.8 |
 
 Recheck Thu 12/24 evening: Wembanyama, Brunson, Embiid, SGA, Curry/Green, OKC absences, GB@CHI wind.
+
+
+---
+## RECHECK Fri 12/25 12:15 AM PT (DK via ESPN; contest lines from Mon 12/21, assumed unchanged)
+4 changes: **PHI +1.5** (was LAL; Doncic out, DK PHI -1.5), **DEN -2.5** (was GS; DK DEN -4.5, Curry questionable), **GB +3.5** (was CHI; DK CHI -3, fair -2.8), **BUF@DEN Over 52** (was Under; DK 52.5).
+Keep: SA -1.5 (DK -5.5), U228.5 (213.5), U50 (47.5), BOS -5.5 (-6.5), U231.5 (226.5), BUF -3 (-3), U237.5 (219.5), MIN +4.5 (DK MIN -5.5), U233.5 (223.5), SEA -3.5 (-3.5), U40.5 (38.5), U238.5 (233.5).
+Not confirmed entered. Locks 9:00 AM PT.
+
+**ENTERED:** Andy confirmed all changes made, Fri 12/25 12:17 AM PT.

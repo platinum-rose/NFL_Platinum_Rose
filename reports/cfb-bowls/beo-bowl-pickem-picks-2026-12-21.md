@@ -21,13 +21,15 @@
 | Sun | SMU +4.5 | DK same |
 | Las Vegas | USC PK (CHANGED from Ole Miss +1.5) | DK USC -1.5 |
 | Texas | Baylor +3 | DK same |
-| Cotton QF | Iowa +9 | DK +9.5 |
-| Peach QF | BYU +17 | DK +17.5 |
+| Cotton QF | Notre Dame -9 (CHANGED 12/25 from Iowa +9) | DK ND -10 |
+| Peach QF | Georgia -17 (CHANGED 12/25 from BYU +17) | DK UGA -17.5 |
 | Rose QF | Wake Forest +3 | DK same |
 | Citrus | Wisconsin +3 | DK same |
 | First Responder | Memphis -8 | DK -7.5 |
-| Arizona Bowl | North Dakota State -10.5 | DK same |
+| Arizona Bowl | Ohio +10.5 (CHANGED 12/25 from NDSU -10.5) | DK NDSU -10 |
 | Liberty | LSU -7 | DK same |
+
+**ENTERED:** Andy confirmed the 3 changes made, Fri 12/25 12:21 AM PT. Opt-out recheck Fri 9:30 AM PT.
 
 ---
 (Earlier version, superseded)

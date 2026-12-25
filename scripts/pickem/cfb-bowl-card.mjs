@@ -15,6 +15,8 @@
  * --force n:Team pins the PICK (side) for game n; its points still float by the leverage key (dogs land low).
  * locked.json: { "<n>": { "team": "<picked side as on ESPN>", "confidence": <pts> } } for picks already locked.
  * Writes data/pickem/cfb-bowl-mania-2026-card-<tag>.json and reports/cfb-bowls/bowl-mania-2026-card-<tag>.md.
+ * CFP rows (fix 2026-12-25): a game with a moneyline uses it, a finished game (input winner 1|2) is fixed, and only undecided
+ * games fall back to the title-odds ratings. Teams already out are dropped from the fit.
  * No network, no writes outside those two files.
  */
 import fs from 'node:fs';
@@ -66,16 +68,25 @@ const byId = new Map(built.map(b => [b.game_id, b]));
 const sig = (x) => 1 / (1 + Math.exp(-x));
 const R1 = { peach: ['IND', 'BYU', 6], cotton: ['IOWA', 'TEN', 7], rose: ['BOIS', 'TEX', 8], fiesta: ['TTU', 'MIA', 9] };
 const BYE = { peach: 'GA', cotton: 'ND', rose: 'WAKE', fiesta: 'UTAH' };
-const r1Home = Object.fromEntries(Object.entries(R1).map(([k, [, , n]]) => [k, byId.get(gid(n)).p_home]));
+const gByN = new Map(G.map(g => [g.n, g]));
+// P(team1) when the game is decided or has a moneyline, else null. In every CFP row team1 is the side listed first below.
+const known1 = (n) => { const w = gByN.get(n)?.winner; if (w === 1) return 1; if (w === 2) return 0; const x = byId.get(gid(n)); return x ? 1 - x.p_home : null; };
+const alive = (d) => Object.fromEntries(Object.entries(d).filter(([, p]) => p > 0));
 const meet = (A, B, r) => { const o = {}; for (const [a, pa] of Object.entries(A)) for (const [b, pb] of Object.entries(B)) {
-  const p = sig(r[a] - r[b]); o[a] = (o[a] || 0) + pa * pb * p; o[b] = (o[b] || 0) + pa * pb * (1 - p); } return o; };
+  const p = sig((r[a] ?? 0) - (r[b] ?? 0)); o[a] = (o[a] || 0) + pa * pb * p; o[b] = (o[b] || 0) + pa * pb * (1 - p); } return o; };
+const play = (n, A, B, r) => { const ka = Object.keys(A), kb = Object.keys(B), p = known1(n);
+  return p != null && ka.length === 1 && kb.length === 1 ? alive({ [ka[0]]: p, [kb[0]]: 1 - p }) : meet(A, B, r); };
+const QF = { peach: 39, cotton: 38, rose: 40, fiesta: 33 };
 const bracket = (r) => {
   const q = {};
-  for (const k of Object.keys(R1)) { const [a, h] = R1[k]; q[k + '_in'] = { [h]: r1Home[k], [a]: 1 - r1Home[k] }; q[k] = meet(q[k + '_in'], { [BYE[k]]: 1 }, r); }
-  q.orange = meet(q.rose, q.peach, r); q.sugar = meet(q.cotton, q.fiesta, r); q.nc = meet(q.sugar, q.orange, r);
+  for (const k of Object.keys(R1)) { const [a, h, n] = R1[k]; const pa = known1(n); q[k + '_in'] = alive({ [a]: pa, [h]: 1 - pa }); q[k] = play(QF[k], q[k + '_in'], { [BYE[k]]: 1 }, r); }
+  q.orange = play(45, q.rose, q.peach, r); q.sugar = play(46, q.cotton, q.fiesta, r); q.nc = play(47, q.sugar, q.orange, r);
   return q;
 };
-const teams = Object.keys(fut.odds);
+const inBracket = bracket({}).nc;
+const teams = Object.keys(fut.odds).filter(t => inBracket[t] > 0);
+const noOdds = Object.keys(inBracket).filter(t => !fut.odds[t]);
+if (noOdds.length) console.error(`[card] WARNING: no title odds for ${noOdds.join(', ')} in ${futPath}; rated 0 (average)`);
 const rawT = Object.fromEntries(teams.map(t => [t, impliedProb(fut.odds[t])]));
 const sumT = Object.values(rawT).reduce((s, x) => s + x, 0);
 const target = Object.fromEntries(teams.map(t => [t, rawT[t] / sumT]));
