@@ -1,0 +1,2413 @@
+{
+  "schema": "team_dossier_v1",
+  "team": "DEN",
+  "season": 2026,
+  "target_week": 16,
+  "completed_weeks": 15,
+  "built_at": "2026-12-24T00:37:44.073Z",
+  "builder": "team_dossier_builder_v1.1",
+  "git_head": "915bc480",
+  "market_data_included": false,
+  "sources": [
+    {
+      "id": "standings",
+      "path": "data/generated/team-profiles/team-standings-2026-w15.json",
+      "generated_at": "2026-12-23T01:55:44.921526Z",
+      "status": "current",
+      "through_week": 15,
+      "sha256": "2d2eb80dd4db866fe812d1248e9ed4a5a4e9a919dfb02c4e60235875f774f9a3",
+      "use_policy": "record/PF/PA only; ATS/OU fields in source are ignored (market data)"
+    },
+    {
+      "id": "analytic",
+      "path": "data/generated/team-profiles/team-analytic-snapshots-2026-w15.json",
+      "generated_at": "2026-12-23T20:37:04.555Z",
+      "status": "current",
+      "through_week": 15,
+      "sha256": "07c1e8ef93bfb0f52ebd27bfb726e11dd749daeb8a7e64c0d9807527893ce41a",
+      "use_policy": "nflverse-derived efficiency; separate signal, not a projection"
+    },
+    {
+      "id": "regression",
+      "path": "data/generated/team-profiles/team-regression-snapshots-2026-w15.json",
+      "generated_at": "2026-12-23T01:55:41.291Z",
+      "status": "current",
+      "through_week": 15,
+      "sha256": "6c23f4a9eb9be41803ca029844ec40b760ea045a199c9e5e23d2ca83ad34faf4",
+      "use_policy": "nflverse-derived Pythagorean/one-score context; separate signal"
+    },
+    {
+      "id": "coaching",
+      "path": "data/generated/team-profiles/team-coaching-tendency-snapshots-2026-w15.json",
+      "generated_at": "2026-12-23T01:55:41.120Z",
+      "status": "historical_context_only",
+      "through_week": 15,
+      "sha256": "8fc5b5bfa103f4b9ad3d5139e2c98f11a6ae7afaec0419624bd1fbcc4bd75bfc",
+      "use_policy": "historical_context_only (stale after meta.stale_after); never a current-week claim"
+    },
+    {
+      "id": "power",
+      "path": "data/generated/team-profiles/team-power-ratings-2026.json",
+      "generated_at": "2026-12-23T01:55:36.563Z",
+      "status": "current",
+      "through_week": 15,
+      "sha256": "25bac86132eb06397f7bd6d6e00071ca6ceb98e0156f6013262d578428e66fbf",
+      "use_policy": "separate signal, not a projection; market-implied fields excluded"
+    },
+    {
+      "id": "ftn",
+      "path": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json",
+      "generated_at": "2026-12-23T20:36:26.618Z",
+      "status": "see_tables",
+      "through_week": null,
+      "sha256": "a52590f7296b61316b484b15bf2641b6e114ce2859e74848ceda8276fdb06db0",
+      "use_policy": "statistical context only; numeric team source of record"
+    },
+    {
+      "id": "secondary",
+      "path": "data/secondary-matchups/latest.json",
+      "generated_at": "2026-12-23T02:07:03.247Z",
+      "status": "current",
+      "through_week": 16,
+      "sha256": "98cf8248bfa952fe5bb2f73dfb6b91a938d5dde99741d9f8d8e6172dce388c28",
+      "use_policy": "manual_review_capped; per-matchup coverage context; check meta.week"
+    },
+    {
+      "id": "schedules",
+      "path": "data/vault-seed/nflverse/schedules.csv",
+      "generated_at": null,
+      "status": "unknown",
+      "through_week": null,
+      "sha256": "3b4b74787c645d3953860b9d68803fe8832748aef3140586ddbc1d3199c32ac3",
+      "use_policy": "venue/roof/surface only; June odds columns and week-6 pairings are NOT used"
+    },
+    {
+      "id": "slate",
+      "path": "data/generated/team-dossiers/w16-slate.json",
+      "generated_at": "2026-12-22T20:28:49.762Z",
+      "status": "unknown",
+      "through_week": null,
+      "sha256": "b3d9e3be9c9af15272b24d6080b6d7844f595b4be47f2f3b54882597dfc378bc",
+      "use_policy": "target-week opponent and home/away (operator-confirmed slate)"
+    },
+    {
+      "id": "espn_w1",
+      "path": "reports/analysis/season/claude/out/week-01-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 1,
+      "sha256": "cd24e6786146706fdec3dd1f8bf29fedc85448440354d16317341ca3859873e2",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w2",
+      "path": "reports/analysis/season/claude/out/week-02-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 2,
+      "sha256": "7a8a963719def5391d7dc611725aab8da208f6f7c3815933405c2bb9cfc90448",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w3",
+      "path": "reports/analysis/season/claude/out/week-03-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 3,
+      "sha256": "c093c8481f365d05540d8c8dcf68ff992e6b4d5996075829bb01b923ec0b084c",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w4",
+      "path": "reports/analysis/season/claude/out/week-04-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 4,
+      "sha256": "134f4065b18bd269a0973605c60935cc99c5d043dd5f049c7f47cd7705d8027a",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w5",
+      "path": "reports/analysis/season/claude/out/week-05-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 5,
+      "sha256": "5a2048c4aa64253f5b217e3f8cfc2ea4ea038e151026e68d4d7bad9e77f39da6",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w6",
+      "path": "reports/analysis/season/claude/out/week-06-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 6,
+      "sha256": "148933bb4340419405a09ba2140177ded83e7e5f7b6bc58ba6666eb33c2d7f5f",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w7",
+      "path": "reports/analysis/season/claude/out/week-07-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 7,
+      "sha256": "42e6675fe392a5f3ff8ea8b105f0c795c105e47af290cf0de77d918737e2ab0d",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w8",
+      "path": "reports/analysis/season/claude/out/week-08-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 8,
+      "sha256": "a06261a15ba1491d399871cd1769892a729f1abd782248eefdda90fa1fad40ed",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w9",
+      "path": "reports/analysis/season/claude/out/week-09-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 9,
+      "sha256": "ae273bd9b0aa40e4021e6dc417e0ef3e2c9b29f0af95e3d0fa070dc6bbea8526",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w10",
+      "path": "reports/analysis/season/claude/out/week-10-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 10,
+      "sha256": "ed1a0805f854af861c2626a195c7eac55acf4b398505131b3cab64e9059c4940",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w11",
+      "path": "reports/analysis/season/claude/out/week-11-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 11,
+      "sha256": "4240107cf70a8bdd2aa1ec589a46a3665568e79867fc4571963b18065c04c9cf",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w12",
+      "path": "reports/analysis/season/claude/out/week-12-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 12,
+      "sha256": "460c8183c66d9026ead96bd68d6d2d0ae93a24d403bd22a10b0df32fba84e8bb",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w13",
+      "path": "reports/analysis/season/claude/out/week-13-teams.json",
+      "generated_at": null,
+      "status": "stale",
+      "through_week": 13,
+      "sha256": "86a8882a234f615c7ce422f1b0404cef7cc12fcef28224294561e1f3687cfeb3",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w14",
+      "path": "reports/analysis/season/claude/out/week-14-teams.json",
+      "generated_at": null,
+      "status": "stale_1wk",
+      "through_week": 14,
+      "sha256": "4ac5e68b2b89051c7cfdd573b5d876c471822a17ba4477204b29f47f972b61d0",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    },
+    {
+      "id": "espn_w15",
+      "path": "reports/analysis/season/claude/out/week-15-teams.json",
+      "generated_at": null,
+      "status": "current",
+      "through_week": 15,
+      "sha256": "e6736cefdcdd4a0b0e1e5a30f7852fafa58241e9e8762837a131b7b173ef9088",
+      "use_policy": "ESPN box-score derived per-game team stats (market columns dropped)"
+    }
+  ],
+  "identity": {
+    "code": "DEN",
+    "nickname": "Broncos",
+    "full_name": "Denver Broncos",
+    "conference": "AFC",
+    "division": "AFC West",
+    "head_coach": "Sean Payton",
+    "offensive_coordinator": null,
+    "defensive_coordinator": null,
+    "stadium": "Empower Field at Mile High",
+    "roof": "outdoors",
+    "surface": "grass",
+    "target_week_game": {
+      "week": 16,
+      "opponent": "BUF",
+      "home_away": "home",
+      "kickoff_pt": "Fri 12/25 13:30"
+    },
+    "bye_weeks_played": [
+      10
+    ]
+  },
+  "standing": {
+    "team": "DEN",
+    "conference": "AFC",
+    "division": "West",
+    "games": 14,
+    "record": "11-3-0",
+    "win_pct": 0.786,
+    "pf": 337,
+    "pa": 299,
+    "diff": 38,
+    "home": "6-0-0",
+    "away": "5-3-0",
+    "division_record": "4-1-0",
+    "conference_record": "7-2-0",
+    "streak": "W3",
+    "last5": [
+      "W11 W 38-24 vs LV",
+      "W12 L 5-27 @ PIT",
+      "W13 W 41-10 vs MIA",
+      "W14 W 24-22 @ NYJ",
+      "W15 W 31-30 @ LV"
+    ],
+    "weeks_played": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "byes": [
+      10
+    ],
+    "division_rank": 1,
+    "conference_rank": 2,
+    "espn_check": {
+      "record": "11-3-0",
+      "pf": 337,
+      "pa": 299,
+      "as_of": "2026-12-22T01:15Z",
+      "match": true
+    }
+  },
+  "game_log": [
+    {
+      "week": 1,
+      "opponent": "KC",
+      "home_away": "away",
+      "result": "L",
+      "pts": 10,
+      "opp_pts": 31,
+      "margin": -21,
+      "plays": 47,
+      "yards": 176,
+      "ypp": 3.7,
+      "opp_yards": 392,
+      "opp_ypp": 5.9,
+      "pass_yds": 115,
+      "rush_yds": 61,
+      "rush_att": 15,
+      "cmp_att": "17/28",
+      "first_downs": 9,
+      "third_down": "2-12",
+      "third_pct": 0.167,
+      "red_zone": "1-2",
+      "rz_td_pct": 0.5,
+      "sacks_taken": 4,
+      "sacks_made": 2,
+      "giveaways": 2,
+      "takeaways": 1,
+      "to_margin": -1,
+      "def_td": 0,
+      "penalties": "7-52",
+      "top": "26:18",
+      "drives": 12,
+      "pts_per_drive": 0.83,
+      "three_and_outs": 4,
+      "avg_start_own": 30.6,
+      "event_id": "401872931",
+      "date_utc": "2026-09-15T00:15Z"
+    },
+    {
+      "week": 2,
+      "opponent": "JAX",
+      "home_away": "home",
+      "result": "W",
+      "pts": 20,
+      "opp_pts": 13,
+      "margin": 7,
+      "plays": 59,
+      "yards": 392,
+      "ypp": 6.6,
+      "opp_yards": 268,
+      "opp_ypp": 4.9,
+      "pass_yds": 288,
+      "rush_yds": 104,
+      "rush_att": 28,
+      "cmp_att": "22/31",
+      "first_downs": 22,
+      "third_down": "4-11",
+      "third_pct": 0.364,
+      "red_zone": "2-5",
+      "rz_td_pct": 0.4,
+      "sacks_taken": 0,
+      "sacks_made": 2,
+      "giveaways": 1,
+      "takeaways": 1,
+      "to_margin": 0,
+      "def_td": 0,
+      "penalties": "10-53",
+      "top": "31:17",
+      "drives": 9,
+      "pts_per_drive": 2.22,
+      "three_and_outs": 1,
+      "avg_start_own": 25.7,
+      "event_id": "401872940",
+      "date_utc": "2026-09-20T20:05Z"
+    },
+    {
+      "week": 3,
+      "opponent": "LAR",
+      "home_away": "home",
+      "result": "W",
+      "pts": 30,
+      "opp_pts": 26,
+      "margin": 4,
+      "plays": 60,
+      "yards": 257,
+      "ypp": 4.3,
+      "opp_yards": 482,
+      "opp_ypp": 5.9,
+      "pass_yds": 179,
+      "rush_yds": 78,
+      "rush_att": 25,
+      "cmp_att": "17/34",
+      "first_downs": 20,
+      "third_down": "7-13",
+      "third_pct": 0.538,
+      "red_zone": "3-3",
+      "rz_td_pct": 1,
+      "sacks_taken": 1,
+      "sacks_made": 4,
+      "giveaways": 1,
+      "takeaways": 2,
+      "to_margin": 1,
+      "def_td": 1,
+      "penalties": "5-38",
+      "top": "25:31",
+      "drives": 10,
+      "pts_per_drive": 3,
+      "three_and_outs": 4,
+      "avg_start_own": 33.6,
+      "event_id": "401872962",
+      "date_utc": "2026-09-28T00:20Z"
+    },
+    {
+      "week": 4,
+      "opponent": "SF",
+      "home_away": "away",
+      "result": "L",
+      "pts": 14,
+      "opp_pts": 24,
+      "margin": -10,
+      "plays": 64,
+      "yards": 296,
+      "ypp": 4.6,
+      "opp_yards": 358,
+      "opp_ypp": 5.5,
+      "pass_yds": 214,
+      "rush_yds": 82,
+      "rush_att": 22,
+      "cmp_att": "25/42",
+      "first_downs": 16,
+      "third_down": "8-17",
+      "third_pct": 0.471,
+      "red_zone": "1-1",
+      "rz_td_pct": 1,
+      "sacks_taken": 0,
+      "sacks_made": 0,
+      "giveaways": 1,
+      "takeaways": 0,
+      "to_margin": -1,
+      "def_td": 0,
+      "penalties": "7-44",
+      "top": "30:53",
+      "drives": 9,
+      "pts_per_drive": 1.56,
+      "three_and_outs": 2,
+      "avg_start_own": 26.7,
+      "event_id": "401872975",
+      "date_utc": "2026-10-04T20:25Z"
+    },
+    {
+      "week": 5,
+      "opponent": "LAC",
+      "home_away": "away",
+      "result": "W",
+      "pts": 23,
+      "opp_pts": 17,
+      "margin": 6,
+      "plays": 57,
+      "yards": 224,
+      "ypp": 3.9,
+      "opp_yards": 237,
+      "opp_ypp": 3.8,
+      "pass_yds": 118,
+      "rush_yds": 106,
+      "rush_att": 29,
+      "cmp_att": "16/27",
+      "first_downs": 18,
+      "third_down": "1-12",
+      "third_pct": 0.083,
+      "red_zone": "2-5",
+      "rz_td_pct": 0.4,
+      "sacks_taken": 1,
+      "sacks_made": 5,
+      "giveaways": 1,
+      "takeaways": 3,
+      "to_margin": 2,
+      "def_td": 0,
+      "penalties": "7-40",
+      "top": "29:07",
+      "drives": 13,
+      "pts_per_drive": 1.77,
+      "three_and_outs": 4,
+      "avg_start_own": 40.8,
+      "event_id": "401872989",
+      "date_utc": "2026-10-11T20:05Z"
+    },
+    {
+      "week": 6,
+      "opponent": "SEA",
+      "home_away": "home",
+      "result": "W",
+      "pts": 17,
+      "opp_pts": 14,
+      "margin": 3,
+      "plays": 57,
+      "yards": 168,
+      "ypp": 2.9,
+      "opp_yards": 353,
+      "opp_ypp": 4.3,
+      "pass_yds": 94,
+      "rush_yds": 74,
+      "rush_att": 28,
+      "cmp_att": "17/27",
+      "first_downs": 13,
+      "third_down": "3-14",
+      "third_pct": 0.214,
+      "red_zone": "2-2",
+      "rz_td_pct": 1,
+      "sacks_taken": 2,
+      "sacks_made": 5,
+      "giveaways": 0,
+      "takeaways": 3,
+      "to_margin": 3,
+      "def_td": 0,
+      "penalties": "8-42",
+      "top": "29:29",
+      "drives": 13,
+      "pts_per_drive": 1.31,
+      "three_and_outs": 6,
+      "avg_start_own": 26.4,
+      "event_id": "401872995",
+      "date_utc": "2026-10-16T00:15Z"
+    },
+    {
+      "week": 7,
+      "opponent": "ARI",
+      "home_away": "away",
+      "result": "W",
+      "pts": 30,
+      "opp_pts": 16,
+      "margin": 14,
+      "plays": 56,
+      "yards": 377,
+      "ypp": 6.7,
+      "opp_yards": 353,
+      "opp_ypp": 4.7,
+      "pass_yds": 218,
+      "rush_yds": 159,
+      "rush_att": 26,
+      "cmp_att": "15/29",
+      "first_downs": 18,
+      "third_down": "3-11",
+      "third_pct": 0.273,
+      "red_zone": "1-2",
+      "rz_td_pct": 0.5,
+      "sacks_taken": 1,
+      "sacks_made": 3,
+      "giveaways": 0,
+      "takeaways": 0,
+      "to_margin": 0,
+      "def_td": 0,
+      "penalties": "11-114",
+      "top": "26:42",
+      "drives": 12,
+      "pts_per_drive": 2.5,
+      "three_and_outs": 2,
+      "avg_start_own": 28.2,
+      "event_id": "401873019",
+      "date_utc": "2026-10-25T20:05Z"
+    },
+    {
+      "week": 8,
+      "opponent": "KC",
+      "home_away": "home",
+      "result": "W",
+      "pts": 28,
+      "opp_pts": 24,
+      "margin": 4,
+      "plays": 56,
+      "yards": 294,
+      "ypp": 5.2,
+      "opp_yards": 399,
+      "opp_ypp": 6,
+      "pass_yds": 217,
+      "rush_yds": 77,
+      "rush_att": 23,
+      "cmp_att": "20/32",
+      "first_downs": 21,
+      "third_down": "2-11",
+      "third_pct": 0.182,
+      "red_zone": "3-3",
+      "rz_td_pct": 1,
+      "sacks_taken": 1,
+      "sacks_made": 2,
+      "giveaways": 0,
+      "takeaways": 0,
+      "to_margin": 0,
+      "def_td": 0,
+      "penalties": "6-45",
+      "top": "28:31",
+      "drives": 11,
+      "pts_per_drive": 2.55,
+      "three_and_outs": 4,
+      "avg_start_own": 28.7,
+      "event_id": "401873033",
+      "date_utc": "2026-11-01T21:25Z"
+    },
+    {
+      "week": 9,
+      "opponent": "CAR",
+      "home_away": "away",
+      "result": "W",
+      "pts": 26,
+      "opp_pts": 21,
+      "margin": 5,
+      "plays": 65,
+      "yards": 312,
+      "ypp": 4.8,
+      "opp_yards": 353,
+      "opp_ypp": 5.7,
+      "pass_yds": 230,
+      "rush_yds": 82,
+      "rush_att": 27,
+      "cmp_att": "25/37",
+      "first_downs": 27,
+      "third_down": "6-10",
+      "third_pct": 0.6,
+      "red_zone": "2-4",
+      "rz_td_pct": 0.5,
+      "sacks_taken": 1,
+      "sacks_made": 3,
+      "giveaways": 1,
+      "takeaways": 2,
+      "to_margin": 1,
+      "def_td": 0,
+      "penalties": "8-50",
+      "top": "31:55",
+      "drives": 10,
+      "pts_per_drive": 2.6,
+      "three_and_outs": 2,
+      "avg_start_own": 30.9,
+      "event_id": "401873041",
+      "date_utc": "2026-11-08T18:00Z"
+    },
+    {
+      "week": 10,
+      "bye": true
+    },
+    {
+      "week": 11,
+      "opponent": "LV",
+      "home_away": "home",
+      "result": "W",
+      "pts": 38,
+      "opp_pts": 24,
+      "margin": 14,
+      "plays": 70,
+      "yards": 351,
+      "ypp": 5,
+      "opp_yards": 370,
+      "opp_ypp": 5.6,
+      "pass_yds": 218,
+      "rush_yds": 133,
+      "rush_att": 34,
+      "cmp_att": "19/35",
+      "first_downs": 25,
+      "third_down": "6-13",
+      "third_pct": 0.462,
+      "red_zone": "4-4",
+      "rz_td_pct": 1,
+      "sacks_taken": 1,
+      "sacks_made": 5,
+      "giveaways": 1,
+      "takeaways": 1,
+      "to_margin": 0,
+      "def_td": 1,
+      "penalties": "2-10",
+      "top": "33:44",
+      "drives": 13,
+      "pts_per_drive": 2.92,
+      "three_and_outs": 3,
+      "avg_start_own": 31.4,
+      "event_id": "401873075",
+      "date_utc": "2026-11-22T21:25Z"
+    },
+    {
+      "week": 12,
+      "opponent": "PIT",
+      "home_away": "away",
+      "result": "L",
+      "pts": 5,
+      "opp_pts": 27,
+      "margin": -22,
+      "plays": 69,
+      "yards": 205,
+      "ypp": 3,
+      "opp_yards": 247,
+      "opp_ypp": 5.3,
+      "pass_yds": 132,
+      "rush_yds": 73,
+      "rush_att": 26,
+      "cmp_att": "22/40",
+      "first_downs": 17,
+      "third_down": "4-15",
+      "third_pct": 0.267,
+      "red_zone": "0-1",
+      "rz_td_pct": 0,
+      "sacks_taken": 3,
+      "sacks_made": 1,
+      "giveaways": 3,
+      "takeaways": 1,
+      "to_margin": -2,
+      "def_td": 0,
+      "penalties": "6-45",
+      "top": "33:52",
+      "drives": 13,
+      "pts_per_drive": 0.38,
+      "three_and_outs": 4,
+      "avg_start_own": 25.5,
+      "event_id": "401873083",
+      "date_utc": "2026-11-27T20:00Z"
+    },
+    {
+      "week": 13,
+      "opponent": "MIA",
+      "home_away": "home",
+      "result": "W",
+      "pts": 41,
+      "opp_pts": 10,
+      "margin": 31,
+      "plays": 70,
+      "yards": 397,
+      "ypp": 5.7,
+      "opp_yards": 177,
+      "opp_ypp": 3.8,
+      "pass_yds": 264,
+      "rush_yds": 133,
+      "rush_att": 40,
+      "cmp_att": "24/29",
+      "first_downs": 28,
+      "third_down": "9-13",
+      "third_pct": 0.692,
+      "red_zone": "5-5",
+      "rz_td_pct": 1,
+      "sacks_taken": 1,
+      "sacks_made": 4,
+      "giveaways": 0,
+      "takeaways": 0,
+      "to_margin": 0,
+      "def_td": 0,
+      "penalties": "6-41",
+      "top": "37:23",
+      "drives": 10,
+      "pts_per_drive": 4.1,
+      "three_and_outs": 0,
+      "avg_start_own": 29,
+      "event_id": "401873103",
+      "date_utc": "2026-12-06T21:05Z"
+    },
+    {
+      "week": 14,
+      "opponent": "NYJ",
+      "home_away": "away",
+      "result": "W",
+      "pts": 24,
+      "opp_pts": 22,
+      "margin": 2,
+      "plays": 61,
+      "yards": 355,
+      "ypp": 5.8,
+      "opp_yards": 299,
+      "opp_ypp": 4.3,
+      "pass_yds": 295,
+      "rush_yds": 60,
+      "rush_att": 21,
+      "cmp_att": "24/37",
+      "first_downs": 22,
+      "third_down": "2-11",
+      "third_pct": 0.182,
+      "red_zone": "1-2",
+      "rz_td_pct": 0.5,
+      "sacks_taken": 3,
+      "sacks_made": 1,
+      "giveaways": 1,
+      "takeaways": 0,
+      "to_margin": -1,
+      "def_td": 0,
+      "penalties": "5-91",
+      "top": "28:29",
+      "drives": 13,
+      "pts_per_drive": 1.85,
+      "three_and_outs": 4,
+      "avg_start_own": 24.1,
+      "event_id": "401873112",
+      "date_utc": "2026-12-13T18:00Z"
+    },
+    {
+      "week": 15,
+      "opponent": "LV",
+      "home_away": "away",
+      "result": "W",
+      "pts": 31,
+      "opp_pts": 30,
+      "margin": 1,
+      "plays": 63,
+      "yards": 398,
+      "ypp": 6.3,
+      "opp_yards": 382,
+      "opp_ypp": 6.4,
+      "pass_yds": 326,
+      "rush_yds": 72,
+      "rush_att": 21,
+      "cmp_att": "30/42",
+      "first_downs": 24,
+      "third_down": "6-12",
+      "third_pct": 0.5,
+      "red_zone": "3-3",
+      "rz_td_pct": 1,
+      "sacks_taken": 0,
+      "sacks_made": 5,
+      "giveaways": 2,
+      "takeaways": 1,
+      "to_margin": -1,
+      "def_td": 0,
+      "penalties": "6-46",
+      "top": "28:27",
+      "drives": 12,
+      "pts_per_drive": 2.58,
+      "three_and_outs": 2,
+      "avg_start_own": 30.7,
+      "event_id": "401873137",
+      "date_utc": "2026-12-20T21:25Z"
+    }
+  ],
+  "season_profile_espn": {
+    "games": 14,
+    "ppg": 24.071,
+    "papg": 21.357,
+    "yards_pg": 300.143,
+    "opp_yards_pg": 333.571,
+    "plays_pg": 61,
+    "ypp": 4.893,
+    "opp_ypp": 5.15,
+    "pass_yds_pg": 207.714,
+    "rush_yds_pg": 92.429,
+    "third_down_pct": 0.36,
+    "red_zone_att_pg": 3,
+    "red_zone_td_pct": 0.714,
+    "sacks_taken_pg": 1.357,
+    "sacks_made_pg": 3,
+    "giveaways": 14,
+    "takeaways": 15,
+    "turnover_margin": 1,
+    "pts_per_drive": 2.155,
+    "three_and_outs_pg": 3,
+    "note": "Aggregated from game_log rows (ESPN). red_zone_td_pct here is red-zone trips converted to TD per ESPN box score; no opponent split."
+  },
+  "efficiency_nflverse": {
+    "analytic": {
+      "games_played": 14,
+      "off_epa_per_play": -0.0089,
+      "def_epa_per_play": -0.0217,
+      "off_epa_rank": 19,
+      "def_epa_rank": 10,
+      "epa_per_dropback": 0.0288,
+      "qb_epa_per_dropback": 0.0288,
+      "dropback_success_rate": null,
+      "success_rate": null,
+      "cpoe": 0.4132,
+      "explosive_play_rate": null,
+      "explosive_pass_rate": null,
+      "explosive_run_rate": null,
+      "pressure_rate_allowed": null,
+      "pressure_rate_generated": null,
+      "sack_rate_allowed": 0.0389,
+      "sack_rate_generated": 0.0798,
+      "neutral_pass_rate": 0.5726,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": 0.0629,
+      "play_action_rate": 0.1437,
+      "motion_rate": 0.5724,
+      "attribution_note": "Derived locally from nflverse weekly team_stats aggregates, blended with FTN charting (nfl_data_py import_ftn_data, joined to a team via pbp_team_join.csv) for motion/play-action/no-huddle. Success, explosive, pressure, early-down, and shotgun fields still require data this builder does not have (FTN charting has no explicit pressure flag; pressure_rate_* stay null rather than approximated) and are intentionally left null.",
+      "raw": {
+        "source_file": "data/vault-seed/nflverse/team_stats.csv",
+        "source_file_mtime": "2026-12-22T18:10:34.996Z",
+        "team_abbr": "DEN",
+        "offensive_dropbacks": 489,
+        "offensive_plays": 854,
+        "defensive_dropbacks": 526,
+        "defensive_plays": 908,
+        "ftn_charting": {
+          "ftn_charted_plays_offense": 842,
+          "ftn_charted_plays_defense": 897,
+          "screen_rate": 0.0677,
+          "rpo_rate": 0.0796,
+          "trick_play_rate": 0.0107,
+          "qb_out_of_pocket_rate": 0.1639,
+          "interception_worthy_rate": 0.019,
+          "throw_away_rate": 0.0428,
+          "drop_rate_of_catchable_targets": 0.0312,
+          "contested_catch_rate_of_catchable_targets": 0.0717,
+          "created_reception_rate_of_catchable_targets": 0.0249,
+          "blitz_rate_faced": 0.1948,
+          "blitz_rate_generated": 0.2185,
+          "avg_pass_rushers_generated": 2.6767,
+          "avg_defenders_in_box_faced": 6.4582
+        }
+      }
+    },
+    "regression": {
+      "games_played": 14,
+      "record": "11-3",
+      "actual_wins": 11,
+      "points_for": 337,
+      "points_against": 299,
+      "point_differential": 38,
+      "pythag_win_pct": 0.5704,
+      "pythag_wins": 7.99,
+      "pythag_win_delta": 3.01,
+      "pythag_win_delta_rank": 1,
+      "one_score_record": {
+        "wins": 8,
+        "losses": 0,
+        "ties": 0,
+        "games": 8,
+        "win_pct": 1
+      },
+      "fumble_recovery_pct": null,
+      "takeaway_margin": null,
+      "rz_td_pct_off": null,
+      "rz_td_pct_def": null,
+      "third_down_over_expected": null,
+      "attribution_note": "Pythagorean (exp 2.37) and one-score record derived from nflverse games.csv final scores. Turnover, red-zone, and third-down-over-expected signals require the play-by-play layer (CI runs seed with --no-pbp) and are intentionally left null in this v1 builder.",
+      "raw": {
+        "source_file": "data/vault-seed/nflverse/games.csv",
+        "source_file_mtime": "2026-12-22T18:10:34.674Z",
+        "team_abbr": "DEN",
+        "pythag_exponent": 2.37,
+        "one_score_margin": 8
+      }
+    },
+    "unavailable_in_source": [
+      "analytic.dropback_success_rate",
+      "analytic.success_rate",
+      "analytic.explosive_play_rate",
+      "analytic.explosive_pass_rate",
+      "analytic.explosive_run_rate",
+      "analytic.pressure_rate_allowed",
+      "analytic.pressure_rate_generated",
+      "analytic.early_down_pass_rate",
+      "analytic.shotgun_rate",
+      "regression.fumble_recovery_pct",
+      "regression.takeaway_margin",
+      "regression.rz_td_pct_off",
+      "regression.rz_td_pct_def",
+      "regression.third_down_over_expected"
+    ]
+  },
+  "ftn": {
+    "source": {
+      "id": "ftn",
+      "path": "data/research-intel/review/ftn-stats-iq-weekly-synthesis-context-latest.json",
+      "generated_at": "2026-12-23T20:36:26.618Z"
+    },
+    "through_week": 15,
+    "status": "current",
+    "use_policy": "statistical context only; numeric team source of record",
+    "team_tables": {
+      "team-defense/coverage": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "RATE": "43.2%",
+          "SUCC%": "44.1%",
+          "EPA/DB": "0.056",
+          "DVOA": "",
+          "RATE__2": "55.0%",
+          "SUCC%__2": "39.3%",
+          "EPA/DB__2": "-0.069",
+          "DVOA__2": "",
+          "RATE__3": "62.4%",
+          "SUCC%__3": "38.7%",
+          "EPA/DB__3": "-0.092",
+          "DVOA__3": "",
+          "RATE__4": "31.0%",
+          "SUCC%__4": "45.0%",
+          "EPA/DB__4": "0.123",
+          "DVOA__4": ""
+        }
+      },
+      "team-defense/efficiency": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "EPA/PLY": "-0.034",
+          "DVOA": "",
+          "SUCC%": "38.7%",
+          "EXP%": "9.3%",
+          "CONV%": "40.6%",
+          "TO": "15",
+          "TO%": "1.7%",
+          "3&O": "22.8%",
+          "MTKL%": "17.7%",
+          "PEN%": "4.8%",
+          "PENY": "26.4"
+        }
+      },
+      "team-defense/overview": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "YD/PLY": "5.1",
+          "PT/GM": "21.4",
+          "FD%": "27.0%",
+          "TO": "15",
+          "DPBK%": "60.7%",
+          "YD": "3,215",
+          "TD": "22",
+          "INT": "10",
+          "RUSH%": "39.3%",
+          "YD__2": "1,738",
+          "TD__2": "7"
+        }
+      },
+      "team-defense/pass-rush": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "DPBK": "551",
+          "SK": "42",
+          "SK%": "7.6%",
+          "QBH%": "20.1%",
+          "PRESS": "175",
+          "PRESS%": "31.8%",
+          "QPRESS%": "45.1%",
+          "TTPR": "2.48",
+          "DISR%": "2.7%",
+          "BLZ%": "35.6%"
+        }
+      },
+      "team-defense/passing-analytics": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "EPA/DB": "-0.006",
+          "SUCC%": "41.7%",
+          "DVOA": "",
+          "CPOE": "1.5%",
+          "CBALL%": "66.9%",
+          "EXP%": "13.6%",
+          "INTW%": "3.7%",
+          "TGHT%": "33.5%",
+          "OPEN%": "49.0%",
+          "TA%": "5.4%",
+          "DROP%": "4.5%"
+        }
+      },
+      "team-defense/rush-analytics": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "EPA/ATT": "-0.076",
+          "SUCC%": "33.9%",
+          "DVOA": "",
+          "aRYOE": "0.28",
+          "EXP%": "9.8%",
+          "STF%": "18.8%",
+          "YBCO": "0.71",
+          "YACO": "3.02"
+        }
+      },
+      "team-offense/efficiency": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "EPA/PLY": "-0.010",
+          "DVOA": "",
+          "SUCC%": "40.6%",
+          "EXP%": "7.6%",
+          "CONV%": "37.8%",
+          "TO": "13",
+          "TO%": "1.52%",
+          "PENY": "24.4",
+          "PEN%": "5.85%"
+        }
+      },
+      "team-offense/overview": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "YD/PLY": "4.9",
+          "PT/GM": "24.1",
+          "FD%": "28.7%",
+          "TO": "13",
+          "DPBK%": "58.5%",
+          "YD": "3,036",
+          "TD": "19",
+          "INT": "10",
+          "RUSH%": "41.5%",
+          "YD__2": "1,294",
+          "TD__2": "16"
+        }
+      },
+      "team-offense/pass-protection": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "SK": "19",
+          "SK%": "3.8%",
+          "QBSK%": "21.1%",
+          "QBH%": "9.4%",
+          "PRESS%": "25.6%",
+          "UPRES%": "22.6%",
+          "BLITZ%": "32.6%",
+          "TTPR": "2.58",
+          "TTT": "2.68",
+          "EPA/DB": "-0.530",
+          "DVOA": "",
+          "SUCC%": "21.9%",
+          "EPA/DB__2": "0.244",
+          "DVOA__2": "",
+          "SUCC%__2": "49.2%"
+        }
+      },
+      "team-offense/passing-analytics": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "EPA/DB": "0.046",
+          "SUCC%": "42.2%",
+          "DVOA": "",
+          "CPOE": "-0.7%",
+          "CBALL%": "67.4%",
+          "EXP%": "13.7%",
+          "INTW%": "3.4%",
+          "HLT%": "2.3%",
+          "TA%": "7.7%",
+          "DROP%": "2.1%",
+          "aDOT": "6.4",
+          "aYAC": "5.9"
+        }
+      },
+      "team-offense/rushing-analytics": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "EPA/ATT": "-0.089",
+          "SUCC%": "38.4%",
+          "DVOA": "",
+          "aRYOE": "-0.5",
+          "EXP%": "6.8%",
+          "STF%": "20.3%",
+          "aYBCO": "1.16",
+          "aYACO": "1.63",
+          "CRT%": "48.7%"
+        }
+      },
+      "team-offense/tempo": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "PLY/GM": "61.0",
+          "TOP": "28.76",
+          "DRV/GM": "11.6",
+          "SEC/PLY": "28.3",
+          "PLY/DRV": "5.3",
+          "YD/DRV": "26.7",
+          "SEC/DRV": "149",
+          "3&O": "25.9%",
+          "SCD%": "37.7%"
+        }
+      },
+      "team-offense/tendencies": {
+        "metrics": {
+          "Team": "Denver Broncos",
+          "GP": "14",
+          "DPBK%": "58.5%",
+          "RUSH%": "41.5%",
+          "SHG%": "60.8%",
+          "NH%": "6.2%",
+          "MOT%": "55.9%",
+          "PA%": "24.0%",
+          "IZ%": "23.4%",
+          "OZ%": "20.3%",
+          "MD%": "21.8%",
+          "PWR%": "9.9%",
+          "CTR%": "1.7%"
+        }
+      }
+    },
+    "qb1": {
+      "player": "Bo Nix",
+      "position": "QB",
+      "tables": {
+        "passing/air-yards": {
+          "Player": "Bo Nix",
+          "Team": "Denver Broncos",
+          "Position": "QB",
+          "GP": "14",
+          "aDOT": "6.4",
+          "AIR": "2,982",
+          "cAIR": "1,578",
+          "cAIR%": "52.9%",
+          "PRYD": "1,404",
+          "PRYD%": "47.1%",
+          "dAIR": "78"
+        },
+        "passing/analytics": {
+          "Player": "Bo Nix",
+          "Team": "Denver Broncos",
+          "Position": "QB",
+          "GP": "14",
+          "EPA": "22.8",
+          "EPA/DB": "0.046",
+          "SUCC%": "42.2%",
+          "ACOMP%": "69.9%",
+          "DVOA": "",
+          "DYAR": "",
+          "xCOMP": "63.1%",
+          "CPOE": "-0.7%",
+          "aYDOE": "-0.178"
+        },
+        "passing/efficiency": {
+          "Player": "Bo Nix",
+          "Team": "Denver Broncos",
+          "Position": "QB",
+          "GP": "14",
+          "CBALL%": "67.5%",
+          "INTW%": "3.4%",
+          "HLT%": "2.4%",
+          "EXP%": "8.5%",
+          "DROP%": "2.1%",
+          "TA%": "7.7%",
+          "TD%": "4.1%",
+          "INT%": "2.1%",
+          "SK%": "3.8%"
+        },
+        "passing/overview": {
+          "Player": "Bo Nix",
+          "Team": "Denver Broncos",
+          "Position": "QB",
+          "GP": "14",
+          "DPBK": "498",
+          "ATT": "468",
+          "COMP": "292",
+          "COMP%": "62.4%",
+          "YD": "3,022",
+          "YD/ATT": "6.5",
+          "TD": "19",
+          "INT": "10",
+          "FUML": "3"
+        },
+        "passing/pressure": {
+          "Player": "Bo Nix",
+          "Team": "Denver Broncos",
+          "Position": "QB",
+          "GP": "14",
+          "SK": "19",
+          "SK%": "3.8%",
+          "QBSK%": "21.1%",
+          "AVSK%": "1.2%",
+          "QBH%": "9.4%",
+          "TTPR": "2.59",
+          "TTT": "2.67",
+          "RATE": "25.5%",
+          "EPA/DB": "-0.522",
+          "DVOA": "",
+          "RATE__2": "74.5%",
+          "EPA/DB__2": "0.240",
+          "DVOA__2": ""
+        }
+      }
+    },
+    "player_depth": "qb1_only (schema decision A); other player rows intentionally omitted until roster gate",
+    "gp_by_table": {
+      "passing/air-yards": 14,
+      "passing/analytics": 14,
+      "passing/efficiency": 14,
+      "passing/overview": 14,
+      "passing/pressure": 14,
+      "team-defense/coverage": 14,
+      "team-defense/efficiency": 14,
+      "team-defense/overview": 14,
+      "team-defense/pass-rush": 14,
+      "team-defense/passing-analytics": 14,
+      "team-defense/rush-analytics": 14,
+      "team-offense/efficiency": 14,
+      "team-offense/overview": 14,
+      "team-offense/pass-protection": 14,
+      "team-offense/passing-analytics": 14,
+      "team-offense/rushing-analytics": 14,
+      "team-offense/tempo": 14,
+      "team-offense/tendencies": 14
+    }
+  },
+  "power": {
+    "games_played": 14,
+    "record": "11-3",
+    "srs": 2.673,
+    "net_points_per_game": 2.714,
+    "pythag_win_pct": 0.5704,
+    "model_composite_z": 0.4726,
+    "model_rank": 11,
+    "srs_rank": 13,
+    "net_ppg_rank": 11,
+    "pythag_rank": 11,
+    "excluded": [
+      "market_implied_win_total",
+      "market_implied_rank",
+      "delta (market data)"
+    ]
+  },
+  "scheme_context": {
+    "coaching": {
+      "label": "historical_context_only",
+      "use_policy": "historical_context_only (stale after meta.stale_after); never a current-week claim",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "fields": {
+        "head_coach": "Sean Payton",
+        "offensive_coordinator": null,
+        "defensive_coordinator": null,
+        "sample_start": "2026-09-14",
+        "sample_end": "2026-12-20",
+        "games_sample": 14,
+        "coordinator_continuity": null,
+        "fourth_down_aggression_rate": null,
+        "fourth_down_aggression_tier": null,
+        "neutral_pass_rate": 0.5726,
+        "early_down_pass_rate": null,
+        "shotgun_rate": null,
+        "no_huddle_rate": null,
+        "play_action_rate": null,
+        "motion_rate": null,
+        "rpo_rate": null,
+        "pace_seconds_per_play": null,
+        "red_zone_pass_rate": null,
+        "two_minute_aggression_tier": null,
+        "ats_by_role": {
+          "overall": {
+            "wins": 6,
+            "losses": 2,
+            "pushes": 0
+          },
+          "home": {
+            "wins": 4,
+            "losses": 0,
+            "pushes": 0
+          },
+          "away": {
+            "wins": 2,
+            "losses": 2,
+            "pushes": 0
+          },
+          "favorite": {
+            "wins": 1,
+            "losses": 2,
+            "pushes": 0
+          },
+          "underdog": {
+            "wins": 5,
+            "losses": 0,
+            "pushes": 0
+          },
+          "division": {
+            "wins": 2,
+            "losses": 1,
+            "pushes": 0
+          }
+        },
+        "trend_notes": "All-situation pass tendency is middle (0.5726). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+        "stale_after": "2027-01-06T01:55:41.120Z",
+        "raw": {
+          "source_files": [
+            "data/vault-seed/nflverse/games.csv",
+            "data/vault-seed/nflverse/team_stats.csv"
+          ],
+          "source_file_mtimes": {
+            "games": "2026-12-22T18:10:34.674Z",
+            "team_stats": "2026-12-22T18:10:34.996Z"
+          },
+          "offensive_dropbacks": 489,
+          "offensive_plays": 854
+        }
+      }
+    },
+    "secondary_matchup": {
+      "label": "manual_review_capped",
+      "source_week": 16,
+      "status": "current",
+      "entries": [
+        {
+          "id": "sec_23eaf8105c0b6bd8",
+          "season": 2026,
+          "week": 16,
+          "game_id": "nfl_2026_2_w16_BUF_at_DEN",
+          "kickoff_utc": "2026-12-25T21:30:00.000Z",
+          "offense_team": "BUF",
+          "offense_team_nick": "Bills",
+          "defense_team": "DEN",
+          "defense_team_nick": "Broncos",
+          "offense_venue": "away",
+          "coverage_scheme": {
+            "scheme_tags": [
+              "man_heavy",
+              "single_high",
+              "blitz_heavy"
+            ],
+            "primary_coverage_family": "man_match",
+            "pressure_profile": "blitz_heavy",
+            "confidence": 0.8,
+            "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+            "notes": "Vance Joseph heavy blitz and man press around Patrick Surtain II shadow assignments."
+          },
+          "secondary_absences": [],
+          "weakness_tags": [
+            "alpha_wr_boost",
+            "boundary_wr_boost",
+            "deep_pass_boost",
+            "hot_read_boost",
+            "outside_wr_boost",
+            "post_cross_boost",
+            "slot_wr_boost"
+          ],
+          "target_receivers": [
+            {
+              "player_name": "DJ Moore",
+              "team": "BUF",
+              "roles": [
+                "alpha_x",
+                "z_receiver"
+              ],
+              "target_share_tier": "alpha",
+              "route_area_tags": [
+                "boundary",
+                "intermediate",
+                "deep"
+              ],
+              "matched_weakness_tags": [
+                "outside_wr_boost",
+                "alpha_wr_boost",
+                "boundary_wr_boost",
+                "deep_pass_boost",
+                "post_cross_boost"
+              ],
+              "opportunity_score": 7.5,
+              "notes": "CHI WR1. [moved from CHI per ESPN roster 2026-09-27]",
+              "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+              "availability_flag": "none"
+            },
+            {
+              "player_name": "Keon Coleman",
+              "team": "BUF",
+              "roles": [
+                "alpha_x",
+                "red_zone"
+              ],
+              "target_share_tier": "high",
+              "route_area_tags": [
+                "boundary",
+                "red_zone"
+              ],
+              "matched_weakness_tags": [
+                "outside_wr_boost",
+                "alpha_wr_boost",
+                "boundary_wr_boost"
+              ],
+              "opportunity_score": 3.6,
+              "notes": "BUF Rookie X WR.",
+              "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+              "availability_flag": "none"
+            },
+            {
+              "player_name": "Dalton Kincaid",
+              "team": "BUF",
+              "roles": [
+                "te_middle",
+                "slot"
+              ],
+              "target_share_tier": "high",
+              "route_area_tags": [
+                "middle",
+                "intermediate"
+              ],
+              "matched_weakness_tags": [
+                "slot_wr_boost"
+              ],
+              "opportunity_score": 1.2,
+              "notes": "BUF Receiving TE.",
+              "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+              "availability_flag": "none"
+            },
+            {
+              "player_name": "Khalil Shakir",
+              "team": "BUF",
+              "roles": [
+                "slot",
+                "possession"
+              ],
+              "target_share_tier": "high",
+              "route_area_tags": [
+                "slot",
+                "underneath"
+              ],
+              "matched_weakness_tags": [
+                "slot_wr_boost"
+              ],
+              "opportunity_score": 1.2,
+              "notes": "BUF YAC Slot WR.",
+              "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+              "availability_flag": "none"
+            }
+          ],
+          "severity_score": 0,
+          "elite_absence_count": 0,
+          "vulnerability_tier": "low",
+          "confidence": 0.69,
+          "use_cases": [
+            "wr_props",
+            "qb_props",
+            "game_total",
+            "same_game_parlay",
+            "weekly_matchup_context"
+          ],
+          "guardrail": "manual_review_required_not_a_pick",
+          "needs_human_review": true,
+          "excluded_unavailable": []
+        },
+        {
+          "id": "sec_6518c6c6f6d8dbda",
+          "season": 2026,
+          "week": 16,
+          "game_id": "nfl_2026_2_w16_BUF_at_DEN",
+          "kickoff_utc": "2026-12-25T21:30:00.000Z",
+          "offense_team": "DEN",
+          "offense_team_nick": "Broncos",
+          "defense_team": "BUF",
+          "defense_team_nick": "Bills",
+          "offense_venue": "home",
+          "coverage_scheme": {
+            "scheme_tags": [
+              "zone_heavy",
+              "two_high",
+              "quarters"
+            ],
+            "primary_coverage_family": "zone_heavy",
+            "pressure_profile": "coverage_first",
+            "confidence": 0.8,
+            "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+            "notes": "McDermott Cover 4 / Cover 6 zone-heavy structure featuring Taron Johnson in slot."
+          },
+          "secondary_absences": [
+            {
+              "player_name": "Dee Alford",
+              "team": "BUF",
+              "position": "CB",
+              "event_type": "ir",
+              "availability_trend": "worsening",
+              "summary": "Dee Alford IR",
+              "source": "FantasyPros injuries API",
+              "corroborating_sources": [
+                "FantasyPros injuries API",
+                "ESPN injuries API"
+              ],
+              "published_at": "2026-12-23T07:20:01.000Z",
+              "role": "slot_cb",
+              "side": "slot",
+              "impact_tier": "starter",
+              "primary_receiver_archetypes_impacted": [
+                "slot"
+              ],
+              "weakness_tags": [
+                "slot_wr_boost",
+                "inside_seam_boost"
+              ],
+              "severity_score": 2.03,
+              "needs_human_review": true
+            },
+            {
+              "player_name": "Dorian Strong",
+              "team": "BUF",
+              "position": "CB",
+              "event_type": "ir",
+              "availability_trend": "worsening",
+              "summary": "Dorian Strong IR",
+              "source": "FantasyPros injuries API",
+              "corroborating_sources": [
+                "FantasyPros injuries API"
+              ],
+              "published_at": "2026-12-23T07:20:01.000Z",
+              "role": null,
+              "side": null,
+              "impact_tier": "unrated",
+              "primary_receiver_archetypes_impacted": [],
+              "weakness_tags": [],
+              "severity_score": 1.35,
+              "needs_human_review": true
+            }
+          ],
+          "weakness_tags": [
+            "inside_seam_boost",
+            "slot_wr_boost",
+            "te_middle_boost",
+            "underneath_volume_boost"
+          ],
+          "target_receivers": [
+            {
+              "player_name": "Evan Engram",
+              "team": "DEN",
+              "roles": [
+                "te_middle",
+                "slot"
+              ],
+              "target_share_tier": "alpha",
+              "route_area_tags": [
+                "middle",
+                "underneath",
+                "slot"
+              ],
+              "matched_weakness_tags": [
+                "te_middle_boost",
+                "inside_seam_boost",
+                "slot_wr_boost",
+                "underneath_volume_boost"
+              ],
+              "opportunity_score": 6,
+              "notes": "JAX High Volume TE. [moved from JAX per ESPN roster 2026-09-27]",
+              "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+              "availability_flag": "none"
+            },
+            {
+              "player_name": "Pat Bryant",
+              "team": "DEN",
+              "roles": [
+                "slot"
+              ],
+              "target_share_tier": "medium",
+              "route_area_tags": [
+                "middle",
+                "short"
+              ],
+              "matched_weakness_tags": [
+                "slot_wr_boost",
+                "inside_seam_boost",
+                "underneath_volume_boost"
+              ],
+              "opportunity_score": 2.4,
+              "notes": "DEN WR3 per ESPN depth chart 2026-10-02; default role - verify.",
+              "source_url": "https://www.espn.com/nfl/team/depth/",
+              "availability_flag": "none"
+            },
+            {
+              "player_name": "Troy Franklin",
+              "team": "DEN",
+              "roles": [
+                "slot"
+              ],
+              "target_share_tier": "medium",
+              "route_area_tags": [
+                "middle",
+                "short"
+              ],
+              "matched_weakness_tags": [
+                "slot_wr_boost",
+                "inside_seam_boost",
+                "underneath_volume_boost"
+              ],
+              "opportunity_score": 2.4,
+              "notes": "DEN WR3 per ESPN depth chart 2026-10-14; default role - verify.",
+              "source_url": "https://www.espn.com/nfl/team/depth/",
+              "availability_flag": "none"
+            },
+            {
+              "player_name": "Courtland Sutton",
+              "team": "DEN",
+              "roles": [
+                "alpha_x",
+                "red_zone"
+              ],
+              "target_share_tier": "alpha",
+              "route_area_tags": [
+                "boundary",
+                "red_zone"
+              ],
+              "matched_weakness_tags": [
+                "te_middle_boost"
+              ],
+              "opportunity_score": 1.5,
+              "notes": "DEN X Receiver.",
+              "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+              "availability_flag": "none"
+            },
+            {
+              "player_name": "Marvin Mims Jr.",
+              "team": "DEN",
+              "roles": [
+                "field_stretcher",
+                "slot"
+              ],
+              "target_share_tier": "rotational",
+              "route_area_tags": [
+                "deep",
+                "slot"
+              ],
+              "matched_weakness_tags": [
+                "slot_wr_boost",
+                "inside_seam_boost",
+                "underneath_volume_boost"
+              ],
+              "opportunity_score": 1.2,
+              "notes": "DEN Speed Threat.",
+              "source_url": "https://www.ourlads.com/nfl-depth-charts/",
+              "availability_flag": "none"
+            }
+          ],
+          "severity_score": 3.38,
+          "elite_absence_count": 0,
+          "vulnerability_tier": "medium",
+          "confidence": 0.93,
+          "use_cases": [
+            "wr_props",
+            "qb_props",
+            "game_total",
+            "same_game_parlay",
+            "weekly_matchup_context"
+          ],
+          "guardrail": "manual_review_required_not_a_pick",
+          "needs_human_review": true,
+          "excluded_unavailable": []
+        }
+      ],
+      "note": "Entries pertain to the source week, not the target week."
+    }
+  },
+  "availability": {
+    "status": "built",
+    "roster_gate": "not_run",
+    "roster_gate_detail": {
+      "source": "data/generated/master-intel/w16-roster-vet.json",
+      "vet_status": null,
+      "blocking_count": null,
+      "roster_snapshot_generated_at": "2026-12-24T00:35:16.353967+00:00",
+      "roster_age_h_at_vet": null,
+      "operator_overrides_applied": [
+        "harrison-trade-2026-10-13",
+        "nacua-out-for-season-2026-11-23"
+      ],
+      "scope": "Gate covers card legs, narratives, matchup seeds and secondary targets. Every name in this section comes from ESPN/operator data and is re-checked against the roster snapshot here (roster_check)."
+    },
+    "as_of": {
+      "espn_status": "2026-12-24T00:33:09Z",
+      "availability_events": "2026-12-24T00:35:16.812Z",
+      "impact_digest": "2026-12-24T00:35:22.616Z",
+      "projected_starters": "2026-12-23T23:00:05.153Z",
+      "roster_snapshot": "2026-12-24T00:35:16.353967+00:00"
+    },
+    "use_policy": "intel only; roster-gate first; not a projection or recommendation",
+    "qb": {
+      "espn_starter": "Bo Nix",
+      "flag": "ok",
+      "note": null,
+      "depth": [
+        "Bo Nix",
+        "Jarrett Stidham",
+        "Sam Ehlinger"
+      ],
+      "operator_confirmed": null
+    },
+    "reported_injuries": {
+      "out_ir": [],
+      "questionable_doubtful": [
+        {
+          "player": "Tyler Onyedim",
+          "pos": "DT",
+          "status": "Questionable",
+          "date": "2026-12-23",
+          "comment": "questionable",
+          "roster_check": "ok"
+        },
+        {
+          "player": "Malcolm Roach",
+          "pos": "DT",
+          "status": "Questionable",
+          "date": "2026-12-23",
+          "comment": "questionable",
+          "roster_check": "ok"
+        },
+        {
+          "player": "D.J. Jones",
+          "pos": "DT",
+          "status": "Questionable",
+          "date": "2026-12-23",
+          "comment": "questionable",
+          "roster_check": "ok"
+        },
+        {
+          "player": "Mike McGlinchey",
+          "pos": "OT",
+          "status": "Questionable",
+          "date": "2026-12-23",
+          "comment": "McGlinchey sustained a high ankle sprain during the Broncos' 31-30 win over the Raiders on Sunday, Tom Pelissero of Netflix reports.",
+          "roster_check": "ok"
+        },
+        {
+          "player": "Jonathon Cooper",
+          "pos": "LB",
+          "status": "Questionable",
+          "date": "2026-12-22",
+          "comment": "questionable",
+          "roster_check": "ok"
+        },
+        {
+          "player": "Alex Singleton",
+          "pos": "LB",
+          "status": "Questionable",
+          "date": "2026-12-20",
+          "comment": "Singleton (ankle) has been ruled out for the remainder of Sunday's game versus the Raiders, Parker Gabriel of The Denver Post reports.",
+          "roster_check": "ok"
+        }
+      ],
+      "other": []
+    },
+    "operator_reported": [],
+    "roster_ir_out_unconfirmed": [
+      {
+        "player": "Caleb Lohner",
+        "pos": "TE",
+        "roster_status": "day-to-day"
+      },
+      {
+        "player": "Frank Crum",
+        "pos": "OT",
+        "roster_status": "day-to-day"
+      },
+      {
+        "player": "Jonah Elliss",
+        "pos": "LB",
+        "roster_status": "day-to-day"
+      },
+      {
+        "player": "Levelle Bailey",
+        "pos": "LB",
+        "roster_status": "day-to-day"
+      },
+      {
+        "player": "Matt Henningsen",
+        "pos": "DE",
+        "roster_status": "day-to-day"
+      },
+      {
+        "player": "Michael Deiter",
+        "pos": "C",
+        "roster_status": "day-to-day"
+      },
+      {
+        "player": "Nick Gargiulo",
+        "pos": "G",
+        "roster_status": "day-to-day"
+      },
+      {
+        "player": "Sai'vion Jones",
+        "pos": "DE",
+        "roster_status": "day-to-day"
+      }
+    ],
+    "ol_dl_cluster_risk": {
+      "ol": {
+        "hard_or_doubtful": 0,
+        "questionable": 1,
+        "risk": "none",
+        "rule": "derived here (not a source field): cluster = 2+ Out/IR/Doubtful in the group; watch = 1 Out/IR/Doubtful or 2+ Questionable; ESPN feed only",
+        "players": [
+          "Mike McGlinchey OT Questionable"
+        ]
+      },
+      "dl": {
+        "hard_or_doubtful": 0,
+        "questionable": 3,
+        "risk": "watch",
+        "rule": "derived here (not a source field): cluster = 2+ Out/IR/Doubtful in the group; watch = 1 Out/IR/Doubtful or 2+ Questionable; ESPN feed only",
+        "players": [
+          "Tyler Onyedim DT Questionable",
+          "Malcolm Roach DT Questionable",
+          "D.J. Jones DT Questionable"
+        ]
+      }
+    },
+    "live_events": {
+      "window": "published within 10 days of build; latest per player; cap 12",
+      "rows": [
+        {
+          "player_name": "Matt Henningsen",
+          "position": "DT",
+          "normalized_status": "IR",
+          "availability_trend": "worsening",
+          "event_type": "ir",
+          "source": "FantasyPros injuries API",
+          "published_at": "2026-12-24T08:20:02.000Z",
+          "summary": "Matt Henningsen IR",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "roster_ir_out_group"
+        },
+        {
+          "player_name": "Jonah Elliss",
+          "position": "LB",
+          "normalized_status": "IR",
+          "availability_trend": "worsening",
+          "event_type": "ir",
+          "source": "FantasyPros injuries API",
+          "published_at": "2026-12-24T08:20:02.000Z",
+          "summary": "Jonah Elliss IR",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "roster_ir_out_group"
+        },
+        {
+          "player_name": "Levelle Bailey",
+          "position": "LB",
+          "normalized_status": "IR",
+          "availability_trend": "worsening",
+          "event_type": "ir",
+          "source": "FantasyPros injuries API",
+          "published_at": "2026-12-24T08:20:02.000Z",
+          "summary": "Levelle Bailey IR",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "roster_ir_out_group"
+        },
+        {
+          "player_name": "Sai'vion Jones",
+          "position": "DT",
+          "normalized_status": "IR",
+          "availability_trend": "worsening",
+          "event_type": "ir",
+          "source": "FantasyPros injuries API",
+          "published_at": "2026-12-24T08:20:02.000Z",
+          "summary": "Sai'vion Jones IR",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "roster_ir_out_group"
+        },
+        {
+          "player_name": "Tyler Onyedim",
+          "position": "DT",
+          "normalized_status": "QUESTIONABLE",
+          "availability_trend": "unknown",
+          "event_type": "status_update",
+          "source": "ESPN injuries API",
+          "published_at": "2026-12-23T23:20:00.000Z",
+          "summary": "questionable",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        },
+        {
+          "player_name": "Malcolm Roach",
+          "position": "DT",
+          "normalized_status": "QUESTIONABLE",
+          "availability_trend": "unknown",
+          "event_type": "status_update",
+          "source": "ESPN injuries API",
+          "published_at": "2026-12-23T23:20:00.000Z",
+          "summary": "questionable",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        },
+        {
+          "player_name": "D.J. Jones",
+          "position": "DT",
+          "normalized_status": "QUESTIONABLE",
+          "availability_trend": "unknown",
+          "event_type": "status_update",
+          "source": "ESPN injuries API",
+          "published_at": "2026-12-23T23:20:00.000Z",
+          "summary": "questionable",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        },
+        {
+          "player_name": "Alex Singleton",
+          "position": "LB",
+          "normalized_status": "QUESTIONABLE",
+          "availability_trend": "unknown",
+          "event_type": "status_update",
+          "source": "FantasyPros injuries API",
+          "published_at": "2026-12-23T08:00:00.000Z",
+          "summary": "Alex Singleton QUESTIONABLE",
+          "practice": [
+            "DNP",
+            "DNP"
+          ],
+          "probability_of_playing": 0.18613,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        },
+        {
+          "player_name": "Jonathon Cooper",
+          "position": "DE",
+          "normalized_status": "QUESTIONABLE",
+          "availability_trend": "unknown",
+          "event_type": "status_update",
+          "source": "FantasyPros injuries API",
+          "published_at": "2026-12-23T08:00:00.000Z",
+          "summary": "Jonathon Cooper QUESTIONABLE",
+          "practice": [
+            "DNP",
+            "DNP"
+          ],
+          "probability_of_playing": 0.02072,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        },
+        {
+          "player_name": "Marvin Mims Jr.",
+          "position": "WR",
+          "normalized_status": "ACTIVE_NEWS",
+          "availability_trend": "stable",
+          "event_type": "limited",
+          "source": "ESPN injuries API",
+          "published_at": "2026-12-23T02:44:00.000Z",
+          "summary": "Mims returned three punts for 21 yards and returned three kicks for 73 yards but wasn't targeted during Denver's win over the Raiders on Sunday.",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        },
+        {
+          "player_name": "Mike McGlinchey",
+          "position": "OT",
+          "normalized_status": "QUESTIONABLE",
+          "availability_trend": "improving",
+          "event_type": "limited_return",
+          "source": "ESPN injuries API",
+          "published_at": "2026-12-23T01:28:00.000Z",
+          "summary": "McGlinchey sustained a high ankle sprain during the Broncos' 31-30 win over the Raiders on Sunday, Tom Pelissero of Netflix reports.",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        },
+        {
+          "player_name": "Evan Engram",
+          "position": "TE",
+          "normalized_status": "ACTIVE_NEWS",
+          "availability_trend": "unknown",
+          "event_type": "active_news",
+          "source": "ESPN injuries API",
+          "published_at": "2026-12-22T02:49:00.000Z",
+          "summary": "Engram caught two of three passes for 30 yards during the Broncos' 31-30 win over the Raiders on Sunday.",
+          "practice": [],
+          "probability_of_playing": null,
+          "evidence_status": "unverified_no_conflict_detected",
+          "synthesis_eligible": true,
+          "needs_human_review": true,
+          "roster_check": "ok"
+        }
+      ]
+    },
+    "impact_digest": [
+      {
+        "player_name": "Bo Nix",
+        "position": "QB",
+        "unit": "quarterback",
+        "event_type": "active_news",
+        "availability_trend": "unknown",
+        "impact_bucket": "qb_major",
+        "starter_match": {
+          "role": "starter",
+          "starter_confidence": 0.95,
+          "source_count": 1
+        },
+        "score": 93,
+        "signal": "review_context",
+        "source": "ESPN injuries API",
+        "published_at": "2026-12-21T00:50:00.000Z",
+        "summary": "Nix completed 30 of 42 passes for 326 yards, three touchdowns and two interceptions and took four carries for zero yards during Sunday's 31-30 win at Las Vegas.",
+        "classification_warning": null,
+        "evidence_status": "unverified_no_conflict_detected",
+        "synthesis_eligible": true,
+        "needs_human_review": true,
+        "roster_check": "ok"
+      }
+    ],
+    "projected_starters": {
+      "coverage_status": "manual_and_estimated_signals",
+      "as_of": "2026-12-23T23:00:05.153Z",
+      "known": [
+        "Bo Nix QB"
+      ],
+      "estimated": [],
+      "missing": [
+        "independent second-source depth-chart reconciliation"
+      ],
+      "players": [
+        {
+          "player_name": "Bo Nix",
+          "position": "QB",
+          "unit": "offense",
+          "role": "starter",
+          "starter_confidence": 0.95,
+          "roster_confidence": 0.95,
+          "roster_check": "ok"
+        }
+      ]
+    },
+    "missing_inputs": [],
+    "caveats": [
+      "ESPN injury statuses lag game-day truth; official inactives decide.",
+      "roster_ir_out_unconfirmed = ESPN roster IR/Out group not in the injury feed (ESPN marks them day-to-day): not confirmed Out.",
+      "no operator-confirmed starters file for W16; QB status is ESPN depth chart + feed only",
+      "roster gate not_run: do not name players from this section"
+    ]
+  },
+  "priors": {
+    "status": "built",
+    "label_policy": "Everything here is prior_season (2025 final) or preseason_prior (camp Jul 31, trench Sep 2). Never cite as current-season evidence; rosters and scheme have changed.",
+    "prior_season_2025": {
+      "label": "prior_season",
+      "use_policy": "context only",
+      "analytic": {
+        "games_played": 17,
+        "off_epa_per_play": 0.0454,
+        "def_epa_per_play": -0.0886,
+        "off_epa_rank": 11,
+        "def_epa_rank": 5,
+        "epa_per_dropback": 0.0925,
+        "qb_epa_per_dropback": 0.0925,
+        "dropback_success_rate": null,
+        "success_rate": null,
+        "cpoe": -1.2646,
+        "explosive_play_rate": null,
+        "explosive_pass_rate": null,
+        "explosive_run_rate": null,
+        "pressure_rate_allowed": null,
+        "pressure_rate_generated": null,
+        "sack_rate_allowed": 0.0362,
+        "sack_rate_generated": 0.1029,
+        "neutral_pass_rate": 0.5824,
+        "early_down_pass_rate": null,
+        "shotgun_rate": null,
+        "no_huddle_rate": 0.1098,
+        "play_action_rate": 0.1235,
+        "motion_rate": 0.374,
+        "attribution_note": "Derived locally from nflverse weekly team_stats aggregates, blended with FTN charting (nfl_data_py import_ftn_data, joined to a team via pbp_team_join.csv) for motion/play-action/no-huddle. Success, explosive, pressure, early-down, and shotgun fields still require data this builder does not have (FTN charting has no explicit pressure flag; pressure_rate_* stay null rather than approximated) and are intentionally left null.",
+        "raw": {
+          "source_file": "data/vault-seed/nflverse/team_stats.csv",
+          "source_file_mtime": "2026-06-06T01:26:03.837Z",
+          "offensive_dropbacks": 636,
+          "offensive_plays": 1092,
+          "defensive_dropbacks": 661,
+          "defensive_plays": 1061,
+          "ftn_charting": {
+            "ftn_charted_plays_offense": 1393,
+            "ftn_charted_plays_defense": 1409,
+            "screen_rate": 0.056,
+            "rpo_rate": 0.0696,
+            "trick_play_rate": 0.0029,
+            "qb_out_of_pocket_rate": 0.1357,
+            "interception_worthy_rate": 0.0158,
+            "throw_away_rate": 0.0187,
+            "drop_rate_of_catchable_targets": 0.0597,
+            "contested_catch_rate_of_catchable_targets": 0.0885,
+            "created_reception_rate_of_catchable_targets": 0.0221,
+            "blitz_rate_faced": 0.122,
+            "blitz_rate_generated": 0.1604,
+            "avg_pass_rushers_generated": 2.3151,
+            "avg_defenders_in_box_faced": 4.8524
+          }
+        }
+      },
+      "regression": {
+        "games_played": 17,
+        "record": "14-3",
+        "actual_wins": 14,
+        "points_for": 401,
+        "points_against": 311,
+        "point_differential": 90,
+        "pythag_win_pct": 0.6462,
+        "pythag_wins": 10.99,
+        "pythag_win_delta": 3.01,
+        "pythag_win_delta_rank": 1,
+        "one_score_record": {
+          "wins": 11,
+          "losses": 2,
+          "ties": 0,
+          "games": 13,
+          "win_pct": 0.8462
+        },
+        "fumble_recovery_pct": null,
+        "takeaway_margin": null,
+        "rz_td_pct_off": null,
+        "rz_td_pct_def": null,
+        "third_down_over_expected": null,
+        "attribution_note": "Pythagorean (exp 2.37) and one-score record derived from nflverse games.csv final scores. Turnover, red-zone, and third-down-over-expected signals require the play-by-play layer (CI runs seed with --no-pbp) and are intentionally left null in this v1 builder.",
+        "raw": {
+          "source_file": "data/vault-seed/nflverse/games.csv",
+          "source_file_mtime": "2026-06-05T23:29:04.928Z",
+          "pythag_exponent": 2.37,
+          "one_score_margin": 8
+        }
+      },
+      "power": {
+        "games_played": 17,
+        "record": "14-3",
+        "power_rating": {
+          "srs": 3.725,
+          "net_points_per_game": 5.294,
+          "pythag_win_pct": 0.6462,
+          "model_composite_z": 0.8353,
+          "model_rank": 7,
+          "srs_rank": 9,
+          "net_ppg_rank": 7,
+          "pythag_rank": 7
+        },
+        "attribution_note": "model_rank is a market-independent ensemble (SRS + net PPG + Pythagorean win%, z-averaged) derived from nflverse games.csv prior-season results. market_implied_rank/delta use Expansion F prediction-market win-total medians and are populated only where the win-total ladder is coherent; a full win-totals feed and scraped forward projections (FPI/nfelo/DVOA) are pending."
+      },
+      "dvoa": {
+        "games_played": null,
+        "overall_dvoa": 14.4,
+        "overall_dvoa_rank": 7,
+        "offensive_dvoa": 3.6,
+        "offensive_dvoa_rank": 15,
+        "defensive_dvoa": -10.4,
+        "defensive_dvoa_rank": 5,
+        "special_teams_dvoa": 0.4,
+        "special_teams_dvoa_rank": 16,
+        "weighted_dvoa": 18.5,
+        "weighted_dvoa_rank": 6,
+        "attribution_note": "Imported source-stamped DVOA snapshot. DVOA is not computed locally by this dashboard.",
+        "raw": {
+          "source_file": "data/vault-seed/dvoa/dvoa-2025.json",
+          "source_file_mtime": "2026-06-06T21:39:53.371Z",
+          "imported_row": {
+            "rk": 7,
+            "total_dvoa": 14.4,
+            "wei_dvoa": 18.5,
+            "wei_rk": 6,
+            "w_l": "14-3",
+            "off_dvoa": 3.6,
+            "off_rk": 15,
+            "def_dvoa": -10.4,
+            "def_rk": 5,
+            "st_dvoa": 0.4,
+            "st_rk": 16
+          }
+        }
+      }
+    },
+    "camp_notes": {
+      "label": "preseason_prior",
+      "as_of": "2026-07-31",
+      "items": [
+        {
+          "signal_type": "depth_chart",
+          "topic": "QB1 Competition",
+          "player": "Bo Nix",
+          "summary": "Taking first-team reps ahead of Jarrett Stidham; Sean Payton emphasizing quick-game timing.",
+          "confidence": 0.88,
+          "published_at": "2026-07-31T00:50:17.488Z",
+          "roster_check": "ok"
+        }
+      ],
+      "withheld_roster_changed": [
+        {
+          "signal_type": "depth_chart",
+          "topic": "RB1 Workload",
+          "player": "Javonte Williams",
+          "summary": "Leading early-down backfield reps ahead of Jaleel McLaughlin and Audric Estime.",
+          "confidence": 0.84,
+          "published_at": "2026-07-31T00:50:17.488Z",
+          "roster_check": "on_other_team:DAL",
+          "withheld_reason": "camp note names a player who is not on this team per the roster snapshot (trade/release since July 31)"
+        }
+      ]
+    },
+    "trench_ratings": {
+      "label": "preseason_prior",
+      "as_of_date": "2026-09-02",
+      "rows": [
+        {
+          "metric_type": "team_composite",
+          "rank_overall": 3,
+          "score_overall": 1.03,
+          "run_block_z": 1.86,
+          "pass_block_z": 0.86,
+          "run_defense_z": 0.58,
+          "pass_rush_z": 0.8,
+          "as_of_date": "2026-09-02",
+          "source": "bettorday"
+        },
+        {
+          "metric_type": "schedule_sos",
+          "rank_overall": 20,
+          "score_overall": -0.06,
+          "run_block_z": 0.1,
+          "pass_block_z": -0.14,
+          "run_defense_z": 0,
+          "pass_rush_z": -0.19,
+          "as_of_date": "2026-09-02",
+          "source": "bettorday"
+        }
+      ]
+    },
+    "missing_inputs": []
+  },
+  "data_quality": {
+    "standing": {
+      "status": "current",
+      "through_week": 15
+    },
+    "game_log": {
+      "status": "current",
+      "through_week": 15,
+      "byes": [
+        10
+      ]
+    },
+    "season_profile_espn": {
+      "status": "current",
+      "through_week": 15
+    },
+    "efficiency_nflverse": {
+      "status": "current",
+      "through_week": 15,
+      "null_fields": [
+        "analytic.dropback_success_rate",
+        "analytic.success_rate",
+        "analytic.explosive_play_rate",
+        "analytic.explosive_pass_rate",
+        "analytic.explosive_run_rate",
+        "analytic.pressure_rate_allowed",
+        "analytic.pressure_rate_generated",
+        "analytic.early_down_pass_rate",
+        "analytic.shotgun_rate",
+        "regression.fumble_recovery_pct",
+        "regression.takeaway_margin",
+        "regression.rz_td_pct_off",
+        "regression.rz_td_pct_def",
+        "regression.third_down_over_expected"
+      ]
+    },
+    "ftn": {
+      "status": "current",
+      "through_week": 15
+    },
+    "power": {
+      "status": "current",
+      "through_week": 15
+    },
+    "scheme_context": {
+      "status": "historical_context_only",
+      "caveats": [
+        "coaching snapshot stale after 2027-01-06T01:55:41.120Z",
+        "secondary-matchup source week 16"
+      ]
+    },
+    "availability": {
+      "status": "built",
+      "through_week": null,
+      "as_of": {
+        "espn_status": "2026-12-24T00:33:09Z",
+        "availability_events": "2026-12-24T00:35:16.812Z",
+        "impact_digest": "2026-12-24T00:35:22.616Z",
+        "projected_starters": "2026-12-23T23:00:05.153Z",
+        "roster_snapshot": "2026-12-24T00:35:16.353967+00:00"
+      },
+      "roster_gate": "not_run",
+      "null_fields": [],
+      "caveats": [
+        "ESPN injury statuses lag game-day truth; official inactives decide.",
+        "roster_ir_out_unconfirmed = ESPN roster IR/Out group not in the injury feed (ESPN marks them day-to-day): not confirmed Out.",
+        "no operator-confirmed starters file for W16; QB status is ESPN depth chart + feed only",
+        "roster gate not_run: do not name players from this section"
+      ]
+    },
+    "priors": {
+      "status": "built",
+      "through_week": null,
+      "as_of": {
+        "prior_season": "2025 w18 final",
+        "camp": "2026-07-31",
+        "trench": "2026-09-02"
+      },
+      "null_fields": [],
+      "caveats": [
+        "prior_season / preseason_prior only"
+      ]
+    }
+  }
+}

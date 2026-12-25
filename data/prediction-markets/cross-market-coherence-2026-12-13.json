@@ -1,0 +1,1624 @@
+{
+  "meta": {
+    "schema": "prediction_market_cross_market_coherence_v2",
+    "season": 2026,
+    "artifact_date": "2026-12-13",
+    "generated_at": "2026-12-13T01:51:07.399Z",
+    "source_generated_at": "2026-12-13T01:51:06.823Z",
+    "source_schema": "prediction_market_team_map_v2",
+    "source_contract_count": 3763,
+    "explicit_eligibility_contract": true,
+    "eligible_context_contract_count": 382,
+    "actionable_contract_count": 208,
+    "context_only_contract_count": 174,
+    "excluded_contract_count": 3381,
+    "eligible_context_team_count": 32,
+    "team_count": 32,
+    "execution_eligible_contract_count": 0,
+    "liquidity_warned_context_count": 174,
+    "fee_missing_context_count": 0,
+    "source_liquidity_warning_count": 3109,
+    "source_liquidity_warning_rate_pct": 82.62,
+    "incoherent_count": 0,
+    "ladder_inversion_count": 0,
+    "nesting_violation_count": 0,
+    "ladder_tolerance_pct": 1,
+    "nesting_tolerance_pct": 2,
+    "coherence_basis": "actionable_coherence_contracts_only",
+    "recommendation_status": "consensus_context_only_not_execution_source",
+    "execution_source_status": "blocked_settlement_terms_unverified",
+    "target_field": "market_snapshot.cross_market_coherence",
+    "caveats": [
+      "Gross yes-price probabilities drive coherence; fee-adjusted net odds remain in the source map.",
+      "Liquidity-warned and otherwise ineligible rows are excluded from actionable coherence math.",
+      "Settlement terms are not locally verified; this artifact is not an execution source."
+    ],
+    "guardrails": {
+      "live_model_calls": false,
+      "network_fetches": false,
+      "supabase_writes": false,
+      "official_picks_generated": false,
+      "portfolio_mutations": false
+    },
+    "inputs": {
+      "source_path": "data\\prediction-markets\\team-market-map-latest.json",
+      "source_generated_at": "2026-12-13T01:51:06.823Z",
+      "source_schema": "prediction_market_team_map_v2"
+    },
+    "validation_results": {
+      "prediction_market_coherence": {
+        "schema": "prediction_market_cross_market_coherence_v2",
+        "status": "pass",
+        "blockers": [],
+        "warnings": [],
+        "metrics": {
+          "eligible_context_contract_count": 382,
+          "actionable_contract_count": 208,
+          "execution_eligible_contract_count": 0
+        }
+      }
+    }
+  },
+  "teams": [
+    {
+      "team": "ARI",
+      "team_nick": "Cardinals",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 5,
+            "implied_prob": 76
+          },
+          {
+            "threshold": 6,
+            "implied_prob": 41
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 5.74
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 4,
+        "actionable": 2,
+        "context_only": 2
+      }
+    },
+    {
+      "team": "ATL",
+      "team_nick": "Falcons",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": 2,
+        "make_playoffs": 2
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": 4900,
+        "make_playoffs": 4900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 5,
+            "implied_prob": 64
+          },
+          {
+            "threshold": 6,
+            "implied_prob": 33
+          },
+          {
+            "threshold": 7,
+            "implied_prob": 11
+          },
+          {
+            "threshold": 8,
+            "implied_prob": 6
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 5.45
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 6,
+        "context_only": 6
+      }
+    },
+    {
+      "team": "BAL",
+      "team_nick": "Ravens",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": null,
+        "division": 1,
+        "make_playoffs": 3
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": null,
+        "division": 9900,
+        "make_playoffs": 3233
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 6,
+            "implied_prob": 76
+          },
+          {
+            "threshold": 7,
+            "implied_prob": 47
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 6.9
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 5,
+        "context_only": 7
+      }
+    },
+    {
+      "team": "BUF",
+      "team_nick": "Bills",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 14.5,
+        "conference": 40.5,
+        "division": null,
+        "make_playoffs": null
+      },
+      "fair_american_by_market": {
+        "super_bowl": 590,
+        "conference": 147,
+        "division": null,
+        "make_playoffs": null
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 14,
+            "implied_prob": 44
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": null
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 5,
+        "context_only": 7
+      }
+    },
+    {
+      "team": "CAR",
+      "team_nick": "Panthers",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": 5,
+        "division": null,
+        "make_playoffs": 85
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": 1900,
+        "division": null,
+        "make_playoffs": -567
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 7,
+            "implied_prob": 96
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 49
+          },
+          {
+            "threshold": 10,
+            "implied_prob": 23
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 8.96
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 16,
+        "actionable": 8,
+        "context_only": 8
+      }
+    },
+    {
+      "team": "CHI",
+      "team_nick": "Bears",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 12,
+        "conference": 42,
+        "division": 50,
+        "make_playoffs": 98
+      },
+      "fair_american_by_market": {
+        "super_bowl": 733,
+        "conference": 138,
+        "division": 100,
+        "make_playoffs": -4900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 11,
+            "implied_prob": 97
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 95
+          },
+          {
+            "threshold": 13,
+            "implied_prob": 75
+          },
+          {
+            "threshold": 14,
+            "implied_prob": 43
+          },
+          {
+            "threshold": 15,
+            "implied_prob": 15
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 13.78
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 14,
+        "actionable": 11,
+        "context_only": 3
+      }
+    },
+    {
+      "team": "CIN",
+      "team_nick": "Bengals",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 5.5,
+        "conference": 12,
+        "division": 61,
+        "make_playoffs": 93
+      },
+      "fair_american_by_market": {
+        "super_bowl": 1718,
+        "conference": 733,
+        "division": -156,
+        "make_playoffs": -1329
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 10,
+            "implied_prob": 93
+          },
+          {
+            "threshold": 11,
+            "implied_prob": 78
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 46
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 11.88
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 8,
+        "context_only": 4
+      }
+    },
+    {
+      "team": "CLE",
+      "team_nick": "Browns",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": 5,
+        "division": 16.5,
+        "make_playoffs": 57
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": 1900,
+        "division": 506,
+        "make_playoffs": -133
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 8,
+            "implied_prob": 94
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 77
+          },
+          {
+            "threshold": 10,
+            "implied_prob": 50
+          },
+          {
+            "threshold": 11,
+            "implied_prob": 20
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 5
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 10
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 10,
+        "context_only": 2
+      }
+    },
+    {
+      "team": "DAL",
+      "team_nick": "Cowboys",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 3
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 3233
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 6,
+            "implied_prob": 89
+          },
+          {
+            "threshold": 7,
+            "implied_prob": 60
+          },
+          {
+            "threshold": 8,
+            "implied_prob": 24
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 5
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 7.28
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 13,
+        "actionable": 7,
+        "context_only": 6
+      }
+    },
+    {
+      "team": "DEN",
+      "team_nick": "Broncos",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 5,
+        "conference": 22,
+        "division": 53.5,
+        "make_playoffs": 99
+      },
+      "fair_american_by_market": {
+        "super_bowl": 1900,
+        "conference": 355,
+        "division": -115,
+        "make_playoffs": -9900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 12,
+            "implied_prob": 73
+          },
+          {
+            "threshold": 13,
+            "implied_prob": 43
+          },
+          {
+            "threshold": 14,
+            "implied_prob": 19
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 12.77
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 13,
+        "actionable": 10,
+        "context_only": 3
+      }
+    },
+    {
+      "team": "DET",
+      "team_nick": "Lions",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 4,
+        "conference": 15.5,
+        "division": 16,
+        "make_playoffs": 87
+      },
+      "fair_american_by_market": {
+        "super_bowl": 2400,
+        "conference": 545,
+        "division": 525,
+        "make_playoffs": -669
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 11,
+            "implied_prob": 87
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 61
+          },
+          {
+            "threshold": 13,
+            "implied_prob": 30
+          },
+          {
+            "threshold": 14,
+            "implied_prob": 9
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 12.35
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 10,
+        "context_only": 2
+      }
+    },
+    {
+      "team": "GB",
+      "team_nick": "Packers",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 2,
+        "conference": null,
+        "division": 1,
+        "make_playoffs": 32
+      },
+      "fair_american_by_market": {
+        "super_bowl": 4900,
+        "conference": null,
+        "division": 9900,
+        "make_playoffs": 212
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 9,
+            "implied_prob": 88
+          },
+          {
+            "threshold": 10,
+            "implied_prob": 58
+          },
+          {
+            "threshold": 11,
+            "implied_prob": 29
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 10.28
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 7,
+        "context_only": 5
+      }
+    },
+    {
+      "team": "HOU",
+      "team_nick": "Texans",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 12
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 733
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 9,
+            "implied_prob": 31
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": null
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 3,
+        "context_only": 9
+      }
+    },
+    {
+      "team": "IND",
+      "team_nick": "Colts",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 8,
+            "implied_prob": 2
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": null
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 11,
+        "actionable": 1,
+        "context_only": 10
+      }
+    },
+    {
+      "team": "JAX",
+      "team_nick": "Jaguars",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 7.5,
+        "conference": 26,
+        "division": null,
+        "make_playoffs": null
+      },
+      "fair_american_by_market": {
+        "super_bowl": 1233,
+        "conference": 285,
+        "division": null,
+        "make_playoffs": null
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 12,
+            "implied_prob": 48
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": null
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 5,
+        "context_only": 7
+      }
+    },
+    {
+      "team": "KC",
+      "team_nick": "Chiefs",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 11,
+        "conference": 31,
+        "division": 55,
+        "make_playoffs": 99
+      },
+      "fair_american_by_market": {
+        "super_bowl": 809,
+        "conference": 223,
+        "division": -122,
+        "make_playoffs": -9900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 10,
+            "implied_prob": 99
+          },
+          {
+            "threshold": 11,
+            "implied_prob": 95
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 84
+          },
+          {
+            "threshold": 13,
+            "implied_prob": 55
+          },
+          {
+            "threshold": 14,
+            "implied_prob": 17
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 13.13
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 13,
+        "actionable": 11,
+        "context_only": 2
+      }
+    },
+    {
+      "team": "LAC",
+      "team_nick": "Chargers",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 2,
+            "implied_prob": 85
+          },
+          {
+            "threshold": 3,
+            "implied_prob": 44
+          },
+          {
+            "threshold": 4,
+            "implied_prob": 17
+          },
+          {
+            "threshold": 5,
+            "implied_prob": 6
+          },
+          {
+            "threshold": 6,
+            "implied_prob": 1
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 2.85
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 5,
+        "actionable": 5,
+        "context_only": 0
+      }
+    },
+    {
+      "team": "LAR",
+      "team_nick": "Rams",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 3,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 34
+      },
+      "fair_american_by_market": {
+        "super_bowl": 3233,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 194
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 12,
+            "implied_prob": 6
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": null
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 22,
+        "actionable": 4,
+        "context_only": 18
+      }
+    },
+    {
+      "team": "LV",
+      "team_nick": "Raiders",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": null,
+        "division": 1,
+        "make_playoffs": 7
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": null,
+        "division": 9900,
+        "make_playoffs": 1329
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 6,
+            "implied_prob": 98
+          },
+          {
+            "threshold": 7,
+            "implied_prob": 78
+          },
+          {
+            "threshold": 8,
+            "implied_prob": 45
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 20
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 7.85
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 13,
+        "actionable": 7,
+        "context_only": 6
+      }
+    },
+    {
+      "team": "MIA",
+      "team_nick": "Dolphins",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 2,
+            "implied_prob": 65
+          },
+          {
+            "threshold": 3,
+            "implied_prob": 23
+          },
+          {
+            "threshold": 4,
+            "implied_prob": 7
+          },
+          {
+            "threshold": 5,
+            "implied_prob": 2
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 2.36
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 5,
+        "actionable": 4,
+        "context_only": 1
+      }
+    },
+    {
+      "team": "MIN",
+      "team_nick": "Vikings",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 4.5,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 98
+      },
+      "fair_american_by_market": {
+        "super_bowl": 2122,
+        "conference": null,
+        "division": null,
+        "make_playoffs": -4900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 11,
+            "implied_prob": 97
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 80
+          },
+          {
+            "threshold": 13,
+            "implied_prob": 48
+          },
+          {
+            "threshold": 14,
+            "implied_prob": 19
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 12.94
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 11,
+        "actionable": 7,
+        "context_only": 4
+      }
+    },
+    {
+      "team": "NE",
+      "team_nick": "Patriots",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1.5,
+        "conference": 8,
+        "division": null,
+        "make_playoffs": 48
+      },
+      "fair_american_by_market": {
+        "super_bowl": 6567,
+        "conference": 1150,
+        "division": null,
+        "make_playoffs": 108
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 8,
+            "implied_prob": 90
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 59
+          },
+          {
+            "threshold": 10,
+            "implied_prob": 22
+          },
+          {
+            "threshold": 11,
+            "implied_prob": 6
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 9.24
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 15,
+        "actionable": 8,
+        "context_only": 7
+      }
+    },
+    {
+      "team": "NO",
+      "team_nick": "Saints",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 2
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 4900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 6,
+            "implied_prob": 37
+          },
+          {
+            "threshold": 8,
+            "implied_prob": 3
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": null
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 3,
+        "context_only": 9
+      }
+    },
+    {
+      "team": "NYG",
+      "team_nick": "Giants",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": 15,
+        "division": 59.5,
+        "make_playoffs": 85
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": 567,
+        "division": -147,
+        "make_playoffs": -567
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 8,
+            "implied_prob": 92
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 74
+          },
+          {
+            "threshold": 10,
+            "implied_prob": 39
+          },
+          {
+            "threshold": 11,
+            "implied_prob": 12
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 2
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 9.69
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 19,
+        "actionable": 11,
+        "context_only": 8
+      }
+    },
+    {
+      "team": "NYJ",
+      "team_nick": "Jets",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 1
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 9900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 5,
+            "implied_prob": 94
+          },
+          {
+            "threshold": 6,
+            "implied_prob": 70
+          },
+          {
+            "threshold": 7,
+            "implied_prob": 37
+          },
+          {
+            "threshold": 8,
+            "implied_prob": 16
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 1
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 6.61
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 11,
+        "actionable": 6,
+        "context_only": 5
+      }
+    },
+    {
+      "team": "PHI",
+      "team_nick": "Eagles",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 1
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 9900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 6,
+            "implied_prob": 53
+          },
+          {
+            "threshold": 7,
+            "implied_prob": 21
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 2
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 6.09
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 5,
+        "context_only": 7
+      }
+    },
+    {
+      "team": "PIT",
+      "team_nick": "Steelers",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1.5,
+        "conference": 7,
+        "division": 27,
+        "make_playoffs": 84
+      },
+      "fair_american_by_market": {
+        "super_bowl": 6567,
+        "conference": 1329,
+        "division": 270,
+        "make_playoffs": -525
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 9,
+            "implied_prob": 96
+          },
+          {
+            "threshold": 11,
+            "implied_prob": 51
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 19
+          },
+          {
+            "threshold": 13,
+            "implied_prob": 8
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 11.03
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 9,
+        "context_only": 3
+      }
+    },
+    {
+      "team": "SEA",
+      "team_nick": "Seahawks",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 3.5,
+        "conference": null,
+        "division": null,
+        "make_playoffs": 52
+      },
+      "fair_american_by_market": {
+        "super_bowl": 2757,
+        "conference": null,
+        "division": null,
+        "make_playoffs": -108
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 11,
+            "implied_prob": 42
+          },
+          {
+            "threshold": 12,
+            "implied_prob": 16
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": null
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 5,
+        "context_only": 7
+      }
+    },
+    {
+      "team": "SF",
+      "team_nick": "49ers",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 24.5,
+        "conference": 53.5,
+        "division": null,
+        "make_playoffs": 99
+      },
+      "fair_american_by_market": {
+        "super_bowl": 308,
+        "conference": -115,
+        "division": null,
+        "make_playoffs": -9900
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 12,
+            "implied_prob": 99
+          },
+          {
+            "threshold": 13,
+            "implied_prob": 97
+          },
+          {
+            "threshold": 15,
+            "implied_prob": 68
+          },
+          {
+            "threshold": 16,
+            "implied_prob": 24
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 15.41
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 9,
+        "context_only": 3
+      }
+    },
+    {
+      "team": "TB",
+      "team_nick": "Buccaneers",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": null,
+        "division": 10.5,
+        "make_playoffs": 13
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": null,
+        "division": 852,
+        "make_playoffs": 669
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 6,
+            "implied_prob": 81
+          },
+          {
+            "threshold": 7,
+            "implied_prob": 58
+          },
+          {
+            "threshold": 8,
+            "implied_prob": 25
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 4
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 7.24
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 8,
+        "context_only": 4
+      }
+    },
+    {
+      "team": "TEN",
+      "team_nick": "Titans",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "fair_american_by_market": {
+        "super_bowl": null,
+        "conference": null,
+        "division": null,
+        "make_playoffs": null
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 4,
+            "implied_prob": 55
+          },
+          {
+            "threshold": 6,
+            "implied_prob": 5
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 4.2
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 5,
+        "actionable": 2,
+        "context_only": 3
+      }
+    },
+    {
+      "team": "WAS",
+      "team_nick": "Commanders",
+      "coherence_basis": "actionable_coherence_contracts_only",
+      "implied_win_pct_by_market": {
+        "super_bowl": 1,
+        "conference": null,
+        "division": 14,
+        "make_playoffs": 16
+      },
+      "fair_american_by_market": {
+        "super_bowl": 9900,
+        "conference": null,
+        "division": 614,
+        "make_playoffs": 525
+      },
+      "win_total_ladder": {
+        "points": [
+          {
+            "threshold": 7,
+            "implied_prob": 73
+          },
+          {
+            "threshold": 9,
+            "implied_prob": 11
+          }
+        ],
+        "monotonic": true,
+        "violations": [],
+        "implied_median_wins": 7.74
+      },
+      "championship_ladder": {
+        "coherent": true,
+        "violations": []
+      },
+      "max_divergence_pct": 0,
+      "softest_market": null,
+      "edge_type": null,
+      "contract_counts": {
+        "eligible_context": 12,
+        "actionable": 6,
+        "context_only": 6
+      }
+    }
+  ]
+}

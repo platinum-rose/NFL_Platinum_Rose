@@ -1,0 +1,105 @@
+{
+ "built_pt": "20261223-1649pt",
+ "snapshot": "data\\pickem\\odds\\monitor\\espn-api-20261223-1205pt.json",
+ "fair": "data/cfb-bets/fair-20261224.json",
+ "books": {
+  "bkr": "data\\cfb-bets\\books\\bkr-20261222-0947pt.txt"
+ },
+ "kalshi": "data\\cfb-bets\\kalshi\\kalshi-20261219-1506pt.json",
+ "rows": [
+  {
+   "espn_id": "401874415",
+   "game": "Wyoming @ Tulane",
+   "quotes": [
+    {
+     "book": "DK",
+     "home": 1.5,
+     "total": 46.5
+    },
+    {
+     "book": "Bovada",
+     "home": 2,
+     "total": 46.5
+    },
+    {
+     "book": "BKR",
+     "home": 1.5,
+     "home_px": -105,
+     "away_px": -112,
+     "total": 45.5,
+     "over_px": -113,
+     "under_px": -104
+    }
+   ],
+   "best_home": {
+    "book": "Bovada",
+    "line": 2
+   },
+   "best_away": {
+    "book": "DK",
+    "line": -1.5
+   },
+   "best_over": {
+    "book": "BKR",
+    "total": 45.5
+   },
+   "best_under": {
+    "book": "DK",
+    "total": 46.5
+   },
+   "model_side": "Tulane",
+   "composite_home_margin": 3.78,
+   "s14_ref_book": "BKR",
+   "s14_edge_vs_ref": 5.28,
+   "edge_at_best_number": 5.78,
+   "gate_fair": "MODEL-PASS"
+  },
+  {
+   "espn_id": "401874416",
+   "game": "San Diego St @ UNLV",
+   "quotes": [
+    {
+     "book": "DK",
+     "home": -3,
+     "total": 50.5
+    },
+    {
+     "book": "Bovada",
+     "home": -3,
+     "total": 51.5
+    },
+    {
+     "book": "BKR",
+     "home": -3,
+     "home_px": -108,
+     "away_px": -108,
+     "total": 51,
+     "over_px": -103,
+     "under_px": -113
+    }
+   ],
+   "best_home": {
+    "book": "DK",
+    "line": -3
+   },
+   "best_away": {
+    "book": "DK",
+    "line": 3
+   },
+   "best_over": {
+    "book": "DK",
+    "total": 50.5
+   },
+   "best_under": {
+    "book": "Bovada",
+    "total": 51.5
+   },
+   "model_side": "San Diego St",
+   "composite_home_margin": 2.46,
+   "s14_ref_book": "BKR",
+   "s14_edge_vs_ref": 0.54,
+   "edge_at_best_number": 0.54,
+   "gate_fair": "LEAN"
+  }
+ ]
+}

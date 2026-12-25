@@ -1,35 +1,19 @@
 {
   "meta": {
-    "description": "Auto-refreshed weekly pass seeding obvious starters missed by the injury-report heuristic in build-projected-starters.js. Derived from real Week 13 2026 usage stats (player_stats_weekly.csv) -- top usage player at each team/position where usage clearly dominates the next player at that position (>= 1.8x, above a position-specific volume floor). QBs are high-confidence; RB/WR/TE are single-game samples and flagged needs_human_review. This file is fully overwritten each run -- it never accumulates stale entries from prior weeks.",
-    "derived_from": "data/vault-seed/nflverse/player_stats_weekly.csv (season 2026, week 13)",
+    "description": "Auto-refreshed weekly pass seeding obvious starters missed by the injury-report heuristic in build-projected-starters.js. Derived from real Week 15 2026 usage stats (player_stats_weekly.csv) -- top usage player at each team/position where usage clearly dominates the next player at that position (>= 1.8x, above a position-specific volume floor). QBs are high-confidence; RB/WR/TE are single-game samples and flagged needs_human_review. This file is fully overwritten each run -- it never accumulates stale entries from prior weeks.",
+    "derived_from": "data/vault-seed/nflverse/player_stats_weekly.csv (season 2026, week 15)",
     "generated_by": "scripts/build-week-usage-locks.js (Tuesday cadence)",
     "season": 2026,
-    "week": 13,
-    "generated_at": "2026-12-08T18:00:30.149Z",
-    "source_generated_at": "2026-12-08T18:00:15.370Z",
+    "week": 15,
+    "generated_at": "2026-12-22T18:00:37.590Z",
+    "source_generated_at": "2026-12-22T18:00:19.580Z",
     "source": {
       "path": "data/vault-seed/nflverse/player_stats_weekly.csv",
-      "modified_at": "2026-12-08T18:00:15.370Z",
-      "sha256": "f6db6979a3253af16d05173ca94ab8a0caaf8fbe6aa6b12b01117edc9911ab29"
+      "modified_at": "2026-12-22T18:00:19.580Z",
+      "sha256": "4be8db98ed515d74089c62a4976f6833222d677616984e509dc044f13e5d4e0c"
     }
   },
   "players": [
-    {
-      "player_name": "Kedon Slovis",
-      "team": "ARI",
-      "position": "QB",
-      "role": "starter",
-      "starter_confidence": 0.95,
-      "roster_confidence": 0.95,
-      "confidence_basis": "manual_depth_chart",
-      "impact_bucket": "qb_major",
-      "needs_human_review": false,
-      "evidence_tags": [
-        "locked_starter",
-        "weekly_usage_dominant"
-      ],
-      "evidence": "Week 13 2026 usage leader at QB for ARI (usage score 23.0 vs runner-up 1.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-    },
     {
       "player_name": "Andy Dalton",
       "team": "ATL",
@@ -44,23 +28,7 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at QB for ATL (usage score 40.0 vs runner-up 1.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-    },
-    {
-      "player_name": "Stephen Carlson",
-      "team": "CHI",
-      "position": "TE",
-      "role": "starter",
-      "starter_confidence": 0.7,
-      "roster_confidence": 0.8,
-      "confidence_basis": "manual_depth_chart",
-      "impact_bucket": "te_uncertain",
-      "needs_human_review": true,
-      "evidence_tags": [
-        "locked_starter",
-        "weekly_usage_dominant"
-      ],
-      "evidence": "Week 13 2026 usage leader at TE for CHI (usage score 4.0 vs runner-up 2.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at QB for ATL (usage score 37.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
       "player_name": "Shedeur Sanders",
@@ -76,7 +44,23 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at QB for CLE (usage score 21.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at QB for CLE (usage score 25.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+    },
+    {
+      "player_name": "Jahmyr Gibbs",
+      "team": "DET",
+      "position": "RB",
+      "role": "starter",
+      "starter_confidence": 0.8,
+      "roster_confidence": 0.85,
+      "confidence_basis": "manual_depth_chart",
+      "impact_bucket": "rb_major",
+      "needs_human_review": true,
+      "evidence_tags": [
+        "locked_starter",
+        "weekly_usage_dominant"
+      ],
+      "evidence": "Week 15 2026 usage leader at RB for DET (usage score 28.0 vs runner-up 2.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
       "player_name": "Josh Jacobs",
@@ -92,7 +76,7 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at RB for GB (usage score 20.0 vs runner-up 5.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at RB for GB (usage score 23.0 vs runner-up 6.5) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
       "player_name": "Blake Corum",
@@ -108,7 +92,7 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at RB for LAR (usage score 20.0 vs runner-up 5.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at RB for LAR (usage score 28.0 vs runner-up 8.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
       "player_name": "Tommy DeVito",
@@ -124,7 +108,7 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at QB for NE (usage score 25.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at QB for NE (usage score 36.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
       "player_name": "Spencer Rattler",
@@ -140,7 +124,39 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at QB for NO (usage score 24.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at QB for NO (usage score 35.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+    },
+    {
+      "player_name": "Travis Etienne",
+      "team": "NO",
+      "position": "RB",
+      "role": "starter",
+      "starter_confidence": 0.8,
+      "roster_confidence": 0.85,
+      "confidence_basis": "manual_depth_chart",
+      "impact_bucket": "rb_major",
+      "needs_human_review": true,
+      "evidence_tags": [
+        "locked_starter",
+        "weekly_usage_dominant"
+      ],
+      "evidence": "Week 15 2026 usage leader at RB for NO (usage score 15.0 vs runner-up 6.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+    },
+    {
+      "player_name": "Braelon Allen",
+      "team": "NYJ",
+      "position": "RB",
+      "role": "starter",
+      "starter_confidence": 0.8,
+      "roster_confidence": 0.85,
+      "confidence_basis": "manual_depth_chart",
+      "impact_bucket": "rb_major",
+      "needs_human_review": true,
+      "evidence_tags": [
+        "locked_starter",
+        "weekly_usage_dominant"
+      ],
+      "evidence": "Week 15 2026 usage leader at RB for NYJ (usage score 25.5 vs runner-up 14.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
       "player_name": "Eli Stowers",
@@ -156,7 +172,7 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at TE for PHI (usage score 4.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at TE for PHI (usage score 5.0 vs runner-up 2.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
       "player_name": "Mason Rudolph",
@@ -172,43 +188,11 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at QB for PIT (usage score 29.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at QB for PIT (usage score 43.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     },
     {
-      "player_name": "Jaylen Warren",
-      "team": "PIT",
-      "position": "RB",
-      "role": "starter",
-      "starter_confidence": 0.8,
-      "roster_confidence": 0.85,
-      "confidence_basis": "manual_depth_chart",
-      "impact_bucket": "rb_major",
-      "needs_human_review": true,
-      "evidence_tags": [
-        "locked_starter",
-        "weekly_usage_dominant"
-      ],
-      "evidence": "Week 13 2026 usage leader at RB for PIT (usage score 19.5 vs runner-up 2.5) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-    },
-    {
-      "player_name": "Daniel Bellinger",
-      "team": "TEN",
-      "position": "TE",
-      "role": "starter",
-      "starter_confidence": 0.7,
-      "roster_confidence": 0.8,
-      "confidence_basis": "manual_depth_chart",
-      "impact_bucket": "te_uncertain",
-      "needs_human_review": true,
-      "evidence_tags": [
-        "locked_starter",
-        "weekly_usage_dominant"
-      ],
-      "evidence": "Week 13 2026 usage leader at TE for TEN (usage score 4.0 vs runner-up 1.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
-    },
-    {
-      "player_name": "Marcus Mariota",
-      "team": "WAS",
+      "player_name": "Sam Darnold",
+      "team": "SEA",
       "position": "QB",
       "role": "starter",
       "starter_confidence": 0.95,
@@ -220,7 +204,7 @@
         "locked_starter",
         "weekly_usage_dominant"
       ],
-      "evidence": "Week 13 2026 usage leader at QB for WAS (usage score 24.0 vs runner-up 4.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
+      "evidence": "Week 15 2026 usage leader at QB for SEA (usage score 28.0 vs runner-up 0.0) -- single-game sample, re-verify weekly for RB/WR/TE committee shifts."
     }
   ]
 }

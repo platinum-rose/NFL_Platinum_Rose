@@ -10,3 +10,13 @@
 2026-12-25T08:29:45Z | CIN@IND | props | COMPLETE | PLAY Ashton Dulin receptions Under 1.5 -150; LEAN Joe Burrow pass TDs Under 2.5 +110; LEAN Seth McGowan carries Under 5.5 -106; LEAN Joe Burrow pass yds Under 298.5 -108 | reports/intel/games/2026-w16-game-CIN_at_IND-props.md
 2026-12-25T08:29:45Z | WAS@MIN | sides | COMPLETE | LEAN WAS +7 -104 (thin); total PASS; ML PASS; SU MIN 15/16 | reports/intel/games/2026-w16-game-WAS_at_MIN-sides.md
 2026-12-25T08:29:45Z | WAS@MIN | props | COMPLETE | LEAN Stefon Diggs receptions Over 3.5 -142; LEAN Kirk Cousins completions Over 23.5 +105; LEAN Chigoziem Okonkwo receiving yds Under 29.5 -109; LEAN Jordan Addison receptions Under 4.5 -150 | reports/intel/games/2026-w16-game-WAS_at_MIN-props.md
+2026-12-25T09:16:39Z | TB@ATL | sides+props | COMPLETE | ATL +3 LEAN; Over 42.5 PASS; 3 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | LAC@MIA | sides+props | COMPLETE | MIA +4 PLAY; Over 41.5 PASS; 3 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | ARI@NO | sides+props | COMPLETE | ARI +6.5 LEAN; Over 45 PASS; 3 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | NE@NYJ | sides+props | COMPLETE | NYJ -3 LEAN; Over 40.5 PASS; 3 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | CAR@PIT | sides+props | COMPLETE | CAR -3 LEAN; Over 43 PASS; 0 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | CLE@BAL | sides+props | COMPLETE | CLE +3 LEAN; Under 41 LEAN; 3 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | TEN@LV | sides+props | COMPLETE | TEN +3 LEAN; Under 51.5 PASS; 3 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | SF@KC | sides+props | COMPLETE | KC +3 LEAN; Under 47 PASS; 2 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | JAX@DAL | sides+props | COMPLETE | JAX -4 LEAN; Under 54.5 PASS; 0 prop leans | written in one session, no per-game agent
+2026-12-25T09:16:39Z | NYG@DET | sides+props | COMPLETE | DET -6 LEAN; Under 49.5 PASS; 3 prop leans | written in one session, no per-game agent

@@ -26,16 +26,16 @@ TOTAL_ADJ_SHARE = 0.6
 ADJ = {  # W14 TUESDAY v0 (Claude Team 2 lane 2, 12/8): QB/long-term parts CARRIED from W13 Fri; week-only injury lines dropped.
     # First W14 practice reports Wed 12/9 -> re-verify every line below in the Wed PM / Fri runs.
     'NE':  (-4.5, 'WED 12/9 verified: Maye OUT (Vrabel: quite a ways away); DeVito full practice (chest)'),
-    'NO':  (-2.5, 'CARRIED W13: Shough IR (indefinite) -> Rattler'),
-    'MIA': (-1.5, 'WED 12/9: McCord + Willis (IR, limited Wed) split 1st-team reps; starter TBD, McCord value kept'),
+    'NO':  (-2.5, 'SAT 12/12 verified: Shough OUT (shoulder, ~6 wk) -> Rattler; value unchanged'),
+    'MIA': (-1.5, 'SAT 12/12 verified: McCord starts (Willis not activated); McCord value kept'),
     'MIN': (+0.5, 'CARRIED W13: Cousins starts (QB part only)'),
     'LAR': (-1.5, 'CARRIED W13: Nacua out for season, Adams IR'),
     'PIT': (-1.0, 'WED 12/9 verified: Rudolph QB1 active; Aaron Rodgers on no 2026 ESPN roster'),
     'SEA': (-1.0, 'CARRIED W13: Darnold'),
     'CLE': (-0.5, 'CARRIED W13: Shedeur Sanders (Watson IR)'),
-    'WAS': (-0.5, 'CARRIED W13: McLaurin, Payne IR; WED 12/9 Daniels Q (ankle) limited, no QB penalty'),
+    'WAS': (-0.5, 'CARRIED W13: McLaurin, Payne IR; SAT verified Daniels full Thu, no QB penalty'),
     'ATL': (-1.0, 'WED 12/9 CHANGED: Stefanski confirmed Dalton starts; Penix IR (back)'),
-    'DET': (-0.5, 'WED 12/9 NEW: Gibbs Q (ankle), no Wed walkthrough'),
+    'DET': (-1.0, 'SAT 12/12 CHANGED: Sewell to IR (-0.5); Gibbs still Q (DNP/DNP/Lim), Pacheco activated as cover; Gibbs part kept at -0.5'),
 }
 SCEN = {}
 

@@ -54,7 +54,7 @@ function shareOf(w) {
   const s = wagerSplit(w);
   const payout = Number(w.potential_payout_usd ?? 0);
   const people = s.count === 3 ? 'Andy / Amanda / Alejandro' : 'Andy / Alejandro';
-  return { fraction: s.fraction, stake: r2(s.contribution), payout: r2(payout * s.fraction), label: s.count === 3 ? `3-way: ${people}` : `50/50 with Andy`, count: s.count };
+  return { fraction: s.fraction, stake: r2(s.contribution), payout: r2(payout * s.fraction), label: s.count === 3 ? '3-way split' : `50/50 with Andy`, count: s.count };
 }
 function publicTicket(w, isOpen) {
   const sh = shareOf(w);

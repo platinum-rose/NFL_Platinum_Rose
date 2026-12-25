@@ -1,0 +1,4956 @@
+{
+ "meta": {
+  "generated_at": "2026-12-24T00:35:47+00:00",
+  "week": 16,
+  "slate": "TNF + Christmas + Sat/Sun/MNF (16 games), Wednesday v0",
+  "weights": {
+   "srs": 0.4,
+   "dvoa": 0.4,
+   "ypp": 0.2
+  },
+  "shrink": 0.5,
+  "hfa": 1.5,
+  "srs_weeks": "1-15",
+  "srs_margin_cap": 24,
+  "calibration": {
+   "dvoa_pts_per_pct": 49.051,
+   "dvoa_r": 0.957,
+   "ypp_pts_per_yard": 6.833,
+   "ypp_r": 0.803
+  },
+  "adjustments": {
+   "NE": {
+    "pts": -3.5,
+    "why": "DeVito (177 db -0.02) for Maye OUT: rule -3.2; Henderson, Lomu IR"
+   },
+   "NO": {
+    "pts": -1.5,
+    "why": "Rattler (113 db +0.03), Shough OUT: rule -1.3"
+   },
+   "MIA": {
+    "pts": 0.5,
+    "why": "Willis back (started W15); McCord games drag the team number: rule +0.8"
+   },
+   "LAR": {
+    "pts": -2.0,
+    "why": "CARRIED -1.5: Nacua, Adams IR (Adams ruled out for Fri 12/23); extra -0.5 RT McClendon to IR 12/23, judgment"
+   },
+   "PIT": {
+    "pts": -2.0,
+    "why": "NEW: Will Howard first start of 2026 (0 db), Rudolph + Rodgers out; judgment"
+   },
+   "CLE": {
+    "pts": -0.5,
+    "why": "CARRIED: Shedeur Sanders: rule -1.0, started W13-15"
+   },
+   "WAS": {
+    "pts": -0.5,
+    "why": "CARRIED: McLaurin, Payne IR; Daniels ok"
+   },
+   "ATL": {
+    "pts": -1.0,
+    "why": "NEW: Daniel Jones first ATL start (392 db -0.18 with IND): rule -0.9"
+   },
+   "IND": {
+    "pts": 1.0,
+    "why": "NEW: Richardson (103 db +0.05) vs team number built on Jones: rule +2.0, started W13-15; Pierce, Stewart, Allen IR"
+   },
+   "DET": {
+    "pts": -1.0,
+    "why": "CARRIED: Sewell IR + OTs Miller, Cochran, Manu OUT"
+   },
+   "BAL": {
+    "pts": -1.0,
+    "why": "CARRIED: Brissett for Lamar IR: rule -1.6, started W12-15"
+   },
+   "NYG": {
+    "pts": -0.5,
+    "why": "CARRIED: McCarthy: rule -0.8, started W12-15"
+   },
+   "PHI": {
+    "pts": -1.5,
+    "why": "McKee (143 db -0.12) for Milton: rule -0.6; Barkley to IR 12/23 (125 car -0.03 EPA vs about -0.13 for Shipley/Pierce/Bigsby; extra -0.5, judgment); Carter DNP Mon-Tue"
+   },
+   "ARI": {
+    "pts": -1.5,
+    "why": "Beck (47 db -0.30): rule -1.1; RB Love, C Froholdt IR"
+   },
+   "LV": {
+    "pts": -1.5,
+    "why": "NEW: Mendoza (187 db -0.03); Cousins (now MIN) built part of the team number: rule -2.9, partial. W14-15 runs did not carry this"
+   }
+  },
+  "scenarios": {
+   "JAX": [
+    {
+     "pts": -5.0,
+     "label": "Lawrence OUT -> Ewers (Q, concussion; set to practice Wed)"
+    }
+   ],
+   "CIN": [
+    {
+     "pts": -6.0,
+     "label": "Burrow OUT -> Flacco (Q, ribs; threw Wed)"
+    }
+   ],
+   "LV": [
+    {
+     "pts": 0.0,
+     "label": "no Mendoza adjustment"
+    }
+   ]
+  },
+  "srs": {
+   "SF": 9.6,
+   "BUF": 8.94,
+   "JAX": 7.67,
+   "CHI": 7.32,
+   "SEA": 6.65,
+   "KC": 6.08,
+   "DET": 5.66,
+   "MIN": 5.5,
+   "LAR": 3.46,
+   "NE": 3.38,
+   "CIN": 3.24,
+   "GB": 3.07,
+   "DEN": 2.67,
+   "CAR": 2.12,
+   "HOU": 1.03,
+   "PIT": 0.72,
+   "TB": -0.54,
+   "CLE": -1.92,
+   "NYG": -2.05,
+   "DAL": -2.4,
+   "NYJ": -2.68,
+   "WAS": -3.32,
+   "ATL": -4.01,
+   "LV": -4.06,
+   "NO": -4.1,
+   "BAL": -4.62,
+   "IND": -6.01,
+   "LAC": -7.21,
+   "PHI": -7.97,
+   "MIA": -8.21,
+   "TEN": -8.26,
+   "ARI": -9.74
+  },
+  "inputs": {
+   "team_weeks": "data/archive/2026/season/team-weeks.csv",
+   "ftn": "data/research-intel/source-evidence\\2026-12-23-ftn-stats-iq",
+   "ftn_note": "EPA/PLY from data/research-intel/source-evidence\\2026-12-23-ftn-stats-iq",
+   "market": "ESPN scoreboard API (provider Draft Kings), device curl 2026-12-24T00:33:27+00:00 2026-12-24T00:33:27+00:00 (dk-lines-2026-12-23-1633.json)",
+   "dk_crosscheck": "market is DK itself (ESPN scoreboard; see market.captured_at)",
+   "bkr_crosscheck": "data/generated/props\\bookmaker-gamelines-2026-12-23-week16.raw.txt",
+   "sc": "data/supercontest/week-16-lines.json",
+   "podcasts": "data/podcasts/youtube-extracted-picks-2026-w16.json",
+   "qb_epa": "data/nflverse/2026/play_by_play_2026.csv.gz (thru W15)",
+   "availability": "data/research-intel/source-evidence/espn-status-w16-20261223-1635.json"
+  },
+  "sim": "scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with DK no-vig",
+  "consensus_info": {
+   "status": "INFORMATION ONLY: not an input to fair_line, edge or any gate",
+   "script": "scripts/intel/consensus_market.py",
+   "reference": [
+    "DK",
+    "AN49",
+    "AN69",
+    "AN71",
+    "AN75"
+   ],
+   "shop": [
+    "BKR",
+    "BEO",
+    "DK"
+   ],
+   "min_reference_books": 3,
+   "captured": {
+    "AN": "2026-12-23T20:05:44+00:00",
+    "DK": "2026-12-24T00:33:27+00:00",
+    "BKR": "2026-12-23T21:22:36.593Z",
+    "BEO": "2026-12-23T22:10:15.650Z"
+   },
+   "note": "books captured at different times: re-check any positive EV against live prices"
+  }
+ },
+ "games": [
+  {
+   "game": "HOU@PHI",
+   "kickoff_utc": "2026-12-25T01:15:00.000Z",
+   "market_home_line": 7.0,
+   "market_total": 35.5,
+   "market_prices": {
+    "home_spread": -106,
+    "away_spread": -113,
+    "over": -112,
+    "under": -107,
+    "ml_home": 287,
+    "ml_away": -359
+   },
+   "dk_schedule_home_line": 7,
+   "dk_schedule_total": 36.5,
+   "bkr_home_line": 7.0,
+   "bkr_total": 35.5,
+   "edge_vs_bkr_pts": -0.9,
+   "components": {
+    "srs": -9.0,
+    "dvoa_pts": -10.15,
+    "ypp_pts": -6.1,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": 0
+   },
+   "model_line": 8.9,
+   "fair_line": 7.9,
+   "edge_pts": -0.9,
+   "base_total": 43.6,
+   "fair_total": 39.6,
+   "total_edge": 4.1,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "PHI": 2,
+    "HOU": 3
+   },
+   "dissent_flag": false,
+   "model_side": "HOU",
+   "sim_market": {
+    "home_cover": 0.472,
+    "away_cover": 0.528,
+    "push": 0.055,
+    "over": 0.621,
+    "under": 0.379,
+    "home_win": 0.241,
+    "mean_margin": -8.92,
+    "mean_total": 39.57
+   },
+   "novig": {
+    "home_cover": 0.492,
+    "over": 0.505
+   },
+   "blend": {
+    "home_cover": 0.482,
+    "over": 0.563
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.234,
+      "away": 0.766
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": 301,
+       "ev_pct": -6.1
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 301,
+        "ev_pct": -6.1
+       },
+       {
+        "book": "BEO",
+        "odds": 280,
+        "ev_pct": -11.1
+       },
+       {
+        "book": "DK",
+        "odds": 287,
+        "ev_pct": -9.3
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BEO",
+       "odds": -350,
+       "ev_pct": -1.5
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -360,
+        "ev_pct": -2.1
+       },
+       {
+        "book": "BEO",
+        "odds": -350,
+        "ev_pct": -1.5
+       },
+       {
+        "book": "DK",
+        "odds": -359,
+        "ev_pct": -2.1
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 7.0,
+     "range": [
+      7.0,
+      7.0
+     ],
+     "home": {
+      "best": {
+       "book": "BEO",
+       "number": 7.5,
+       "odds": -120,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": true
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 7.0,
+        "odds": 103,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -0.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 7.5,
+        "odds": -120,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": true
+       },
+       {
+        "book": "DK",
+        "number": 7.0,
+        "odds": -106,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.5,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "number": -7.0,
+       "odds": -113,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.2,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -7.0,
+        "odds": -118,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -6.1,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -7.5,
+        "odds": 100,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": true
+       },
+       {
+        "book": "DK",
+        "number": -7.0,
+        "odds": -113,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.2,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 36.0,
+     "range": [
+      35.5,
+      36.5
+     ],
+     "over": {
+      "best": {
+       "book": "DK",
+       "number": 35.5,
+       "odds": -112,
+       "pts_vs_consensus": 0.75,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 35.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 35.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 35.5,
+        "odds": -112,
+        "pts_vs_consensus": 0.75,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BKR",
+       "number": 35.5,
+       "odds": -108,
+       "pts_vs_consensus": -0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 35.5,
+        "odds": -108,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 35.5,
+        "odds": -110,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 35.5,
+        "odds": -107,
+        "pts_vs_consensus": -0.75,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "GB@CHI",
+   "kickoff_utc": "2026-12-25T18:00:00.000Z",
+   "market_home_line": -3.5,
+   "market_total": 47.5,
+   "market_prices": {
+    "home_spread": -101,
+    "away_spread": -119,
+    "over": -115,
+    "under": -104,
+    "ml_home": -174,
+    "ml_away": 146
+   },
+   "dk_schedule_home_line": -3.5,
+   "dk_schedule_total": 49.5,
+   "bkr_home_line": -3.0,
+   "bkr_total": 48.5,
+   "edge_vs_bkr_pts": -0.2,
+   "components": {
+    "srs": 4.25,
+    "dvoa_pts": 0.1,
+    "ypp_pts": -6.05,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": -2.0,
+   "fair_line": -2.8,
+   "edge_pts": -0.7,
+   "base_total": 47.6,
+   "fair_total": 47.6,
+   "total_edge": 0.1,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "GB": 2
+   },
+   "dissent_flag": false,
+   "model_side": "GB",
+   "sim_market": {
+    "home_cover": 0.48,
+    "away_cover": 0.52,
+    "push": 0,
+    "over": 0.502,
+    "under": 0.498,
+    "home_win": 0.611,
+    "mean_margin": 4.06,
+    "mean_total": 47.58
+   },
+   "novig": {
+    "home_cover": 0.48,
+    "over": 0.512
+   },
+   "blend": {
+    "home_cover": 0.48,
+    "over": 0.507
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.624,
+      "away": 0.376
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": -170,
+       "ev_pct": -0.8
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -170,
+        "ev_pct": -0.8
+       },
+       {
+        "book": "BEO",
+        "odds": -177,
+        "ev_pct": -2.3
+       },
+       {
+        "book": "DK",
+        "odds": -174,
+        "ev_pct": -1.4
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": 155,
+       "ev_pct": -4.2
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 155,
+        "ev_pct": -4.2
+       },
+       {
+        "book": "BEO",
+        "odds": 155,
+        "ev_pct": -4.2
+       },
+       {
+        "book": "DK",
+        "odds": 146,
+        "ev_pct": -8.0
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -3.5,
+     "range": [
+      -3.5,
+      -3.5
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": -3.0,
+       "odds": -121,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": true
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -3.0,
+        "odds": -121,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": true
+       },
+       {
+        "book": "BEO",
+        "number": -3.5,
+        "odds": -103,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.5,
+        "odds": -101,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.6,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BEO",
+       "number": 3.5,
+       "odds": -117,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.9,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 3.0,
+        "odds": 105,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": true
+       },
+       {
+        "book": "BEO",
+        "number": 3.5,
+        "odds": -117,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.5,
+        "odds": -119,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -6.1,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 48.0,
+     "range": [
+      47.5,
+      48.5
+     ],
+     "over": {
+      "best": {
+       "book": "DK",
+       "number": 47.5,
+       "odds": -115,
+       "pts_vs_consensus": 0.75,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 48.5,
+        "odds": -103,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 48.0,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 47.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.75,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BKR",
+       "number": 48.5,
+       "odds": -113,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 48.5,
+        "odds": -113,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 48.0,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 47.5,
+        "odds": -104,
+        "pts_vs_consensus": -0.75,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "BUF@DEN",
+   "kickoff_utc": "2026-12-25T21:30:00.000Z",
+   "market_home_line": 3.0,
+   "market_total": 52.5,
+   "market_prices": {
+    "home_spread": -107,
+    "away_spread": -112,
+    "over": -108,
+    "under": -111,
+    "ml_home": 148,
+    "ml_away": -176
+   },
+   "dk_schedule_home_line": 3,
+   "dk_schedule_total": 52.5,
+   "bkr_home_line": 3.0,
+   "bkr_total": 52.5,
+   "edge_vs_bkr_pts": -0.6,
+   "components": {
+    "srs": -6.26,
+    "dvoa_pts": -4.37,
+    "ypp_pts": -6.98,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 4.1,
+   "fair_line": 3.6,
+   "edge_pts": -0.6,
+   "base_total": 48.9,
+   "fair_total": 50.7,
+   "total_edge": -1.8,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "DEN": 2
+   },
+   "dissent_flag": false,
+   "model_side": "BUF",
+   "sim_market": {
+    "home_cover": 0.484,
+    "away_cover": 0.516,
+    "push": 0.083,
+    "over": 0.445,
+    "under": 0.555,
+    "home_win": 0.373,
+    "mean_margin": -3.84,
+    "mean_total": 50.7
+   },
+   "novig": {
+    "home_cover": 0.495,
+    "over": 0.497
+   },
+   "blend": {
+    "home_cover": 0.489,
+    "over": 0.471
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.383,
+      "away": 0.617
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": 150,
+       "ev_pct": -4.3
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 150,
+        "ev_pct": -4.3
+       },
+       {
+        "book": "BEO",
+        "odds": 150,
+        "ev_pct": -4.3
+       },
+       {
+        "book": "DK",
+        "odds": 148,
+        "ev_pct": -4.9
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": -166,
+       "ev_pct": -1.1
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -166,
+        "ev_pct": -1.1
+       },
+       {
+        "book": "BEO",
+        "odds": -171,
+        "ev_pct": -2.2
+       },
+       {
+        "book": "DK",
+        "odds": -176,
+        "ev_pct": -3.3
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 3.0,
+     "range": [
+      3.0,
+      3.0
+     ],
+     "home": {
+      "best": {
+       "book": "BEO",
+       "number": 3.0,
+       "odds": -104,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -3.9,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 3.0,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 3.0,
+        "odds": -104,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.0,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.5,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "number": -3.0,
+       "odds": -107,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -1.3,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -3.0,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -1.3,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -3.0,
+        "odds": -116,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.0,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.0,
+        "odds": -112,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.2,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 52.5,
+     "range": [
+      51.5,
+      52.5
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 52.5,
+       "odds": -107,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -3.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 52.5,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.4,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 52.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.7,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 52.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.7,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BKR",
+       "number": 52.5,
+       "odds": -109,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.0,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 52.5,
+        "odds": -109,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.0,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 52.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 52.5,
+        "odds": -111,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.0,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "LAR@SEA",
+   "kickoff_utc": "2026-12-26T01:15:00.000Z",
+   "market_home_line": -3.5,
+   "market_total": 40.5,
+   "market_prices": {
+    "home_spread": -106,
+    "away_spread": -113,
+    "over": -107,
+    "under": -112,
+    "ml_home": -201,
+    "ml_away": 168
+   },
+   "dk_schedule_home_line": -3.5,
+   "dk_schedule_total": 40.5,
+   "bkr_home_line": -4.0,
+   "bkr_total": 40.0,
+   "edge_vs_bkr_pts": 0.6,
+   "components": {
+    "srs": 3.19,
+    "dvoa_pts": 0.0,
+    "ypp_pts": 5.03,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": -2.0
+   },
+   "model_line": -5.8,
+   "fair_line": -4.6,
+   "edge_pts": 1.1,
+   "base_total": 40.4,
+   "fair_total": 40.4,
+   "total_edge": -0.1,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "LAR": 3,
+    "SEA": 1
+   },
+   "dissent_flag": true,
+   "model_side": "SEA",
+   "sim_market": {
+    "home_cover": 0.53,
+    "away_cover": 0.47,
+    "push": 0,
+    "over": 0.498,
+    "under": 0.502,
+    "home_win": 0.658,
+    "mean_margin": 5.71,
+    "mean_total": 40.46
+   },
+   "novig": {
+    "home_cover": 0.492,
+    "over": 0.495
+   },
+   "blend": {
+    "home_cover": 0.511,
+    "over": 0.496
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.643,
+      "away": 0.357
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": -178,
+       "ev_pct": 0.4
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -178,
+        "ev_pct": 0.4
+       },
+       {
+        "book": "BEO",
+        "odds": -190,
+        "ev_pct": -1.9
+       },
+       {
+        "book": "DK",
+        "odds": -201,
+        "ev_pct": -4.1
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "odds": 168,
+       "ev_pct": -3.7
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 162,
+        "ev_pct": -6.4
+       },
+       {
+        "book": "BEO",
+        "odds": 165,
+        "ev_pct": -5.3
+       },
+       {
+        "book": "DK",
+        "odds": 168,
+        "ev_pct": -3.7
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -3.5,
+     "range": [
+      -3.5,
+      -3.5
+     ],
+     "home": {
+      "best": {
+       "book": "DK",
+       "number": -3.5,
+       "odds": -106,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -3.3,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -4.0,
+        "odds": 100,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -3.5,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.5,
+        "odds": -106,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.3,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "number": 4.0,
+       "odds": -114,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 4.0,
+        "odds": -114,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 3.5,
+        "odds": -113,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.1,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.5,
+        "odds": -113,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.3,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 40.5,
+     "range": [
+      40.0,
+      40.5
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 40.0,
+       "odds": -113,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 40.0,
+        "odds": -113,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 40.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.7,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 40.5,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.1,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BEO",
+       "number": 40.5,
+       "odds": -110,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 40.0,
+        "odds": -103,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 40.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 40.5,
+        "odds": -112,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.5,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "CIN@IND",
+   "kickoff_utc": "2026-12-26T21:30:00.000Z",
+   "market_home_line": 7.0,
+   "market_total": 53.5,
+   "market_prices": {
+    "home_spread": -109,
+    "away_spread": -110,
+    "over": -119,
+    "under": -101,
+    "ml_home": 271,
+    "ml_away": -336
+   },
+   "dk_schedule_home_line": 7,
+   "dk_schedule_total": 53.5,
+   "bkr_home_line": 7.5,
+   "bkr_total": 53.5,
+   "edge_vs_bkr_pts": 0.7,
+   "components": {
+    "srs": -9.24,
+    "dvoa_pts": -9.03,
+    "ypp_pts": -8.59,
+    "hfa": 1.5,
+    "adj_home": 1.0,
+    "adj_away": 0
+   },
+   "model_line": 6.5,
+   "fair_line": 6.8,
+   "edge_pts": 0.2,
+   "base_total": 47.4,
+   "fair_total": 50.4,
+   "total_edge": -3.1,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "CIN",
+     "scenario": "Burrow OUT -> Flacco (Q, ribs; threw Wed)",
+     "adj": -6.0,
+     "fair_line": 3.8,
+     "edge_pts": 3.2
+    }
+   ],
+   "expert_votes": {
+    "IND": 1
+   },
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.507,
+    "away_cover": 0.493,
+    "push": 0.056,
+    "over": 0.408,
+    "under": 0.592,
+    "home_win": 0.266,
+    "mean_margin": -7.83,
+    "mean_total": 50.43
+   },
+   "novig": {
+    "home_cover": 0.499,
+    "over": 0.52
+   },
+   "blend": {
+    "home_cover": 0.503,
+    "over": 0.464
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.237,
+      "away": 0.763
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": 285,
+       "ev_pct": -8.6
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 285,
+        "ev_pct": -8.6
+       },
+       {
+        "book": "BEO",
+        "odds": 274,
+        "ev_pct": -11.2
+       },
+       {
+        "book": "DK",
+        "odds": 271,
+        "ev_pct": -12.6
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": -329,
+       "ev_pct": -0.6
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -329,
+        "ev_pct": -0.6
+       },
+       {
+        "book": "BEO",
+        "odds": -340,
+        "ev_pct": -1.3
+       },
+       {
+        "book": "DK",
+        "odds": -336,
+        "ev_pct": -0.8
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 7.0,
+     "range": [
+      7.0,
+      7.5
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": 7.5,
+       "odds": -123,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": true
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 7.5,
+        "odds": -123,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": true
+       },
+       {
+        "book": "BEO",
+        "number": 7.0,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.0,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 7.0,
+        "odds": -109,
+        "pts_vs_consensus": -0.25,
+        "ev_pct": null,
+        "touches_key": true
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "number": -7.0,
+       "odds": -110,
+       "pts_vs_consensus": 0.25,
+       "ev_pct": null,
+       "touches_key": true
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -7.5,
+        "odds": 107,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": true
+       },
+       {
+        "book": "BEO",
+        "number": -7.0,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -7.0,
+        "odds": -110,
+        "pts_vs_consensus": 0.25,
+        "ev_pct": null,
+        "touches_key": true
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 53.5,
+     "range": [
+      53.5,
+      54.0
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 53.5,
+       "odds": -115,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.9,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 53.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.9,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 53.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 53.5,
+        "odds": -119,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -7.2,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BKR",
+       "number": 53.5,
+       "odds": -101,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -2.2,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 53.5,
+        "odds": -101,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 53.5,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.0,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 53.5,
+        "odds": -101,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -1.3,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "WAS@MIN",
+   "kickoff_utc": "2026-12-27T01:00:00.000Z",
+   "market_home_line": -7.0,
+   "market_total": 42.5,
+   "market_prices": {
+    "home_spread": -109,
+    "away_spread": -110,
+    "over": -109,
+    "under": -111,
+    "ml_home": -318,
+    "ml_away": 257
+   },
+   "dk_schedule_home_line": -7,
+   "dk_schedule_total": 42.5,
+   "bkr_home_line": -7.0,
+   "bkr_total": 42.5,
+   "edge_vs_bkr_pts": -0.5,
+   "components": {
+    "srs": 8.81,
+    "dvoa_pts": 1.18,
+    "ypp_pts": -0.05,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": -0.5
+   },
+   "model_line": -6.0,
+   "fair_line": -6.5,
+   "edge_pts": -0.5,
+   "base_total": 40.5,
+   "fair_total": 41.5,
+   "total_edge": -1.0,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "MIN": 1
+   },
+   "dissent_flag": false,
+   "model_side": "WAS",
+   "sim_market": {
+    "home_cover": 0.485,
+    "away_cover": 0.515,
+    "push": 0.056,
+    "over": 0.469,
+    "under": 0.531,
+    "home_win": 0.707,
+    "mean_margin": 7.59,
+    "mean_total": 41.52
+   },
+   "novig": {
+    "home_cover": 0.499,
+    "over": 0.498
+   },
+   "blend": {
+    "home_cover": 0.492,
+    "over": 0.484
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.749,
+      "away": 0.251
+     },
+     "home": {
+      "best": {
+       "book": "DK",
+       "odds": -318,
+       "ev_pct": -1.4
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -324,
+        "ev_pct": -2.0
+       },
+       {
+        "book": "BEO",
+        "odds": -340,
+        "ev_pct": -3.0
+       },
+       {
+        "book": "DK",
+        "odds": -318,
+        "ev_pct": -1.4
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BEO",
+       "odds": 274,
+       "ev_pct": -6.2
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 273,
+        "ev_pct": -6.5
+       },
+       {
+        "book": "BEO",
+        "odds": 274,
+        "ev_pct": -6.2
+       },
+       {
+        "book": "DK",
+        "odds": 257,
+        "ev_pct": -10.8
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -7.0,
+     "range": [
+      -7.0,
+      -6.5
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": -7.0,
+       "odds": -113,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -6.6,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -7.0,
+        "odds": -113,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -6.6,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -7.0,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -7.3,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -7.0,
+        "odds": -109,
+        "pts_vs_consensus": -0.25,
+        "ev_pct": null,
+        "touches_key": true
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "number": 7.0,
+       "odds": -110,
+       "pts_vs_consensus": 0.25,
+       "ev_pct": null,
+       "touches_key": true
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 7.0,
+        "odds": -103,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -0.6,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 7.0,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -1.5,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 7.0,
+        "odds": -110,
+        "pts_vs_consensus": 0.25,
+        "ev_pct": null,
+        "touches_key": true
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 42.5,
+     "range": [
+      42.5,
+      42.5
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 42.5,
+       "odds": -108,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.1,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 42.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.1,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 42.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 42.5,
+        "odds": -109,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.5,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BKR",
+       "number": 42.5,
+       "odds": -108,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -3.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 42.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.4,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 42.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.2,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 42.5,
+        "odds": -111,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.6,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "ARI@NO",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market_home_line": -6.0,
+   "market_total": 44.5,
+   "market_prices": {
+    "home_spread": -112,
+    "away_spread": -107,
+    "over": -110,
+    "under": -110,
+    "ml_home": -267,
+    "ml_away": 219
+   },
+   "dk_schedule_home_line": -6.5,
+   "dk_schedule_total": 44.5,
+   "bkr_home_line": -6.5,
+   "bkr_total": 45.0,
+   "edge_vs_bkr_pts": -0.6,
+   "components": {
+    "srs": 5.64,
+    "dvoa_pts": 4.71,
+    "ypp_pts": 0.59,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": -1.5
+   },
+   "model_line": -5.8,
+   "fair_line": -5.9,
+   "edge_pts": -0.1,
+   "base_total": 47.3,
+   "fair_total": 45.9,
+   "total_edge": 1.4,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "ARI": 1
+   },
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.497,
+    "away_cover": 0.503,
+    "push": 0.025,
+    "over": 0.543,
+    "under": 0.457,
+    "home_win": 0.682,
+    "mean_margin": 6.61,
+    "mean_total": 45.93
+   },
+   "novig": {
+    "home_cover": 0.505,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.501,
+    "over": 0.522
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.718,
+      "away": 0.282
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": -256,
+       "ev_pct": -0.2
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -256,
+        "ev_pct": -0.2
+       },
+       {
+        "book": "BEO",
+        "odds": -275,
+        "ev_pct": -2.2
+       },
+       {
+        "book": "DK",
+        "odds": -267,
+        "ev_pct": -1.2
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BEO",
+       "odds": 226,
+       "ev_pct": -7.9
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 220,
+        "ev_pct": -9.6
+       },
+       {
+        "book": "BEO",
+        "odds": 226,
+        "ev_pct": -7.9
+       },
+       {
+        "book": "DK",
+        "odds": 219,
+        "ev_pct": -10.4
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -6.5,
+     "range": [
+      -6.5,
+      -6.0
+     ],
+     "home": {
+      "best": {
+       "book": "DK",
+       "number": -6.0,
+       "odds": -112,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -6.5,
+        "odds": -103,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.1,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -6.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.3,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -6.0,
+        "odds": -112,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BEO",
+       "number": 6.5,
+       "odds": -112,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -3.8,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 6.5,
+        "odds": -113,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 6.5,
+        "odds": -112,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.8,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 6.0,
+        "odds": -107,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 44.5,
+     "range": [
+      44.5,
+      44.5
+     ],
+     "over": {
+      "best": {
+       "book": "BEO",
+       "number": 44.5,
+       "odds": -110,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.5,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 45.0,
+        "odds": -104,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 44.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.5,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 44.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BKR",
+       "number": 45.0,
+       "odds": -112,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 45.0,
+        "odds": -112,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 44.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.6,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 44.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.7,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "CAR@PIT",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market_home_line": 3.0,
+   "market_total": 42.5,
+   "market_prices": {
+    "home_spread": -114,
+    "away_spread": -105,
+    "over": -119,
+    "under": -101,
+    "ml_home": 132,
+    "ml_away": -157
+   },
+   "dk_schedule_home_line": 3,
+   "dk_schedule_total": 42.5,
+   "bkr_home_line": 3.0,
+   "bkr_total": 43.0,
+   "edge_vs_bkr_pts": -0.1,
+   "components": {
+    "srs": -1.39,
+    "dvoa_pts": -4.46,
+    "ypp_pts": -1.66,
+    "hfa": 1.5,
+    "adj_home": -2.0,
+    "adj_away": 0
+   },
+   "model_line": 3.2,
+   "fair_line": 3.1,
+   "edge_pts": -0.1,
+   "base_total": 45.7,
+   "fair_total": 44.1,
+   "total_edge": 1.6,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "PIT": 1
+   },
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.498,
+    "away_cover": 0.502,
+    "push": 0.083,
+    "over": 0.548,
+    "under": 0.452,
+    "home_win": 0.385,
+    "mean_margin": -3.42,
+    "mean_total": 44.09
+   },
+   "novig": {
+    "home_cover": 0.51,
+    "over": 0.52
+   },
+   "blend": {
+    "home_cover": 0.504,
+    "over": 0.534
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.406,
+      "away": 0.594
+     },
+     "home": {
+      "best": {
+       "book": "BEO",
+       "odds": 137,
+       "ev_pct": -3.7
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 134,
+        "ev_pct": -4.9
+       },
+       {
+        "book": "BEO",
+        "odds": 137,
+        "ev_pct": -3.7
+       },
+       {
+        "book": "DK",
+        "odds": 132,
+        "ev_pct": -5.8
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": -149,
+       "ev_pct": -0.8
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -149,
+        "ev_pct": -0.8
+       },
+       {
+        "book": "BEO",
+        "odds": -157,
+        "ev_pct": -2.8
+       },
+       {
+        "book": "DK",
+        "odds": -157,
+        "ev_pct": -2.8
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 3.0,
+     "range": [
+      2.5,
+      3.0
+     ],
+     "home": {
+      "best": {
+       "book": "DK",
+       "number": 3.0,
+       "odds": -114,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -5.3,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 3.0,
+        "odds": -116,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.8,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 3.0,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.4,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.0,
+        "odds": -114,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.3,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "number": -3.0,
+       "odds": 101,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -0.7,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -3.0,
+        "odds": 101,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -0.7,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -3.0,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.6,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.0,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.3,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 42.5,
+     "range": [
+      42.5,
+      43.5
+     ],
+     "over": {
+      "best": {
+       "book": "DK",
+       "number": 42.5,
+       "odds": -119,
+       "pts_vs_consensus": 0.25,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 43.0,
+        "odds": -108,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 43.5,
+        "odds": -105,
+        "pts_vs_consensus": -1.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 42.5,
+        "odds": -119,
+        "pts_vs_consensus": 0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BEO",
+       "number": 43.5,
+       "odds": -115,
+       "pts_vs_consensus": 1.0,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 43.0,
+        "odds": -108,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 43.5,
+        "odds": -115,
+        "pts_vs_consensus": 1.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 42.5,
+        "odds": -101,
+        "pts_vs_consensus": -0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "CLE@BAL",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market_home_line": -3.0,
+   "market_total": 41.5,
+   "market_prices": {
+    "home_spread": -110,
+    "away_spread": -109,
+    "over": -103,
+    "under": -116,
+    "ml_home": -155,
+    "ml_away": 131
+   },
+   "dk_schedule_home_line": -3,
+   "dk_schedule_total": 40.5,
+   "bkr_home_line": -3.0,
+   "bkr_total": 41.0,
+   "edge_vs_bkr_pts": -1.7,
+   "components": {
+    "srs": -2.71,
+    "dvoa_pts": -1.47,
+    "ypp_pts": 1.76,
+    "hfa": 1.5,
+    "adj_home": -1.0,
+    "adj_away": -0.5
+   },
+   "model_line": 0.3,
+   "fair_line": -1.3,
+   "edge_pts": -1.7,
+   "base_total": 42.8,
+   "fair_total": 42.2,
+   "total_edge": 0.7,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "CLE": 3,
+    "BAL": 1
+   },
+   "dissent_flag": false,
+   "model_side": "CLE",
+   "sim_market": {
+    "home_cover": 0.453,
+    "away_cover": 0.547,
+    "push": 0.082,
+    "over": 0.52,
+    "under": 0.48,
+    "home_win": 0.546,
+    "mean_margin": 1.91,
+    "mean_total": 42.17
+   },
+   "novig": {
+    "home_cover": 0.501,
+    "over": 0.486
+   },
+   "blend": {
+    "home_cover": 0.477,
+    "over": 0.503
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.593,
+      "away": 0.407
+     },
+     "home": {
+      "best": {
+       "book": "DK",
+       "odds": -155,
+       "ev_pct": -2.4
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -157,
+        "ev_pct": -3.0
+       },
+       {
+        "book": "BEO",
+        "odds": -165,
+        "ev_pct": -4.8
+       },
+       {
+        "book": "DK",
+        "odds": -155,
+        "ev_pct": -2.4
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BEO",
+       "odds": 145,
+       "ev_pct": -0.2
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 137,
+        "ev_pct": -3.4
+       },
+       {
+        "book": "BEO",
+        "odds": 145,
+        "ev_pct": -0.2
+       },
+       {
+        "book": "DK",
+        "odds": 131,
+        "ev_pct": -6.1
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -3.0,
+     "range": [
+      -3.0,
+      -2.5
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": -3.0,
+       "odds": 101,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": 0.7,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -3.0,
+        "odds": 101,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": 0.7,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -3.0,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.5,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.0,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "number": 3.0,
+       "odds": -109,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.3,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 3.0,
+        "odds": -117,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -7.4,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 3.0,
+        "odds": -112,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.5,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.0,
+        "odds": -109,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.3,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 41.0,
+     "range": [
+      40.5,
+      41.5
+     ],
+     "over": {
+      "best": {
+       "book": "BEO",
+       "number": 41.0,
+       "odds": -107,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 41.0,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 41.0,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 41.5,
+        "odds": -103,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "DK",
+       "number": 41.5,
+       "odds": -116,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 41.0,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 41.0,
+        "odds": -113,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 41.5,
+        "odds": -116,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "LAC@MIA",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market_home_line": 4.5,
+   "market_total": 41.5,
+   "market_prices": {
+    "home_spread": -114,
+    "away_spread": -105,
+    "over": -105,
+    "under": -114,
+    "ml_home": 176,
+    "ml_away": -211
+   },
+   "dk_schedule_home_line": 4.5,
+   "dk_schedule_total": 41.5,
+   "bkr_home_line": 4.0,
+   "bkr_total": 41.5,
+   "edge_vs_bkr_pts": 2.4,
+   "components": {
+    "srs": -1.01,
+    "dvoa_pts": 0.0,
+    "ypp_pts": -1.37,
+    "hfa": 1.5,
+    "adj_home": 0.5,
+    "adj_away": 0
+   },
+   "model_line": -1.3,
+   "fair_line": 1.6,
+   "edge_pts": 2.9,
+   "base_total": 42.9,
+   "fair_total": 42.2,
+   "total_edge": 0.7,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "MIA": 1
+   },
+   "dissent_flag": false,
+   "model_side": "MIA",
+   "sim_market": {
+    "home_cover": 0.577,
+    "away_cover": 0.423,
+    "push": 0,
+    "over": 0.522,
+    "under": 0.478,
+    "home_win": 0.398,
+    "mean_margin": -2.96,
+    "mean_total": 42.23
+   },
+   "novig": {
+    "home_cover": 0.51,
+    "over": 0.49
+   },
+   "blend": {
+    "home_cover": 0.544,
+    "over": 0.506
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.335,
+      "away": 0.665
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": 194,
+       "ev_pct": -1.5
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 194,
+        "ev_pct": -1.5
+       },
+       {
+        "book": "BEO",
+        "odds": 189,
+        "ev_pct": -3.2
+       },
+       {
+        "book": "DK",
+        "odds": 176,
+        "ev_pct": -7.8
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "odds": -211,
+       "ev_pct": -1.8
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -220,
+        "ev_pct": -3.3
+       },
+       {
+        "book": "BEO",
+        "odds": -225,
+        "ev_pct": -3.9
+       },
+       {
+        "book": "DK",
+        "odds": -211,
+        "ev_pct": -1.8
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 4.5,
+     "range": [
+      3.5,
+      4.5
+     ],
+     "home": {
+      "best": {
+       "book": "DK",
+       "number": 4.5,
+       "odds": -114,
+       "pts_vs_consensus": 0.25,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 4.0,
+        "odds": -102,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 4.0,
+        "odds": -105,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 4.5,
+        "odds": -114,
+        "pts_vs_consensus": 0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "number": -4.0,
+       "odds": -112,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -4.0,
+        "odds": -112,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -4.0,
+        "odds": -115,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -4.5,
+        "odds": -105,
+        "pts_vs_consensus": -0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 41.5,
+     "range": [
+      41.0,
+      41.5
+     ],
+     "over": {
+      "best": {
+       "book": "BEO",
+       "number": 40.5,
+       "odds": -115,
+       "pts_vs_consensus": 1.0,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 41.5,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 40.5,
+        "odds": -115,
+        "pts_vs_consensus": 1.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 41.5,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.0,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BKR",
+       "number": 41.5,
+       "odds": -109,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -3.2,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 41.5,
+        "odds": -109,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 40.5,
+        "odds": -105,
+        "pts_vs_consensus": -1.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 41.5,
+        "odds": -114,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.6,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "NE@NYJ",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market_home_line": -2.5,
+   "market_total": 40.5,
+   "market_prices": {
+    "home_spread": -112,
+    "away_spread": -107,
+    "over": -115,
+    "under": -104,
+    "ml_home": -141,
+    "ml_away": 119
+   },
+   "dk_schedule_home_line": -1.5,
+   "dk_schedule_total": 40.5,
+   "bkr_home_line": -2.0,
+   "bkr_total": 40.5,
+   "edge_vs_bkr_pts": 0.6,
+   "components": {
+    "srs": -6.06,
+    "dvoa_pts": -0.54,
+    "ypp_pts": 1.81,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": -3.5
+   },
+   "model_line": -2.7,
+   "fair_line": -2.6,
+   "edge_pts": 0.1,
+   "base_total": 42.5,
+   "fair_total": 41.5,
+   "total_edge": 1.0,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "NE": 2
+   },
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.503,
+    "away_cover": 0.497,
+    "push": 0,
+    "over": 0.53,
+    "under": 0.47,
+    "home_win": 0.552,
+    "mean_margin": 2.08,
+    "mean_total": 41.52
+   },
+   "novig": {
+    "home_cover": 0.505,
+    "over": 0.512
+   },
+   "blend": {
+    "home_cover": 0.504,
+    "over": 0.521
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.555,
+      "away": 0.445
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": -138,
+       "ev_pct": -4.2
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -138,
+        "ev_pct": -4.2
+       },
+       {
+        "book": "BEO",
+        "odds": -142,
+        "ev_pct": -5.4
+       },
+       {
+        "book": "DK",
+        "odds": -141,
+        "ev_pct": -5.5
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BEO",
+       "odds": 122,
+       "ev_pct": -1.3
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 121,
+        "ev_pct": -1.7
+       },
+       {
+        "book": "BEO",
+        "odds": 122,
+        "ev_pct": -1.3
+       },
+       {
+        "book": "DK",
+        "odds": 119,
+        "ev_pct": -2.1
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -2.5,
+     "range": [
+      -2.5,
+      -2.0
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": -2.0,
+       "odds": -115,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -2.0,
+        "odds": -115,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -2.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -6.7,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -2.5,
+        "odds": -112,
+        "pts_vs_consensus": -0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "number": 2.5,
+       "odds": -107,
+       "pts_vs_consensus": 0.25,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 2.0,
+        "odds": -101,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 2.5,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.2,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 2.5,
+        "odds": -107,
+        "pts_vs_consensus": 0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 40.5,
+     "range": [
+      40.5,
+      41.0
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 40.5,
+       "odds": -111,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -2.8,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 40.5,
+        "odds": -111,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.8,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 40.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 40.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "DK",
+       "number": 40.5,
+       "odds": -104,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.1,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 40.5,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.6,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 40.5,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.6,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 40.5,
+        "odds": -104,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.1,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "TB@ATL",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market_home_line": 3.0,
+   "market_total": 42.5,
+   "market_prices": {
+    "home_spread": -118,
+    "away_spread": -102,
+    "over": -115,
+    "under": -104,
+    "ml_home": 127,
+    "ml_away": -150
+   },
+   "dk_schedule_home_line": 3,
+   "dk_schedule_total": 42.5,
+   "bkr_home_line": 3.0,
+   "bkr_total": 42.5,
+   "edge_vs_bkr_pts": 0.4,
+   "components": {
+    "srs": -3.48,
+    "dvoa_pts": -5.0,
+    "ypp_pts": 3.47,
+    "hfa": 1.5,
+    "adj_home": -1.0,
+    "adj_away": 0
+   },
+   "model_line": 2.2,
+   "fair_line": 2.6,
+   "edge_pts": 0.4,
+   "base_total": 44.2,
+   "fair_total": 43.4,
+   "total_edge": 0.9,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "TB": 1
+   },
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.511,
+    "away_cover": 0.489,
+    "push": 0.083,
+    "over": 0.526,
+    "under": 0.474,
+    "home_win": 0.397,
+    "mean_margin": -3.0,
+    "mean_total": 43.37
+   },
+   "novig": {
+    "home_cover": 0.517,
+    "over": 0.512
+   },
+   "blend": {
+    "home_cover": 0.514,
+    "over": 0.519
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.415,
+      "away": 0.585
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": 132,
+       "ev_pct": -3.7
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 132,
+        "ev_pct": -3.7
+       },
+       {
+        "book": "BEO",
+        "odds": 130,
+        "ev_pct": -4.5
+       },
+       {
+        "book": "DK",
+        "odds": 127,
+        "ev_pct": -6.0
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": -147,
+       "ev_pct": -1.7
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -147,
+        "ev_pct": -1.7
+       },
+       {
+        "book": "BEO",
+        "odds": -150,
+        "ev_pct": -2.5
+       },
+       {
+        "book": "DK",
+        "odds": -150,
+        "ev_pct": -2.4
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 3.0,
+     "range": [
+      2.5,
+      3.0
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": 3.0,
+       "odds": -116,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 3.0,
+        "odds": -116,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 3.0,
+        "odds": -118,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.1,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.0,
+        "odds": -118,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.4,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "number": -3.0,
+       "odds": 101,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -2.2,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -3.0,
+        "odds": 101,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -3.0,
+        "odds": -102,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.7,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.0,
+        "odds": -102,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.4,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 42.5,
+     "range": [
+      42.5,
+      43.0
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 42.5,
+       "odds": -108,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -1.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 42.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -1.4,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 42.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.2,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 42.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.3,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "DK",
+       "number": 42.5,
+       "odds": -104,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.3,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 42.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -6.0,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 42.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -6.9,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 42.5,
+        "odds": -104,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.3,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "TEN@LV",
+   "kickoff_utc": "2026-12-27T21:05:00.000Z",
+   "market_home_line": -3.0,
+   "market_total": 51.5,
+   "market_prices": {
+    "home_spread": -103,
+    "away_spread": -116,
+    "over": -118,
+    "under": -102,
+    "ml_home": -153,
+    "ml_away": 129
+   },
+   "dk_schedule_home_line": -2.5,
+   "dk_schedule_total": 51.5,
+   "bkr_home_line": -2.5,
+   "bkr_total": 51.5,
+   "edge_vs_bkr_pts": -0.3,
+   "components": {
+    "srs": 4.2,
+    "dvoa_pts": -0.64,
+    "ypp_pts": -0.24,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": 0
+   },
+   "model_line": -1.4,
+   "fair_line": -2.2,
+   "edge_pts": -0.8,
+   "base_total": 50.2,
+   "fair_total": 50.9,
+   "total_edge": -0.6,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "LV",
+     "scenario": "no Mendoza adjustment",
+     "adj": 0.0,
+     "fair_line": -2.9,
+     "edge_pts": -0.1
+    }
+   ],
+   "expert_votes": {
+    "LV": 4
+   },
+   "dissent_flag": true,
+   "model_side": "TEN",
+   "sim_market": {
+    "home_cover": 0.477,
+    "away_cover": 0.523,
+    "push": 0.083,
+    "over": 0.48,
+    "under": 0.52,
+    "home_win": 0.569,
+    "mean_margin": 2.64,
+    "mean_total": 50.86
+   },
+   "novig": {
+    "home_cover": 0.486,
+    "over": 0.517
+   },
+   "blend": {
+    "home_cover": 0.481,
+    "over": 0.499
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.582,
+      "away": 0.418
+     },
+     "home": {
+      "best": {
+       "book": "BEO",
+       "odds": -147,
+       "ev_pct": -2.3
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -154,
+        "ev_pct": -4.1
+       },
+       {
+        "book": "BEO",
+        "odds": -147,
+        "ev_pct": -2.3
+       },
+       {
+        "book": "DK",
+        "odds": -153,
+        "ev_pct": -4.0
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": 137,
+       "ev_pct": -0.8
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 137,
+        "ev_pct": -0.8
+       },
+       {
+        "book": "BEO",
+        "odds": 127,
+        "ev_pct": -5.0
+       },
+       {
+        "book": "DK",
+        "odds": 129,
+        "ev_pct": -4.0
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -2.5,
+     "range": [
+      -3.0,
+      -2.5
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": -2.5,
+       "odds": -117,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -3.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -2.5,
+        "odds": -117,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.4,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -2.5,
+        "odds": -118,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.8,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.0,
+        "odds": -103,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": true
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "number": 3.0,
+       "odds": -116,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": true
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 2.5,
+        "odds": 102,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 2.5,
+        "odds": -102,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.1,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.0,
+        "odds": -116,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": true
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 51.5,
+     "range": [
+      51.5,
+      52.0
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 51.5,
+       "odds": -108,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -2.9,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 51.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.9,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 51.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.7,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 51.5,
+        "odds": -118,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -7.7,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "DK",
+       "number": 51.5,
+       "odds": -102,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -0.9,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 51.5,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.1,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 51.5,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.4,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 51.5,
+        "odds": -102,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -0.9,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "SF@KC",
+   "kickoff_utc": "2026-12-27T21:25:00.000Z",
+   "market_home_line": 3.0,
+   "market_total": 47.5,
+   "market_prices": {
+    "home_spread": -102,
+    "away_spread": -117,
+    "over": -101,
+    "under": -119,
+    "ml_home": 152,
+    "ml_away": -182
+   },
+   "dk_schedule_home_line": 3,
+   "dk_schedule_total": 46.5,
+   "bkr_home_line": 3.0,
+   "bkr_total": 47.0,
+   "edge_vs_bkr_pts": 0.6,
+   "components": {
+    "srs": -3.52,
+    "dvoa_pts": -3.73,
+    "ypp_pts": -1.9,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 1.8,
+   "fair_line": 2.4,
+   "edge_pts": 0.6,
+   "base_total": 45.8,
+   "fair_total": 46.7,
+   "total_edge": -0.8,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {
+    "SF": 3,
+    "KC": 2
+   },
+   "dissent_flag": true,
+   "model_side": "KC",
+   "sim_market": {
+    "home_cover": 0.517,
+    "away_cover": 0.483,
+    "push": 0.083,
+    "over": 0.475,
+    "under": 0.525,
+    "home_win": 0.402,
+    "mean_margin": -2.81,
+    "mean_total": 46.67
+   },
+   "novig": {
+    "home_cover": 0.484,
+    "over": 0.48
+   },
+   "blend": {
+    "home_cover": 0.501,
+    "over": 0.477
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.376,
+      "away": 0.624
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": 157,
+       "ev_pct": -3.5
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 157,
+        "ev_pct": -3.5
+       },
+       {
+        "book": "BEO",
+        "odds": 153,
+        "ev_pct": -5.0
+       },
+       {
+        "book": "DK",
+        "odds": 152,
+        "ev_pct": -5.2
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": -173,
+       "ev_pct": -1.5
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -173,
+        "ev_pct": -1.5
+       },
+       {
+        "book": "BEO",
+        "odds": -175,
+        "ev_pct": -1.9
+       },
+       {
+        "book": "DK",
+        "odds": -182,
+        "ev_pct": -3.3
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 3.0,
+     "range": [
+      3.0,
+      3.5
+     ],
+     "home": {
+      "best": {
+       "book": "BKR",
+       "number": 3.0,
+       "odds": 100,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -2.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 3.0,
+        "odds": 100,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.4,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 3.0,
+        "odds": -102,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.4,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.0,
+        "odds": -102,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.0,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "number": -3.0,
+       "odds": -115,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.2,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -3.0,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -3.0,
+        "odds": -118,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.4,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.0,
+        "odds": -117,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.3,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 47.5,
+     "range": [
+      47.0,
+      47.5
+     ],
+     "over": {
+      "best": {
+       "book": "BEO",
+       "number": 46.5,
+       "odds": -115,
+       "pts_vs_consensus": 1.0,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 47.0,
+        "odds": -107,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 46.5,
+        "odds": -115,
+        "pts_vs_consensus": 1.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 47.5,
+        "odds": -101,
+        "pts_vs_consensus": -0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "DK",
+       "number": 47.5,
+       "odds": -119,
+       "pts_vs_consensus": 0.25,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 47.0,
+        "odds": -109,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 46.5,
+        "odds": -105,
+        "pts_vs_consensus": -1.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 47.5,
+        "odds": -119,
+        "pts_vs_consensus": 0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "JAX@DAL",
+   "kickoff_utc": "2026-12-28T01:20:00.000Z",
+   "market_home_line": 3.5,
+   "market_total": 54.5,
+   "market_prices": {
+    "home_spread": -105,
+    "away_spread": -114,
+    "over": -116,
+    "under": -104,
+    "ml_home": 168,
+    "ml_away": -201
+   },
+   "dk_schedule_home_line": 3.5,
+   "dk_schedule_total": 54.5,
+   "bkr_home_line": 3.5,
+   "bkr_total": 54.5,
+   "edge_vs_bkr_pts": -2.1,
+   "components": {
+    "srs": -10.07,
+    "dvoa_pts": -10.55,
+    "ypp_pts": -5.12,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 7.8,
+   "fair_line": 5.6,
+   "edge_pts": -2.1,
+   "base_total": 51.2,
+   "fair_total": 52.9,
+   "total_edge": -1.6,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "JAX",
+     "scenario": "Lawrence OUT -> Ewers (Q, concussion; set to practice Wed)",
+     "adj": -5.0,
+     "fair_line": 3.1,
+     "edge_pts": 0.4
+    }
+   ],
+   "expert_votes": {
+    "DAL": 2,
+    "JAX": 3
+   },
+   "dissent_flag": false,
+   "model_side": "JAX",
+   "sim_market": {
+    "home_cover": 0.443,
+    "away_cover": 0.557,
+    "push": 0,
+    "over": 0.45,
+    "under": 0.55,
+    "home_win": 0.297,
+    "mean_margin": -6.6,
+    "mean_total": 52.86
+   },
+   "novig": {
+    "home_cover": 0.49,
+    "over": 0.513
+   },
+   "blend": {
+    "home_cover": 0.467,
+    "over": 0.482
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.344,
+      "away": 0.656
+     },
+     "home": {
+      "best": {
+       "book": "BEO",
+       "odds": 180,
+       "ev_pct": -3.6
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 172,
+        "ev_pct": -6.3
+       },
+       {
+        "book": "BEO",
+        "odds": 180,
+        "ev_pct": -3.6
+       },
+       {
+        "book": "DK",
+        "odds": 168,
+        "ev_pct": -8.1
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": -197,
+       "ev_pct": -1.2
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -197,
+        "ev_pct": -1.2
+       },
+       {
+        "book": "BEO",
+        "odds": -210,
+        "ev_pct": -3.2
+       },
+       {
+        "book": "DK",
+        "odds": -201,
+        "ev_pct": -1.6
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 3.5,
+     "range": [
+      3.5,
+      4.0
+     ],
+     "home": {
+      "best": {
+       "book": "BEO",
+       "number": 4.0,
+       "odds": -115,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 3.5,
+        "odds": -107,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 4.0,
+        "odds": -115,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 3.5,
+        "odds": -105,
+        "pts_vs_consensus": -0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "DK",
+       "number": -3.5,
+       "odds": -114,
+       "pts_vs_consensus": 0.25,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -3.5,
+        "odds": -109,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.2,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -4.0,
+        "odds": -105,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -3.5,
+        "odds": -114,
+        "pts_vs_consensus": 0.25,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 54.5,
+     "range": [
+      54.0,
+      55.0
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 54.5,
+       "odds": -108,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -2.3,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 54.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -2.3,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 55.0,
+        "odds": -113,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 54.5,
+        "odds": -116,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "BEO",
+       "number": 55.0,
+       "odds": -107,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 54.5,
+        "odds": -108,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.1,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 55.0,
+        "odds": -107,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 54.5,
+        "odds": -104,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "game": "NYG@DET",
+   "kickoff_utc": "2026-12-29T01:15:00.000Z",
+   "market_home_line": -5.5,
+   "market_total": 50.5,
+   "market_prices": {
+    "home_spread": -113,
+    "away_spread": -106,
+    "over": -104,
+    "under": -116,
+    "ml_home": -259,
+    "ml_away": 213
+   },
+   "dk_schedule_home_line": -5.5,
+   "dk_schedule_total": 50.5,
+   "bkr_home_line": -6.0,
+   "bkr_total": 49.5,
+   "edge_vs_bkr_pts": 0.8,
+   "components": {
+    "srs": 7.71,
+    "dvoa_pts": 5.0,
+    "ypp_pts": 9.91,
+    "hfa": 1.5,
+    "adj_home": -1.0,
+    "adj_away": -0.5
+   },
+   "model_line": -8.1,
+   "fair_line": -6.8,
+   "edge_pts": 1.3,
+   "base_total": 47.7,
+   "fair_total": 49.1,
+   "total_edge": -1.4,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "DET",
+   "sim_market": {
+    "home_cover": 0.535,
+    "away_cover": 0.465,
+    "push": 0,
+    "over": 0.458,
+    "under": 0.542,
+    "home_win": 0.704,
+    "mean_margin": 7.47,
+    "mean_total": 49.12
+   },
+   "novig": {
+    "home_cover": 0.508,
+    "over": 0.487
+   },
+   "blend": {
+    "home_cover": 0.521,
+    "over": 0.473
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "novig": {
+      "home": 0.713,
+      "away": 0.287
+     },
+     "home": {
+      "best": {
+       "book": "BKR",
+       "odds": -252,
+       "ev_pct": -0.4
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": -252,
+        "ev_pct": -0.4
+       },
+       {
+        "book": "BEO",
+        "odds": -267,
+        "ev_pct": -2.0
+       },
+       {
+        "book": "DK",
+        "odds": -259,
+        "ev_pct": -0.9
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "odds": 221,
+       "ev_pct": -7.9
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "odds": 221,
+        "ev_pct": -7.9
+       },
+       {
+        "book": "BEO",
+        "odds": 220,
+        "ev_pct": -8.2
+       },
+       {
+        "book": "DK",
+        "odds": 213,
+        "ev_pct": -10.9
+       }
+      ]
+     }
+    },
+    "spread": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": -5.5,
+     "range": [
+      -6.0,
+      -5.5
+     ],
+     "home": {
+      "best": {
+       "book": "DK",
+       "number": -5.5,
+       "odds": -113,
+       "pts_vs_consensus": 0.0,
+       "ev_pct": -4.4,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": -6.0,
+        "odds": -105,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": -5.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -5.2,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": -5.5,
+        "odds": -113,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.4,
+        "touches_key": false
+       }
+      ]
+     },
+     "away": {
+      "best": {
+       "book": "BKR",
+       "number": 6.0,
+       "odds": -109,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 6.0,
+        "odds": -109,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 5.5,
+        "odds": -105,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -3.8,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 5.5,
+        "odds": -106,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": -4.2,
+        "touches_key": false
+       }
+      ]
+     }
+    },
+    "total": {
+     "n_ref": 5,
+     "refs": [
+      "AN49",
+      "AN69",
+      "AN71",
+      "AN75",
+      "DK"
+     ],
+     "number": 50.0,
+     "range": [
+      49.5,
+      50.5
+     ],
+     "over": {
+      "best": {
+       "book": "BKR",
+       "number": 49.5,
+       "odds": -115,
+       "pts_vs_consensus": 0.5,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 49.5,
+        "odds": -115,
+        "pts_vs_consensus": 0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 50.0,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 50.5,
+        "odds": -104,
+        "pts_vs_consensus": -0.75,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     },
+     "under": {
+      "best": {
+       "book": "DK",
+       "number": 50.5,
+       "odds": -116,
+       "pts_vs_consensus": 0.75,
+       "ev_pct": null,
+       "touches_key": false
+      },
+      "quotes": [
+       {
+        "book": "BKR",
+        "number": 49.5,
+        "odds": -101,
+        "pts_vs_consensus": -0.5,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "BEO",
+        "number": 50.0,
+        "odds": -110,
+        "pts_vs_consensus": 0.0,
+        "ev_pct": null,
+        "touches_key": false
+       },
+       {
+        "book": "DK",
+        "number": 50.5,
+        "odds": -116,
+        "pts_vs_consensus": 0.75,
+        "ev_pct": null,
+        "touches_key": false
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

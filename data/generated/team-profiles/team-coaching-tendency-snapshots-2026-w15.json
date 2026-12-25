@@ -1,0 +1,2385 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23T01:55:41.120Z",
+    "season": 2026,
+    "week": 15,
+    "stale_after": "2027-01-06T01:55:41.120Z",
+    "source_file_mtimes": {
+      "games": "2026-12-22T18:10:34.674Z",
+      "team_stats": "2026-12-22T18:10:34.996Z"
+    },
+    "row_count": 32,
+    "target_table": "team_coaching_tendency_snapshots",
+    "write_mode": "local_json_only"
+  },
+  "rows": [
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "49ers",
+      "head_coach": "Kyle Shanahan",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-10",
+      "sample_end": "2026-12-17",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5194,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 7,
+          "losses": 2,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 4,
+          "losses": 2,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 0,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 0,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 5,
+          "losses": 2,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is low (0.5194). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 442,
+        "offensive_plays": 851
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Bears",
+      "head_coach": "Ben Johnson",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-19",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5348,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 4,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 2,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 3,
+          "losses": 4,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 0,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5348). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 507,
+        "offensive_plays": 948
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Bengals",
+      "head_coach": "Zac Taylor",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.6349,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 3,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 1
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 3,
+          "losses": 3,
+          "pushes": 1
+        },
+        "division": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is high (0.6349). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 546,
+        "offensive_plays": 860
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Bills",
+      "head_coach": "Joe Brady",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-19",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.4983,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 7,
+          "losses": 2,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 4,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 6,
+          "losses": 2,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is low (0.4983). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 443,
+        "offensive_plays": 889
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Broncos",
+      "head_coach": "Sean Payton",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-14",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5726,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 6,
+          "losses": 2,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 4,
+          "losses": 0,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 5,
+          "losses": 0,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5726). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 489,
+        "offensive_plays": 854
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Browns",
+      "head_coach": "Todd Monken",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5671,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 6,
+          "losses": 2,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 4,
+          "losses": 0,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 6,
+          "losses": 2,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 0,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5671). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 490,
+        "offensive_plays": 864
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Buccaneers",
+      "head_coach": "Todd Bowles",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5261,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 2,
+          "losses": 5,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 0,
+          "losses": 3,
+          "pushes": 1
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 4,
+          "pushes": 1
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5261). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 474,
+        "offensive_plays": 901
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Cardinals",
+      "head_coach": "Mike LaFleur",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.602,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 3,
+          "losses": 6,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 0,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 3,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 3,
+          "losses": 5,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 3,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is high (0.602). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 537,
+        "offensive_plays": 892
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Chargers",
+      "head_coach": "Jim Harbaugh",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-17",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5471,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 1,
+          "losses": 7,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 0,
+          "losses": 5,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 1
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 4,
+          "pushes": 1
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 3,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 0,
+          "losses": 3,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5471). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 465,
+        "offensive_plays": 850
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Chiefs",
+      "head_coach": "Andy Reid",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-14",
+      "sample_end": "2026-12-21",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5634,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 6,
+          "losses": 2,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 4,
+          "losses": 1,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 6,
+          "losses": 2,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5634). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 489,
+        "offensive_plays": 868
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Colts",
+      "head_coach": "Shane Steichen",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.541,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 5,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 2,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 3,
+          "losses": 3,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.541). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 475,
+        "offensive_plays": 878
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Commanders",
+      "head_coach": "Dan Quinn",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5508,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 5,
+          "losses": 4,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 2,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 5,
+          "losses": 3,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5508). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 466,
+        "offensive_plays": 846
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Cowboys",
+      "head_coach": "Brian Schottenheimer",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5824,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 3,
+          "losses": 5,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 1
+        },
+        "away": {
+          "wins": 1,
+          "losses": 3,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 1
+        },
+        "underdog": {
+          "wins": 2,
+          "losses": 4,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5824). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 523,
+        "offensive_plays": 898
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Dolphins",
+      "head_coach": "Jeff Hafley",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5579,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 2,
+          "losses": 5,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 0,
+          "losses": 2,
+          "pushes": 1
+        },
+        "away": {
+          "wins": 2,
+          "losses": 3,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 5,
+          "pushes": 1
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5579). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 443,
+        "offensive_plays": 794
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Eagles",
+      "head_coach": "Nick Sirianni",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-19",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.6015,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 2,
+          "losses": 6,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 1,
+          "losses": 4,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 3,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 3,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 0,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is high (0.6015). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 486,
+        "offensive_plays": 808
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Falcons",
+      "head_coach": "Kevin Stefanski",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5503,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 2,
+          "losses": 6,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 0,
+          "losses": 5,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 5,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5503). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 465,
+        "offensive_plays": 845
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Giants",
+      "head_coach": "John Harbaugh",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5532,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 6,
+          "losses": 3,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 4,
+          "losses": 2,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 4,
+          "losses": 2,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5532). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 489,
+        "offensive_plays": 884
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Jaguars",
+      "head_coach": "Liam Coen",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.522,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 4,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 3,
+          "losses": 3,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.522). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 450,
+        "offensive_plays": 862
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Jets",
+      "head_coach": "Aaron Glenn",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5396,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 5,
+          "losses": 3,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 2,
+          "pushes": 1
+        },
+        "favorite": {
+          "wins": 4,
+          "losses": 3,
+          "pushes": 1
+        },
+        "underdog": {
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5396). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 457,
+        "offensive_plays": 847
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Lions",
+      "head_coach": "Dan Campbell",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5388,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 3,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 1
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 4,
+          "losses": 2,
+          "pushes": 1
+        },
+        "division": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5388). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 486,
+        "offensive_plays": 902
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Packers",
+      "head_coach": "Matt LaFleur",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.6193,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 3,
+          "losses": 4,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 1
+        },
+        "favorite": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 3,
+          "pushes": 1
+        },
+        "division": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is high (0.6193). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 527,
+        "offensive_plays": 851
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Panthers",
+      "head_coach": "Dave Canales",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5936,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 4,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 1,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 0,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5936). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 542,
+        "offensive_plays": 913
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Patriots",
+      "head_coach": "Mike Vrabel",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-09",
+      "sample_end": "2026-12-21",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5401,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 3,
+          "losses": 4,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 1
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 1
+        },
+        "underdog": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5401). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 465,
+        "offensive_plays": 861
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Raiders",
+      "head_coach": "Klint Kubiak",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5879,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 5,
+          "losses": 4,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 3,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 4,
+          "losses": 4,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5879). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 515,
+        "offensive_plays": 876
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Rams",
+      "head_coach": "Sean McVay",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-10",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5477,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 4,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 1,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 4,
+          "losses": 3,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5477). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 505,
+        "offensive_plays": 922
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Ravens",
+      "head_coach": "Jesse Minter",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5453,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 3,
+          "losses": 4,
+          "pushes": 1
+        },
+        "home": {
+          "wins": 0,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 1
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 0,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 1,
+          "losses": 4,
+          "pushes": 1
+        },
+        "division": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5453). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 457,
+        "offensive_plays": 838
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Saints",
+      "head_coach": "Kellen Moore",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.6098,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 5,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 0,
+          "losses": 5,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 4,
+          "losses": 0,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 1,
+          "losses": 4,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 0,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is high (0.6098). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 561,
+        "offensive_plays": 920
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Seahawks",
+      "head_coach": "Mike Macdonald",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-09",
+      "sample_end": "2026-12-19",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5083,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 3,
+          "losses": 3,
+          "pushes": 2
+        },
+        "home": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 2
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 3,
+          "losses": 3,
+          "pushes": 2
+        },
+        "division": {
+          "wins": 2,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is low (0.5083). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 430,
+        "offensive_plays": 846
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Steelers",
+      "head_coach": "Mike McCarthy",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5972,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 4,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 3,
+          "losses": 0,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 1,
+          "losses": 4,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 3,
+          "losses": 2,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5972). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 519,
+        "offensive_plays": 869
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Texans",
+      "head_coach": "DeMeco Ryans",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.621,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 4,
+          "losses": 5,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 1,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 3,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 1,
+          "losses": 1,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 3,
+          "losses": 4,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is high (0.621). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 557,
+        "offensive_plays": 897
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Titans",
+      "head_coach": "Robert Saleh",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5745,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 3,
+          "losses": 5,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 1,
+          "losses": 3,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 3,
+          "losses": 4,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5745). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 486,
+        "offensive_plays": 846
+      }
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "team": "Vikings",
+      "head_coach": "Kevin O'Connell",
+      "offensive_coordinator": null,
+      "defensive_coordinator": null,
+      "source_key": "nflverse_games_team_stats",
+      "source_name": "nflverse games.csv + team_stats.csv",
+      "source_url": "https://github.com/nflverse/nflverse-data",
+      "snapshot_at": "2026-12-23T01:55:41.120Z",
+      "sample_start": "2026-09-13",
+      "sample_end": "2026-12-20",
+      "games_sample": 14,
+      "coordinator_continuity": null,
+      "fourth_down_aggression_rate": null,
+      "fourth_down_aggression_tier": null,
+      "neutral_pass_rate": 0.5736,
+      "early_down_pass_rate": null,
+      "shotgun_rate": null,
+      "no_huddle_rate": null,
+      "play_action_rate": null,
+      "motion_rate": null,
+      "rpo_rate": null,
+      "pace_seconds_per_play": null,
+      "red_zone_pass_rate": null,
+      "two_minute_aggression_tier": null,
+      "ats_by_role": {
+        "overall": {
+          "wins": 5,
+          "losses": 3,
+          "pushes": 0
+        },
+        "home": {
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0
+        },
+        "away": {
+          "wins": 4,
+          "losses": 1,
+          "pushes": 0
+        },
+        "favorite": {
+          "wins": 2,
+          "losses": 2,
+          "pushes": 0
+        },
+        "underdog": {
+          "wins": 3,
+          "losses": 1,
+          "pushes": 0
+        },
+        "division": {
+          "wins": 3,
+          "losses": 0,
+          "pushes": 0
+        }
+      },
+      "trend_notes": "All-situation pass tendency is middle (0.5736). Fourth-down aggression, motion, play-action, RPO, pace, red-zone, and two-minute fields require play-level/charting enrichment and are intentionally null in this v1 local snapshot.",
+      "stale_after": "2027-01-06T01:55:41.120Z",
+      "raw": {
+        "source_files": [
+          "data/vault-seed/nflverse/games.csv",
+          "data/vault-seed/nflverse/team_stats.csv"
+        ],
+        "source_file_mtimes": {
+          "games": "2026-12-22T18:10:34.674Z",
+          "team_stats": "2026-12-22T18:10:34.996Z"
+        },
+        "offensive_dropbacks": 491,
+        "offensive_plays": 856
+      }
+    }
+  ]
+}

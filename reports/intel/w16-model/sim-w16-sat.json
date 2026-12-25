@@ -1,0 +1,673 @@
+{
+ "generated_at": "2026-12-25T01:36:13-08:00",
+ "version": 3,
+ "method": "Per-game synthesis passes (data/research-intel/proposed/games-w16/, scripts/intel/margin-simulator.mjs). market = Bookmaker Thu 12/24 9:21 PM PT capture; center = the synthesis fair line/total (market plus cited margin/total adjustments, shrunk); probabilities = the synthesis model_prob (shrunk toward 50%).",
+ "games": {
+  "GB@CHI": {
+   "market_line": -3,
+   "market_total": 48,
+   "model_line": -2.8,
+   "model_total": 47.0,
+   "center_line": -2.8,
+   "center_total": 47.0,
+   "home_cover_xp": 0.505,
+   "away_cover_xp": 0.495,
+   "over_xp": 0.472,
+   "under_xp": 0.528,
+   "home_win": 0.616,
+   "prices": {
+    "spread": {
+     "CHI": [
+      -3,
+      -121
+     ],
+     "GB": [
+      3,
+      105
+     ]
+    },
+    "total": {
+     "Over": [
+      48,
+      -103
+     ],
+     "Under": [
+      48,
+      -113
+     ]
+    },
+    "moneyline": {
+     "CHI": -185,
+     "GB": 170
+    }
+   },
+   "adjustments": {
+    "margin_adj": -0.2,
+    "total_adj": -1.5,
+    "reasons": [
+     "Margin: fair CHI -2.8 vs line -3; no extra injury adjustment, offsets judged even",
+     "Total: scoring base 47.6 less 2.0 for wind, halfway to Bookmaker 48.5"
+    ],
+    "scenarios": [
+     {
+      "if_": "Watson out",
+      "points_to": "CHI",
+      "pts": 1.0,
+      "effect": "lean flips to CHI -3; Under stronger"
+     },
+     {
+      "if_": "Jacobs out",
+      "points_to": "CHI",
+      "pts": 0.5,
+      "effect": "near coin flip, slight CHI lean at -3"
+     },
+     {
+      "if_": "Thieneman and Bryant both out",
+      "points_to": "GB",
+      "pts": 1.0,
+      "effect": "edge about 1.2 on GB +3, still LEAN; Under weaker"
+     }
+    ]
+   }
+  },
+  "BUF@DEN": {
+   "market_line": 3,
+   "market_total": 52,
+   "model_line": 3.6,
+   "model_total": 50.7,
+   "center_line": 3.6,
+   "center_total": 50.7,
+   "home_cover_xp": 0.487,
+   "away_cover_xp": 0.513,
+   "over_xp": 0.505,
+   "under_xp": 0.495,
+   "home_win": 0.383,
+   "prices": {
+    "spread": {
+     "DEN": [
+      3,
+      -106
+     ],
+     "BUF": [
+      -3,
+      -110
+     ]
+    },
+    "total": {
+     "Over": [
+      52,
+      -109
+     ],
+     "Under": [
+      52,
+      -107
+     ]
+    },
+    "moneyline": {
+     "DEN": 159,
+     "BUF": -174
+    }
+   },
+   "adjustments": {
+    "margin_adj": -1.05,
+    "total_adj": 0.7,
+    "raw_home_adj": -1.0,
+    "reasons": [
+     "McGlinchey -0.5",
+     "Singleton and Cooper -0.5",
+     "DT illness 0 until designations",
+     "Rousseau 0 if active",
+     "Raw model BUF -5.1 after adjustment, halved toward market = BUF -4.05",
+     "Total +1.4 for Denver front seven, halved to +0.7"
+    ]
+   }
+  },
+  "LAR@SEA": {
+   "market_line": -3.5,
+   "market_total": 39,
+   "model_line": -4.4,
+   "model_total": 39.6,
+   "center_line": -4.4,
+   "center_total": 39.6,
+   "home_cover_xp": 0.515,
+   "away_cover_xp": 0.485,
+   "over_xp": 0.5,
+   "under_xp": 0.5,
+   "home_win": 0.648,
+   "prices": {
+    "spread": {
+     "SEA": [
+      -3.5,
+      -108
+     ],
+     "LAR": [
+      3.5,
+      -108
+     ]
+    },
+    "total": {
+     "Over": [
+      39,
+      -108
+     ],
+     "Under": [
+      39,
+      -108
+     ]
+    },
+    "moneyline": {
+     "SEA": -188,
+     "LAR": 173
+    }
+   },
+   "adjustments": {
+    "margin_adj": 0.6,
+    "total_adj": -0.7,
+    "reasons": [
+     "margin: packet fair SEA -4.6 minus BKR -4; LAR -2.0 already inside, not counted twice",
+     "total: judgment for wind, pace and missing LAR receivers"
+    ],
+    "extra_not_applied": [
+     {
+      "scenario": "Garrett OUT",
+      "model_pts_home": 1.0,
+      "fair_home_line": -5.1
+     },
+     {
+      "scenario": "Charbonnet and Jobe OUT; Garrett and Nelson IN",
+      "model_pts_home": -0.6,
+      "fair_home_line": -4.3
+     },
+     {
+      "scenario": "Charbonnet, Jobe and Nelson OUT; Garrett IN",
+      "model_pts_home": -1.6,
+      "fair_home_line": -3.8
+     }
+    ]
+   }
+  },
+  "CIN@IND": {
+   "market_line": 7.5,
+   "market_total": 53.5,
+   "model_line": 7.0,
+   "model_total": 50.4,
+   "center_line": 7.0,
+   "center_total": 50.4,
+   "home_cover_xp": 0.5014,
+   "away_cover_xp": 0.4986,
+   "over_xp": 0.5,
+   "under_xp": 0.5,
+   "home_win": 0.2431,
+   "prices": {
+    "spread": {
+     "IND": [
+      7.5,
+      -103
+     ],
+     "CIN": [
+      -7.5,
+      -113
+     ]
+    },
+    "total": {
+     "Over": [
+      53.5,
+      -108
+     ],
+     "Under": [
+      53.5,
+      -108
+     ]
+    },
+    "moneyline": {
+     "IND": 333,
+     "CIN": -378
+    }
+   },
+   "adjustments": null
+  },
+  "WAS@MIN": {
+   "market_line": -7.0,
+   "market_total": 43,
+   "model_line": -6.5,
+   "model_total": 41.5,
+   "center_line": -6.5,
+   "center_total": 41.5,
+   "home_cover_xp": 0.4971,
+   "away_cover_xp": 0.5029,
+   "over_xp": 0.5,
+   "under_xp": 0.5,
+   "home_win": 0.7273,
+   "prices": {
+    "spread": {
+     "MIN": [
+      -7,
+      -112
+     ],
+     "WAS": [
+      7,
+      -104
+     ]
+    },
+    "total": {
+     "Over": [
+      43,
+      -113
+     ],
+     "Under": [
+      43,
+      -103
+     ]
+    },
+    "moneyline": {
+     "MIN": -305,
+     "WAS": 272
+    }
+   },
+   "adjustments": null
+  },
+  "ARI@NO": {
+   "market_line": -6.5,
+   "market_total": 45,
+   "model_line": -6.1,
+   "model_total": 45.9,
+   "center_line": -6.1,
+   "center_total": 45.9,
+   "home_cover_xp": 0.489,
+   "away_cover_xp": 0.511,
+   "over_xp": 0.4911,
+   "under_xp": 0.5089,
+   "home_win": 0.7028,
+   "prices": {
+    "spread": {
+     "NO": [
+      -6.5,
+      -103
+     ],
+     "ARI": [
+      6.5,
+      -113
+     ]
+    },
+    "total": {
+     "Over": [
+      45,
+      -104
+     ],
+     "Under": [
+      45,
+      -112
+     ]
+    },
+    "moneyline": {
+     "NO": -272,
+     "ARI": 233
+    }
+   },
+   "adjustments": null
+  },
+  "CAR@PIT": {
+   "market_line": 3,
+   "market_total": 43,
+   "model_line": 3.1,
+   "model_total": 44.1,
+   "center_line": 3.1,
+   "center_total": 44.1,
+   "home_cover_xp": 0.5092,
+   "away_cover_xp": 0.4908,
+   "over_xp": 0.5,
+   "under_xp": 0.5,
+   "home_win": 0.4104,
+   "prices": {
+    "spread": {
+     "PIT": [
+      3,
+      -117
+     ],
+     "CAR": [
+      -3,
+      102
+     ]
+    },
+    "total": {
+     "Over": [
+      43,
+      -108
+     ],
+     "Under": [
+      43,
+      -108
+     ]
+    },
+    "moneyline": {
+     "PIT": 129,
+     "CAR": -145
+    }
+   },
+   "adjustments": null
+  },
+  "CLE@BAL": {
+   "market_line": -3,
+   "market_total": 41,
+   "model_line": -1.3,
+   "model_total": 42.2,
+   "center_line": -1.3,
+   "center_total": 42.2,
+   "home_cover_xp": 0.478,
+   "away_cover_xp": 0.522,
+   "over_xp": 0.5,
+   "under_xp": 0.5,
+   "home_win": 0.5856,
+   "prices": {
+    "spread": {
+     "BAL": [
+      -3,
+      -110
+     ],
+     "CLE": [
+      3,
+      -106
+     ]
+    },
+    "total": {
+     "Over": [
+      41,
+      -108
+     ],
+     "Under": [
+      41,
+      -108
+     ]
+    },
+    "moneyline": {
+     "BAL": -167,
+     "CLE": 154
+    }
+   },
+   "adjustments": null
+  },
+  "LAC@MIA": {
+   "market_line": 4,
+   "market_total": 41.5,
+   "model_line": 1.6,
+   "model_total": 42.7,
+   "center_line": 1.6,
+   "center_total": 42.7,
+   "home_cover_xp": 0.5326,
+   "away_cover_xp": 0.4674,
+   "over_xp": 0.5134,
+   "under_xp": 0.4866,
+   "home_win": 0.3756,
+   "prices": {
+    "spread": {
+     "MIA": [
+      4,
+      -108
+     ],
+     "LAC": [
+      -4,
+      -108
+     ]
+    },
+    "total": {
+     "Over": [
+      41.5,
+      -114
+     ],
+     "Under": [
+      41.5,
+      -102
+     ]
+    },
+    "moneyline": {
+     "MIA": 184,
+     "LAC": -208
+    }
+   },
+   "adjustments": null
+  },
+  "NE@NYJ": {
+   "market_line": -3,
+   "market_total": 40.5,
+   "model_line": -2.9,
+   "model_total": 42.0,
+   "center_line": -2.9,
+   "center_total": 42.0,
+   "home_cover_xp": 0.4941,
+   "away_cover_xp": 0.5059,
+   "over_xp": 0.5067,
+   "under_xp": 0.4933,
+   "home_win": 0.5888,
+   "prices": {
+    "spread": {
+     "NYJ": [
+      -3,
+      -104
+     ],
+     "NE": [
+      3,
+      -112
+     ]
+    },
+    "total": {
+     "Over": [
+      40.5,
+      -111
+     ],
+     "Under": [
+      40.5,
+      -105
+     ]
+    },
+    "moneyline": {
+     "NYJ": -147,
+     "NE": 131
+    }
+   },
+   "adjustments": null
+  },
+  "TB@ATL": {
+   "market_line": 3,
+   "market_total": 42.5,
+   "model_line": 2.6,
+   "model_total": 43.4,
+   "center_line": 2.6,
+   "center_total": 43.4,
+   "home_cover_xp": 0.5147,
+   "away_cover_xp": 0.4853,
+   "over_xp": 0.5,
+   "under_xp": 0.5,
+   "home_win": 0.4126,
+   "prices": {
+    "spread": {
+     "ATL": [
+      3,
+      -116
+     ],
+     "TB": [
+      -3,
+      100
+     ]
+    },
+    "total": {
+     "Over": [
+      42.5,
+      -108
+     ],
+     "Under": [
+      42.5,
+      -108
+     ]
+    },
+    "moneyline": {
+     "ATL": 135,
+     "TB": -148
+    }
+   },
+   "adjustments": null
+  },
+  "TEN@LV": {
+   "market_line": -3,
+   "market_total": 51.5,
+   "model_line": -2.2,
+   "model_total": 50.9,
+   "center_line": -2.2,
+   "center_total": 50.9,
+   "home_cover_xp": 0.4808,
+   "away_cover_xp": 0.5192,
+   "over_xp": 0.5011,
+   "under_xp": 0.4989,
+   "home_win": 0.5857,
+   "prices": {
+    "spread": {
+     "LV": [
+      -3,
+      -101
+     ],
+     "TEN": [
+      3,
+      -115
+     ]
+    },
+    "total": {
+     "Over": [
+      51.5,
+      -108
+     ],
+     "Under": [
+      51.5,
+      -107
+     ]
+    },
+    "moneyline": {
+     "LV": -154,
+     "TEN": 138
+    }
+   },
+   "adjustments": null
+  },
+  "SF@KC": {
+   "market_line": 3,
+   "market_total": 47,
+   "model_line": 2.4,
+   "model_total": 46.7,
+   "center_line": 2.4,
+   "center_total": 46.7,
+   "home_cover_xp": 0.5064,
+   "away_cover_xp": 0.4936,
+   "over_xp": 0.4978,
+   "under_xp": 0.5022,
+   "home_win": 0.4047,
+   "prices": {
+    "spread": {
+     "KC": [
+      3,
+      -106
+     ],
+     "SF": [
+      -3,
+      -110
+     ]
+    },
+    "total": {
+     "Over": [
+      47,
+      -107
+     ],
+     "Under": [
+      47,
+      -109
+     ]
+    },
+    "moneyline": {
+     "KC": 145,
+     "SF": -166
+    }
+   },
+   "adjustments": null
+  },
+  "JAX@DAL": {
+   "market_line": 4,
+   "market_total": 54.5,
+   "model_line": 5.6,
+   "model_total": 52.9,
+   "center_line": 5.6,
+   "center_total": 52.9,
+   "home_cover_xp": 0.4747,
+   "away_cover_xp": 0.5253,
+   "over_xp": 0.5045,
+   "under_xp": 0.4955,
+   "home_win": 0.3249,
+   "prices": {
+    "spread": {
+     "DAL": [
+      4,
+      -105
+     ],
+     "JAX": [
+      -4,
+      -111
+     ]
+    },
+    "total": {
+     "Over": [
+      54.5,
+      -110
+     ],
+     "Under": [
+      54.5,
+      -106
+     ]
+    },
+    "moneyline": {
+     "DAL": 185,
+     "JAX": -213
+    }
+   },
+   "adjustments": null
+  },
+  "NYG@DET": {
+   "market_line": -6,
+   "market_total": 49.5,
+   "model_line": -7.0,
+   "model_total": 49.1,
+   "center_line": -7.0,
+   "center_total": 49.1,
+   "home_cover_xp": 0.5129,
+   "away_cover_xp": 0.4871,
+   "over_xp": 0.5156,
+   "under_xp": 0.4844,
+   "home_win": 0.7111,
+   "prices": {
+    "spread": {
+     "DET": [
+      -6,
+      -107
+     ],
+     "NYG": [
+      6,
+      -109
+     ]
+    },
+    "total": {
+     "Over": [
+      49.5,
+      -115
+     ],
+     "Under": [
+      49.5,
+      -101
+     ]
+    },
+    "moneyline": {
+     "DET": -265,
+     "NYG": 227
+    }
+   },
+   "adjustments": null
+  }
+ },
+ "recs": [],
+ "supercontest": [],
+ "contest_rank": []
+}

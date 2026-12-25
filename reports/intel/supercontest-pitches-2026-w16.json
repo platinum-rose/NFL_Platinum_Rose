@@ -1,0 +1,389 @@
+{
+ "schema": "supercontest_pitch_v1",
+ "season": 2026,
+ "week": 16,
+ "as_of": "2026-12-25T02:15:00-08:00",
+ "method": "Dashboard AI five at the locked contest lines, with Friday games left out at Andy's request: NYJ -1.5, JAX -3.5, DET -5.5, MIA +4, TEN +3. Alternates CLE +2.5, ATL +3.",
+ "picks": {
+  "NYJ": {
+   "game": "NE@NYJ",
+   "pick": "NYJ -1.5",
+   "pitch": [
+    {
+     "text": "The contest number is well behind the market. Bookmaker and DraftKings both have the Jets -3, so the contest gives you a point and a half and covers a two-point win.",
+     "ref": [
+      4
+     ]
+    },
+    {
+     "text": "Our fair line is NYJ -2.9, which puts 1.4 points of edge on the contest number. The betting exchange also has the Jets covering -1.5 more than half the time.",
+     "ref": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "Tommy DeVito was limited on Wednesday and Thursday with a chest injury, and the Jets have won three of their last four games.",
+     "ref": [
+      5,
+      1
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "New England is 8-6, chasing a playoff spot and 4-0 in its division. It just won in Kansas City with DeVito playing through the same injury.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "The Jets are 1-5 at home this season, and most named experts in our feed prefer the Patriots with the points at the market number.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "The edge comes from the contest number being low, not from our model liking the Jets. At the market price of -3 there would be no pick here.",
+     "ref": [
+      2,
+      4
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-NE_at_NYJ-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   },
+   "alternate": false
+  },
+  "JAX": {
+   "game": "JAX@DAL",
+   "pick": "JAX -3.5",
+   "pitch": [
+    {
+     "text": "Our fair line is JAX -5.6, which is 2.1 points better than the contest number. Bookmaker has already moved to -4.",
+     "ref": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "Trevor Lawrence cleared the concussion protocol and starts. Jacksonville has the league's top defense by EPA per play and allows 16.6 points a game.",
+     "ref": [
+      5,
+      1
+     ]
+    },
+    {
+     "text": "Dallas has the worst defense in the league by EPA per play and allows 29.8 points a game, and it has lost three straight.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Jacksonville is missing its top three offensive tackles, and our fair line does not subtract anything for that, so the edge is a little generous.",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Jacksonville has already clinched its division and could manage injuries late in the season. Dallas needs nothing but plays freely at home.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Dallas is third in the league in EPA per play on offense and turns 77% of its red-zone trips into touchdowns, so it can trade scores.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-JAX_at_DAL-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   },
+   "alternate": false
+  },
+  "DET": {
+   "game": "NYG@DET",
+   "pick": "DET -5.5",
+   "pitch": [
+    {
+     "text": "The contest number is half a point better than the market at -6. Our fair line is DET -7.0, which leaves 1.5 points of edge at the contest number.",
+     "ref": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "Detroit is 11-3, has won three straight and is 7-1 at home. It ranks fourth in EPA per play and averages 28.6 points a game.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Detroit averages 3.7 sacks a game. New York allows a sack on more than 8% of its dropbacks, and J.J. McCarthy has to throw on the road.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Amon-Ra St. Brown has a broken rib and did not practice Thursday. He says pain tolerance will decide whether he plays on Monday.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Detroit is thin at tackle, with Penei Sewell on injured reserve and three more tackles listed out on the Thursday report.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "New York leads its division at 8-5-1 and has beaten Jacksonville and Cleveland at home in the last five weeks.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-NYG_at_DET-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   },
+   "alternate": false
+  },
+  "MIA": {
+   "game": "LAC@MIA",
+   "pick": "MIA +4",
+   "pitch": [
+    {
+     "text": "Our fair line is LAC -1.6, so +4 is worth 2.4 points. That is the largest gap between our number and the contest number this week.",
+     "ref": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "Malik Willis practiced fully Thursday and is confirmed as the starter, after returning from injury in Week 15.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "The Chargers are 2-12, last in the league in EPA per play, and allow a sack on more than 10% of their dropbacks.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Miami has lost eight straight, is 0-6 at home and scores only 14.9 points a game, so it can be beaten by anyone.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "The betting exchange does not share our view. It has Miami covering +4 slightly less than half the time.",
+     "ref": [
+      4
+     ]
+    },
+    {
+     "text": "The Chargers have looked better lately, including a 41-18 win in Las Vegas two weeks ago.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-LAC_at_MIA-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   },
+   "alternate": false
+  },
+  "TEN": {
+   "game": "TEN@LV",
+   "pick": "TEN +3",
+   "pitch": [
+    {
+     "text": "Our fair line is LV -2.2, so +3 is worth 0.8 points, and a three-point loss is a push rather than a loss in the contest.",
+     "ref": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "Las Vegas ranks 30th in EPA per play on defense, and Tony Pollard has topped 100 rushing yards in three of his last five games.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "The betting exchange has Tennessee covering +3 slightly more than half the time, so our model and the market agree on the direction.",
+     "ref": [
+      4
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Carnell Tate is Questionable with an ankle injury, and Wan'Dale Robinson is on injured reserve, so the passing game may be thin.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Four named experts in our feed are on Las Vegas at -2.5, and Tennessee is 1-6 away from home this season.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "This is the thinnest of the five. It replaces Green Bay, which is out because Friday games are being skipped.",
+     "ref": [
+      1,
+      2
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-TEN_at_LV-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   },
+   "alternate": false
+  },
+  "CLE": {
+   "game": "CLE@BAL",
+   "pick": "CLE +2.5",
+   "pitch": [
+    {
+     "text": "Our fair line is BAL -1.3, which leaves 1.2 points of edge at the contest number. Cleveland is 8-6 with a playoff spot in reach.",
+     "ref": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "Baltimore is 4-9-1 and starting Jacoby Brissett with Lamar Jackson on injured reserve.",
+     "ref": [
+      5,
+      1
+     ]
+    },
+    {
+     "text": "Cleveland has the better defense by EPA per play and averages 2.9 sacks a game, in a matchup that should stay close.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "The contest number is +2.5 while the market is +3, so you lose the push on a three-point Baltimore win. That is why it is an alternate.",
+     "ref": [
+      4
+     ]
+    },
+    {
+     "text": "The betting exchange has Cleveland covering +2.5 only about 45% of the time.",
+     "ref": [
+      4
+     ]
+    },
+    {
+     "text": "Cleveland is 2-5 on the road and ranks 30th in points per drive away from home.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-CLE_at_BAL-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   },
+   "alternate": true
+  },
+  "ATL": {
+   "game": "TB@ATL",
+   "pick": "ATL +3",
+   "pitch": [
+    {
+     "text": "Our fair line is TB -2.6, so +3 is worth 0.4 points, and a three-point loss is a push in the contest.",
+     "ref": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "Tampa Bay is only 24th in EPA per play on offense, and Bucky Irving is Doubtful, so it may struggle to pull away.",
+     "ref": [
+      1,
+      5
+     ]
+    },
+    {
+     "text": "Our model and the betting exchange both have Atlanta covering +3 slightly more than half the time.",
+     "ref": [
+      3,
+      4
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Bijan Robinson missed Thursday practice with a knee injury, and Drake London is also listed Questionable.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Daniel Jones makes his first start for Atlanta, against a defense that ranks sixth in EPA per play.",
+     "ref": [
+      1,
+      5
+     ]
+    },
+    {
+     "text": "Atlanta is 1-6 at home this season, so there is little home edge to lean on.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-TB_at_ATL-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   },
+   "alternate": true
+  }
+ }
+}

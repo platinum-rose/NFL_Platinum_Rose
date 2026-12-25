@@ -9,13 +9,13 @@ SHRINK = 0.50
 HFA = 1.5
 CAP = 24
 TOTAL_ADJ_SHARE = 0.6
-ADJ = {  # W16 WEDNESDAY v0 (Claude Team 2, 12/23). espn-status-w16-20261223-1325.json + PBP thru W15. Re-verify Thu/Fri/Sat.
+ADJ = {  # W16 WEDNESDAY v0 (Claude Team 2, 12/23). espn-status-w16-20261223-1635.json + PBP thru W15. Re-verify Thu/Fri/Sat.
     # QB rule (as W15): starter qb_epa/dropback regressed to -0.08 with weight n/(n+200), minus team qb_epa/dropback, x ~20 pts;
     # partial credit when he already started recent games (they are in the team numbers).
     'NE':  (-3.5, 'DeVito (177 db -0.02) for Maye OUT: rule -3.2; Henderson, Lomu IR'),
     'NO':  (-1.5, 'Rattler (113 db +0.03), Shough OUT: rule -1.3'),
     'MIA': (+0.5, 'Willis back (started W15); McCord games drag the team number: rule +0.8'),
-    'LAR': (-1.5, 'CARRIED: Nacua, Adams IR (Adams practice window open)'),
+    'LAR': (-1.5, 'CARRIED: Nacua, Adams IR (Adams ruled out for Fri 12/23). RT McClendon hurt 12/13 and already missed W15, so his IR move is not new'),
     'PIT': (-2.0, 'NEW: Will Howard first start of 2026 (0 db), Rudolph + Rodgers out; judgment'),
     'CLE': (-0.5, 'CARRIED: Shedeur Sanders: rule -1.0, started W13-15'),
     'WAS': (-0.5, 'CARRIED: McLaurin, Payne IR; Daniels ok'),
@@ -72,7 +72,7 @@ def ols(x):
     return b, st.correlation([x[t] for t in ts], [net_ppg[t] for t in ts])
 K_DVOA, R_DVOA = ols(dvoa); K_YPP, R_YPP = ols(net_ypp)
 
-MKT_P = os.path.join(R, os.environ.get('MKT_FILE', 'dk-lines-2026-12-23-1312.json')); MKT = json.load(open(MKT_P))
+MKT_P = os.path.join(R, os.environ.get('MKT_FILE', 'dk-lines-2026-12-23-1648.json')); MKT = json.load(open(MKT_P))
 S = {f"{fix.get(g['visitor'], g['visitor'])}@{fix.get(g['home'], g['home'])}": g for g in json.load(open('public/schedule.json', encoding='utf-8')) if g['week'] == 16}
 import re
 BKR_P = (sorted(glob.glob('data/generated/props/bookmaker-gamelines-*-week16.raw.txt')) or [None])[-1]; BKR = {}
@@ -151,6 +151,14 @@ for row in rows:
         row['sc'] = dict(home_line=row['sc_home_line'], home_cover=round(ms['home_cover_excl_push'], 3), away_cover=round(ms['away_cover_excl_push'], 3), push=round(ms['side_push'], 3))
 rows.sort(key=lambda r: (r['kickoff_utc'] or '', r['game']))
 
+# Consensus + best price columns (12/23, Andy OK): INFORMATION ONLY, attached after every fair line, edge and sim is final.
+try:
+    import sys; sys.path.insert(0, 'scripts/intel'); import consensus_market
+    CONS, CONS_META = consensus_market.build(16, MKT['games'], MKT['captured_at'], NAME)
+except Exception as e:
+    CONS, CONS_META = {}, dict(status=f'unavailable: {type(e).__name__}: {e}')
+for row in rows: row['consensus_info'] = CONS.get(row['game'])
+
 meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), week=16, slate='TNF + Christmas + Sat/Sun/MNF (16 games), Wednesday v0',
             weights=dict(srs=W_SRS, dvoa=W_DVOA, ypp=W_YPP), shrink=SHRINK, hfa=HFA, srs_weeks=f'1-{WEEKS}', srs_margin_cap=CAP,
             calibration=dict(dvoa_pts_per_pct=round(K_DVOA, 3), dvoa_r=round(R_DVOA, 3), ypp_pts_per_yard=round(K_YPP, 3), ypp_r=round(R_YPP, 3)),
@@ -160,11 +168,20 @@ meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(
             inputs=dict(team_weeks='data/archive/2026/season/team-weeks.csv', ftn=ftn_dir, ftn_note=FTN_NOTE, market=f"{MKT['source']} {MKT['captured_at']} ({os.path.basename(MKT_P)})",
                         dk_crosscheck='market is DK itself (ESPN scoreboard; see market.captured_at)', bkr_crosscheck=BKR_P, sc=sc_p,
                         podcasts=(DIGP if DIG['picks'] else 'none staged for W16 (Antigravity sweep = Andy)'), qb_epa='data/nflverse/2026/play_by_play_2026.csv.gz (thru W15)',
-                        availability='data/research-intel/source-evidence/espn-status-w16-20261223-1325.json'),
+                        availability='data/research-intel/source-evidence/espn-status-w16-20261223-1635.json'),
             sim='scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with DK no-vig')
+meta['consensus_info'] = CONS_META
 json.dump(dict(meta=meta, games=rows), open(os.path.join(R, os.environ.get('OUT_NAME', 'fair-lines-w16-wed.json') if FTN_METRIC == 'epa' else 'fair-lines-w16-dvoa.json'), 'w'), indent=1)
 print(json.dumps(meta['calibration']), 'SRS weeks', meta['srs_weeks'], 'FTN', ftn_dir)
 for o in rows:
     s = o['sim_market']
     print(f"{o['game']:8} mkt {o['market_home_line']:+5} (BKR {o['bkr_home_line']}/{o['bkr_total']} eBKR {o['edge_vs_bkr_pts']}) model {o['model_line']:+6} fair {o['fair_line']:+6} edge {o['edge_pts']:+5} side {o['model_side']} | "
           f"tot {o['market_total']} base {o['base_total']} fair {o['fair_total']} | simH {s['home_cover']} blendH {o['blend']['home_cover']} O {s['over']} | SC {o.get('sc')}")
+print('\nCONSENSUS / BEST PRICE (information only, not a gate)', CONS_META.get('captured', CONS_META['status']))
+_q = lambda x: f"{x['number']:g} {x['odds']:+d} {x['book']} ({x['pts_vs_consensus']:+g})" if x else '-'
+for o in rows:
+    c = o['consensus_info']
+    if not c: continue
+    aw, hm = o['game'].split('@'); sp, to, ml = c['spread'], c['total'], c['ml']; b = lambda m, s: (m.get(s) or {}).get('best')
+    mb = lambda s: f"{b(ml, s)['odds']:+d} {b(ml, s)['book']} EV {b(ml, s)['ev_pct']:+}%" if b(ml, s) else '-'
+    print(f"{o['game']:8} cons {hm} {sp.get('number')} (n{sp['n_ref']}) best {aw} {_q(b(sp, 'away'))} | {hm} {_q(b(sp, 'home'))} | tot {to.get('number')} O {_q(b(to, 'over'))} U {_q(b(to, 'under'))} | ML {aw} {mb('away')} {hm} {mb('home')}")

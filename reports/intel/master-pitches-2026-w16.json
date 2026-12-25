@@ -1,0 +1,107 @@
+{
+ "schema": "master_pitch_v1",
+ "season": 2026,
+ "week": 16,
+ "as_of": "2026-12-25T02:15:00-08:00",
+ "method": "Christmas edition. Platinum Rose = a side worth 2+ points against Bookmaker, or an Under with sustained wind of 15+ km/h.",
+ "picks": {
+  "LAC@MIA|Side": {
+   "game": "LAC@MIA",
+   "pick": "MIA +4 (-108)",
+   "pitch": [
+    {
+     "text": "Our fair line is LAC -1.6, so +4 is worth 2.4 points. That is the largest gap on the board this week.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Malik Willis practiced fully on Thursday and is confirmed as the starter. The Chargers are 2-12 and last in the league in EPA per play.",
+     "ref": [
+      5,
+      1
+     ]
+    },
+    {
+     "text": "The simulator has Miami covering +4 in 56.5% of games, before we shrink it toward the market.",
+     "ref": [
+      3
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "Miami has lost eight straight and scores only 14.9 points a game.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "The betting exchange does not see the edge: it prices MIA +4 at just under 50%.",
+     "ref": [
+      4
+     ]
+    },
+    {
+     "text": "Price sensitivity: play at +4 or better; +3.5 is only a lean.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-LAC_at_MIA-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   }
+  },
+  "GB@CHI|Total": {
+   "game": "GB@CHI",
+   "pick": "Under 48 (-113)",
+   "pitch": [
+    {
+     "text": "Wind is the whole case: about 15 mph sustained with gusts near 28 mph at Soldier Field, and 29F at kickoff.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Wind hurts the deep ball most, and Green Bay leads the league in pass plays of 30+ yards.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "pushback": [
+    {
+     "text": "It is thin. We have it at about 52.8% and the price needs 53.1%, so treat it as a small play at most.",
+     "ref": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "These are the top two offenses in plays of 20+ yards. If the wind eases, the reason is gone.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Price sensitivity: 48 or higher only.",
+     "ref": [
+      1
+     ]
+    }
+   ],
+   "sources": {
+    "1": "reports/intel/games/2026-w16-game-GB_at_CHI-sides.md",
+    "2": "reports/intel/w16-model/fair-lines-w16-thu1.json",
+    "3": "scripts/intel/margin-simulator.mjs, centered on our fair line",
+    "4": "data/supercontest/week-16-lines.json and Bookmaker Thu 12/24 9:21 PM PT",
+    "5": "ESPN injury report Fri 12/25 early AM and team practice reports"
+   }
+  }
+ }
+}

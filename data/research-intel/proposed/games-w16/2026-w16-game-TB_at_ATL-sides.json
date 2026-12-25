@@ -1,0 +1,80 @@
+{
+ "game": "TB@ATL",
+ "pass": "sides",
+ "generated_at": "2026-12-25T09:20:24Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "ATL +3",
+   "line": 3,
+   "price": -116,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "TB -2.6",
+   "edge_pts": 0.4,
+   "edge_prob": -0.0224,
+   "playable_to": "ATL +2.5: no lean",
+   "model_prob_raw": 0.5114,
+   "model_prob": 0.5147,
+   "reasons": [
+    "Fair line TB -2.6, so ATL +3 is worth about 0.4 points. Season ratings favor Tampa Bay by 3.5 points and yards per play favors Atlanta by the same amount.",
+    "Opened TB -2.5 and 42.5. Now TB -3 at Bookmaker, with the total unchanged."
+   ],
+   "counter_case": "Tampa Bay has the better defense, and Atlanta is 1-6 at home. If Robinson and London both sit, Jones has very little to work with and TB -3 is the right side.",
+   "book": "Bookmaker",
+   "captured_at": "2026-12-25T05:21:41.951Z",
+   "straight_up_winner": "TB",
+   "pool_confidence": 6,
+   "standalone_preferred": false,
+   "parlay_leg_ok": "y"
+  },
+  {
+   "market": "total",
+   "selection": "Over 42.5",
+   "line": 42.5,
+   "price": -108,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": 43.4,
+   "edge_pts": 0.9,
+   "model_prob_raw": 0.5,
+   "model_prob": 0.5,
+   "playable_to": "Over 42.5 only",
+   "reasons": [
+    "The fair total is 43.4, about a point above the market. That is a model number only, with no injury or matchup reason behind it."
+   ],
+   "counter_case": "A model total is not a reason to bet on its own.",
+   "book": "Bookmaker",
+   "captured_at": "2026-12-25T05:21:41.951Z",
+   "straight_up_winner": "TB",
+   "pool_confidence": 6,
+   "standalone_preferred": false,
+   "parlay_leg_ok": "y"
+  },
+  {
+   "market": "moneyline",
+   "selection": "TB ML",
+   "price": -148,
+   "tier": "PASS",
+   "basis": "model",
+   "model_prob_raw": 0.5911,
+   "model_prob": 0.5874,
+   "edge_prob": -0.0094,
+   "reasons": [
+    "No price edge on the moneyline"
+   ],
+   "counter_case": "",
+   "book": "Bookmaker",
+   "captured_at": "2026-12-25T05:21:41.951Z",
+   "straight_up_winner": "TB",
+   "pool_confidence": 6,
+   "standalone_preferred": false,
+   "parlay_leg_ok": "y"
+  }
+ ],
+ "delta_checklist": [
+  "Bijan Robinson and Drake London status",
+  "If both are out, drop the Atlanta lean",
+  "ATL +2.5: no lean"
+ ]
+}

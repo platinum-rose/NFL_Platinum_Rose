@@ -102,3 +102,11 @@ From plan-2026-w15.json (odds as of 2026-12-16T04:56:19.416Z; file:data/pickem/o
 - Roster gate (data/nfl-rosters/espn-full-rosters-latest.json, generated 2026-12-15T16:38:22.346313+00:00): 73 named players checked, 0 fail.
 - FTN context in dossiers is through Week 12/13 (stale flag where older than the nflverse inputs).
 - Injury designations change through Friday; QB flags and Q-D counts are a Tuesday-night snapshot.
+
+
+TNF stack review at 1:58 p.m. PT is held pending a fresh strict roster check and current availability and row verification. [TNF blockers](2026-12-17-tnf-stack-blockers.md).
+
+
+## Saturday intake status — December 19
+
+The 2:02 p.m. PT Saturday gate is RED. Availability, projected starters, Bookmaker capture, the Master Intel pull and article evidence exceed freshness limits. The Sunday Twitter media queue has one pending video, the saved pull has no bookmark signals, and both synthesis queues require refresh after current inputs. BetOnline prop coverage is thin for several matchups. The latest saved strict roster result is PASS from December 18 and requires a current recheck before final narratives. Market observations remain non-executable pending fresh exact-row verification. [Saturday gate](../../intel/gates/w15-final-gate-saturday.md).

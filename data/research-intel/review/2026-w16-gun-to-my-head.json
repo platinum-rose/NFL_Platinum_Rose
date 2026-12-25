@@ -1,0 +1,1484 @@
+{
+ "schema": "gun_to_my_head_v1",
+ "season": 2026,
+ "week": 16,
+ "as_of": "2026-12-25T01:36:13-08:00",
+ "generated_at": "2026-12-25T01:36:13-08:00",
+ "spec": "docs/specs/GUN_TO_MY_HEAD_PICKS_SPEC.md",
+ "label": "Lean \u00b7 No Platinum Rose endorsement",
+ "official_gate": {
+  "stage": "friday",
+  "verdict": "RED",
+  "failing": [
+   "A3",
+   "L4",
+   "I2",
+   "E2",
+   "E7",
+   "E8",
+   "E9",
+   "S1",
+   "news",
+   "qb"
+  ]
+ },
+ "lines_note": "Bookmaker Thu 12/24 9:21 PM PT; BetOnline Thu 8:59 PM PT",
+ "inputs": {
+  "syntheses": "data/research-intel/proposed/games-w16/"
+ },
+ "source_ids": {
+  "bkr": "data/generated/props/bookmaker-live-2026-12-24-week16.json",
+  "beo": "data/generated/props/betonline-live-2026-12-24-week16.json"
+ },
+ "tier_counts": {
+  "Lean": 14,
+  "Official pick": 2,
+  "Thin lean": 14
+ },
+ "calls": [
+  {
+   "id": "gtmh-w16-GB@CHI-side",
+   "game": "GB@CHI",
+   "away": "GB",
+   "home": "CHI",
+   "kickoff_utc": "2026-12-25T18:00:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives at 8:30 AM PT",
+    "Sustained wind at Soldier Field: under 15 km/h drops the Under to a lean",
+    "GB +3.5 improves the side lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "GB",
+   "tier": "Lean",
+   "call": "GB +3",
+   "books": [
+    "BKR GB +3 (+105)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 3,
+    "price": 105
+   },
+   "sim_p": 0.495,
+   "break_even": 0.48780487804878053,
+   "sim_at": null,
+   "holds_to": "GB +3 or better",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair CHI -2.8; edge 0.2 pt.",
+   "for": [
+    "Fair line CHI -2.8, so +3 is worth only 0.2 points"
+   ],
+   "against": [
+    "Chicago is 6-1 at home and can run on this front."
+   ],
+   "why": "Synthesis LEAN (model); fair CHI -2.8, edge 0.2."
+  },
+  {
+   "id": "gtmh-w16-GB@CHI-total",
+   "game": "GB@CHI",
+   "away": "GB",
+   "home": "CHI",
+   "kickoff_utc": "2026-12-25T18:00:00.000Z",
+   "market": "total",
+   "endorsed": true,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives at 8:30 AM PT",
+    "Sustained wind at Soldier Field: under 15 km/h drops the Under to a lean",
+    "GB +3.5 improves the side lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Strong lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Platinum Rose pick (synthesis PLAY)",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Official pick",
+   "call": "Under 48",
+   "books": [
+    "BKR Under 48 (-113)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 48,
+    "price": -113
+   },
+   "sim_p": 0.528,
+   "break_even": 0.5305164319248826,
+   "sim_at": null,
+   "holds_to": "48 or higher, and only if sustained wind stays above 15 km/h",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 47.0; edge 1.0 pt.",
+   "for": [
+    "Wind: about 23 km/h sustained with gusts near 46 km/h at Soldier Field, 29F",
+    "Thin: 52.8% against a 53.1% break-even, and the betting exchange is closer to 50%"
+   ],
+   "against": [
+    "These are the top two offenses in plays of 20+ yards. If the wind eases, the reason is gone."
+   ],
+   "why": "Synthesis PLAY (weather); fair 47.0, edge 1.0."
+  },
+  {
+   "id": "gtmh-w16-BUF@DEN-side",
+   "game": "BUF@DEN",
+   "away": "BUF",
+   "home": "DEN",
+   "kickoff_utc": "2026-12-25T21:30:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives at 12:00 PM PT: Mike McGlinchey and Greg Rousseau",
+    "BUF -2.5 improves the lean; -3.5 removes it"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "BUF",
+   "tier": "Lean",
+   "call": "BUF -3",
+   "books": [
+    "BKR BUF -3 (-110)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": -3,
+    "price": -110
+   },
+   "sim_p": 0.513,
+   "break_even": 0.5238095238095238,
+   "sim_at": null,
+   "holds_to": "BUF -3; no lean at -3.5",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair BUF -3.6; edge 0.6 pt.",
+   "for": [
+    "Fair line BUF -3.6",
+    "Denver is without LB Alex Singleton and edge Jonathon Cooper"
+   ],
+   "against": [
+    "Denver is 6-0 at home and 8-0 in one-score games."
+   ],
+   "why": "Synthesis LEAN (model); fair BUF -3.6, edge 0.6."
+  },
+  {
+   "id": "gtmh-w16-BUF@DEN-total",
+   "game": "BUF@DEN",
+   "away": "BUF",
+   "home": "DEN",
+   "kickoff_utc": "2026-12-25T21:30:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives at 12:00 PM PT: Mike McGlinchey and Greg Rousseau",
+    "BUF -2.5 improves the lean; -3.5 removes it"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Over",
+   "tier": "Lean",
+   "call": "Over 52",
+   "books": [
+    "BKR Over 52 (-109)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 52,
+    "price": -109
+   },
+   "sim_p": 0.505,
+   "break_even": 0.5215311004784688,
+   "sim_at": null,
+   "holds_to": "Over 52.5 or lower",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 50.7; edge None pt.",
+   "for": [
+    "Two Denver starters are out in the front seven against the Buffalo offense"
+   ],
+   "against": [
+    "Our model total is 50.7, and wind near 19 km/h argues against it."
+   ],
+   "why": "Synthesis LEAN (injury); fair 50.7, edge None."
+  },
+  {
+   "id": "gtmh-w16-LAR@SEA-side",
+   "game": "LAR@SEA",
+   "away": "LAR",
+   "home": "SEA",
+   "kickoff_utc": "2026-12-26T01:15:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives at 3:45 PM PT: Myles Garrett",
+    "SEA -3 improves the lean; -4.5 removes it"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "SEA",
+   "tier": "Lean",
+   "call": "SEA -3.5",
+   "books": [
+    "BKR SEA -3.5 (-108)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": -3.5,
+    "price": -108
+   },
+   "sim_p": 0.515,
+   "break_even": 0.5192307692307692,
+   "sim_at": null,
+   "holds_to": "SEA -3.5 or better",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair SEA -4.4; edge 0.9 pt.",
+   "for": [
+    "Fair line SEA -4.4, and Davante Adams is out for the Rams"
+   ],
+   "against": [
+    "A three-point Seattle win loses, and Seattle is missing Zach Charbonnet and Josh Jobe."
+   ],
+   "why": "Synthesis LEAN (model); fair SEA -4.4, edge 0.9."
+  },
+  {
+   "id": "gtmh-w16-LAR@SEA-total",
+   "game": "LAR@SEA",
+   "away": "LAR",
+   "home": "SEA",
+   "kickoff_utc": "2026-12-26T01:15:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives at 3:45 PM PT: Myles Garrett",
+    "SEA -3 improves the lean; -4.5 removes it"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Thin lean",
+   "call": "Under 39",
+   "books": [
+    "BKR Under 39 (-108)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 39,
+    "price": -108
+   },
+   "sim_p": 0.5,
+   "break_even": 0.5192307692307692,
+   "sim_at": null,
+   "holds_to": "Under 40 or higher",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 39.6; edge None pt.",
+   "for": [
+    "Two run-first, slow teams, but the number has already dropped a point to 39"
+   ],
+   "against": [
+    "Seattle has scored 25 or more in three straight."
+   ],
+   "why": "Synthesis PASS (news); fair 39.6, edge None."
+  },
+  {
+   "id": "gtmh-w16-CIN@IND-side",
+   "game": "CIN@IND",
+   "away": "CIN",
+   "home": "IND",
+   "kickoff_utc": "2026-12-26T21:30:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives: Chase Brown and Jonathan Allen.",
+    "Charvarius Ward's status. If he is also out, drop the IND lean and both Burrow Unders.",
+    "CIN -7: no lean either way. IND +9: PLAY."
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "IND",
+   "tier": "Lean",
+   "call": "IND +7.5",
+   "books": [
+    "BKR IND +7.5 (-103)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 7.5,
+    "price": -103
+   },
+   "sim_p": 0.5014,
+   "break_even": 0.5073891625615764,
+   "sim_at": null,
+   "holds_to": "LEAN at +7.5 only. No lean at +7. A PLAY needs IND +9 or better.",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair CIN -7.0; edge 0.5 pt.",
+   "for": [
+    "SRS: CIN +3.2, IND -6.0. Net points per game: +4.4 vs -4.9. The model line is CIN -6.5, and fair is the midpoint with DraftKings."
+   ],
+   "against": [
+    "Richardson threw for 145 yards at Tennessee and the Colts scored 14. Cincinnati is playing for the division and has won six games by 10 or more. The edge is half a point and all model."
+   ],
+   "why": "Synthesis LEAN (model); fair CIN -7.0, edge 0.5."
+  },
+  {
+   "id": "gtmh-w16-CIN@IND-total",
+   "game": "CIN@IND",
+   "away": "CIN",
+   "home": "IND",
+   "kickoff_utc": "2026-12-26T21:30:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives: Chase Brown and Jonathan Allen.",
+    "Charvarius Ward's status. If he is also out, drop the IND lean and both Burrow Unders.",
+    "CIN -7: no lean either way. IND +9: PLAY."
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Thin lean",
+   "call": "Under 53.5",
+   "books": [
+    "BKR Under 53.5 (-108)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 53.5,
+    "price": -108
+   },
+   "sim_p": 0.5,
+   "break_even": 0.5192307692307692,
+   "sim_at": null,
+   "holds_to": "Under 53.5 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 50.4; edge 3.1 pt.",
+   "for": [
+    "Fair total 50.4, but that is the model alone: indoors, with no quarterback downgrade"
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 50.4, edge 3.1."
+  },
+  {
+   "id": "gtmh-w16-WAS@MIN-side",
+   "game": "WAS@MIN",
+   "away": "WAS",
+   "home": "MIN",
+   "kickoff_utc": "2026-12-27T01:00:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives: Pierre and Luvu; confirm Diggs and Williams are active.",
+    "WAS +7.5: edge 1.0, still a LEAN. MIN -6.5: no lean.",
+    "If Daniels is a surprise scratch, drop the WAS lean and the Diggs Over."
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "WAS",
+   "tier": "Lean",
+   "call": "WAS +7",
+   "books": [
+    "BKR WAS +7 (-104)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 7.0,
+    "price": -104
+   },
+   "sim_p": 0.5029,
+   "break_even": 0.5098039215686274,
+   "sim_at": null,
+   "holds_to": "LEAN at +7 only. No lean at +6.5. A PLAY needs WAS +8.5 or better.",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair MIN -6.5; edge 0.5 pt.",
+   "for": [
+    "SRS favors MIN by 8.8 points, but FTN efficiency has it at 1.2 and yards per play is level. That split is why the model line is only MIN -6. Fair is the midpoint with DraftKings."
+   ],
+   "against": [
+    "Minnesota is 5-2 at home and Washington gives up sacks on 6.3% of dropbacks against one of the best pass rushes in the league. Two of its top three receivers are missing. A 7-point Vikings win is a push, and the edge is half a point."
+   ],
+   "why": "Synthesis LEAN (model); fair MIN -6.5, edge 0.5."
+  },
+  {
+   "id": "gtmh-w16-WAS@MIN-total",
+   "game": "WAS@MIN",
+   "away": "WAS",
+   "home": "MIN",
+   "kickoff_utc": "2026-12-27T01:00:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Inactives: Pierre and Luvu; confirm Diggs and Williams are active.",
+    "WAS +7.5: edge 1.0, still a LEAN. MIN -6.5: no lean.",
+    "If Daniels is a surprise scratch, drop the WAS lean and the Diggs Over."
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Thin lean",
+   "call": "Under 43",
+   "books": [
+    "BKR Under 43 (-103)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 43,
+    "price": -103
+   },
+   "sim_p": 0.5,
+   "break_even": 0.5073891625615764,
+   "sim_at": null,
+   "holds_to": "Under 43 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 41.5; edge 1.5 pt.",
+   "for": [
+    "Fair total 41.5, but that is the model alone: indoors, with no quarterback downgrade"
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 41.5, edge 1.5."
+  },
+  {
+   "id": "gtmh-w16-ARI@NO-side",
+   "game": "ARI@NO",
+   "away": "ARI",
+   "home": "NO",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Jeremiyah Love status",
+    "ARI +7 is a better number; at +6 there is no lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "ARI",
+   "tier": "Lean",
+   "call": "ARI +6.5",
+   "books": [
+    "BKR ARI +6.5 (-113)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 6.5,
+    "price": -113
+   },
+   "sim_p": 0.511,
+   "break_even": 0.5305164319248826,
+   "sim_at": null,
+   "holds_to": "ARI +7 is a better number; at +6 there is no lean",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair NO -6.1; edge 0.4 pt.",
+   "for": [
+    "Fair line NO -6.1, so ARI +6.5 is worth 0.4 points. Season ratings favor New Orleans by 5.6 before home field.",
+    "Opened NO -4 and 44.5. Now NO -6.5 and 45, a move of two and a half points toward New Orleans."
+   ],
+   "against": [
+    "Arizona allows 30.2 points a game and just lost 35-14 at home to the Jets. If Beck turns it over, New Orleans can win by two touchdowns."
+   ],
+   "why": "Synthesis LEAN (model); fair NO -6.1, edge 0.4."
+  },
+  {
+   "id": "gtmh-w16-ARI@NO-total",
+   "game": "ARI@NO",
+   "away": "ARI",
+   "home": "NO",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Jeremiyah Love status",
+    "ARI +7 is a better number; at +6 there is no lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Over",
+   "tier": "Thin lean",
+   "call": "Over 45",
+   "books": [
+    "BKR Over 45 (-104)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 45,
+    "price": -104
+   },
+   "sim_p": 0.4911,
+   "break_even": 0.5098039215686274,
+   "sim_at": null,
+   "holds_to": "Over 45 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 45.9; edge 0.9 pt.",
+   "for": [
+    "The fair total is 45.9. Both defenses are poor and there is no weather, but both sides are starting backup quarterbacks."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 45.9, edge 0.9."
+  },
+  {
+   "id": "gtmh-w16-CAR@PIT-side",
+   "game": "CAR@PIT",
+   "away": "CAR",
+   "home": "PIT",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Wind and rain in Pittsburgh",
+    "Jalen Coker and Pat Freiermuth status",
+    "CAR -2.5 is preferred; at -3.5 the lean flips to Pittsburgh"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "CAR",
+   "tier": "Thin lean",
+   "call": "CAR -3",
+   "books": [
+    "BKR CAR -3 (+102)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": -3,
+    "price": 102
+   },
+   "sim_p": 0.4908,
+   "break_even": 0.49504950495049505,
+   "sim_at": null,
+   "holds_to": "CAR -2.5 is preferred; at -3.5 the lean flips to Pittsburgh",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair CAR -3.1; edge 0.1 pt.",
+   "for": [
+    "Fair line CAR -3.1. That includes a two-point deduction for Howard, so there is no real edge at -3.",
+    "Opened CAR -1.5 and 43.5. Now CAR -3 at +102 and 43, after the Pittsburgh quarterback news."
+   ],
+   "against": [
+    "Pittsburgh is unbeaten at home and allows 18.3 points a game. Carolina gives up 26.7 and is missing its left tackle. A conservative Pittsburgh plan makes a three-point game likely."
+   ],
+   "why": "Synthesis PASS (model); fair CAR -3.1, edge 0.1."
+  },
+  {
+   "id": "gtmh-w16-CAR@PIT-total",
+   "game": "CAR@PIT",
+   "away": "CAR",
+   "home": "PIT",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Wind and rain in Pittsburgh",
+    "Jalen Coker and Pat Freiermuth status",
+    "CAR -2.5 is preferred; at -3.5 the lean flips to Pittsburgh"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Over",
+   "tier": "Thin lean",
+   "call": "Over 43",
+   "books": [
+    "BKR Over 43 (-108)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 43,
+    "price": -108
+   },
+   "sim_p": 0.5,
+   "break_even": 0.5192307692307692,
+   "sim_at": null,
+   "holds_to": "Over 43 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 44.1; edge 1.1 pt.",
+   "for": [
+    "The fair total is 44.1. A first-time quarterback in cold weather argues the other way, so treat this as a coin flip."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 44.1, edge 1.1."
+  },
+  {
+   "id": "gtmh-w16-CLE@BAL-side",
+   "game": "CLE@BAL",
+   "away": "CLE",
+   "home": "BAL",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Wind forecast Sunday morning",
+    "Judkins, Hamilton and Humphrey status",
+    "CLE +3 only; no lean at +2.5 outside a pool"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "CLE",
+   "tier": "Lean",
+   "call": "CLE +3",
+   "books": [
+    "BKR CLE +3 (-106)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 3,
+    "price": -106
+   },
+   "sim_p": 0.522,
+   "break_even": 0.5145631067961165,
+   "sim_at": null,
+   "holds_to": "CLE +3 only; no lean at +2.5 outside a pool",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair BAL -1.3; edge 1.7 pt.",
+   "for": [
+    "Fair line BAL -1.3, so CLE +3 is worth 1.7 points. At +2.5 the edge falls to 1.2 and you lose the push on a three-point game.",
+    "Opened BAL -1.5 and 40. Now BAL -3 and 41 at Bookmaker. The SuperContest number is BAL -2.5."
+   ],
+   "against": [
+    "Cleveland is 2-5 away from home and scores 1.45 points per drive on the road, 30th in the league. About 84% of spread bets are on the Browns."
+   ],
+   "why": "Synthesis LEAN (model); fair BAL -1.3, edge 1.7."
+  },
+  {
+   "id": "gtmh-w16-CLE@BAL-total",
+   "game": "CLE@BAL",
+   "away": "CLE",
+   "home": "BAL",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Wind forecast Sunday morning",
+    "Judkins, Hamilton and Humphrey status",
+    "CLE +3 only; no lean at +2.5 outside a pool"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Lean",
+   "call": "Under 41",
+   "books": [
+    "BKR Under 41 (-108)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 41,
+    "price": -108
+   },
+   "sim_p": 0.5,
+   "break_even": 0.5192307692307692,
+   "sim_at": null,
+   "holds_to": "Under 41 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 42.2; edge -1.2 pt.",
+   "for": [
+    "Wind sits right at our 15 km/h threshold, with gusts near 37 km/h. Our model total is 42.2, so the weather and two limited offenses are the whole case for the Under."
+   ],
+   "against": [
+    "The model total is above the market, and the wind is only at the threshold."
+   ],
+   "why": "Synthesis LEAN (weather); fair 42.2, edge -1.2."
+  },
+  {
+   "id": "gtmh-w16-LAC@MIA-side",
+   "game": "LAC@MIA",
+   "away": "LAC",
+   "home": "MIA",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "side",
+   "endorsed": true,
+   "execution_eligible": false,
+   "conditions": [
+    "Willis active",
+    "Miami running back inactives",
+    "MIA +4 or better is a play; +3.5 is a lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Strong lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Platinum Rose pick (synthesis PLAY)",
+   "official_conflict": null,
+   "supercontest": "MIA +4 is in the Dashboard AI SuperContest five.",
+   "call_direction": "MIA",
+   "tier": "Official pick",
+   "call": "MIA +4",
+   "books": [
+    "BKR MIA +4 (-108)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 4,
+    "price": -108
+   },
+   "sim_p": 0.5326,
+   "break_even": 0.5192307692307692,
+   "sim_at": null,
+   "holds_to": "MIA +4 or better is a play; +3.5 is a lean",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair LAC -1.6; edge 2.4 pt.",
+   "for": [
+    "Fair line LAC -1.6, so MIA +4 is worth 2.4 points. That is the largest gap on the board and one of only two that clear our two-point standard.",
+    "Opened LAC -4 and 41.5, and Bookmaker is back at both numbers. DraftKings shows LAC -4.5."
+   ],
+   "against": [
+    "Miami has lost eight straight, scores only 14.9 points a game and is 0-6 at home. The betting exchange does not see the same edge: it prices MIA +4 as slightly worse than a coin flip. The Chargers have also played better lately, including a 41-18 win in Las Vegas."
+   ],
+   "why": "Synthesis PLAY (model); fair LAC -1.6, edge 2.4."
+  },
+  {
+   "id": "gtmh-w16-LAC@MIA-total",
+   "game": "LAC@MIA",
+   "away": "LAC",
+   "home": "MIA",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Willis active",
+    "Miami running back inactives",
+    "MIA +4 or better is a play; +3.5 is a lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Over",
+   "tier": "Thin lean",
+   "call": "Over 41.5",
+   "books": [
+    "BKR Over 41.5 (-114)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 41.5,
+    "price": -114
+   },
+   "sim_p": 0.5134,
+   "break_even": 0.5327102803738317,
+   "sim_at": null,
+   "holds_to": "Over 41.5 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 42.7; edge 1.2 pt.",
+   "for": [
+    "The fair total is 42.7, about a point above the market. The two offenses are the weakest pairing of the week, so this is a thin lean."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 42.7, edge 1.2."
+  },
+  {
+   "id": "gtmh-w16-NE@NYJ-side",
+   "game": "NE@NYJ",
+   "away": "NE",
+   "home": "NYJ",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "DeVito active: if he sits, the Jets lean becomes a play",
+    "NYJ -2.5 or better is preferred; no lean at -3.5"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": "NYJ -1.5 is in the Dashboard AI SuperContest five.",
+   "call_direction": "NYJ",
+   "tier": "Thin lean",
+   "call": "NYJ -3",
+   "books": [
+    "BKR NYJ -3 (-104)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": -3,
+    "price": -104
+   },
+   "sim_p": 0.4941,
+   "break_even": 0.5098039215686274,
+   "sim_at": null,
+   "holds_to": "NYJ -2.5 or better is preferred; no lean at -3.5",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair NYJ -2.9; edge -0.1 pt.",
+   "for": [
+    "Fair line NYJ -2.9, which already takes 3.5 points off New England for injuries. At -3 there is no edge. At the contest number of -1.5 the edge is 1.4 points.",
+    "Opened NYJ -3 and 40.5, and both are unchanged at Bookmaker. The SuperContest number is only NYJ -1.5."
+   ],
+   "against": [
+    "New England is 4-0 in the division and just won in Kansas City with DeVito hurt. About 87% of spread bets are on the Patriots, and the Jets are 1-5 at home."
+   ],
+   "why": "Synthesis PASS (model); fair NYJ -2.9, edge -0.1."
+  },
+  {
+   "id": "gtmh-w16-NE@NYJ-total",
+   "game": "NE@NYJ",
+   "away": "NE",
+   "home": "NYJ",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "DeVito active: if he sits, the Jets lean becomes a play",
+    "NYJ -2.5 or better is preferred; no lean at -3.5"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Over",
+   "tier": "Thin lean",
+   "call": "Over 40.5",
+   "books": [
+    "BKR Over 40.5 (-111)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 40.5,
+    "price": -111
+   },
+   "sim_p": 0.5067,
+   "break_even": 0.5260663507109005,
+   "sim_at": null,
+   "holds_to": "Over 40.5 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 42.0; edge 1.5 pt.",
+   "for": [
+    "The fair total is 42.0. That is a model lean only, and the two Action Network writers we track here are both on the Under."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 42.0, edge 1.5."
+  },
+  {
+   "id": "gtmh-w16-TB@ATL-side",
+   "game": "TB@ATL",
+   "away": "TB",
+   "home": "ATL",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Bijan Robinson and Drake London status",
+    "If both are out, drop the Atlanta lean",
+    "ATL +2.5: no lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "ATL",
+   "tier": "Lean",
+   "call": "ATL +3",
+   "books": [
+    "BKR ATL +3 (-116)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 3,
+    "price": -116
+   },
+   "sim_p": 0.5147,
+   "break_even": 0.5370370370370371,
+   "sim_at": null,
+   "holds_to": "ATL +2.5: no lean",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair TB -2.6; edge 0.4 pt.",
+   "for": [
+    "Fair line TB -2.6, so ATL +3 is worth about 0.4 points. Season ratings favor Tampa Bay by 3.5 points and yards per play favors Atlanta by the same amount.",
+    "Opened TB -2.5 and 42.5. Now TB -3 at Bookmaker, with the total unchanged."
+   ],
+   "against": [
+    "Tampa Bay has the better defense, and Atlanta is 1-6 at home. If Robinson and London both sit, Jones has very little to work with and TB -3 is the right side."
+   ],
+   "why": "Synthesis LEAN (model); fair TB -2.6, edge 0.4."
+  },
+  {
+   "id": "gtmh-w16-TB@ATL-total",
+   "game": "TB@ATL",
+   "away": "TB",
+   "home": "ATL",
+   "kickoff_utc": "2026-12-27T18:00:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Bijan Robinson and Drake London status",
+    "If both are out, drop the Atlanta lean",
+    "ATL +2.5: no lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Over",
+   "tier": "Thin lean",
+   "call": "Over 42.5",
+   "books": [
+    "BKR Over 42.5 (-108)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 42.5,
+    "price": -108
+   },
+   "sim_p": 0.5,
+   "break_even": 0.5192307692307692,
+   "sim_at": null,
+   "holds_to": "Over 42.5 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 43.4; edge 0.9 pt.",
+   "for": [
+    "The fair total is 43.4, about a point above the market. That is a model number only, with no injury or matchup reason behind it."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 43.4, edge 0.9."
+  },
+  {
+   "id": "gtmh-w16-TEN@LV-side",
+   "game": "TEN@LV",
+   "away": "TEN",
+   "home": "LV",
+   "kickoff_utc": "2026-12-27T21:05:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Carnell Tate status",
+    "Maxx Crosby status",
+    "TEN +3 only; no lean at +2.5"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": "TEN +3 is in the Dashboard AI SuperContest five.",
+   "call_direction": "TEN",
+   "tier": "Lean",
+   "call": "TEN +3",
+   "books": [
+    "BKR TEN +3 (-115)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 3,
+    "price": -115
+   },
+   "sim_p": 0.5192,
+   "break_even": 0.5348837209302326,
+   "sim_at": null,
+   "holds_to": "TEN +3 only; no lean at +2.5",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair LV -2.2; edge 0.8 pt.",
+   "for": [
+    "Fair line LV -2.2, so TEN +3 is worth 0.8 points. The model takes 1.5 points off Las Vegas for the change to Mendoza.",
+    "Opened LV -2.5 and 51.5. Now LV -3 with the total unchanged."
+   ],
+   "against": [
+    "Most named experts are on Las Vegas, and without Tate the Titans have few answers through the air. Tennessee is 1-6 on the road."
+   ],
+   "why": "Synthesis LEAN (model); fair LV -2.2, edge 0.8."
+  },
+  {
+   "id": "gtmh-w16-TEN@LV-total",
+   "game": "TEN@LV",
+   "away": "TEN",
+   "home": "LV",
+   "kickoff_utc": "2026-12-27T21:05:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Carnell Tate status",
+    "Maxx Crosby status",
+    "TEN +3 only; no lean at +2.5"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Thin lean",
+   "call": "Under 51.5",
+   "books": [
+    "BKR Under 51.5 (-107)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 51.5,
+    "price": -107
+   },
+   "sim_p": 0.4989,
+   "break_even": 0.5169082125603864,
+   "sim_at": null,
+   "holds_to": "Under 51.5 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 50.9; edge 0.6 pt.",
+   "for": [
+    "The fair total is 50.9, close to the market. The number is already high enough that there is no value on the Over."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 50.9, edge 0.6."
+  },
+  {
+   "id": "gtmh-w16-SF@KC-side",
+   "game": "SF@KC",
+   "away": "SF",
+   "home": "KC",
+   "kickoff_utc": "2026-12-27T21:25:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Mike Evans and Creed Humphrey status",
+    "Sustained wind above 15 km/h moves the Under toward a play",
+    "KC +3 only; no lean at +2.5"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "KC",
+   "tier": "Lean",
+   "call": "KC +3",
+   "books": [
+    "BKR KC +3 (-106)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 3,
+    "price": -106
+   },
+   "sim_p": 0.5064,
+   "break_even": 0.5145631067961165,
+   "sim_at": null,
+   "holds_to": "KC +3 only; no lean at +2.5",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair SF -2.4; edge 0.6 pt.",
+   "for": [
+    "Fair line SF -2.4, so KC +3 is worth 0.6 points. The model does not adjust for the rest gap.",
+    "Opened SF -2.5 and 48.5. Now SF -3 and 47: the total has dropped a point and a half."
+   ],
+   "against": [
+    "San Francisco has won seven straight and has four extra days of rest. Kansas City scored 20 or fewer in four of its last five, and only beat Arizona and the Rams in that stretch."
+   ],
+   "why": "Synthesis LEAN (model); fair SF -2.4, edge 0.6."
+  },
+  {
+   "id": "gtmh-w16-SF@KC-total",
+   "game": "SF@KC",
+   "away": "SF",
+   "home": "KC",
+   "kickoff_utc": "2026-12-27T21:25:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Mike Evans and Creed Humphrey status",
+    "Sustained wind above 15 km/h moves the Under toward a play",
+    "KC +3 only; no lean at +2.5"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Thin lean",
+   "call": "Under 47",
+   "books": [
+    "BKR Under 47 (-109)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 47,
+    "price": -109
+   },
+   "sim_p": 0.5022,
+   "break_even": 0.5215311004784688,
+   "sim_at": null,
+   "holds_to": "Under 47 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 46.7; edge 0.3 pt.",
+   "for": [
+    "The fair total is 46.7. Gusty conditions and a top-five Kansas City defense support the Under, but sustained wind is just below our threshold."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 46.7, edge 0.3."
+  },
+  {
+   "id": "gtmh-w16-JAX@DAL-side",
+   "game": "JAX@DAL",
+   "away": "JAX",
+   "home": "DAL",
+   "kickoff_utc": "2026-12-28T01:20:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Tuten and Hunter status",
+    "Jacksonville tackle combination",
+    "JAX -3.5 is a play, -4 a lean, -4.5 no lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": "JAX -3.5 is in the Dashboard AI SuperContest five.",
+   "call_direction": "JAX",
+   "tier": "Lean",
+   "call": "JAX -4",
+   "books": [
+    "BKR JAX -4 (-111)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": -4,
+    "price": -111
+   },
+   "sim_p": 0.5253,
+   "break_even": 0.5260663507109005,
+   "sim_at": null,
+   "holds_to": "JAX -3.5 is a play, -4 a lean, -4.5 no lean",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair JAX -5.6; edge 1.6 pt.",
+   "for": [
+    "Fair line JAX -5.6. The edge is 1.6 points at -4 and 2.1 at -3.5, so this is a play only at -3.5. The model does not subtract for the missing tackles.",
+    "Opened JAX -3.5 and 53.5. Now JAX -4 and 54.5 at Bookmaker. DraftKings and the SuperContest have -3.5."
+   ],
+   "against": [
+    "Jacksonville has already clinched its division and could manage injuries. Dallas scored 51 and 38 in recent home games."
+   ],
+   "why": "Synthesis LEAN (model); fair JAX -5.6, edge 1.6."
+  },
+  {
+   "id": "gtmh-w16-JAX@DAL-total",
+   "game": "JAX@DAL",
+   "away": "JAX",
+   "home": "DAL",
+   "kickoff_utc": "2026-12-28T01:20:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "Tuten and Hunter status",
+    "Jacksonville tackle combination",
+    "JAX -3.5 is a play, -4 a lean, -4.5 no lean"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Thin lean",
+   "call": "Under 54.5",
+   "books": [
+    "BKR Under 54.5 (-106)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 54.5,
+    "price": -106
+   },
+   "sim_p": 0.4955,
+   "break_even": 0.5145631067961165,
+   "sim_at": null,
+   "holds_to": "Under 54.5 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 52.9; edge 1.6 pt.",
+   "for": [
+    "The fair total is 52.9. Jacksonville's defense is the reason to resist a total this high, but it is a model lean only."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 52.9, edge 1.6."
+  },
+  {
+   "id": "gtmh-w16-NYG@DET-side",
+   "game": "NYG@DET",
+   "away": "NYG",
+   "home": "DET",
+   "kickoff_utc": "2026-12-29T01:15:00.000Z",
+   "market": "side",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "St. Brown status Saturday and Monday",
+    "If he is out, trim the Detroit lean to a pass at -6",
+    "DET -5.5 is preferred"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Lean",
+   "n_for": 2,
+   "n_against": 1,
+   "official": "Synthesis LEAN: not elevated",
+   "official_conflict": null,
+   "supercontest": "DET -5.5 is in the Dashboard AI SuperContest five.",
+   "call_direction": "DET",
+   "tier": "Lean",
+   "call": "DET -6",
+   "books": [
+    "BKR DET -6 (-107)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": -6,
+    "price": -107
+   },
+   "sim_p": 0.5129,
+   "break_even": 0.5169082125603864,
+   "sim_at": null,
+   "holds_to": "DET -5.5 is preferred",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair DET -7.0; edge 1.0 pt.",
+   "for": [
+    "Fair line DET -7.0, so DET -6 is worth a point and -5.5 is worth 1.5. The model already takes a point off Detroit for its offensive line.",
+    "Opened DET -6.5 and 49.5. Now DET -6 at Bookmaker. The SuperContest number is DET -5.5."
+   ],
+   "against": [
+    "Detroit is thin at tackle and may be without its best receiver. New York beat Jacksonville and Cleveland at home in the last five weeks."
+   ],
+   "why": "Synthesis LEAN (model); fair DET -7.0, edge 1.0."
+  },
+  {
+   "id": "gtmh-w16-NYG@DET-total",
+   "game": "NYG@DET",
+   "away": "NYG",
+   "home": "DET",
+   "kickoff_utc": "2026-12-29T01:15:00.000Z",
+   "market": "total",
+   "endorsed": false,
+   "execution_eligible": false,
+   "conditions": [
+    "St. Brown status Saturday and Monday",
+    "If he is out, trim the Detroit lean to a pass at -6",
+    "DET -5.5 is preferred"
+   ],
+   "families": {},
+   "evidence_direction": null,
+   "evidence_tier": "Thin lean",
+   "n_for": 1,
+   "n_against": 1,
+   "official": "Synthesis PASS: not elevated",
+   "official_conflict": null,
+   "supercontest": null,
+   "call_direction": "Under",
+   "tier": "Thin lean",
+   "call": "Under 49.5",
+   "books": [
+    "BKR Under 49.5 (-101)"
+   ],
+   "best": {
+    "book": "BKR",
+    "line": 49.5,
+    "price": -101
+   },
+   "sim_p": 0.4844,
+   "break_even": 0.5024875621890548,
+   "sim_at": null,
+   "holds_to": "Under 49.5 only",
+   "tips": [],
+   "best_case": {},
+   "note": "Fair 49.1; edge 0.4 pt.",
+   "for": [
+    "The fair total is 49.1, essentially the market. St. Brown's status is the swing factor."
+   ],
+   "against": [
+    "A model total is not a reason to bet on its own."
+   ],
+   "why": "Synthesis PASS (model); fair 49.1, edge 0.4."
+  }
+ ]
+}

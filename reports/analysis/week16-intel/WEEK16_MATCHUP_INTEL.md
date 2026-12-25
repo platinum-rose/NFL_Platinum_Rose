@@ -99,3 +99,8 @@ From plan-2026-w16.json (odds as of 2026-12-22T21:00:00+00:00; supabase:game_odd
 - Roster gate (data/nfl-rosters/espn-full-rosters-latest.json, generated 2026-12-23T21:13:23.132400+00:00): 68 named players checked, 0 fail.
 - FTN context in dossiers is through Week 15 (stale flag where older than the nflverse inputs).
 - Injury designations change through Friday; QB flags and Q-D counts are a Tuesday-night snapshot.
+
+
+## Thursday refresh — December 24
+
+The local Week 16 schedule lists Houston at Philadelphia on December 24 at 5:15 p.m. PT. Week 16 game synthesis is present for the matchup. The underlying team baseline remains through Week 15. BookMaker and BetOnline matchup captures were saved at 12:19 p.m. and 1:10 p.m. PT, respectively. Market observations are non-executable unless the exact row is freshly verified. [TNF review and blockers](2026-12-24-hou-phi-stack-review.md).

@@ -2,58 +2,73 @@
  "schema": "supercontest_pitch_v1",
  "season": 2026,
  "week": 15,
- "as_of": "2026-12-18T20:15:00-08:00",
- "method": "Dashboard AI five (spread only, contest lines): IND +1.5, DET +4.5, JAX +3.5, KC -10.5, CLE +3; alternates SEA -11.5, TB -6.5. Ranked by fri3 fair-line edge vs the contest line and confirmed against each game synthesis. Hand-written by Claude from the syntheses, fri3 fair lines and fri3 sims.",
+ "as_of": "2026-12-18T19:45:00-08:00",
+ "method": "Dashboard AI five (spread only, contest lines from data/supercontest/week-15-lines.json): IND +1.5, DET +4.5, JAX +3.5, KC -10.5, CLE +3; alternates SEA -11.5, TB -6.5. Ranked by fri3 fair-line edge vs the contest line, confirmed against each game synthesis; Pitch from synthesis reasons (spread-only filter), Pushback from counter-cases.",
  "picks": {
   "IND": {
    "game": "IND@TEN",
    "pick": "IND +1.5",
    "pitch": [
     {
-     "text": "The contest posted TEN -1.5, but Bookmaker now deals TEN +1 (IND -1 -109), so the market has moved 2.5 points toward Indianapolis since the contest lines were set. We get the stale number in our favour.",
+     "text": "The contest posted TEN -1.5 while Bookmaker now has TEN +1: the market moved 2.5 points toward Indianapolis after the contest lines were set, and the fri3 fair line is TEN +1.1, so IND +1.5 at the contest number carries about 2.6 points of edge, the largest on the board.",
      "ref": [
-      4
+      2,
+      5
      ]
     },
     {
-     "text": "The fri3 fair line is TEN +1.1. Against the contest IND +1.5 that is about 2.6 points of edge, the largest gap between a fair line and a contest number anywhere on the Week 15 board.",
+     "text": "Simulator at the contest number IND +1.5, centred on the fri3 fair line: 56.8% cover; raw, before any shrink toward 50%.",
      "ref": [
+      4,
       2
-     ]
-    },
-    {
-     "text": "Centred on that fair line, the simulator has Indianapolis covering +1.5 in 56.8% of games before any shrink. Most of the margin mass sits between a TEN win by 1 and an IND win by 3, and that whole window cashes.",
-     "ref": [
-      3
      ]
     }
    ],
    "pushback": [
     {
-     "text": "The IND@TEN synthesis itself leans TEN +1 at Bookmaker (its fair line is TEN +0.8). The Indianapolis edge exists because the contest number is stale, not because the model expects a comfortable Colts win.",
+     "text": "The IND@TEN synthesis leans TEN +1 at Bookmaker (fair TEN +0.8): the IND edge exists only because the contest number is stale, not because the model likes Indianapolis to win by much.",
      "ref": [
       1,
       2
      ]
     },
     {
-     "text": "Indianapolis is thin in the secondary: CB Gardner is on IR and CBs Walley (hip) and Edwards did not practise Friday and are Questionable, with edge rusher Key OUT. If both corners sit, Cam Ward has an easier day.",
+     "text": "Synthesis case for the other side: View IND -0.6 = model IND -0.7 + Richardson +1.0 - IND CB/EDGE losses 1.3 (Gardner IR, Walley/Edwards Q DNP Fri, Key OUT, TE depth) + TEN Truman Jones OUT 0.1.",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Synthesis case for the other side: Official REG-15 reports scraped 12/18: IND CBs Walley (hip) and Edwards DNP Fri, Questionable.",
      "ref": [
       5
      ]
     },
     {
-     "text": "The synthesis credits Anthony Richardson with +1.0 point over the season baseline on a two-start sample. If his recent efficiency (6.4 and 5.0 yards per play) does not hold, the Colts' side of the number shrinks.",
+     "text": "Synthesis case for the other side: Edge only 0.2 pts vs BKR: direction, not a bet.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Richardson upgrade may exceed +1.0 (IND 6.4/5.0 YPP in his starts vs 4.61 season).",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: Richardson +1.0 QB credit rests on a two-start sample; FTN stale through W12.",
      "ref": [
       1
      ]
     }
    ],
    "sources": {
-    "1": "reports/intel/games/2026-w15-game-IND_at_TEN-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
-    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)",
-    "3": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)",
-    "4": "data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)",
+    "1": "reports/intel/games/2026-w15-game-IND_at_TEN-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-IND_at_TEN-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
     "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
    },
    "alternate": false
@@ -63,52 +78,74 @@
    "pick": "DET +4.5",
    "pitch": [
     {
-     "text": "fri3 has Minnesota -2.4 as the fair line against the contest MIN -4.5, a 2.1-point gap. The contest number equals Bookmaker, so the hook is not a contest quirk: the market is simply higher on the Vikings than the model.",
+     "text": "fri3 fair line MIN -2.4 against the contest MIN -4.5 is a 2.1-point edge; the DET@MIN synthesis is more cautious (1.25 points after OL and Gibbs adjustments), so this is a secondary pick.",
      "ref": [
-      2,
-      4
+      2
      ]
     },
     {
-     "text": "The DET@MIN synthesis is more cautious after adjusting for the Detroit offensive-line injuries and the Gibbs ankle, and still lands at MIN -3.25. A field-goal game is the most likely single outcome, so the 4.5 covers both 3 and 4.",
+     "text": "Fair-lines fri2 model line MIN -0.3 / fair -2.4 (edge 2.1) before matchup adjustments.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Fair MIN -3.25 vs BKR -4.5 = 1.25 pts, below 2.0 PLAY bar; margin mass at 3-4 makes the hook valuable.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "SuperContest line MIN -4.5 equals BKR; secondary SC candidate.",
      "ref": [
       1
      ]
     },
     {
-     "text": "Centred on the fri3 line, the simulator has Detroit +4.5 covering 55.6% of the time. Even the synthesis-only view (1.25 points of edge) keeps Detroit on the right side of a key-number cluster.",
+     "text": "Simulator at the contest number DET +4.5, centred on the fri3 fair line: 55.6% cover; raw, before any shrink toward 50%.",
      "ref": [
-      3,
-      1
+      4,
+      2
      ]
     }
    ],
    "pushback": [
     {
-     "text": "Detroit's depleted line (Sewell on IR, two more tackles out) meets the most aggressive blitz in the league after ten days of preparation. Sacks and turnovers are exactly how a three-point game becomes ten.",
-     "ref": [
-      1,
-      5
-     ]
-    },
-    {
-     "text": "Minnesota is 8-0 straight up as a favourite this season, and the line has moved 1.5 points toward the Vikings even though about 78% of the money is on Detroit (splits are context only, never a reason).",
+     "text": "Depleted DET OL vs the most aggressive blitz in the league with 10 days prep.",
      "ref": [
       1
      ]
     },
     {
-     "text": "Jahmyr Gibbs is back from an ankle injury after missing Week 14 and was limited all week. If he is held back or limited in snaps, the Detroit offense loses its best answer to the blitz.",
+     "text": "sacks/turnovers turn a 3-pt game into 10 (PFT 31-21).",
      "ref": [
-      5
+      1
+     ]
+    },
+    {
+     "text": "MIN 8-0 SU as favorite.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "line moved 1.5 vs 78% DET money.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: C Cade Mays status from one article note, not on Friday report (presumed IR).",
+     "ref": [
+      1
      ]
     }
    ],
    "sources": {
-    "1": "reports/intel/games/2026-w15-game-DET_at_MIN-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
-    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)",
-    "3": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)",
-    "4": "data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)",
+    "1": "reports/intel/games/2026-w15-game-DET_at_MIN-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-DET_at_MIN-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
     "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
    },
    "alternate": false
@@ -118,53 +155,76 @@
    "pick": "JAX +3.5",
    "pitch": [
     {
-     "text": "fri3 puts Houston -1.6 as the fair line against the contest HOU -3.5, so Jacksonville +3.5 carries 1.9 points of edge. The synthesis grades JAX +4 at Bookmaker a PLAY and +3.5 a LEAN.",
+     "text": "fri3 fair line HOU -1.6 against the contest HOU -3.5 is 1.9 points of edge; the synthesis grades JAX +4 a PLAY at Bookmaker and +3.5 a LEAN.",
      "ref": [
-      2,
-      1
+      2
      ]
     },
     {
-     "text": "That fair line already includes a full 5-point penalty for Trevor Lawrence being OUT (concussion) with Quinn Ewers starting, plus a half point for the short week. The rating gap between these rosters is what remains.",
+     "text": "Fair-lines model HOU +0.4 with JAX -5.0 Lawrence adjustment (fair-lines-w15-fri2.json).",
      "ref": [
       2,
       5
      ]
     },
     {
-     "text": "Jacksonville has the No. 1 defense by EPA per play, and Houston scored only 10 and 19 points in its last two games. Centred on fri3, the simulator has Jacksonville covering +3.5 in 55.0% of games.",
+     "text": "Judgment: JAX short week -0.5; HOU G Ingram + TE Klein OUT +0.3 -> view HOU +0.2, fair HOU -1.9 vs BKR -4.",
      "ref": [
-      1,
-      3
+      2,
+      5
+     ]
+    },
+    {
+     "text": "JAX defense EPA/play #1; HOU offense 10 and 19 pts last two games.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Edge is model-only (team-strength gap vs market); W3-10 2+ edges 24-16, not proven.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Simulator at the contest number JAX +3.5, centred on the fri3 fair line: 55.0% cover; raw, before any shrink toward 50%.",
+     "ref": [
+      4,
+      2
      ]
     }
    ],
    "pushback": [
     {
-     "text": "The market moved 5.5 points on the Lawrence news. It may still undersell how a backup QB on a short week handles Houston's elite pass rush, and several Jacksonville linemen are listed day-to-day or IR.",
+     "text": "Market's 5.5-pt move may undersell backup QB Ewers vs elite HOU pass rush on a short week.",
      "ref": [
-      1,
       5
      ]
     },
     {
-     "text": "Houston won the Week 6 meeting 34-31. Its 2-7 record in one-score games flatters the gap between the teams, which the model reads as a Jacksonville edge rather than late-game variance.",
+     "text": "HOU won W6 meeting 34-31 and its 2-7 one-score record flatters JAX gap.",
      "ref": [
       1
      ]
     },
     {
-     "text": "This edge is model-only: it comes from team-strength ratings, not news. Backtested 2-point edges went 24-16 in Weeks 3-10, encouraging but not yet proven, so treat it as a disciplined lean.",
+     "text": "model JAX rating could be inflated.",
+     "ref": [
+      2
+     ]
+    },
+    {
+     "text": "Open question: Simon Hunter's 'huge JAX OL injuries' claim not on official Friday report; several JAX OL appear as ESPN roster day-to-day/IR (long-term, presumably in recent form).",
      "ref": [
       1
      ]
     }
    ],
    "sources": {
-    "1": "reports/intel/games/2026-w15-game-JAX_at_HOU-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
-    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)",
-    "3": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)",
-    "4": "data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)",
+    "1": "reports/intel/games/2026-w15-game-JAX_at_HOU-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-JAX_at_HOU-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
     "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
    },
    "alternate": false
@@ -174,52 +234,89 @@
    "pick": "KC -10.5",
    "pitch": [
     {
-     "text": "fri3 has Kansas City -12.2 as the fair line against the contest KC -10.5, 1.7 points of edge. The contest number is half a point better than Bookmaker KC -11, which keeps 11 in the winning window.",
+     "text": "fri3 fair line KC -12.2 against the contest KC -10.5 is 1.7 points; if NE starts backup Behren Morton the synthesis view moves to PLAY territory at -11.5.",
      "ref": [
       2,
-      4
-     ]
-    },
-    {
-     "text": "New England is down to Tommy DeVito (Questionable, chest/ribs) with Drake Maye OUT. If backup Behren Morton starts, the synthesis adds about 2.5 points to Kansas City and the side moves into PLAY territory at -11.5.",
-     "ref": [
-      1,
       5
      ]
     },
     {
-     "text": "NE's offense has produced 1.70 points per drive over its last four games (27th) with a 15.9% turnover rate, against a Kansas City defense allowing a league-low 1.23 points per drive at home.",
+     "text": "Fair KC -12.5 = halfway between BKR -11 and fair-lines model -14.0 (NE -4.5 Maye OUT).",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "NE offense 1.70 pts/drive last 4 (27th), 15.9% drive TO rate vs KC league-low 1.23 pts/drive allowed at home.",
      "ref": [
       1
+     ]
+    },
+    {
+     "text": "NE OL: Campbell/Moses/Pryor limited, Lomu DNP vs Spagnuolo blitz-heavy match zone.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Morton scenario (DeVito Q, chest/ribs) adds ~2.5 pts to KC.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Simulator at the contest number KC -10.5, centred on the fri3 fair line: 54.9% cover; raw, before any shrink toward 50%.",
+     "ref": [
+      4,
+      2
      ]
     }
    ],
    "pushback": [
     {
-     "text": "The quarterback for New England is not settled until Monday inactives. DeVito is 2-1 as a starter (35-10 at LAC, 26-24 vs BUF, 9-10 vs MIN), so he is not a guaranteed blowout opponent.",
+     "text": "NE QB is unresolved until Monday (DeVito Questionable); heavy wind (38 km/h, gusts 73) compresses scoring, which makes a double-digit margin harder to cover.",
      "ref": [
       5,
-      1
+      3
      ]
     },
     {
-     "text": "Heavy wind is forecast at Arrowhead (38 km/h sustained, gusts to 73). Wind compresses scoring and makes a double-digit margin harder to reach, and the Kansas City kicking game is uncertain in those conditions.",
+     "text": "NE 2-1 with DeVito (35-10 @LAC, 26-24 BUF, 9-10 MIN).",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Mahomes hamstring limits scrambling.",
      "ref": [
       1
      ]
     },
     {
-     "text": "Patrick Mahomes is playing through a hamstring that limits scrambling. Action Network notes Kansas City is 3-9 against the spread as a 7-plus favourite after allowing 30 points (context only).",
+     "text": "KC kicker uncertainty in wind.",
+     "ref": [
+      3
+     ]
+    },
+    {
+     "text": "AN trends (context only) KC 3-9 ATS as 7+ fav after allowing 30+.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: Packet projected_starters lists Drake Maye QB as known; he is OUT (fibula) - overridden by operator notes.",
      "ref": [
       1
      ]
     }
    ],
    "sources": {
-    "1": "reports/intel/games/2026-w15-game-NE_at_KC-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
-    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)",
-    "3": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)",
-    "4": "data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)",
+    "1": "reports/intel/games/2026-w15-game-NE_at_KC-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-NE_at_KC-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
     "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
    },
    "alternate": false
@@ -229,52 +326,74 @@
    "pick": "CLE +3",
    "pitch": [
     {
-     "text": "The CLE@NYG synthesis has New York -1.3 as the fair line against the contest NYG -3, 1.7 points of edge on the most important key number in football. A Giants win by exactly 3 is a push, not a loss.",
+     "text": "The CLE@NYG synthesis fair line NYG -1.3 against the contest NYG -3 is 1.7 points, and 3 is a key number.",
      "ref": [
-      1,
       2
      ]
     },
     {
-     "text": "The Giants' protection is compromised: OT Francis Mauigoa is OUT and C Bryan Hudson is on IR, against a Cleveland front with an 8.3% FTN sack rate and the No. 11 defense by EPA per play.",
+     "text": "Fair-lines fri2: model line NYG +0.4 (CLE by 0.4), fair NYG -1.3, edge 1.7 vs BKR -3.",
      "ref": [
-      1,
+      2
+     ]
+    },
+    {
+     "text": "CLE SRS -1.41 (#18) vs NYG -2.45 (#20); CLE def EPA/play #11.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "NYG OT Francis Mauigoa OUT + C Bryan Hudson IR vs CLE FTN sack rate 8.3%.",
+     "ref": [
       5
      ]
     },
     {
-     "text": "New York's secondary is in the high-vulnerability tier, with slot CB Newsome II and three more corners on IR. Cleveland rates slightly better by SRS (No. 18 vs No. 20), so the model makes this close to a pick'em.",
+     "text": "NYG secondary vulnerability tier high (slot CB Newsome II + 3 CBs IR).",
      "ref": [
       1
+     ]
+    },
+    {
+     "text": "Simulator at the contest number CLE +3, centred on the fri3 fair line: 50.3% cover (8.2% push); raw, before any shrink toward 50%.",
+     "ref": [
+      4,
+      2
      ]
     }
    ],
    "pushback": [
     {
-     "text": "Cleveland is 2-4 away from home and has the league-low 1.43 points per drive on the road. This is its first road game since Week 9, and the offense loses RB1 Quinshon Judkins (OUT) with WR1 Boston Questionable.",
-     "ref": [
-      1,
-      5
-     ]
-    },
-    {
-     "text": "The Giants are a buy-low spot after losses to SF and SEA, and the look-ahead line was NYG -3.5 to -4. The market has held 3 all week, which says bettors are not rushing to Cleveland.",
+     "text": "Buy-low NYG off SF/SEA losses (lookahead -3.5/-4).",
      "ref": [
       1
      ]
     },
     {
-     "text": "The simulator, centred on the fri3 line, gives Cleveland only 50.3% to cover outright with an 8.2% push. Most of the value is in not losing on a 3-point Giants win, so this is the thinnest of the five.",
+     "text": "CLE 2-4 away, league-low 1.43 pts/drive on road, first road game since W9.",
      "ref": [
-      3
+      1
+     ]
+    },
+    {
+     "text": "CLE RB1 Judkins OUT, WR1 Boston Q.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "Open question: Availability feed published_at for Watson/Dart IR rows is 2026-12-19T07:20Z (future timestamp bug).",
+     "ref": [
+      1
      ]
     }
    ],
    "sources": {
-    "1": "reports/intel/games/2026-w15-game-CLE_at_NYG-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
-    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)",
-    "3": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)",
-    "4": "data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)",
+    "1": "reports/intel/games/2026-w15-game-CLE_at_NYG-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-CLE_at_NYG-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
     "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
    },
    "alternate": false
@@ -284,54 +403,76 @@
    "pick": "SEA -11.5",
    "pitch": [
     {
-     "text": "fri3 removed a stale -1.0 \"CARRIED: Darnold\" adjustment. Darnold says his rib is completely healed and he was not on the Week 15 injury report, so the fair line is SEA -13.1, 2.1 points better than Bookmaker -11.",
+     "text": "fri3 fair lines removed the stale \"CARRIED: Darnold\" -1.0 adjustment (Darnold said his rib is \"completely healed\" and he was not on the W15 injury report; ESPN qb_flag ok), giving fair SEA -13.1 against Bookmaker -11: a 2.1-point S14 edge.",
      "ref": [
       2,
       5
      ]
     },
     {
-     "text": "Seattle has the No. 3 defense by EPA per play against the No. 31 offense with Joe Milton at quarterback. Philadelphia is missing CBs Riq Woolen and Kelee Ringo (OUT), and edge Jonathan Greenard is on IR.",
+     "text": "SEA def EPA #3 vs PHI off EPA #31 with Milton at QB.",
      "ref": [
-      1,
       5
      ]
     },
     {
-     "text": "Against the contest number SEA -11.5 the edge is 1.6 points, and the simulator, centred on fri3, has Seattle covering 54.7% of the time. That makes it a strong alternate, just behind the five.",
+     "text": "PHI CB Woolen and CB Ringo OUT, Jones/McWilliams Q, Greenard IR vs SEA passing game (Kupp opp score 9.0).",
      "ref": [
-      2,
-      3
+      5
      ]
-    }
-   ],
-   "pushback": [
+    },
     {
-     "text": "An 11.5-point margin is a lot in a game the market expects to be low scoring. Big favourites in these spots give up late backdoor scores, and Philadelphia has played three of its last four games within one score.",
+     "text": "Contest line -11.5 half-point worse than BKR; SC shrunk cover 52.2% = fringe.",
      "ref": [
       1
      ]
     },
     {
-     "text": "Seattle is only 2-3 on the road this season, and the contest number is half a point worse than Bookmaker. If Philadelphia turns to Tanner McKee early, its floor probably rises slightly.",
+     "text": "Simulator at the contest number SEA -11.5, centred on the fri3 fair line: 54.7% cover; raw, before any shrink toward 50%.",
      "ref": [
-      1,
-      4
-     ]
-    },
-    {
-     "text": "The 2.1-point Bookmaker edge rests entirely on removing the stale adjustment, so it is model-only. The synthesis called it borderline before the fix; it is an alternate, not a top-five pick.",
-     "ref": [
-      1,
+      4,
       2
      ]
     }
    ],
+   "pushback": [
+    {
+     "text": "backdoor and margin compression in low totals.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "PHI one-score in 3 of last 4.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "SEA only 2-3 away.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "model SEA -1.0 'Darnold' carry unexplained.",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Open question: Fair-lines SEA adjustment -1.0 'CARRIED: Darnold' unexplained; if stale, model view ~14.7 and the edge vs BKR ~2.1 (borderline PLAY). Andy to confirm.",
+     "ref": [
+      1
+     ]
+    }
+   ],
    "sources": {
-    "1": "reports/intel/games/2026-w15-game-SEA_at_PHI-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
-    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)",
-    "3": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)",
-    "4": "data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)",
+    "1": "reports/intel/games/2026-w15-game-SEA_at_PHI-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-SEA_at_PHI-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
     "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
    },
    "alternate": true
@@ -341,53 +482,82 @@
    "pick": "TB -6.5",
    "pitch": [
     {
-     "text": "fri3 puts Tampa Bay -7.9 as the fair line against the contest TB -6.5, 1.4 points of edge, and the synthesis view is TB -8.5 even after charging Tampa Bay 0.75 points for Bucky Irving being OUT.",
+     "text": "fri3 fair line TB -7.9 against the contest TB -6.5 is 1.4 points with Bucky Irving OUT already in the price.",
      "ref": [
       2,
-      1
-     ]
-    },
-    {
-     "text": "Tampa Bay's defense ranks No. 6 by EPA per play, and New Orleans carries a -13 turnover margin with backup Spencer Rattler at quarterback (Tyler Shough OUT).",
-     "ref": [
-      1,
       5
      ]
     },
     {
-     "text": "At -6.5 the contest keeps a win by 7 as a cover; the simulator puts 8.1% of outcomes exactly on 7 and has Tampa Bay covering 53.8% of the time, centred on the fri3 fair line.",
+     "text": "Fair-lines script: model -9.3 / fair -7.9 / edge 1.4 (fair-lines-w15-fri2.json 02:13Z).",
      "ref": [
-      3
+      2
+     ]
+    },
+    {
+     "text": "My view TB -8.5 after +0.75 NO for Bucky Irving OUT (not in model) and -0.25 for NO LB Werner OUT / Elliss Q.",
+     "ref": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "TB def EPA #6 vs NO TO margin -13 with backup QB Rattler (dossiers through W14).",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "-6.5 keeps the 7 (8.1% exact-7 in sim).",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Simulator at the contest number TB -6.5, centred on the fri3 fair line: 53.8% cover; raw, before any shrink toward 50%.",
+     "ref": [
+      4,
+      2
      ]
     }
    ],
    "pushback": [
     {
-     "text": "Tampa Bay's offense ranks only No. 24 by EPA per play and now loses its lead back, and the Buccaneers are 2-5 at home and 3-6 in one-score games this season.",
-     "ref": [
-      1,
-      5
-     ]
-    },
-    {
-     "text": "A divisional road underdog with a pass-heavy backup quarterback is a classic backdoor profile: garbage-time scores against soft coverage can turn a 10-point game into a 6-point loss.",
+     "text": "TB offense EPA #24 and loses RB1.",
      "ref": [
       1
      ]
     },
     {
-     "text": "The line held at 6.5 through the Irving news, so the market may already rate Tampa Bay lower than the model does. FTN context in the packet runs only through Week 12.",
+     "text": "TB 2-5 home, 3-6 one-score.",
      "ref": [
-      1,
-      4
+      1
+     ]
+    },
+    {
+     "text": "divisional road dog with pass-heavy backup QB is a backdoor profile.",
+     "ref": [
+      5
+     ]
+    },
+    {
+     "text": "line held -6.5 through Irving news.",
+     "ref": [
+      1
+     ]
+    },
+    {
+     "text": "Open question: FTN through W12 (stale).",
+     "ref": [
+      1
      ]
     }
    ],
    "sources": {
-    "1": "reports/intel/games/2026-w15-game-NO_at_TB-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT)",
-    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + Bookmaker 12/18 18:09; stale SEA Darnold adjustment removed)",
-    "3": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs, centred on the fri3 fair line)",
-    "4": "data/supercontest/week-15-lines.json (contest lines) and data/generated/props/bookmaker-live-2026-12-18-week15.json (Bookmaker 6:00-6:09 PM PT)",
+    "1": "reports/intel/games/2026-w15-game-NO_at_TB-sides.md (per-game synthesis, Fri 12/18 ~6:20 PM PT) + data/research-intel/proposed/games-w15/2026-w15-game-NO_at_TB-sides.json",
+    "2": "reports/intel/w15-model/fair-lines-w15-fri3.json (DK 17:50 + BKR 12/18 18:09; stale SEA Darnold ADJ removed)",
+    "3": "data/research-intel/review/2026-w15-weather-venue.json (Open-Meteo, Windows curl, 2026-12-19T02:56Z)",
+    "4": "reports/intel/w15-model/margin-sims-w15-fri3.json (scripts/intel/margin-simulator.mjs)",
     "5": "scratch/w15-qb-confirmations-1218.md (ESPN 12/18 15:28 PT + PFT/Rotowire) and the Friday team injury reports cited in the synthesis"
    },
    "alternate": true

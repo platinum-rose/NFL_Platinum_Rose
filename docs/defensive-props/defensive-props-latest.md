@@ -1,6 +1,6 @@
-# Defensive props research — 2026 through Week 9
+# Defensive props research — 2026 through Week 15
 
-Generated 2026-11-15T15:18:52.962Z. Source: ESPN game summaries (136 completed games). Tackles+assists = ESPN "TOT". Players listed need 3+ games.
+Generated 2026-12-24T05:46:50.359Z. Source: ESPN game summaries (224 completed games). Tackles+assists = ESPN "TOT". Players listed need 3+ games.
 
 ## How to read this
 - **Hit rate N+** = share of games the player reached N or more tackles+assists. Compare with the prop price's implied probability.
@@ -12,72 +12,72 @@ Generated 2026-11-15T15:18:52.962Z. Source: ESPN game summaries (136 completed g
 - **Hit %** columns are calibrated (0.10 + 0.67 × raw season rate), because raw rates ran hot at the top and cold at the bottom in the backtest.
 - **Line rule of thumb:** a book line half a tackle under the player's median went over 49% of the time — season form alone is not an edge. Edges come from opponent snap volume (more opponent plays = more tackles) and vacated tackles.
 
-## Week 10 matchup sheet (top 60 by projection)
+## Week 16 matchup sheet (top 60 by projection)
 
-Gated on the ESPN roster (2026-11-15T03:45:35.932834+00:00) and player availability (2026-11-14T23:30:02.026Z): OUT/IR/PUP/Suspended/Doubtful and players no longer on the active roster are removed (73 removed). Questionable players are marked Q; players now on a new team are marked *. This is a research screen, not the strict pre-publication roster gate.
+Gated on the ESPN roster (2026-12-24T00:35:16.353967+00:00) and player availability (2026-12-24T00:35:16.812Z): OUT/IR/PUP/Suspended/Doubtful and players no longer on the active roster are removed (111 removed). Questionable players are marked Q; players now on a new team are marked *. This is a research screen, not the strict pre-publication roster gate.
 
 | Game | Player | Pos | Avg | L3 | Med | Opp× | Crew× | Proj | Cal 4+ | Cal 5+ | Cal 6+ | Cal 7+ | Cal 8+ | Sack% | Vacated by |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| SEA @ LV | Nakobe Dean (LV) | LB | 11 | 14.33 | 12 | 1.06 | 1.07 | **10.7** | 77% | 77% | 70% | 62% | 62% | 22% |  |
-| KC @ ATL | Nick Bolton (KC) | LB | 10 | 10.67 | 11 | 1 | 1.01 | **9.7** | 77% | 69% | 69% | 69% | 69% | 0% |  |
-| HOU @ CLE | Carson Schwesinger (CLE) | LB | 9.89 | 11 | 10 | 0.98 | 0.99 | **9.6** | 77% | 77% | 77% | 70% | 70% | 22% |  |
-| MIA @ IND | Jacob Rodriguez (MIA) | LB | 9.88 | 7.33 | 9 | 0.95 | 1.02 | **9.6** | 77% | 69% | 69% | 60% | 60% | 13% |  |
-| SEA @ LV | Ernest Jones IV (SEA) | LB | 9.78 | 9.67 | 9 | 1.02 | 1.06 | **9.5** | 77% | 77% | 77% | 77% | 70% | 33% |  |
-| WAS @ NYG | Arvell Reese (NYG) | LB | 8.5 | 8.33 | 8 | 1 | 0.97 | **9.2** | 77% | 77% | 69% | 60% | 44% | 38% | Tremaine Edmunds (LB 8.33, played 75% of his games) |
-| SF @ DAL | Fred Warner (SF) | LB | 9.5 | 8.67 | 9 | 1.01 | 0.98 | **9.2** | 77% | 77% | 60% | 60% | 52% | 13% |  |
-| MIA @ IND | Jordyn Brooks (MIA) | LB | 9.38 | 10.67 | 9.5 | 0.95 | 1.02 | **9.1** | 69% | 69% | 69% | 69% | 69% | 0% |  |
-| JAX @ TEN | Kevin Winston Jr. (TEN) | S | 8.5 | 9.67 | 8 | 0.67 | 1.02 | **8.6** | 77% | 66% | 66% | 66% | 55% | 0% | Anthony Hill Jr. (LB 10.25, played 100% of his games) |
-| CAR @ NO | Devin Lloyd (CAR) | LB | 7.71 | 6.33 | 8 | 1.01 | 0.98 | **8.6** | 77% | 58% | 58% | 58% | 48% | 29% | Bobby Okereke (LB 7, played 86% of his games) |
-| MIN @ GB | Evan Williams (GB) | S | 8.44 | 8 | 9 | 0.82 | 0.94 | **8.5** | 77% | 77% | 70% | 62% | 48% | 11% | Edgerrin Cooper (LB 7.5, played 44% of his games); Zaire Franklin (LB 6.83, played 67% of his games) |
-| BUF @ NYJ | Minkah Fitzpatrick (NYJ) | S | 8.83 | 9 | 8.5 | 1.14 | 1.06 | **8.5** | 77% | 77% | 55% | 55% | 55% | 0% |  |
-| BUF @ NYJ | Jamien Sherwood (NYJ) | LB | 8.56 | 10.33 | 8 | 1.16 | 1.06 | **8.3** | 77% | 62% | 62% | 55% | 55% | 0% |  |
-| PIT @ CIN | Payton Wilson (PIT) | LB | 8.63 | 8.33 | 8.5 | 0.96 | 0.88 | **8.3** | 77% | 77% | 77% | 52% | 52% | 13% |  |
-| PIT @ CIN | Barrett Carter (CIN) | LB | 8.5 | 9 | 8.5 | 0.93 | 0.85 | **8.2** | 77% | 77% | 69% | 60% | 60% | 25% |  |
-| MIN @ GB | Isaiah McDuffie (GB) ↑role | LB | 5.89 | 10.33 | 5 | 0.82 | 0.91 | **8.1** | 62% | 48% | 39% | 32% | 32% | 11% | Edgerrin Cooper (LB 7.5, played 44% of his games); Zaire Franklin (LB 6.83, played 67% of his games) |
-| BUF @ NYJ | Dane Belton (NYJ) | S | 8.44 | 9.67 | 8 | 1.14 | 1.05 | **8.1** | 70% | 70% | 70% | 62% | 55% | 11% |  |
-| KC @ ATL | Drue Tranquill (KC) | LB | 8.25 | 10 | 7 | 1 | 1.01 | **8** | 77% | 77% | 69% | 69% | 35% | 0% |  |
-| LAR @ ARI | Nate Landman (LAR) | LB | 8.25 | 8.33 | 8 | 1.15 | 1.02 | **8** | 69% | 69% | 69% | 69% | 52% | 0% |  |
-| CAR @ NO | Kaden Elliss (NO) | LB | 8.2 | 8.67 | 9 | 0.87 | 0.98 | **7.9** | 77% | 77% | 77% | 50% | 50% | 20% |  |
-| LAC @ BAL | Roquan Smith (BAL) | LB | 8.22 | 9 | 8 | 1.06 | 0.98 | **7.9** | 77% | 77% | 70% | 62% | 62% | 22% |  |
-| CAR @ NO | Pete Werner (NO) | LB | 8.13 | 10 | 9 | 0.87 | 0.97 | **7.8** | 69% | 60% | 60% | 60% | 52% | 25% |  |
-| SF @ DAL | Dre Greenlaw (SF) Q | LB | 8.14 | 7.67 | 8 | 1.01 | 0.98 | **7.8** | 68% | 68% | 68% | 58% | 58% | 0% |  |
-| SEA @ LV | Quay Walker (LV) | LB | 8 | 10.67 | 8 | 1.06 | 1.07 | **7.7** | 77% | 70% | 70% | 48% | 48% | 22% |  |
-| PIT @ CIN | Demetrius Knight Jr. (CIN) | LB | 7.88 | 7 | 8 | 0.93 | 0.87 | **7.6** | 77% | 77% | 69% | 60% | 52% | 0% |  |
-| HOU @ CLE | Reed Blankenship (HOU) | S | 7.5 | 8 | 7.5 | 1.06 | 0.99 | **7.5** | 77% | 77% | 55% | 55% | 44% | 0% | Azeez Al-Shaair (LB 9.71, played 83% of his games) |
-| MIN @ GB | Joshua Metellus (MIN) Q | S | 7.25 | 9.33 | 7 | 0.88 | 0.92 | **7.4** | 77% | 69% | 52% | 52% | 35% | 13% | Blake Cashman (LB 9.5, played 100% of his games) |
-| MIN @ GB | Eric Wilson (MIN) | LB | 6.25 | 8 | 5.5 | 0.76 | 0.92 | **7.4** | 60% | 44% | 44% | 44% | 35% | 38% | Blake Cashman (LB 9.5, played 100% of his games) |
-| KC @ ATL | Kendal Daniels (ATL) ↑role | LB | 6.78 | 10.67 | 7 | 1.08 | 1 | **7.3** | 62% | 48% | 48% | 48% | 39% | 11% |  |
-| PIT @ CIN | Patrick Queen (PIT) | LB | 7.5 | 8.33 | 7.5 | 0.96 | 0.83 | **7.2** | 60% | 60% | 52% | 52% | 44% | 25% |  |
-| BUF @ NYJ | Amani Hooker (BUF)* | S | 7.43 | 8 | 6 | 1.09 | 1.04 | **7.1** | 77% | 77% | 68% | 29% | 29% | 0% |  |
-| JAX @ TEN | Foyesade Oluokun (JAX) | LB | 7.25 | 8 | 7 | 0.92 | 1.01 | **7** | 77% | 69% | 69% | 60% | 35% | 25% |  |
-| NE @ DET | Christian Elliss (NE) | LB | 7.22 | 9 | 6 | 1.12 | 0.98 | **6.9** | 70% | 62% | 55% | 39% | 32% | 22% |  |
-| HOU @ CLE | Henry To'oTo'o (HOU) | LB | 5.75 | 7 | 5.5 | 1.02 | 0.99 | **6.9** | 60% | 60% | 44% | 27% | 27% | 25% | Azeez Al-Shaair (LB 9.71, played 100% of his games) |
-| SEA @ LV | Jeremy Chinn (LV) | S | 7.22 | 8.67 | 7 | 1.05 | 1.04 | **6.9** | 77% | 70% | 55% | 55% | 39% | 11% |  |
-| HOU @ CLE | M.J. Stewart (HOU) | S | 6.67 | 6.67 | 5 | 1.06 | 0.99 | **6.8** | 55% | 55% | 32% | 32% | 32% | 67% | Azeez Al-Shaair (LB 9.71, played 100% of his games) |
-| BUF @ NYJ | Terrel Bernard (BUF) | LB | 7.13 | 7 | 6.5 | 0.93 | 1.05 | **6.8** | 77% | 77% | 60% | 44% | 27% | 0% |  |
-| LAR @ ARI | Jack Gibbens (ARI) | LB | 7.11 | 7.33 | 7 | 1.12 | 1.02 | **6.8** | 70% | 62% | 62% | 62% | 39% | 11% |  |
-| LAR @ ARI | Andrew Wingard (ARI) Q | S | 7 | 6.67 | 7.5 | 1.06 | 1.02 | **6.7** | 66% | 55% | 55% | 55% | 44% | 0% |  |
-| LAR @ ARI | Quentin Lake (LAR) | S | 7 | 7 | 7 | 1.02 | 1.02 | **6.7** | 77% | 77% | 77% | 55% | 17% | 0% |  |
-| SF @ DAL | DeMarvion Overshown (DAL) | LB | 7 | 7 | 7 | 1.13 | 0.98 | **6.7** | 77% | 77% | 77% | 55% | 32% | 0% |  |
-| HOU @ CLE | Quincy Williams (CLE) | LB | 6.89 | 7.33 | 6 | 0.98 | 0.99 | **6.6** | 77% | 62% | 55% | 39% | 32% | 11% |  |
-| BUF @ NYJ | Demario Davis (NYJ) | LB | 6.89 | 6.33 | 7 | 1.16 | 1.05 | **6.6** | 70% | 55% | 55% | 55% | 39% | 22% |  |
-| LAR @ ARI | Budda Baker (ARI) | S | 6.89 | 6.67 | 6 | 1.06 | 1.02 | **6.6** | 70% | 62% | 48% | 39% | 32% | 44% |  |
-| LAR @ ARI | Mack Wilson Sr. (ARI) | LB | 6.78 | 5.67 | 7 | 1.12 | 1.02 | **6.5** | 70% | 70% | 70% | 48% | 32% | 0% |  |
-| JAX @ TEN | Cedric Gray (TEN) | LB | 5.29 | 5 | 5 | 0.95 | 1.02 | **6.4** | 68% | 58% | 39% | 29% | 10% | 14% | Anthony Hill Jr. (LB 10.25, played 100% of his games) |
-| LAC @ BAL | Kyle Hamilton (BAL) | S | 6.67 | 4.67 | 7 | 0.93 | 0.99 | **6.4** | 70% | 62% | 55% | 48% | 25% | 0% |  |
-| JAX @ TEN | Tony Adams (TEN) ↑role | S | 4.67 | 8.33 | 3 | 0.67 | 1.02 | **6.3** | 44% | 32% | 32% | 32% | 32% | 17% | Anthony Hill Jr. (LB 10.25, played 100% of his games) |
-| SEA @ LV | Drake Thomas (SEA) | LB | 6.57 | 5.33 | 7 | 1.02 | 1.06 | **6.3** | 77% | 68% | 48% | 48% | 29% | 14% |  |
-| NE @ DET | Chuck Clark (DET) | S | 6.13 | 4.33 | 6 | 0.87 | 0.98 | **6.2** | 60% | 60% | 44% | 44% | 27% | 13% | Jack Campbell (LB 8.14, played 88% of his games) |
-| MIA @ IND | Bryce Boettcher (IND) | LB | 5.29 | 6 | 5 | 0.83 | 1.02 | **6.2** | 58% | 48% | 29% | 29% | 19% | 0% | Akeem Davis-Gaither (LB 8.13, played 86% of his games) |
-| BUF @ NYJ | Dorian Williams (BUF) | LB | 6.5 | 3.67 | 7 | 0.93 | 1.06 | **6.2** | 60% | 60% | 52% | 44% | 44% | 0% |  |
-| PIT @ CIN | Jordan Battle (CIN) | S | 6.5 | 6.67 | 6 | 1.14 | 0.92 | **6.2** | 69% | 52% | 44% | 44% | 35% | 0% |  |
-| KC @ ATL | Xavier Watts (ATL) | S | 6.44 | 7 | 7 | 1 | 1.01 | **6.1** | 70% | 62% | 48% | 48% | 32% | 11% |  |
-| PIT @ CIN | Jaquan Brisker (PIT) | S | 6.38 | 5.67 | 7 | 1.08 | 0.87 | **6.1** | 69% | 69% | 69% | 52% | 19% | 0% |  |
-| HOU @ CLE | Emmanuel McNeil-Warren (CLE) | S | 4.67 | 6 | 4 | 0.97 | 0.99 | **6** | 48% | 39% | 32% | 17% | 17% | 0% | Ronnie Hickman (S 6.33, played 100% of his games) |
-| LAC @ BAL | Trenton Simpson (BAL) | LB | 6.33 | 5.33 | 6 | 1.06 | 0.98 | **6** | 77% | 62% | 62% | 39% | 25% | 11% |  |
-| LAC @ BAL | Daiyan Henley (LAC) | LB | 6.25 | 6.33 | 5.5 | 0.96 | 0.98 | **6** | 69% | 60% | 44% | 35% | 35% | 13% |  |
-| SEA @ LV | Devon Witherspoon (SEA) | CB | 6.22 | 6.33 | 6 | 0.99 | 1.05 | **5.9** | 77% | 62% | 48% | 39% | 32% | 0% |  |
-| HOU @ CLE | Jake Hansen (HOU) | LB | 4.88 | 2.33 | 4 | 1.02 | 0.99 | **5.8** | 44% | 44% | 35% | 27% | 19% | 13% | Azeez Al-Shaair (LB 9.71, played 88% of his games) |
+| BUF @ DEN | Alex Singleton (DEN) Q | LB | 11.07 | 8 | 12 | 1.07 | 0.98 | **10.8** | 77% | 77% | 72% | 63% | 63% | 29% |  |
+| TEN @ LV | Nakobe Dean (LV) | LB | 10.57 | 9.67 | 11 | 0.94 | 1.01 | **10.3** | 77% | 77% | 72% | 68% | 68% | 21% |  |
+| TEN @ LV | Anthony Hill Jr. (TEN) | LB | 10.15 | 11 | 10 | 1.09 | 1.01 | **9.9** | 77% | 77% | 72% | 67% | 67% | 8% |  |
+| TB @ ATL | Josiah Trotter (TB) | LB | 10 | 10 | 10 | 1 | 1 | **9.7** | 77% | 77% | 77% | 72% | 62% | 23% |  |
+| SF @ KC | Nick Bolton (KC) | LB | 9.93 | 10.33 | 11 | 1.08 | 1.05 | **9.6** | 77% | 72% | 68% | 68% | 68% | 7% |  |
+| LAC @ MIA | Jacob Rodriguez (MIA) | LB | 9.71 | 11 | 10 | 0.97 | 1.06 | **9.4** | 72% | 68% | 68% | 63% | 63% | 14% |  |
+| HOU @ PHI | Jeremiah Trotter Jr. (PHI) | LB | 8.64 | 10.33 | 10 | 1.08 | 0.97 | **9.1** | 59% | 59% | 53% | 47% | 47% | 18% | Zack Baun (LB 8.13, played 55% of his games) |
+| WAS @ MIN | Blake Cashman (MIN) | LB | 9.36 | 9 | 9 | 1 | 0.97 | **9.1** | 77% | 77% | 77% | 77% | 71% | 45% |  |
+| LAR @ SEA | Ernest Jones IV (SEA) | LB | 9.21 | 7 | 9 | 1.06 | 0.98 | **8.9** | 77% | 77% | 77% | 72% | 63% | 21% |  |
+| CAR @ PIT | Payton Wilson (PIT) | LB | 9.21 | 10 | 8.5 | 0.97 | 1.06 | **8.9** | 72% | 72% | 72% | 58% | 53% | 7% |  |
+| NYG @ DET | Arvell Reese (NYG) | LB | 8.57 | 8.33 | 7.5 | 1.08 | 0.97 | **8.9** | 77% | 77% | 72% | 68% | 44% | 21% | Tremaine Edmunds (LB 8.33, played 43% of his games) |
+| HOU @ PHI | Jihaad Campbell (PHI) | LB | 8.17 | 11.33 | 9 | 1.08 | 0.97 | **8.6** | 72% | 72% | 60% | 60% | 55% | 17% | Zack Baun (LB 8.13, played 50% of his games) |
+| LAC @ MIA | Jordyn Brooks (MIA) | LB | 8.86 | 8.67 | 9 | 0.97 | 1.06 | **8.6** | 72% | 72% | 72% | 68% | 68% | 7% |  |
+| CIN @ IND | Akeem Davis-Gaither (IND) Q | LB | 8.13 | 7 | 7.5 | 0.99 | 1.03 | **8.5** | 77% | 77% | 69% | 69% | 44% | 0% | CJ Allen (LB 6.6, played 50% of his games) |
+| SF @ KC | Drue Tranquill (KC) | LB | 8.57 | 9.67 | 8 | 1.08 | 1.05 | **8.3** | 77% | 77% | 72% | 72% | 48% | 7% |  |
+| SF @ KC | Fred Warner (SF) | LB | 8.57 | 5.33 | 8 | 0.99 | 1.05 | **8.3** | 72% | 72% | 63% | 58% | 48% | 7% |  |
+| NE @ NYJ | Jamien Sherwood (NYJ) | LB | 8.43 | 7.33 | 8.5 | 1.04 | 1.06 | **8.1** | 77% | 68% | 63% | 53% | 53% | 0% |  |
+| GB @ CHI | Isaiah McDuffie (GB) ↑role | LB | 5.79 | 3 | 5 | 1.03 | 0.99 | **8** | 58% | 48% | 39% | 34% | 34% | 14% | Edgerrin Cooper (LB 7.5, played 29% of his games) |
+| CLE @ BAL | Quincy Williams (CLE) Q | LB | 7 | 7.67 | 6.5 | 0.98 | 0.98 | **7.9** | 72% | 58% | 53% | 44% | 39% | 14% | Carson Schwesinger (LB 10, played 86% of his games) |
+| CLE @ BAL | Roquan Smith (BAL) | LB | 8.07 | 7.33 | 8 | 1 | 0.98 | **7.8** | 77% | 72% | 68% | 63% | 63% | 21% |  |
+| GB @ CHI | Evan Williams (GB) | S | 7.93 | 6 | 8.5 | 1.17 | 0.99 | **7.7** | 72% | 72% | 63% | 58% | 48% | 7% | Edgerrin Cooper (LB 7.5, played 29% of his games) |
+| NE @ NYJ | Christian Elliss (NE) | LB | 8 | 10 | 8 | 1.08 | 1.06 | **7.7** | 72% | 68% | 63% | 53% | 44% | 14% |  |
+| CIN @ IND | Barrett Carter (CIN) | LB | 7.86 | 7 | 8 | 0.98 | 1.04 | **7.6** | 77% | 77% | 68% | 53% | 48% | 14% |  |
+| ARI @ NO | Budda Baker (ARI) | S | 7.07 | 8.33 | 6 | 0.91 | 0.97 | **7.6** | 68% | 63% | 53% | 39% | 34% | 29% | Andrew Wingard (S 7.57, played 50% of his games) |
+| NE @ NYJ | Dane Belton (NYJ) | S | 7.86 | 7.33 | 7.5 | 0.87 | 1.06 | **7.6** | 72% | 72% | 72% | 58% | 44% | 7% |  |
+| TEN @ LV | Quay Walker (LV) | LB | 7.79 | 6 | 7.5 | 0.94 | 1.01 | **7.5** | 77% | 68% | 68% | 53% | 44% | 21% |  |
+| TB @ ATL | Kendal Daniels (ATL) Q ↑role | LB | 6.79 | 6.67 | 6.5 | 1.1 | 1 | **7.3** | 63% | 48% | 48% | 44% | 39% | 14% |  |
+| JAX @ DAL | Foyesade Oluokun (JAX) | LB | 7.57 | 7.33 | 7 | 0.97 | 0.98 | **7.3** | 77% | 72% | 72% | 68% | 39% | 14% |  |
+| GB @ CHI | Zaire Franklin (GB) | LB | 6.89 | 7 | 7 | 1.03 | 0.99 | **7.2** | 70% | 62% | 62% | 55% | 39% | 0% | Edgerrin Cooper (LB 7.5, played 44% of his games) |
+| CIN @ IND | Bryce Boettcher (IND) | LB | 6.5 | 9.33 | 6.5 | 0.99 | 1.04 | **7.2** | 66% | 60% | 49% | 44% | 32% | 0% | CJ Allen (LB 6.6, played 75% of his games) |
+| CIN @ IND | Demetrius Knight Jr. (CIN) | LB | 7.54 | 6.67 | 8 | 0.98 | 1.04 | **7.2** | 77% | 77% | 72% | 56% | 46% | 0% |  |
+| CAR @ PIT | Patrick Queen (PIT) | LB | 7.5 | 7.33 | 7.5 | 0.97 | 1.07 | **7.2** | 68% | 58% | 48% | 48% | 44% | 21% |  |
+| SF @ KC | Dre Greenlaw (SF) | LB | 7.5 | 6 | 8 | 0.99 | 1.05 | **7.2** | 66% | 66% | 66% | 55% | 49% | 8% |  |
+| HOU @ PHI | Reed Blankenship (HOU) | S | 7 | 7.33 | 7 | 1 | 0.97 | **7.1** | 72% | 66% | 49% | 49% | 38% | 0% | Azeez Al-Shaair (LB 9.71, played 42% of his games); Henry To'oTo'o (LB 6.5, played 67% of his games) |
+| NYG @ DET | Micah McFadden (NYG) | LB | 7 | 8.67 | 9 | 1.08 | 0.96 | **7.1** | 59% | 59% | 59% | 59% | 53% | 18% | Tremaine Edmunds (LB 8.33, played 27% of his games) |
+| ARI @ NO | Kaden Elliss (NO) Q | LB | 7.27 | 4.33 | 6 | 1.09 | 0.97 | **7** | 71% | 65% | 59% | 34% | 34% | 27% |  |
+| CLE @ BAL | Kyle Hamilton (BAL) Q | S | 7.29 | 8 | 7 | 1.06 | 0.99 | **7** | 72% | 68% | 63% | 58% | 34% | 0% |  |
+| ARI @ NO | Pete Werner (NO) Q | LB | 7.17 | 5.33 | 6.5 | 1.09 | 0.97 | **6.9** | 72% | 66% | 49% | 44% | 38% | 17% |  |
+| NE @ NYJ | Minkah Fitzpatrick (NYJ) | S | 7.18 | 6 | 8 | 0.87 | 1.05 | **6.9** | 65% | 65% | 53% | 47% | 47% | 9% |  |
+| LAR @ SEA | Nate Landman (LAR) | LB | 7.08 | 6.67 | 7 | 1.06 | 0.98 | **6.8** | 67% | 67% | 52% | 52% | 41% | 0% |  |
+| ARI @ NO | Jack Gibbens (ARI) | LB | 7.14 | 8 | 7 | 1.01 | 0.97 | **6.8** | 68% | 58% | 58% | 53% | 39% | 7% |  |
+| ARI @ NO | Mack Wilson Sr. (ARI) | LB | 7.07 | 6.67 | 7 | 1.01 | 0.97 | **6.8** | 72% | 72% | 68% | 53% | 39% | 0% |  |
+| HOU @ PHI | Jake Hansen (HOU) | LB | 5.18 | 6 | 5 | 0.86 | 0.96 | **6.7** | 47% | 47% | 34% | 28% | 22% | 9% | Azeez Al-Shaair (LB 9.71, played 64% of his games); Henry To'oTo'o (LB 6.5, played 64% of his games) |
+| CAR @ PIT | Devin Lloyd (CAR) Q | LB | 7 | 5.67 | 7.5 | 0.97 | 1.05 | **6.7** | 72% | 55% | 55% | 49% | 44% | 25% |  |
+| GB @ CHI | Dillon Thieneman (CHI) Q | S | 6.93 | 8.67 | 7 | 0.92 | 0.99 | **6.6** | 72% | 72% | 58% | 53% | 29% | 21% |  |
+| CLE @ BAL | Trenton Simpson (BAL) | LB | 6.86 | 7 | 7 | 1 | 0.98 | **6.6** | 77% | 68% | 68% | 48% | 34% | 14% |  |
+| JAX @ DAL | Caleb Downs (DAL) | S | 6.86 | 7.67 | 7 | 0.8 | 0.98 | **6.6** | 68% | 53% | 48% | 48% | 34% | 14% |  |
+| LAR @ SEA | Quentin Lake (LAR) | S | 6.79 | 8.67 | 7 | 0.98 | 0.98 | **6.5** | 72% | 63% | 63% | 48% | 24% | 7% |  |
+| LAC @ MIA | Daiyan Henley (LAC) Q | LB | 6.78 | 8.67 | 6 | 0.82 | 1.06 | **6.5** | 70% | 62% | 48% | 39% | 39% | 11% |  |
+| TEN @ LV | Cedric Gray (TEN) | LB | 6.77 | 8.33 | 7 | 1.09 | 1 | **6.5** | 72% | 67% | 56% | 52% | 35% | 8% |  |
+| BUF @ DEN | Terrel Bernard (BUF) | LB | 6.71 | 7 | 6.5 | 0.98 | 0.98 | **6.4** | 72% | 68% | 58% | 44% | 29% | 0% |  |
+| BUF @ DEN | Dorian Williams (BUF) | LB | 6.69 | 7.33 | 7 | 0.98 | 0.98 | **6.4** | 67% | 62% | 56% | 52% | 41% | 8% |  |
+| TEN @ LV | Kevin Winston Jr. (TEN) | S | 6.67 | 4.33 | 6 | 1.02 | 1 | **6.4** | 77% | 55% | 44% | 44% | 32% | 0% |  |
+| HOU @ PHI | M.J. Stewart (HOU) | S | 6 | 5.33 | 4 | 1 | 0.97 | **6.3** | 44% | 44% | 32% | 32% | 32% | 33% | Azeez Al-Shaair (LB 9.71, played 50% of his games); Henry To'oTo'o (LB 6.5, played 100% of his games) |
+| NE @ NYJ | Robert Spillane (NE) | LB | 6.57 | 9.33 | 6 | 1.08 | 1.06 | **6.3** | 77% | 68% | 53% | 39% | 29% | 7% |  |
+| TEN @ LV | Tony Adams (TEN) ↑role | S | 4.82 | 4 | 4 | 1.02 | 1 | **6.3** | 47% | 40% | 40% | 28% | 22% | 9% |  |
+| BUF @ DEN | Brandon Jones (DEN) | S | 6.5 | 6.33 | 5 | 1.11 | 0.98 | **6.2** | 72% | 55% | 38% | 38% | 38% | 0% |  |
+| TB @ ATL | Tykee Smith (TB) | S | 6.5 | 8.67 | 6.5 | 1.07 | 1 | **6.2** | 72% | 63% | 53% | 44% | 29% | 7% |  |
+| NE @ NYJ | Demario Davis (NYJ) | LB | 6.5 | 5.67 | 6.5 | 1.04 | 1.05 | **6.2** | 72% | 63% | 53% | 44% | 29% | 21% |  |
+| TEN @ LV | Jeremy Chinn (LV) Q | S | 6.5 | 4 | 7 | 1.01 | 1 | **6.2** | 72% | 63% | 53% | 53% | 29% | 7% |  |
 
 ## Priced defensive offers (0 matched)
 
@@ -85,42 +85,42 @@ No saved defensive boards for this week yet. Capture: `npm run props:dkp:defense
 
 ## Offenses: tackle environment they create
 
-League avg offensive plays 62.2. Group factors vs. league.
+League avg offensive plays 62.1. Group factors vs. league.
 
 | Offense | G | Plays | Plays× | Rush share | LB× | S× | CB× | EDGE× | DL× |
 |---|---|---|---|---|---|---|---|---|---|
-| CHI | 9 | 70.6 | 1.13 | 49% | 1.09 | 1.28 | 1.15 | null | 1.17 |
-| ARI | 9 | 67.6 | 1.09 | 39% | 1.15 | 1.02 | 1.18 | null | 0.95 |
-| LAR | 9 | 67.1 | 1.08 | 41% | 1.12 | 1.06 | 1.13 | null | 0.81 |
-| NO | 8 | 66.4 | 1.07 | 40% | 1.01 | 0.97 | 1.3 | null | 0.87 |
-| CAR | 8 | 66 | 1.06 | 38% | 0.87 | 1.02 | 1.06 | null | 1.17 |
-| NYG | 8 | 65.9 | 1.06 | 46% | 1.07 | 0.94 | 1.06 | null | 1.15 |
-| DET | 8 | 65.4 | 1.05 | 46% | 1.12 | 1.16 | 1.04 | null | 0.95 |
-| DAL | 9 | 64.8 | 1.04 | 41% | 1.01 | 1.09 | 1.06 | null | 0.99 |
-| IND | 9 | 64.2 | 1.03 | 45% | 0.95 | 1.11 | 0.96 | null | 1.12 |
-| BUF | 8 | 64.3 | 1.03 | 53% | 1.16 | 1.14 | 0.89 | null | 0.89 |
-| PIT | 8 | 63.3 | 1.02 | 40% | 0.93 | 1.14 | 1.07 | null | 0.99 |
-| SEA | 9 | 62.8 | 1.01 | 47% | 1.06 | 1.05 | 0.95 | null | 0.97 |
-| HOU | 8 | 62 | 1 | 41% | 0.98 | 0.97 | 0.95 | null | 1 |
-| TB | 9 | 62.3 | 1 | 55% | 1.08 | 0.89 | 1.13 | null | 1.11 |
-| LAC | 8 | 62.3 | 1 | 48% | 1.06 | 0.93 | 1.02 | null | 0.91 |
-| GB | 9 | 62.2 | 1 | 37% | 0.76 | 0.88 | 1.1 | null | 0.85 |
-| WSH | 8 | 62 | 1 | 44% | 1.08 | 0.77 | 0.88 | null | 1.05 |
-| NE | 9 | 61.9 | 0.99 | 48% | 1.07 | 0.87 | 0.93 | null | 1.11 |
-| CLE | 9 | 61.6 | 0.99 | 45% | 1.02 | 1.06 | 0.86 | null | 1.14 |
-| LV | 9 | 61.9 | 0.99 | 41% | 1.02 | 1.07 | 0.99 | null | 0.93 |
-| KC | 8 | 61.4 | 0.99 | 45% | 1.08 | 1 | 1.14 | null | 0.87 |
-| CIN | 8 | 61 | 0.98 | 37% | 0.96 | 1.08 | 1.03 | null | 0.93 |
-| PHI | 9 | 60.7 | 0.97 | 41% | 0.89 | 1.06 | 0.86 | null | 0.78 |
-| SF | 8 | 59.8 | 0.96 | 50% | 1.13 | 1.13 | 0.84 | null | 0.82 |
-| BAL | 9 | 59.4 | 0.96 | 52% | 0.96 | 1.02 | 0.68 | null | 1.34 |
-| ATL | 9 | 58.9 | 0.95 | 50% | 1 | 1.03 | 0.84 | null | 1.04 |
-| NYJ | 9 | 58.9 | 0.95 | 46% | 0.93 | 1.09 | 1.04 | null | 1.07 |
-| JAX | 8 | 58.8 | 0.94 | 50% | 0.95 | 0.67 | 1.27 | null | 0.84 |
-| DEN | 9 | 57.9 | 0.93 | 44% | 0.93 | 0.74 | 1.05 | null | 0.79 |
-| MIN | 8 | 57.4 | 0.92 | 48% | 0.82 | 0.82 | 0.85 | null | 1.22 |
-| TEN | 8 | 56.3 | 0.9 | 43% | 0.92 | 0.88 | 0.87 | null | 0.92 |
-| MIA | 8 | 56 | 0.9 | 51% | 0.83 | 1.04 | 0.82 | null | 1.22 |
+| CHI | 14 | 67.7 | 1.09 | 48% | 1.03 | 1.17 | 1.02 | null | 1.1 |
+| LAR | 14 | 65.9 | 1.06 | 46% | 1.06 | 1.14 | 1.11 | null | 1.01 |
+| NO | 14 | 65.7 | 1.06 | 41% | 1.01 | 0.91 | 1.3 | null | 0.94 |
+| CAR | 14 | 65.2 | 1.05 | 42% | 0.97 | 1.04 | 1.06 | null | 1.14 |
+| DET | 14 | 64.4 | 1.04 | 48% | 1.08 | 1 | 1.05 | null | 0.98 |
+| TB | 14 | 64.4 | 1.04 | 50% | 1.1 | 1.01 | 1.15 | null | 0.97 |
+| HOU | 14 | 64.1 | 1.03 | 39% | 1.08 | 1.06 | 1.03 | null | 0.92 |
+| ARI | 14 | 63.7 | 1.03 | 42% | 1.09 | 1.01 | 1.1 | null | 0.94 |
+| DAL | 14 | 64.1 | 1.03 | 43% | 0.97 | 1.03 | 1.11 | null | 0.96 |
+| BUF | 14 | 63.5 | 1.02 | 52% | 1.07 | 1.11 | 0.92 | null | 1 |
+| NYG | 14 | 63.1 | 1.02 | 47% | 1.01 | 0.99 | 0.9 | null | 1.09 |
+| IND | 14 | 62.7 | 1.01 | 48% | 0.98 | 1.01 | 0.91 | null | 1.19 |
+| LV | 14 | 62.6 | 1.01 | 43% | 1.09 | 1.02 | 0.98 | null | 0.9 |
+| PIT | 14 | 62.1 | 1 | 42% | 0.97 | 1.08 | 1 | null | 1.06 |
+| KC | 14 | 62 | 1 | 45% | 0.99 | 1.02 | 1.01 | null | 1.01 |
+| NE | 14 | 61.5 | 0.99 | 48% | 1.04 | 0.87 | 0.94 | null | 1.08 |
+| JAX | 14 | 61.6 | 0.99 | 49% | 0.93 | 0.8 | 1.26 | null | 0.96 |
+| CLE | 14 | 61.7 | 0.99 | 46% | 1 | 1.06 | 0.92 | null | 1.15 |
+| CIN | 14 | 61.4 | 0.99 | 38% | 0.99 | 1.04 | 1.05 | null | 0.93 |
+| SF | 14 | 60.8 | 0.98 | 49% | 1.08 | 1.12 | 0.92 | null | 0.86 |
+| LAC | 14 | 60.7 | 0.98 | 48% | 0.97 | 1.01 | 1.03 | null | 0.89 |
+| MIN | 14 | 61.1 | 0.98 | 45% | 0.9 | 0.91 | 0.98 | null | 1.09 |
+| GB | 14 | 60.8 | 0.98 | 39% | 0.84 | 0.92 | 0.97 | null | 0.83 |
+| DEN | 14 | 61 | 0.98 | 44% | 0.98 | 0.75 | 1.07 | null | 0.85 |
+| SEA | 14 | 60.4 | 0.97 | 51% | 1.06 | 0.98 | 0.93 | null | 1.04 |
+| ATL | 14 | 60.4 | 0.97 | 46% | 1 | 1.07 | 0.9 | null | 0.92 |
+| TEN | 14 | 60.4 | 0.97 | 44% | 0.94 | 1.01 | 0.91 | null | 0.98 |
+| NYJ | 14 | 60.5 | 0.97 | 48% | 1.08 | 1.05 | 1.03 | null | 1.02 |
+| WSH | 14 | 60.4 | 0.97 | 47% | 1.01 | 0.88 | 0.88 | null | 1.07 |
+| BAL | 14 | 59.9 | 0.96 | 47% | 0.98 | 1.01 | 0.82 | null | 1.12 |
+| PHI | 14 | 57.7 | 0.93 | 42% | 0.86 | 1 | 0.89 | null | 0.75 |
+| MIA | 14 | 56.7 | 0.91 | 47% | 0.82 | 0.94 | 0.84 | null | 1.25 |
 
 ## Home stat crews: assist crediting
 
@@ -128,90 +128,90 @@ League assist rate 46% of all T+A.
 
 | Home team | Home G | Assist rate | vs league | T+A per game (both teams) |
 |---|---|---|---|---|
-| PIT | 4 | 52% | 1.15 | 137 |
-| MIA | 4 | 52% | 1.14 | 139 |
-| LV | 4 | 51% | 1.12 | 141.8 |
-| KC | 4 | 51% | 1.12 | 146.8 |
-| NYJ | 4 | 51% | 1.11 | 139.5 |
-| SF | 5 | 51% | 1.11 | 136.6 |
-| LAR | 5 | 48% | 1.04 | 141.4 |
-| TEN | 4 | 47% | 1.04 | 136 |
-| CHI | 5 | 47% | 1.04 | 136.8 |
-| ARI | 3 | 47% | 1.04 | 140 |
-| IND | 4 | 47% | 1.03 | 136.8 |
-| HOU | 4 | 47% | 1.03 | 143.5 |
-| BUF | 4 | 47% | 1.03 | 136.8 |
-| ATL | 5 | 46% | 1.01 | 141.2 |
-| TB | 5 | 46% | 1.01 | 139.4 |
-| JAX | 5 | 46% | 1 | 129.8 |
-| NE | 4 | 46% | 1 | 139 |
-| CAR | 4 | 45% | 0.98 | 138 |
-| CLE | 3 | 45% | 0.98 | 137 |
-| WSH | 5 | 45% | 0.98 | 142 |
-| BAL | 4 | 44% | 0.96 | 132 |
-| DAL | 4 | 44% | 0.96 | 144 |
-| DET | 4 | 44% | 0.95 | 143 |
-| NO | 5 | 44% | 0.95 | 141 |
-| SEA | 6 | 43% | 0.94 | 133.3 |
-| LAC | 4 | 43% | 0.94 | 134.5 |
-| DEN | 4 | 43% | 0.94 | 134.3 |
-| MIN | 4 | 43% | 0.93 | 128.8 |
-| PHI | 5 | 41% | 0.91 | 133 |
-| NYG | 4 | 41% | 0.89 | 136.3 |
-| GB | 4 | 38% | 0.84 | 135.8 |
-| CIN | 3 | 34% | 0.75 | 138.7 |
+| PIT | 7 | 51% | 1.12 | 138.1 |
+| NYJ | 6 | 51% | 1.11 | 140.8 |
+| MIA | 6 | 51% | 1.11 | 138 |
+| KC | 6 | 50% | 1.1 | 146.3 |
+| HOU | 7 | 50% | 1.09 | 145.7 |
+| IND | 6 | 49% | 1.07 | 137.7 |
+| SF | 8 | 49% | 1.07 | 135.5 |
+| ARI | 7 | 49% | 1.07 | 141.4 |
+| CLE | 7 | 48% | 1.04 | 137.1 |
+| NE | 6 | 47% | 1.03 | 138 |
+| JAX | 7 | 47% | 1.02 | 134 |
+| WSH | 8 | 47% | 1.02 | 144.1 |
+| CAR | 7 | 46% | 1.01 | 141.7 |
+| LV | 7 | 46% | 1.01 | 137.9 |
+| BUF | 7 | 46% | 1.01 | 135 |
+| ATL | 7 | 46% | 1.01 | 141 |
+| LAR | 8 | 46% | 1 | 137.8 |
+| CHI | 7 | 45% | 0.98 | 133.3 |
+| TEN | 7 | 44% | 0.97 | 136.4 |
+| TB | 8 | 44% | 0.97 | 139.5 |
+| SEA | 8 | 44% | 0.96 | 133.9 |
+| NYG | 8 | 44% | 0.96 | 135.8 |
+| BAL | 6 | 44% | 0.96 | 134 |
+| DEN | 6 | 44% | 0.96 | 133.2 |
+| DAL | 7 | 43% | 0.95 | 143.7 |
+| NO | 7 | 43% | 0.95 | 142.3 |
+| MIN | 7 | 43% | 0.94 | 131.6 |
+| LAC | 7 | 42% | 0.93 | 136 |
+| PHI | 8 | 43% | 0.93 | 133.9 |
+| DET | 8 | 42% | 0.92 | 138.1 |
+| CIN | 6 | 41% | 0.89 | 135.8 |
+| GB | 7 | 40% | 0.87 | 133.1 |
 
 ## Season leaders (avg T+A, 3+ games)
 
 | Player | Team | Pos | G | Avg | Med | L3 | Solo | Ast | Share | T+A/60 opp plays | Log |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Alex Singleton | DEN | LB | 9 | 11.89 | 13 | 13 | 5.67 | 6.22 | 16% | 10.4 | 16, 9, 8, 14, 8, 13, 19, 14, 6 |
-| Nakobe Dean | LV | LB | 9 | 11 | 12 | 14.33 | 5 | 6 | 15% | 10.24 | 6, 9, 12, 5, 12, 12, 12, 12, 19 |
-| Anthony Hill Jr. | TEN | LB | 8 | 10.25 | 9.5 | 11.67 | 4.38 | 5.88 | 13% | 9.29 | 16, 10, 8, 8, 5, 9, 12, 14 |
-| Nick Bolton | KC | LB | 8 | 10 | 11 | 10.67 | 4.88 | 5.13 | 14% | 9.44 | 4, 13, 11, 9, 11, 11, 9, 12 |
-| Carson Schwesinger | CLE | LB | 9 | 9.89 | 10 | 11 | 4.44 | 5.44 | 14% | 9.45 | 10, 10, 6, 9, 8, 13, 8, 10, 15 |
-| Jacob Rodriguez | MIA | LB | 8 | 9.88 | 9 | 7.33 | 4.38 | 5.5 | 14% | 9.79 | 14, 8, 6, 18, 11, 4, 8, 10 |
-| Ernest Jones IV | SEA | LB | 9 | 9.78 | 9 | 9.67 | 4.89 | 4.89 | 15% | 9.9 | 13, 8, 8, 12, 9, 9, 9, 13, 7 |
+| Alex Singleton | DEN | LB | 14 | 11.07 | 12 | 8 | 4.79 | 6.29 | 15% | 10.29 | 16, 9, 8, 14, 8, 13, 19, 14, 6, 11, 13, 6, 13, 5 |
+| Nakobe Dean | LV | LB | 14 | 10.57 | 11 | 9.67 | 5.29 | 5.29 | 16% | 10.02 | 6, 9, 12, 5, 12, 12, 12, 12, 19, 8, 12, 10, 10, 9 |
+| Anthony Hill Jr. | TEN | LB | 13 | 10.15 | 10 | 11 | 4.85 | 5.31 | 14% | 9.68 | 16, 10, 8, 8, 5, 9, 12, 14, 6, 11, 12, 12, 9 |
+| Carson Schwesinger | CLE | LB | 12 | 10 | 10 | 10.33 | 4.75 | 5.25 | 14% | 9.71 | 10, 10, 6, 9, 8, 13, 8, 10, 15, 13, 14, 4 |
+| Josiah Trotter | TB | LB | 13 | 10 | 10 | 10 | 5.31 | 4.69 | 16% | 10.28 | 11, 13, 9, 7, 12, 10, 6, 8, 14, 10, 9, 7, 14 |
+| Nick Bolton | KC | LB | 14 | 9.93 | 11 | 10.33 | 4.86 | 5.07 | 14% | 9.44 | 4, 13, 11, 9, 11, 11, 9, 12, 9, 5, 14, 11, 9, 11 |
 | Azeez Al-Shaair | HOU | LB | 7 | 9.71 | 10 | 8.67 | 3.71 | 6 | 14% | 9.35 | 8, 12, 11, 11, 7, 9, 10 |
-| Fred Warner | SF | LB | 8 | 9.5 | 9 | 8.67 | 4.63 | 4.88 | 14% | 9.09 | 11, 5, 17, 7, 10, 8, 13, 5 |
-| Josiah Trotter | TB | LB | 8 | 9.5 | 9.5 | 8 | 4.63 | 4.88 | 15% | 9.7 | 11, 13, 9, 7, 12, 10, 6, 8 |
-| Blake Cashman | MIN | LB | 8 | 9.5 | 9.5 | 11.33 | 5.13 | 4.38 | 14% | 9.75 | 7, 10, 8, 8, 9, 12, 10, 12 |
-| Jordyn Brooks | MIA | LB | 8 | 9.38 | 9.5 | 10.67 | 4 | 5.38 | 13% | 9.55 | 9, 3, 10, 13, 8, 9, 11, 12 |
-| Minkah Fitzpatrick | NYJ | S | 6 | 8.83 | 8.5 | 9 | 4.33 | 4.5 | 11% | 7.6 | 16, 5, 5, 10, 9, 8 |
-| Payton Wilson | PIT | LB | 8 | 8.63 | 8.5 | 8.33 | 4.5 | 4.13 | 12% | 8.4 | 13, 6, 6, 9, 10, 11, 6, 8 |
-| Jamien Sherwood | NYJ | LB | 9 | 8.56 | 8 | 10.33 | 4.11 | 4.44 | 12% | 7.95 | 4, 6, 8, 13, 4, 11, 8, 14, 9 |
-| Kevin Winston Jr. | TEN | S | 6 | 8.5 | 8 | 9.67 | 4.5 | 4 | 11% | 7.8 | 10, 8, 4, 7, 14, 8 |
-| Barrett Carter | CIN | LB | 8 | 8.5 | 8.5 | 9 | 3.5 | 5 | 12% | 8.47 | 8, 5, 6, 11, 11, 9, 8, 10 |
-| Arvell Reese | NYG | LB | 8 | 8.5 | 8 | 8.33 | 6.13 | 2.38 | 13% | 8.5 | 5, 7, 13, 9, 9, 6, 7, 12 |
-| Dane Belton | NYJ | S | 9 | 8.44 | 8 | 9.67 | 4.44 | 4 | 12% | 7.78 | 3, 6, 7, 14, 8, 9, 9, 12, 8 |
-| Evan Williams | GB | S | 9 | 8.44 | 9 | 8 | 5.33 | 3.11 | 12% | 7.62 | 7, 10, 10, 7, 12, 6, 9, 10, 5 |
-| Sonny Styles | WSH | LB | 8 | 8.38 | 8 | 11.33 | 4 | 4.38 | 12% | 7.48 | 4, 3, 5, 8, 13, 13, 8, 13 |
+| Jacob Rodriguez | MIA | LB | 14 | 9.71 | 10 | 11 | 4.79 | 4.93 | 14% | 9.31 | 14, 8, 6, 18, 11, 4, 8, 10, 1, 13, 10, 11, 8, 14 |
+| Blake Cashman | MIN | LB | 11 | 9.36 | 9 | 9 | 5 | 4.36 | 14% | 9.73 | 7, 10, 8, 8, 9, 12, 10, 12, 9, 8, 10 |
+| Sonny Styles | WSH | LB | 14 | 9.29 | 8 | 13.67 | 4.21 | 5.07 | 12% | 8.17 | 4, 3, 5, 8, 13, 13, 8, 13, 13, 5, 4, 13, 8, 20 |
+| Ernest Jones IV | SEA | LB | 14 | 9.21 | 9 | 7 | 4.5 | 4.71 | 14% | 9.3 | 13, 8, 8, 12, 9, 9, 9, 13, 7, 10, 10, 7, 8, 6 |
+| Payton Wilson | PIT | LB | 14 | 9.21 | 8.5 | 10 | 4.57 | 4.64 | 13% | 8.91 | 13, 6, 6, 9, 10, 11, 6, 8, 19, 3, 8, 12, 7, 11 |
+| Jordyn Brooks | MIA | LB | 14 | 8.86 | 9 | 8.67 | 4.07 | 4.79 | 13% | 8.77 | 9, 3, 10, 13, 8, 9, 11, 12, 9, 8, 6, 8, 9, 9 |
+| Jeremiah Trotter Jr. | PHI | LB | 11 | 8.64 | 10 | 10.33 | 5.55 | 3.09 | 13% | 7.96 | 2, 2, 15, 6, 5, 10, 11, 13, 12, 3, 16 |
+| Fred Warner | SF | LB | 14 | 8.57 | 8 | 5.33 | 4.14 | 4.43 | 12% | 8.16 | 11, 5, 17, 7, 10, 8, 13, 5, 11, 8, 9, 6, 7, 3 |
+| Arvell Reese | NYG | LB | 14 | 8.57 | 7.5 | 8.33 | 4.93 | 3.64 | 13% | 8.55 | 5, 7, 13, 9, 9, 6, 7, 12, 13, 7, 7, 8, 10, 7 |
+| Drue Tranquill | KC | LB | 14 | 8.57 | 8 | 9.67 | 4.43 | 4.14 | 12% | 8.3 | 7, 8, 7, 7, 7, 12, 5, 13, 9, 8, 8, 11, 11, 7 |
+| Jamien Sherwood | NYJ | LB | 14 | 8.43 | 8.5 | 7.33 | 3.93 | 4.5 | 12% | 8.04 | 4, 6, 8, 13, 4, 11, 8, 14, 9, 9, 10, 5, 6, 11 |
 | Tremaine Edmunds | NYG | LB | 6 | 8.33 | 9 | 9 | 5.33 | 3 | 13% | 8.38 | 8, 5, 10, 9, 9, 9 |
-| Nate Landman | LAR | LB | 8 | 8.25 | 8 | 8.33 | 4.63 | 3.63 | 12% | 8.26 | 8, 7, 3, 10, 13, 10, 8, 7 |
-| Drue Tranquill | KC | LB | 8 | 8.25 | 7 | 10 | 4.13 | 4.13 | 11% | 7.91 | 7, 8, 7, 7, 7, 12, 5, 13 |
-| Roquan Smith | BAL | LB | 9 | 8.22 | 8 | 9 | 3.56 | 4.67 | 13% | 8.1 | 11, 8, 9, 6, 8, 5, 8, 11, 8 |
-| Kaden Elliss | NO | LB | 5 | 8.2 | 9 | 8.67 | 4.6 | 3.6 | 11% | 7.51 | 9, 6, 9, 6, 11 |
-| Frankie Luvu | WSH | LB | 6 | 8.17 | 8 | 10.33 | 3.33 | 4.83 | 11% | 7.15 | 4, 5, 9, 8, 8, 15 |
-| Dre Greenlaw | SF | LB | 7 | 8.14 | 8 | 7.67 | 3.86 | 4.29 | 12% | 8.1 | 6, 8, 8, 12, 3, 12, 8 |
+| Jihaad Campbell | PHI | LB | 12 | 8.17 | 9 | 11.33 | 4.08 | 4.08 | 11% | 7.37 | 9, 10, 9, 9, 5, 5, 2, 7, 8, 12, 13, 9 |
 | Jack Campbell | DET | LB | 7 | 8.14 | 7 | 8.33 | 4.14 | 4 | 12% | 7.13 | 7, 6, 6, 13, 11, 11, 3 |
 | Akeem Davis-Gaither | IND | LB | 8 | 8.13 | 7.5 | 7 | 4.13 | 4 | 12% | 8.41 | 8, 14, 7, 8, 7, 9, 7, 5 |
-| Pete Werner | NO | LB | 8 | 8.13 | 9 | 10 | 3.63 | 4.5 | 11% | 7.46 | 7, 11, 3, 4, 10, 11, 8, 11 |
 | Zack Baun | PHI | LB | 8 | 8.13 | 8 | 7.67 | 4.25 | 3.88 | 12% | 7.51 | 12, 4, 9, 11, 6, 9, 7, 7 |
-| Quay Walker | LV | LB | 9 | 8 | 8 | 10.67 | 3.11 | 4.89 | 11% | 7.56 | 6, 10, 8, 6, 4, 6, 12, 9, 11 |
-| Demetrius Knight Jr. | CIN | LB | 8 | 7.88 | 8 | 7 | 3.88 | 4 | 11% | 7.63 | 7, 12, 9, 6, 8, 8, 5, 8 |
-| Devin Lloyd | CAR | LB | 7 | 7.71 | 8 | 6.33 | 4.57 | 3.14 | 11% | 6.96 | 13, 9, 9, 4, 4, 7, 8 |
-| Patrick Queen | PIT | LB | 8 | 7.5 | 7.5 | 8.33 | 2.5 | 5 | 10% | 7.47 | 8, 2, 13, 5, 7, 3, 10, 12 |
-| Reed Blankenship | HOU | S | 6 | 7.5 | 7.5 | 8 | 4.17 | 3.33 | 11% | 7.08 | 7, 5, 9, 11, 8, 5 |
+| Roquan Smith | BAL | LB | 14 | 8.07 | 8 | 7.33 | 3.07 | 5 | 11% | 7.65 | 11, 8, 9, 6, 8, 5, 8, 11, 8, 8, 9, 9, 4, 9 |
+| Christian Elliss | NE | LB | 14 | 8 | 8 | 10 | 4 | 4 | 12% | 7.76 | 4, 12, 3, 6, 7, 6, 13, 9, 5, 10, 7, 12, 9, 9 |
+| Frankie Luvu | WSH | LB | 12 | 8 | 7.5 | 8 | 3.08 | 4.92 | 11% | 7.1 | 4, 5, 9, 8, 8, 15, 6, 12, 5, 5, 7, 12 |
+| Evan Williams | GB | S | 14 | 7.93 | 8.5 | 6 | 4.86 | 3.07 | 11% | 7.21 | 7, 10, 10, 7, 12, 6, 9, 10, 5, 8, 9, 11, 5, 2 |
+| Dane Belton | NYJ | S | 14 | 7.86 | 7.5 | 7.33 | 3.57 | 4.29 | 11% | 7.39 | 3, 6, 7, 14, 8, 9, 9, 12, 8, 6, 6, 7, 7, 8 |
+| Barrett Carter | CIN | LB | 14 | 7.86 | 8 | 7 | 3.29 | 4.57 | 12% | 7.78 | 8, 5, 6, 11, 11, 9, 8, 10, 6, 10, 5, 7, 6, 8 |
+| Quay Walker | LV | LB | 14 | 7.79 | 7.5 | 6 | 3.36 | 4.43 | 11% | 7.43 | 6, 10, 8, 6, 4, 6, 12, 9, 11, 8, 11, 7, 4, 7 |
+| Jeremy Reaves | WSH | S | 14 | 7.71 | 7 | 11.33 | 4.36 | 3.36 | 10% | 6.96 | 5, 7, 7, 8, 7, 6, 7, 6, 9, 7, 5, 13, 13, 8 |
+| Foyesade Oluokun | JAX | LB | 14 | 7.57 | 7 | 7.33 | 4.43 | 3.14 | 12% | 7.63 | 4, 7, 6, 7, 10, 8, 9, 7, 10, 9, 7, 7, 8, 7 |
+| Andrew Wingard | ARI | S | 7 | 7.57 | 8 | 10 | 3.57 | 4 | 10% | 7.34 | 4, 8, 10, 1, 7, 12, 11 |
+| Demetrius Knight Jr. | CIN | LB | 13 | 7.54 | 8 | 6.67 | 3.69 | 3.85 | 11% | 7.27 | 7, 12, 9, 6, 8, 8, 5, 8, 8, 7, 6, 6, 8 |
+| Dre Greenlaw | SF | LB | 12 | 7.5 | 8 | 6 | 3.58 | 3.92 | 11% | 7.35 | 6, 8, 8, 12, 3, 12, 8, 8, 7, 9, 3, 6 |
+| Patrick Queen | PIT | LB | 14 | 7.5 | 7.5 | 7.33 | 3 | 4.5 | 11% | 7.36 | 8, 2, 13, 5, 7, 3, 10, 12, 14, 4, 5, 4, 9, 9 |
 | Edgerrin Cooper | GB | LB | 4 | 7.5 | 7.5 | 7.67 | 4.5 | 3 | 10% | 6.96 | 7, 8, 6, 9 |
-| Amani Hooker | TEN | S | 7 | 7.43 | 6 | 8 | 4.71 | 2.71 | 10% | 6.62 | 10, 6, 6, 6, 13, 5, 6 |
-| Jeremiah Trotter Jr. | PHI | LB | 7 | 7.29 | 6 | 8.67 | 4.57 | 2.71 | 11% | 6.59 | 2, 2, 15, 6, 5, 10, 11 |
-| Foyesade Oluokun | JAX | LB | 8 | 7.25 | 7 | 8 | 4.63 | 2.63 | 11% | 7.38 | 4, 7, 6, 7, 10, 8, 9, 7 |
-| Joshua Metellus | MIN | S | 8 | 7.25 | 7 | 9.33 | 3.63 | 3.63 | 11% | 7.22 | 4, 7, 9, 5, 5, 7, 13, 8 |
-| Christian Elliss | NE | LB | 9 | 7.22 | 6 | 9 | 3.78 | 3.44 | 11% | 7.14 | 4, 12, 3, 6, 7, 6, 13, 9, 5 |
-| Jeremy Chinn | LV | S | 9 | 7.22 | 7 | 8.67 | 4.89 | 2.33 | 10% | 6.81 | 5, 4, 8, 5, 7, 10, 7, 10, 9 |
-| Terrel Bernard | BUF | LB | 8 | 7.13 | 6.5 | 7 | 3.63 | 3.5 | 11% | 6.82 | 12, 5, 5, 7, 7, 9, 6, 6 |
-| Jack Gibbens | ARI | LB | 9 | 7.11 | 7 | 7.33 | 2.89 | 4.22 | 11% | 7.18 | 7, 9, 8, 8, 3, 7, 7, 11, 4 |
-| Quentin Lake | LAR | S | 9 | 7 | 7 | 7 | 4.11 | 2.89 | 10% | 6.94 | 10, 7, 6, 6, 6, 7, 7, 7, 7 |
-| Bobby Okereke | CAR | LB | 7 | 7 | 7 | 7.67 | 4.43 | 2.57 | 11% | 6.51 | 6, 9, 4, 7, 8, 10, 5 |
-| Andrew Wingard | ARI | S | 6 | 7 | 7.5 | 6.67 | 3.33 | 3.67 | 10% | 7.08 | 4, 8, 10, 1, 7, 12 |
-| Derwin James Jr. | LAC | S | 3 | 7 | 7 | 7 | 4 | 3 | 10% | 6.38 | 10, 7, 4 |
+| Kyle Hamilton | BAL | S | 14 | 7.29 | 7 | 8 | 4.86 | 2.43 | 10% | 6.79 | 5, 13, 8, 7, 6, 7, 4, 7, 3, 10, 8, 7, 10, 7 |
+| Kaden Elliss | NO | LB | 11 | 7.27 | 6 | 4.33 | 3.55 | 3.73 | 10% | 6.8 | 9, 6, 9, 6, 11, 15, 5, 6, 4, 6, 3 |
+| Minkah Fitzpatrick | NYJ | S | 11 | 7.18 | 8 | 6 | 3.64 | 3.55 | 9% | 6.42 | 16, 5, 5, 10, 9, 8, 2, 6, 8, 2, 8 |
+| Pete Werner | NO | LB | 12 | 7.17 | 6.5 | 5.33 | 3.08 | 4.08 | 10% | 6.64 | 7, 11, 3, 4, 10, 11, 8, 11, 5, 5, 5, 6 |
+| Jack Gibbens | ARI | LB | 14 | 7.14 | 7 | 8 | 3.21 | 3.93 | 10% | 6.99 | 7, 9, 8, 8, 3, 7, 7, 11, 4, 2, 10, 4, 6, 14 |
+| Nate Landman | LAR | LB | 13 | 7.08 | 7 | 6.67 | 4 | 3.08 | 11% | 7.28 | 8, 7, 3, 10, 13, 10, 8, 7, 1, 5, 5, 10, 5 |
+| Mack Wilson Sr. | ARI | LB | 14 | 7.07 | 7 | 6.67 | 3.29 | 3.79 | 10% | 6.85 | 6, 9, 6, 7, 7, 9, 3, 8, 6, 10, 8, 5, 7, 8 |
+| Budda Baker | ARI | S | 14 | 7.07 | 6 | 8.33 | 3.21 | 3.86 | 10% | 6.77 | 5, 11, 4, 5, 11, 6, 2, 7, 11, 6, 6, 11, 3, 11 |
+| Reed Blankenship | HOU | S | 12 | 7 | 7 | 7.33 | 3.83 | 3.17 | 10% | 6.86 | 7, 5, 9, 11, 8, 5, 2, 4, 11, 5, 10, 7 |
+| Devin Lloyd | CAR | LB | 12 | 7 | 7.5 | 5.67 | 4 | 3 | 10% | 6.36 | 13, 9, 9, 4, 4, 7, 8, 9, 4, 6, 8, 3 |
+| Quincy Williams | CLE | LB | 14 | 7 | 6.5 | 7.67 | 4.07 | 2.93 | 10% | 6.65 | 4, 6, 9, 4, 11, 6, 10, 5, 7, 9, 4, 13, 1, 9 |
+| Micah McFadden | NYG | LB | 11 | 7 | 9 | 8.67 | 3.82 | 3.18 | 10% | 6.99 | 1, 2, 1, 10, 9, 10, 7, 11, 9, 8, 9 |
+| Dillon Thieneman | CHI | S | 14 | 6.93 | 7 | 8.67 | 4 | 2.93 | 11% | 7.36 | 10, 7, 6, 7, 7, 2, 8, 5, 5, 7, 7, 10, 11, 5 |

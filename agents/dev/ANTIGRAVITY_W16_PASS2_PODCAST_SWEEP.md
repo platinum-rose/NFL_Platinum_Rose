@@ -11,6 +11,8 @@ STAGE 1 (run as soon as you get this, before Thu 12/24 3:00 PM PT; HOU@PHI kicks
   - https://www.youtube.com/watch?v=_Xm_dnmnEJQ  BettingPros, "NFL Christmas Bets & Players Props Picks: Predictions For Every Game Thursday, Friday & Saturday"
   - https://www.youtube.com/watch?v=hLu917SW53o  Ross Tucker, "NFL Week 16 Picks: Bills-Broncos, a Browns Upset & Every Final Score" (predicted scores without a bet = leans)
   Report HOU@PHI, then GB@CHI, BUF@DEN, LAR@SEA picks first. Run the A4 digest WITHOUT --final.
+STAGE 1 IS DONE (12/23). RUN STAGE 2 ONLY. STAGE 2 EPISODES found 12/24 12:20 PM PT, extract these first, then run A1 for newer ones: 7twezYWn_mA (Sharp or Square), 0gYpfe3H9uU (Even Money props), QFFdfI5hDZA (Daily Juice, Sunday plays), CB48Anzqpq8 (Warren Sharp Christmas), 54Iv5AzIUXw (Daily Juice live, skipped in Pass 1), AYxL7LolNLY (The Favorites, NO captions: local Parakeet ASR).
+  STATUS 12/24: Lawrence (JAX) CLEARED and starts; Singleton (DEN), Adams (LAR), Kyler Gordon (CHI) OUT. Flag picks recorded before those.
 STAGE 2 (Thu evening or Fri 12/25). Focus: the Sat 12/26 - Mon 12/28 games: CIN @ IND Sat 13:30 and WAS @ MIN Sat 17:00 PT FIRST, then Sunday and
   MNF NYG @ DET. Also futures and survivor. In A4 pass --final with every game already final, comma-separated (e.g. HOU@PHI,GB@CHI,BUF@DEN,LAR@SEA).
 TNF: HOU @ PHI Thu 12/24 17:15 PT. Byes: none. 16 games this week.

@@ -1,0 +1,80 @@
+{
+ "game": "SF@KC",
+ "pass": "sides",
+ "generated_at": "2026-12-25T09:20:24Z",
+ "recommendations": [
+  {
+   "market": "spread",
+   "selection": "KC +3",
+   "line": 3,
+   "price": -106,
+   "tier": "LEAN",
+   "basis": "model",
+   "fair_line": "SF -2.4",
+   "edge_pts": 0.6,
+   "edge_prob": -0.0082,
+   "playable_to": "KC +3 only; no lean at +2.5",
+   "model_prob_raw": 0.5172,
+   "model_prob": 0.5064,
+   "reasons": [
+    "Fair line SF -2.4, so KC +3 is worth 0.6 points. The model does not adjust for the rest gap.",
+    "Opened SF -2.5 and 48.5. Now SF -3 and 47: the total has dropped a point and a half."
+   ],
+   "counter_case": "San Francisco has won seven straight and has four extra days of rest. Kansas City scored 20 or fewer in four of its last five, and only beat Arizona and the Rams in that stretch.",
+   "book": "Bookmaker",
+   "captured_at": "2026-12-25T05:21:41.951Z",
+   "straight_up_winner": "SF",
+   "pool_confidence": 9,
+   "standalone_preferred": false,
+   "parlay_leg_ok": "y"
+  },
+  {
+   "market": "total",
+   "selection": "Under 47",
+   "line": 47,
+   "price": -109,
+   "tier": "PASS",
+   "basis": "model",
+   "fair_line": 46.7,
+   "edge_pts": 0.3,
+   "model_prob_raw": 0.5022,
+   "model_prob": 0.5022,
+   "playable_to": "Under 47 only",
+   "reasons": [
+    "The fair total is 46.7. Gusty conditions and a top-five Kansas City defense support the Under, but sustained wind is just below our threshold."
+   ],
+   "counter_case": "A model total is not a reason to bet on its own.",
+   "book": "Bookmaker",
+   "captured_at": "2026-12-25T05:21:41.951Z",
+   "straight_up_winner": "SF",
+   "pool_confidence": 9,
+   "standalone_preferred": false,
+   "parlay_leg_ok": "y"
+  },
+  {
+   "market": "moneyline",
+   "selection": "SF ML",
+   "price": -166,
+   "tier": "PASS",
+   "basis": "model",
+   "model_prob_raw": 0.5859,
+   "model_prob": 0.5953,
+   "edge_prob": -0.0288,
+   "reasons": [
+    "No price edge on the moneyline"
+   ],
+   "counter_case": "",
+   "book": "Bookmaker",
+   "captured_at": "2026-12-25T05:21:41.951Z",
+   "straight_up_winner": "SF",
+   "pool_confidence": 9,
+   "standalone_preferred": false,
+   "parlay_leg_ok": "y"
+  }
+ ],
+ "delta_checklist": [
+  "Mike Evans and Creed Humphrey status",
+  "Sustained wind above 15 km/h moves the Under toward a play",
+  "KC +3 only; no lean at +2.5"
+ ]
+}

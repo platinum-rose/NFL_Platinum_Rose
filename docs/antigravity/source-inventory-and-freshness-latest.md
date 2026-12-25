@@ -130,3 +130,41 @@ Structured local pass:
 - `docs/antigravity/bettingpros-latest-nfl-ingest-2026-08-28.md`
 
 Disposition: `research_intel_only_no_promotion`. These are source-grounded recommendation candidates for human review against current placeable lines; they are not official picks and did not mutate bankroll, portfolio, odds caches, Supabase, or structured recommendation production artifacts.
+
+---
+
+## 3. CFB Bowl & CFP Intelligence Corpus (2026-12-18 Sweep — Isolated from NFL Corpus)
+
+> **Updated:** 2026-12-17 21:20 PT
+> **Corpus Root:** `data/podcasts-cfb/` (strictly separate from `data/podcasts/` NFL corpus and `actionable_betting_recommendations_2026.json`)
+> **Intel Report:** `reports/cfb-bowls/antigravity-cfb-intel-20261218.md`
+> **Disposition:** `research_intel_only_no_promotion` (Rule S6 context only; zero card, proposal, STATE, ledger, bankroll, odds-cache, or Supabase mutations).
+
+### A. Processed CFB Podcast Episodes (6 of 7)
+
+| Show | Episode | Published | Method | Transcript Path | Status |
+|---|---|---|---|---|---|
+| Big Bets On Campus (Action Network) | 2026 Bowl Season Betting Preview \| Part 2 | 2026-12-17 | Publisher VTT (Omny, free) | `data/podcasts-cfb/big-bets-on-campus/2026-12-17-2026-bowl-season-betting-preview-part-2.txt` | Processed & extracted |
+| Big Bets On Campus (Action Network) | 2026 Bowl Season Betting Preview \| Part 1 | 2026-12-10 | Publisher VTT (Omny, free) | `data/podcasts-cfb/big-bets-on-campus/2026-12-10-2026-bowl-season-betting-preview-part-1.txt` | Processed & extracted |
+| Big Bets On Campus (Action Network) | CFP Bracket Reaction & Conference Championship Weekend Recap | 2026-12-06 | Publisher VTT (Omny, free) | `data/podcasts-cfb/big-bets-on-campus/2026-12-06-cfp-bracket-reaction-conference-championship-weekend-recap.txt` | Processed & extracted |
+| The College Football Experience (SGPN) | CFP Playoff Rd 1 & Bowl Game Preview & Picks (Ep. 3219) | 2026-12-17 | Local GPU Parakeet v2 (`--no-diar`, free) | `data/podcasts-cfb/college-football-experience/2026-12-17-cfp-playoff-rd-1-bowl-game-preview-picks-ep-3219.txt` | Processed & extracted |
+| The College Football Experience (SGPN) | FCS Army vs Navy & Playoffs Reaction Show (Ep. 3218) | 2026-12-15 | Local GPU Parakeet v2 (`--no-diar`, free) | `data/podcasts-cfb/college-football-experience/2026-12-15-fcs-army-vs-navy-playoffs-reaction-show-ep-3218.txt` | Processed & scanned |
+| The College Football Experience (SGPN) | FCS Army vs Navy & Playoffs Preview & Picks (Ep. 3217) | 2026-12-11 | Local GPU Parakeet v2 (`--no-diar`, free) | `data/podcasts-cfb/college-football-experience/2026-12-11-fcs-army-vs-navy-playoffs-preview-picks-ep-3217.txt` | Processed & scanned |
+
+### B. Processed CFB Articles & Trackers (12/06–12/17)
+
+| Source | Coverage | Method | Status |
+|---|---|---|---|
+| Sports Betting Dime (SBD) 2026 Bowl Opt-Out Tracker | All 47 bowl/CFP games (opt-outs, portal, QB/injury status) | Live HTTP fetch (free) on 2026-12-17 ~21:00 PT | Processed & extracted |
+| Action Network (Collin Wilson et al.) | CFP R1 & early bowl picks/previews (Boca, Gasparilla, Myrtle Beach, Potato, Independence, Puerto Rico, Cure, New Orleans, Armed Forces) | Web search synthesis (12/06–12/17) | Processed & extracted |
+| VSiN (Adam Burke, Dave Tuley) | CFP R1 previews & Bowl Betting Guide (Iowa-Tennessee, Boise-Texas, Texas Tech-Miami) | Web search synthesis (12/17) | Processed & extracted |
+| BettingPros NCAAF | Early bowl previews & CFP R1 matchup context | Web search synthesis (12/17) | Processed & extracted |
+| Breaking QB / Eligibility / Opt-Out Reports | AP / Front Office Sports / Fox Sports (Castellanos TRO 12/17), Fox 13 Seattle (Demond Williams 2027 return), 247Sports (Brad Jackson, UVA/NW), HottyToddy/SI (USC/Ole Miss), SicEm365/Covers (Baylor/Missouri/Memphis/LaTech) | Web search synthesis (12/17) | Processed & extracted |
+
+### C. Skipped / Unprocessed CFB Sources & Gaps
+
+| Source | Gap / Disposition | Reason |
+|---|---|---|
+| The College Football Experience (SGPN) — Ep. 3216 (2026-12-07): *CFP Reaction Show & More* | `discovered_not_transcribed` (skipped) | Upstream Podtrac/Simplecast MP3 URL returned an 80-byte invalid payload (`ffmpeg` unable to decode); low impact as 12/07 reaction is superseded by Ep. 3219 (12/17). |
+| Sports Gambling Podcast (main feed), VSiN college podcast RSS, Action Network YouTube bowl/CFP live streams | `not_discovered` (not in `config/cfb-podcast-sources.json`) | Step 1 sweep only configured `big-bets-on-campus` and `college-football-experience`; VSiN and Action Network written coverage was captured via Step 3 web articles. Add RSS/YouTube IDs to `config/cfb-podcast-sources.json` before the 12/20 re-run if audio pulls are desired. |
+| Bowls #19–#47 expert podcast picks | `stale_needs_refresh` (upcoming) | BBOC Part 3 (due Monday 12/21) and next TCFE bowl episode have not aired yet; re-run sweep before 12/20, 12/25, 12/28, and 12/31 lock windows. |

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-critters-container>
+<head>
+  <meta charset="utf-8">
+  <title>BookMaker.eu â Sportsbook, Casino, Racebook</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bet online with BookMaker EU and explore live sports odds, pre-match markets, in-play betting, and competitive lines across your favorite sports.">
+  <link rel="icon" type="image/x-icon" href="assets/multimedia/image/favicon.ico">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <style>
+    html {
+      scrollbar-gutter: stable;
+    }
+    body.app-loading {
+      background: #2b2b2b;
+    }
+    .component-loader.global {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #2b2b2b;
+    }
+    .component-loader .text-center { text-align: center; }
+    .component-loader img.logo {
+      display: block;
+      margin: 0 auto 16px;
+      width: 180px;
+      max-width: 80vw;
+      height: auto;
+    }
+    .component-loader img.spinner {
+      width: 50px;
+      height: 50px;
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link id="global-styles" rel="stylesheet" href="assets/css/main.css">
+<link rel="modulepreload" href="chunk-JG64C2RQ.js"><link rel="modulepreload" href="chunk-ME6CUZW2.js"></head>
+<body class="no-transitions app-loading">
+  <div id="app-loader" class="component-loader global">
+    <span class="text-center">
+      <img class="logo" alt src="assets/multimedia/image/main-logo.svg">
+      <img class="spinner" alt="Loading" src="assets/multimedia/image/spinner.svg">
+    </span>
+  </div>
+  <app-root></app-root>
+  <script>
+    (function () {
+      var loader = document.getElementById('app-loader');
+      if (!loader) return;
+      var hidden = false;
+      function hideLoader() {
+        if (hidden) return;
+        hidden = true;
+        document.body.classList.remove('app-loading');
+        if (loader && loader.parentNode) {
+          loader.parentNode.removeChild(loader);
+        }
+      }
+      document.addEventListener('cms-page-rendered', hideLoader, { once: true });
+      setTimeout(hideLoader, 10000);
+    })();
+  </script>
+<script src="polyfills-FFHMD2TL.js" type="module"></script><script src="main-LBV22UEV.js" type="module"></script><script>window.__CF$cv$params={r:'a6e2d5774a03490e',t:'MTc5Nzk4MTM4Mg==',u:'01a2a00aa70b7736825ddf0ade832d11',ut:'CvJx1I4DdJ7pdoE815rY-qIJozZII2GkrXlHlitkmB6PnsqqhHU0jPkZ9HU8qB_tNpk9mq78oQ_KXdTEYBP7JVO-7xEWKxSockD7h81899m6_F5l_iN3cu-k7ji6wb_SssroZRGmj6rd9ESAct0a2s53B6k2ohBCFiXLfFtbRNC5Qey1V1fZ4xRt_YMa1CrH',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e2d5774a03490e',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

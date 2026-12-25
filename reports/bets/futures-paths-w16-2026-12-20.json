@@ -1,0 +1,1180 @@
+{
+ "ess": 35978,
+ "stake": 661.73,
+ "bkr_file": "bkr-public-nfl-2026-12-20-1806.json",
+ "e_book": {
+  "market": 7.9,
+  "model": -23.4
+ },
+ "scenarios": {
+  "BUF #1 seed": {
+   "p": 0.735,
+   "e_book": 60.0,
+   "e_book_model": 22.0
+  },
+  "BUF loses #1": {
+   "p": 0.265,
+   "e_book": -136.0,
+   "e_book_model": -150.0
+  },
+  "DEN #1 seed": {
+   "p": 0.248,
+   "e_book": -138.0,
+   "e_book_model": -149.0
+  },
+  "BUF #3 or lower": {
+   "p": 0.059,
+   "e_book": -171.0,
+   "e_book_model": -191.0
+  },
+  "GB in": {
+   "p": 0.163,
+   "e_book": 330.0,
+   "e_book_model": 175.0
+  },
+  "GB out": {
+   "p": 0.837,
+   "e_book": -55.0,
+   "e_book_model": -62.0
+  },
+  "SEA in": {
+   "p": 0.764,
+   "e_book": -16.0,
+   "e_book_model": -37.0
+  },
+  "SEA out": {
+   "p": 0.236,
+   "e_book": 84.0,
+   "e_book_model": 21.0
+  },
+  "CHI wins North (#2)": {
+   "p": 0.347,
+   "e_book": 3.0,
+   "e_book_model": -21.0
+  },
+  "CHI wild card": {
+   "p": 0.643,
+   "e_book": 6.0,
+   "e_book_model": -27.0
+  },
+  "KC wins West": {
+   "p": 0.26,
+   "e_book": 67.0,
+   "e_book_model": 27.0
+  },
+  "LAR in": {
+   "p": 0.143,
+   "e_book": -97.0,
+   "e_book_model": -85.0
+  },
+  "JAX #2 or better": {
+   "p": 0.302,
+   "e_book": 8.0,
+   "e_book_model": -29.0
+  },
+  "CIN in": {
+   "p": 0.982,
+   "e_book": 7.0,
+   "e_book_model": -24.0
+  }
+ },
+ "leverage": [
+  {
+   "week": 15,
+   "game": "DET@MIN",
+   "p_home": 0.535,
+   "swing": 14.6,
+   "swing_model": 11.2,
+   "book_wants": "MIN",
+   "hedge_side": "DET"
+  },
+  {
+   "week": 15,
+   "game": "NE@KC",
+   "p_home": 0.837,
+   "swing": 10.1,
+   "swing_model": 5.7,
+   "book_wants": "KC",
+   "hedge_side": "NE"
+  },
+  {
+   "week": 16,
+   "game": "BUF@DEN",
+   "p_home": 0.41,
+   "swing": -121.9,
+   "swing_model": -104.6,
+   "book_wants": "BUF",
+   "hedge_side": "DEN"
+  },
+  {
+   "week": 16,
+   "game": "GB@CHI",
+   "p_home": 0.659,
+   "swing": -114.3,
+   "swing_model": -68.2,
+   "book_wants": "GB",
+   "hedge_side": "CHI"
+  },
+  {
+   "week": 16,
+   "game": "NYG@DET",
+   "p_home": 0.721,
+   "swing": -28.8,
+   "swing_model": -21.5,
+   "book_wants": "NYG",
+   "hedge_side": "DET"
+  },
+  {
+   "week": 16,
+   "game": "LAR@SEA",
+   "p_home": 0.673,
+   "swing": 22.7,
+   "swing_model": 13.7,
+   "book_wants": "SEA",
+   "hedge_side": "LAR"
+  },
+  {
+   "week": 16,
+   "game": "SF@KC",
+   "p_home": 0.415,
+   "swing": 9.1,
+   "swing_model": 8.9,
+   "book_wants": "KC",
+   "hedge_side": "SF"
+  },
+  {
+   "week": 16,
+   "game": "WAS@MIN",
+   "p_home": 0.759,
+   "swing": -8.7,
+   "swing_model": -7.0,
+   "book_wants": "WAS",
+   "hedge_side": "MIN"
+  },
+  {
+   "week": 16,
+   "game": "JAX@DAL",
+   "p_home": 0.348,
+   "swing": 8.2,
+   "swing_model": 11.2,
+   "book_wants": "DAL",
+   "hedge_side": "JAX"
+  },
+  {
+   "week": 16,
+   "game": "CIN@IND",
+   "p_home": 0.237,
+   "swing": 5.8,
+   "swing_model": 5.3,
+   "book_wants": "IND",
+   "hedge_side": "CIN"
+  },
+  {
+   "week": 16,
+   "game": "CLE@BAL",
+   "p_home": 0.516,
+   "swing": -4.3,
+   "swing_model": 0.5,
+   "book_wants": "CLE",
+   "hedge_side": "BAL"
+  },
+  {
+   "week": 16,
+   "game": "LAC@MIA",
+   "p_home": 0.354,
+   "swing": -1.7,
+   "swing_model": -1.2,
+   "book_wants": "LAC",
+   "hedge_side": "MIA"
+  },
+  {
+   "week": 16,
+   "game": "ARI@NO",
+   "p_home": 0.67,
+   "swing": -1.4,
+   "swing_model": -1.1,
+   "book_wants": "ARI",
+   "hedge_side": "NO"
+  },
+  {
+   "week": 16,
+   "game": "TB@ATL",
+   "p_home": 0.444,
+   "swing": -1.1,
+   "swing_model": -0.6,
+   "book_wants": "TB",
+   "hedge_side": "ATL"
+  },
+  {
+   "week": 16,
+   "game": "NE@NYJ",
+   "p_home": 0.592,
+   "swing": 0.9,
+   "swing_model": -4.5,
+   "book_wants": "NYJ",
+   "hedge_side": "NE"
+  },
+  {
+   "week": 16,
+   "game": "CAR@PIT",
+   "p_home": 0.455,
+   "swing": 0.9,
+   "swing_model": 0.8,
+   "book_wants": "PIT",
+   "hedge_side": "CAR"
+  },
+  {
+   "week": 16,
+   "game": "TEN@LV",
+   "p_home": 0.557,
+   "swing": -0.8,
+   "swing_model": -0.7,
+   "book_wants": "TEN",
+   "hedge_side": "LV"
+  },
+  {
+   "week": 16,
+   "game": "HOU@PHI",
+   "p_home": 0.236,
+   "swing": 0.6,
+   "swing_model": 0.7,
+   "book_wants": "PHI",
+   "hedge_side": "HOU"
+  },
+  {
+   "week": 17,
+   "game": "HOU@GB",
+   "p_home": 0.593,
+   "swing": 83.9,
+   "swing_model": 52.3,
+   "book_wants": "GB",
+   "hedge_side": "HOU"
+  },
+  {
+   "week": 17,
+   "game": "SEA@CAR",
+   "p_home": 0.365,
+   "swing": 57.3,
+   "swing_model": 32.7,
+   "book_wants": "CAR",
+   "hedge_side": "SEA"
+  },
+  {
+   "week": 17,
+   "game": "BUF@MIA",
+   "p_home": 0.146,
+   "swing": -45.6,
+   "swing_model": -43.7,
+   "book_wants": "BUF",
+   "hedge_side": "MIA"
+  },
+  {
+   "week": 17,
+   "game": "DEN@NE",
+   "p_home": 0.393,
+   "swing": 45.4,
+   "swing_model": 40.7,
+   "book_wants": "NE",
+   "hedge_side": "DEN"
+  },
+  {
+   "week": 17,
+   "game": "DET@CHI",
+   "p_home": 0.547,
+   "swing": 14.0,
+   "swing_model": 16.7,
+   "book_wants": "CHI",
+   "hedge_side": "DET"
+  },
+  {
+   "week": 17,
+   "game": "KC@LAC",
+   "p_home": 0.143,
+   "swing": -11.5,
+   "swing_model": -10.5,
+   "book_wants": "KC",
+   "hedge_side": "LAC"
+  },
+  {
+   "week": 17,
+   "game": "LAR@TB",
+   "p_home": 0.437,
+   "swing": 10.9,
+   "swing_model": 6.4,
+   "book_wants": "TB",
+   "hedge_side": "LAR"
+  },
+  {
+   "week": 17,
+   "game": "WAS@JAX",
+   "p_home": 0.804,
+   "swing": -9.9,
+   "swing_model": -12.4,
+   "book_wants": "WAS",
+   "hedge_side": "JAX"
+  },
+  {
+   "week": 17,
+   "game": "PHI@SF",
+   "p_home": 0.947,
+   "swing": -9.9,
+   "swing_model": -8.6,
+   "book_wants": "PHI",
+   "hedge_side": "SF"
+  },
+  {
+   "week": 17,
+   "game": "MIN@NYJ",
+   "p_home": 0.394,
+   "swing": 7.5,
+   "swing_model": 6.5,
+   "book_wants": "NYJ",
+   "hedge_side": "MIN"
+  },
+  {
+   "week": 17,
+   "game": "PIT@TEN",
+   "p_home": 0.337,
+   "swing": -5.8,
+   "swing_model": -3.5,
+   "book_wants": "PIT",
+   "hedge_side": "TEN"
+  },
+  {
+   "week": 17,
+   "game": "IND@CLE",
+   "p_home": 0.69,
+   "swing": 4.6,
+   "swing_model": -1.4,
+   "book_wants": "CLE",
+   "hedge_side": "IND"
+  },
+  {
+   "week": 17,
+   "game": "LV@ARI",
+   "p_home": 0.447,
+   "swing": 3.0,
+   "swing_model": 2.0,
+   "book_wants": "ARI",
+   "hedge_side": "LV"
+  },
+  {
+   "week": 17,
+   "game": "BAL@CIN",
+   "p_home": 0.751,
+   "swing": -2.5,
+   "swing_model": -3.7,
+   "book_wants": "BAL",
+   "hedge_side": "CIN"
+  },
+  {
+   "week": 17,
+   "game": "NO@ATL",
+   "p_home": 0.63,
+   "swing": 1.9,
+   "swing_model": 1.2,
+   "book_wants": "ATL",
+   "hedge_side": "NO"
+  },
+  {
+   "week": 17,
+   "game": "NYG@DAL",
+   "p_home": 0.573,
+   "swing": 0.9,
+   "swing_model": 0.3,
+   "book_wants": "DAL",
+   "hedge_side": "NYG"
+  },
+  {
+   "week": 18,
+   "game": "DET@GB",
+   "p_home": 0.5,
+   "swing": 106.0,
+   "swing_model": 67.8,
+   "book_wants": "GB",
+   "hedge_side": "DET"
+  },
+  {
+   "week": 18,
+   "game": "LAC@DEN",
+   "p_home": 0.772,
+   "swing": -48.9,
+   "swing_model": -39.5,
+   "book_wants": "LAC",
+   "hedge_side": "DEN"
+  },
+  {
+   "week": 18,
+   "game": "NYJ@BUF",
+   "p_home": 0.779,
+   "swing": 44.6,
+   "swing_model": 41.7,
+   "book_wants": "BUF",
+   "hedge_side": "NYJ"
+  },
+  {
+   "week": 18,
+   "game": "LV@KC",
+   "p_home": 0.887,
+   "swing": 9.7,
+   "swing_model": 8.6,
+   "book_wants": "KC",
+   "hedge_side": "LV"
+  },
+  {
+   "week": 18,
+   "game": "JAX@IND",
+   "p_home": 0.183,
+   "swing": 7.8,
+   "swing_model": 10.7,
+   "book_wants": "IND",
+   "hedge_side": "JAX"
+  },
+  {
+   "week": 18,
+   "game": "SF@ARI",
+   "p_home": 0.077,
+   "swing": 7.2,
+   "swing_model": 6.4,
+   "book_wants": "ARI",
+   "hedge_side": "SF"
+  },
+  {
+   "week": 18,
+   "game": "SEA@LAR",
+   "p_home": 0.425,
+   "swing": -7.0,
+   "swing_model": -4.9,
+   "book_wants": "SEA",
+   "hedge_side": "LAR"
+  },
+  {
+   "week": 18,
+   "game": "CHI@MIN",
+   "p_home": 0.506,
+   "swing": -5.3,
+   "swing_model": -7.7,
+   "book_wants": "CHI",
+   "hedge_side": "MIN"
+  },
+  {
+   "week": 18,
+   "game": "CLE@CIN",
+   "p_home": 0.686,
+   "swing": -3.2,
+   "swing_model": -1.0,
+   "book_wants": "CLE",
+   "hedge_side": "CIN"
+  },
+  {
+   "week": 18,
+   "game": "PHI@NYG",
+   "p_home": 0.723,
+   "swing": 2.5,
+   "swing_model": 1.8,
+   "book_wants": "NYG",
+   "hedge_side": "PHI"
+  },
+  {
+   "week": 18,
+   "game": "PIT@BAL",
+   "p_home": 0.474,
+   "swing": -0.8,
+   "swing_model": -1.0,
+   "book_wants": "PIT",
+   "hedge_side": "BAL"
+  },
+  {
+   "week": 18,
+   "game": "ATL@CAR",
+   "p_home": 0.72,
+   "swing": -0.7,
+   "swing_model": -1.0,
+   "book_wants": "ATL",
+   "hedge_side": "CAR"
+  },
+  {
+   "week": 18,
+   "game": "TEN@HOU",
+   "p_home": 0.782,
+   "swing": 0.7,
+   "swing_model": 0.7,
+   "book_wants": "HOU",
+   "hedge_side": "TEN"
+  },
+  {
+   "week": 18,
+   "game": "DAL@WAS",
+   "p_home": 0.525,
+   "swing": 0.4,
+   "swing_model": 0.3,
+   "book_wants": "WAS",
+   "hedge_side": "DAL"
+  },
+  {
+   "week": 18,
+   "game": "TB@NO",
+   "p_home": 0.321,
+   "swing": -0.2,
+   "swing_model": -0.3,
+   "book_wants": "TB",
+   "hedge_side": "NO"
+  },
+  {
+   "week": 18,
+   "game": "MIA@NE",
+   "p_home": 0.688,
+   "swing": 0.1,
+   "swing_model": 4.5,
+   "book_wants": "NE",
+   "hedge_side": "MIA"
+  }
+ ],
+ "christmas_day": [
+  {
+   "branch": "BUF / GB / SEA win",
+   "p": 0.134,
+   "e_book": 139.0,
+   "p_buf1": 0.99,
+   "p_gb_in": 0.33
+  },
+  {
+   "branch": "BUF / GB / LAR win",
+   "p": 0.066,
+   "e_book": 126.0,
+   "p_buf1": 0.99,
+   "p_gb_in": 0.39
+  },
+  {
+   "branch": "BUF / CHI / SEA win",
+   "p": 0.259,
+   "e_book": 30.0,
+   "p_buf1": 0.99,
+   "p_gb_in": 0.06
+  },
+  {
+   "branch": "BUF / CHI / LAR win",
+   "p": 0.128,
+   "e_book": -6.0,
+   "p_buf1": 0.99,
+   "p_gb_in": 0.07
+  },
+  {
+   "branch": "DEN / GB / SEA win",
+   "p": 0.093,
+   "e_book": 11.0,
+   "p_buf1": 0.38,
+   "p_gb_in": 0.34
+  },
+  {
+   "branch": "DEN / GB / LAR win",
+   "p": 0.045,
+   "e_book": 6.0,
+   "p_buf1": 0.37,
+   "p_gb_in": 0.39
+  },
+  {
+   "branch": "DEN / CHI / SEA win",
+   "p": 0.186,
+   "e_book": -92.0,
+   "p_buf1": 0.38,
+   "p_gb_in": 0.06
+  },
+  {
+   "branch": "DEN / CHI / LAR win",
+   "p": 0.088,
+   "e_book": -115.0,
+   "p_buf1": 0.39,
+   "p_gb_in": 0.08
+  }
+ ],
+ "plans": {
+  "A. 12/16 plan (M7c), equity corrected, 730888303 leg 1 moved to W16": {
+   "rows": [
+    {
+     "ticket": "731536472",
+     "equity": 77.01,
+     "legs": [
+      "CHI ML v GB W16 -212 (BKR 12/20 listed, fair 0.66)",
+      "DEN ML v LAC W18 -388 (EST, fair 0.77)"
+     ],
+     "pays": 142.56,
+     "p_hit": 0.505,
+     "e_pay": 71.9,
+     "ev_pct": -5.8,
+     "given": {
+      "BUF loses #1": 86.0,
+      "BUF #1 seed": 67.0,
+      "GB in": 29.0,
+      "GB out": 80.0,
+      "SEA out": 55.0
+     }
+    },
+    {
+     "ticket": "731062665",
+     "equity": 104.32,
+     "legs": [
+      "DEN ML v BUF W16 +132 (BKR 12/20 listed, fair 0.41)",
+      "DEN ML v LAC W18 -388 (EST, fair 0.77)"
+     ],
+     "pays": 304.43,
+     "p_hit": 0.316,
+     "e_pay": 96.2,
+     "ev_pct": -7.6,
+     "given": {
+      "BUF loses #1": 269.0,
+      "BUF #1 seed": 34.0,
+      "GB in": 96.0,
+      "GB out": 96.0,
+      "SEA out": 97.0
+     }
+    },
+    {
+     "ticket": "731063264",
+     "equity": 200.84,
+     "legs": [
+      "JAX ML @ DAL W16 -208 (BKR 12/20 listed, fair 0.65)"
+     ],
+     "pays": 297.4,
+     "p_hit": 0.649,
+     "e_pay": 193.0,
+     "ev_pct": -3.5,
+     "given": {
+      "BUF loses #1": 199.0,
+      "BUF #1 seed": 191.0,
+      "GB in": 194.0,
+      "GB out": 193.0,
+      "SEA out": 194.0
+     }
+    },
+    {
+     "ticket": "730888303",
+     "equity": 312.64,
+     "legs": [
+      "DET ML v NYG W16 -290 (EST, fair 0.72)",
+      "DEN ML @ NE W17 -170 (EST, fair 0.61)"
+     ],
+     "pays": 667.1,
+     "p_hit": 0.438,
+     "e_pay": 291.9,
+     "ev_pct": -6.6,
+     "given": {
+      "BUF loses #1": 387.0,
+      "BUF #1 seed": 258.0,
+      "GB in": 261.0,
+      "GB out": 298.0,
+      "SEA out": 308.0
+     }
+    },
+    {
+     "ticket": "730737412",
+     "equity": 238.9,
+     "legs": [
+      "CIN ML @ IND W16 -379 (BKR 12/20 listed, fair 0.76)",
+      "SF ML @ KC W16 -155 (EST, fair 0.58)"
+     ],
+     "pays": 497.01,
+     "p_hit": 0.443,
+     "e_pay": 220.0,
+     "ev_pct": -7.1,
+     "given": {
+      "BUF loses #1": 222.0,
+      "BUF #1 seed": 219.0,
+      "GB in": 215.0,
+      "GB out": 221.0,
+      "SEA out": 219.0
+     }
+    }
+   ],
+   "equity": 933.71,
+   "e_back": 873.1,
+   "p_zero": 0.042,
+   "e_total": {
+    "BUF #1 seed": -105.0,
+    "BUF loses #1": 92.0,
+    "DEN #1 seed": 118.0,
+    "BUF #3 or lower": 51.0,
+    "GB in": 191.0,
+    "GB out": -100.0,
+    "SEA in": -76.0,
+    "SEA out": 23.0,
+    "CHI wins North (#2)": -62.0,
+    "CHI wild card": -50.0,
+    "KC wins West": -303.0,
+    "LAR in": -156.0,
+    "JAX #2 or better": -162.0,
+    "CIN in": -48.0
+   },
+   "sd": 455.0,
+   "worst10": -806.0,
+   "mean": -52.7
+  },
+  "B. Keeps CIN+SF on 730737412 (Andy 12/16)": {
+   "rows": [
+    {
+     "ticket": "731536472",
+     "equity": 77.01,
+     "legs": [
+      "DEN ML v BUF W16 +132 (BKR 12/20 listed, fair 0.41)",
+      "DEN ML @ NE W17 -170 (EST, fair 0.61)"
+     ],
+     "pays": 283.59,
+     "p_hit": 0.249,
+     "e_pay": 70.7,
+     "ev_pct": -8.4,
+     "given": {
+      "BUF loses #1": 224.0,
+      "BUF #1 seed": 16.0,
+      "GB in": 70.0,
+      "GB out": 71.0,
+      "SEA out": 71.0
+     }
+    },
+    {
+     "ticket": "731062665",
+     "equity": 104.32,
+     "legs": [
+      "MIN ML v WAS W16 -357 (EST, fair 0.76)",
+      "SEA ML @ CAR W17 -192 (EST, fair 0.64)"
+     ],
+     "pays": 203.11,
+     "p_hit": 0.482,
+     "e_pay": 97.9,
+     "ev_pct": -6.2,
+     "given": {
+      "BUF loses #1": 98.0,
+      "BUF #1 seed": 98.0,
+      "GB in": 59.0,
+      "GB out": 105.0,
+      "SEA out": 69.0
+     }
+    },
+    {
+     "ticket": "731063264",
+     "equity": 200.84,
+     "legs": [
+      "CHI ML v GB W16 -212 (BKR 12/20 listed, fair 0.66)"
+     ],
+     "pays": 295.58,
+     "p_hit": 0.66,
+     "e_pay": 195.0,
+     "ev_pct": -3.0,
+     "given": {
+      "BUF loses #1": 195.0,
+      "BUF #1 seed": 195.0,
+      "GB in": 79.0,
+      "GB out": 218.0,
+      "SEA out": 151.0
+     }
+    },
+    {
+     "ticket": "730888303",
+     "equity": 312.64,
+     "legs": [
+      "DET ML v NYG W16 -290 (EST, fair 0.72)",
+      "JAX ML v WAS W17 -475 (EST, fair 0.80)"
+     ],
+     "pays": 508.75,
+     "p_hit": 0.579,
+     "e_pay": 294.4,
+     "ev_pct": -5.7,
+     "given": {
+      "BUF loses #1": 298.0,
+      "BUF #1 seed": 293.0,
+      "GB in": 260.0,
+      "GB out": 301.0,
+      "SEA out": 305.0
+     }
+    },
+    {
+     "ticket": "730737412",
+     "equity": 238.9,
+     "legs": [
+      "CIN ML @ IND W16 -379 (BKR 12/20 listed, fair 0.76)",
+      "SF ML @ KC W16 -155 (EST, fair 0.58)"
+     ],
+     "pays": 497.01,
+     "p_hit": 0.443,
+     "e_pay": 220.0,
+     "ev_pct": -7.1,
+     "given": {
+      "BUF loses #1": 222.0,
+      "BUF #1 seed": 219.0,
+      "GB in": 215.0,
+      "GB out": 221.0,
+      "SEA out": 219.0
+     }
+    }
+   ],
+   "equity": 933.71,
+   "e_back": 878.1,
+   "p_zero": 0.031,
+   "e_total": {
+    "BUF #1 seed": -53.0,
+    "BUF loses #1": -33.0,
+    "DEN #1 seed": -25.0,
+    "BUF #3 or lower": -42.0,
+    "GB in": 79.0,
+    "GB out": -72.0,
+    "SEA in": -51.0,
+    "SEA out": -36.0,
+    "CHI wins North (#2)": -41.0,
+    "CHI wild card": -52.0,
+    "KC wins West": -61.0,
+    "LAR in": -157.0,
+    "JAX #2 or better": 0.0,
+    "CIN in": -44.0
+   },
+   "sd": 395.0,
+   "worst10": -736.0,
+   "mean": -47.8
+  },
+  "C. Recommended: one leg per ticket, lowest spread": {
+   "rows": [
+    {
+     "ticket": "731536472",
+     "equity": 77.01,
+     "legs": [
+      "DEN ML v BUF W16 +132 (BKR 12/20 listed, fair 0.41)",
+      "DEN ML @ NE W17 -170 (EST, fair 0.61)"
+     ],
+     "pays": 283.59,
+     "p_hit": 0.249,
+     "e_pay": 70.7,
+     "ev_pct": -8.4,
+     "given": {
+      "BUF loses #1": 224.0,
+      "BUF #1 seed": 16.0,
+      "GB in": 70.0,
+      "GB out": 71.0,
+      "SEA out": 71.0
+     }
+    },
+    {
+     "ticket": "731062665",
+     "equity": 104.32,
+     "legs": [
+      "MIN ML v WAS W16 -357 (EST, fair 0.76)",
+      "SEA ML @ CAR W17 -192 (EST, fair 0.64)"
+     ],
+     "pays": 203.11,
+     "p_hit": 0.482,
+     "e_pay": 97.9,
+     "ev_pct": -6.2,
+     "given": {
+      "BUF loses #1": 98.0,
+      "BUF #1 seed": 98.0,
+      "GB in": 59.0,
+      "GB out": 105.0,
+      "SEA out": 69.0
+     }
+    },
+    {
+     "ticket": "731063264",
+     "equity": 200.84,
+     "legs": [
+      "CHI ML v GB W16 -212 (BKR 12/20 listed, fair 0.66)"
+     ],
+     "pays": 295.58,
+     "p_hit": 0.66,
+     "e_pay": 195.0,
+     "ev_pct": -3.0,
+     "given": {
+      "BUF loses #1": 195.0,
+      "BUF #1 seed": 195.0,
+      "GB in": 79.0,
+      "GB out": 218.0,
+      "SEA out": 151.0
+     }
+    },
+    {
+     "ticket": "730888303",
+     "equity": 312.64,
+     "legs": [
+      "CIN ML @ IND W16 -379 (BKR 12/20 listed, fair 0.76)",
+      "DEN ML v LAC W18 -388 (EST, fair 0.77)"
+     ],
+     "pays": 497.02,
+     "p_hit": 0.584,
+     "e_pay": 290.4,
+     "ev_pct": -6.4,
+     "given": {
+      "BUF loses #1": 343.0,
+      "BUF #1 seed": 272.0,
+      "GB in": 289.0,
+      "GB out": 291.0,
+      "SEA out": 290.0
+     }
+    },
+    {
+     "ticket": "730737412",
+     "equity": 238.9,
+     "legs": [
+      "DET ML v NYG W16 -290 (EST, fair 0.72)",
+      "JAX ML v WAS W17 -475 (EST, fair 0.80)"
+     ],
+     "pays": 388.75,
+     "p_hit": 0.579,
+     "e_pay": 225.0,
+     "ev_pct": -5.7,
+     "given": {
+      "BUF loses #1": 228.0,
+      "BUF #1 seed": 224.0,
+      "GB in": 199.0,
+      "GB out": 230.0,
+      "SEA out": 233.0
+     }
+    }
+   ],
+   "equity": 933.71,
+   "e_back": 879.0,
+   "p_zero": 0.023,
+   "e_total": {
+    "BUF #1 seed": -70.0,
+    "BUF loses #1": 17.0,
+    "DEN #1 seed": 37.0,
+    "BUF #3 or lower": -29.0,
+    "GB in": 92.0,
+    "GB out": -74.0,
+    "SEA in": -50.0,
+    "SEA out": -36.0,
+    "CHI wins North (#2)": -38.0,
+    "CHI wild card": -53.0,
+    "KC wins West": -166.0,
+    "LAR in": -152.0,
+    "JAX #2 or better": -113.0,
+    "CIN in": -43.0
+   },
+   "sd": 354.0,
+   "worst10": -690.0,
+   "mean": -46.8
+  },
+  "D. 731063264 on DEN instead of CHI": {
+   "rows": [
+    {
+     "ticket": "731536472",
+     "equity": 77.01,
+     "legs": [
+      "CHI ML v GB W16 -212 (BKR 12/20 listed, fair 0.66)",
+      "DEN ML @ NE W17 -170 (EST, fair 0.61)"
+     ],
+     "pays": 179.9,
+     "p_hit": 0.402,
+     "e_pay": 72.3,
+     "ev_pct": -6.6,
+     "given": {
+      "BUF loses #1": 97.0,
+      "BUF #1 seed": 63.0,
+      "GB in": 29.0,
+      "GB out": 81.0,
+      "SEA out": 57.0
+     }
+    },
+    {
+     "ticket": "731062665",
+     "equity": 104.32,
+     "legs": [
+      "MIN ML v WAS W16 -357 (EST, fair 0.76)",
+      "SEA ML @ CAR W17 -192 (EST, fair 0.64)"
+     ],
+     "pays": 203.11,
+     "p_hit": 0.482,
+     "e_pay": 97.9,
+     "ev_pct": -6.2,
+     "given": {
+      "BUF loses #1": 98.0,
+      "BUF #1 seed": 98.0,
+      "GB in": 59.0,
+      "GB out": 105.0,
+      "SEA out": 69.0
+     }
+    },
+    {
+     "ticket": "731063264",
+     "equity": 200.84,
+     "legs": [
+      "DEN ML v BUF W16 +132 (BKR 12/20 listed, fair 0.41)"
+     ],
+     "pays": 465.95,
+     "p_hit": 0.41,
+     "e_pay": 191.1,
+     "ev_pct": -4.9,
+     "given": {
+      "BUF loses #1": 450.0,
+      "BUF #1 seed": 98.0,
+      "GB in": 190.0,
+      "GB out": 191.0,
+      "SEA out": 189.0
+     }
+    },
+    {
+     "ticket": "730888303",
+     "equity": 312.64,
+     "legs": [
+      "DET ML v NYG W16 -290 (EST, fair 0.72)",
+      "JAX ML v WAS W17 -475 (EST, fair 0.80)"
+     ],
+     "pays": 508.75,
+     "p_hit": 0.579,
+     "e_pay": 294.4,
+     "ev_pct": -5.7,
+     "given": {
+      "BUF loses #1": 298.0,
+      "BUF #1 seed": 293.0,
+      "GB in": 260.0,
+      "GB out": 301.0,
+      "SEA out": 305.0
+     }
+    },
+    {
+     "ticket": "730737412",
+     "equity": 238.9,
+     "legs": [
+      "CIN ML @ IND W16 -379 (BKR 12/20 listed, fair 0.76)",
+      "SF ML @ KC W16 -155 (EST, fair 0.58)"
+     ],
+     "pays": 497.01,
+     "p_hit": 0.443,
+     "e_pay": 220.0,
+     "ev_pct": -7.1,
+     "given": {
+      "BUF loses #1": 222.0,
+      "BUF #1 seed": 219.0,
+      "GB in": 215.0,
+      "GB out": 221.0,
+      "SEA out": 219.0
+     }
+    }
+   ],
+   "equity": 933.71,
+   "e_back": 875.7,
+   "p_zero": 0.043,
+   "e_total": {
+    "BUF #1 seed": -102.0,
+    "BUF loses #1": 94.0,
+    "DEN #1 seed": 109.0,
+    "BUF #3 or lower": 119.0,
+    "GB in": 150.0,
+    "GB out": -89.0,
+    "SEA in": -62.0,
+    "SEA out": -11.0,
+    "CHI wins North (#2)": -66.0,
+    "CHI wild card": -44.0,
+    "KC wins West": -169.0,
+    "LAR in": -167.0,
+    "JAX #2 or better": -60.0,
+    "CIN in": -47.0
+   },
+   "sd": 420.0,
+   "worst10": -788.0,
+   "mean": -50.1
+  },
+  "NEW OPEN tickets (value before the 2 OPEN spots)": {
+   "rows": [
+    {
+     "ticket": "O1 DEN+2 OPEN",
+     "equity": 20,
+     "legs": [
+      "DEN ML v BUF W16 +132 (BKR 12/20 listed, fair 0.41)"
+     ],
+     "pays": 46.4,
+     "p_hit": 0.41,
+     "e_pay": 19.0,
+     "ev_pct": -4.9,
+     "given": {
+      "BUF loses #1": 45.0,
+      "BUF #1 seed": 10.0,
+      "GB in": 19.0,
+      "GB out": 19.0,
+      "SEA out": 19.0
+     }
+    },
+    {
+     "ticket": "O2 JAX+CIN+2 OPEN",
+     "equity": 15,
+     "legs": [
+      "JAX ML @ DAL W16 -208 (BKR 12/20 listed, fair 0.65)",
+      "CIN ML @ IND W16 -379 (BKR 12/20 listed, fair 0.76)"
+     ],
+     "pays": 28.07,
+     "p_hit": 0.492,
+     "e_pay": 13.8,
+     "ev_pct": -6.9,
+     "given": {
+      "BUF loses #1": 14.0,
+      "BUF #1 seed": 14.0,
+      "GB in": 14.0,
+      "GB out": 14.0,
+      "SEA out": 14.0
+     }
+    },
+    {
+     "ticket": "O3 CHI+MIN+2 OPEN",
+     "equity": 15,
+     "legs": [
+      "CHI ML v GB W16 -212 (BKR 12/20 listed, fair 0.66)",
+      "MIN ML v WAS W16 -357 (EST, fair 0.76)"
+     ],
+     "pays": 28.26,
+     "p_hit": 0.503,
+     "e_pay": 14.2,
+     "ev_pct": -5.8,
+     "given": {
+      "BUF loses #1": 14.0,
+      "BUF #1 seed": 14.0,
+      "GB in": 6.0,
+      "GB out": 16.0,
+      "SEA out": 11.0
+     }
+    }
+   ],
+   "equity": 50,
+   "e_back": 47.0,
+   "p_zero": 0.151,
+   "e_total": {
+    "BUF #1 seed": 47.0,
+    "BUF loses #1": -113.0,
+    "DEN #1 seed": -114.0,
+    "BUF #3 or lower": -140.0,
+    "GB in": 318.0,
+    "GB out": -56.0,
+    "SEA in": -17.0,
+    "SEA out": 78.0,
+    "CHI wins North (#2)": 2.0,
+    "CHI wild card": 3.0,
+    "KC wins West": 52.0,
+    "LAR in": -100.0,
+    "JAX #2 or better": 4.0,
+    "CIN in": 4.0
+   },
+   "sd": 165.0,
+   "worst10": -203.0,
+   "mean": 4.9
+  }
+ },
+ "no_fills": {
+  "rows": [],
+  "equity": 0,
+  "e_back": 0.0,
+  "p_zero": 1.0,
+  "e_total": {
+   "BUF #1 seed": 60.0,
+   "BUF loses #1": -136.0,
+   "DEN #1 seed": -138.0,
+   "BUF #3 or lower": -171.0,
+   "GB in": 330.0,
+   "GB out": -55.0,
+   "SEA in": -16.0,
+   "SEA out": 84.0,
+   "CHI wins North (#2)": 3.0,
+   "CHI wild card": 6.0,
+   "KC wins West": 67.0,
+   "LAR in": -97.0,
+   "JAX #2 or better": 8.0,
+   "CIN in": 7.0
+  },
+  "sd": 174.0,
+  "worst10": -225.0,
+  "mean": 7.9
+ }
+}
