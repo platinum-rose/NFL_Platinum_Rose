@@ -3,7 +3,7 @@ Entry: "Fat Lazy Andy" (was "Andrew's 1st Entry") · Confidence 1-47 · id 75add
 Group: "RIP Super Spreadsheet 2026" id 890119e5-b05a-414c-aa76-a0d96b60bf79, field 33.
 Tiebreaker = CFP final total, currently 48; editable until Mon 1/25 4:30 PM PT. Set at the 1/14-1/15 reviews.
 
-## STANDING (12/24 12:14 PM PT): 4th of 33, 409 points, leader Siddflippy 434 (table below is as of 12/23; Stanford 2 WON, Liberty 18 LOST, Tulane 8 locked)
+## STANDING (12/24 11:59 PM PT): 5th of 33, 421 points; Siddflippy 460, Kachalia 458, Matt in AZ 456, Lane Kiffin 436 (table below is as of 12/23; Stanford 2 WON, Liberty 18 LOST, Tulane 8 LOST, UNLV 12 WON)
 Refresh: `node scripts/pickem/rip-field-capture.mjs` in WINDOWS node (the VM proxy blocks gambit-api) -> reports/cfb-bowls/rip-field-latest.md, data/pickem/rip-field/latest.json.
 
 ## RESULTS (as locked on ESPN)
@@ -30,7 +30,7 @@ Refresh: `node scripts/pickem/rip-field-capture.mjs` in WINDOWS node (the VM pro
 
 ## CURRENT CARD
 - **As entered: S4e** (S4f was never entered: Tennessee locked at 32).
-- **Proposed: S5b**, data/pickem/cfb-bowl-mania-2026-card-s5b.json (S5a + UNLV 12 / Oklahoma 7, Army over Virginia Tech at 10, Penn State over Kentucky at 5). Tulane 8 confirmed locked on ESPN 12/24.
+- **Proposed: S5c**, data/pickem/cfb-bowl-mania-2026-card-s5c.json (S5b + Virginia 4, Nebraska 11, Ole Miss 3, Wisconsin 7). UNLV 12 confirmed locked.
 - Do not use the monitor's CFP rows (#33, 38-40, 45-47): it skips their live lines and uses 12/7 title odds.
 
 ## Open items

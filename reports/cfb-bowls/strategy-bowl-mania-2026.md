@@ -51,3 +51,13 @@ Liberty's loss put us behind, and Adam broke pattern with Tulane, so rule 3's ch
 - UNLV 7 -> 12 (line moved -3 to -5.5); San Diego State is off.
 - Army (10) and Penn State (5) replace Virginia Tech and Kentucky. Lock 12/28 and 12/30; recheck after Saturday.
 - A wider flip set (adds Wisconsin, Ole Miss, Nebraska) reaches 11.6% for first but drops top 3 to 28.1%.
+
+## Update 12/25 12:05 AM PT: S5c (now 5th, 421; 35 behind 3rd)
+300,000 runs, payout 60/25/15:
+| Card | P(1st) | P(top 3) |
+|---|---|---|
+| S4e (Kentucky 7) | 3.1% | 16.4% |
+| S5b | 6.8% | 22.9% |
+| S5b + Virginia 4 | 7.1% | 23.0% |
+| **S5c** (+ Nebraska 11, Ole Miss 3, Wisconsin 7) | 8.3% | 23.1% |
+Only Virginia locks Saturday; recheck the other three before 12/31 and 1/2. Flipping Pitt or Minnesota lowers payout value.
