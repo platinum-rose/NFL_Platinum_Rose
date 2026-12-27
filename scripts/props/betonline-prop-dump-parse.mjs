@@ -34,7 +34,7 @@ export const MARKET_PATTERNS = [
   ['pass_yds', /\bpassing y(?:ar|ra)ds$/i],
   ['pass_cmp', /\bcompletions$/i],
   ['pass_td', /\bpassing touchdowns$/i],
-  ['pass_int', /\b(?:interceptions?|iterceptions?|intercepions?) thrown$/i], // BetOnline typo 'Iterceptions' seen 2026-10-24
+  ['pass_int', /\b(?:interceptions?|iterceptions?|intercepions?|nterceptions?) thrown$/i], // BetOnline typos: 'Iterceptions' 2026-10-24, 'nterceptions' (Purdy) 2026-12-26
   ['pass_att', /\bpassing attempts$/i],
   ['longest_completion', /\blongest completion$/i],
   ['rush_yds', /\brushing y(?:ar|ra)ds$/i],
