@@ -179,6 +179,7 @@ const STAT = {
   pass_completions: (g) => frac(g.passing?.['completions/passingAttempts'], 0),
   pass_attempts: (g) => frac(g.passing?.['completions/passingAttempts'], 1),
   passing_touchdowns: (g) => num(g.passing?.passingTouchdowns),
+  pass_rush_td: (g) => num(g.passing?.passingTouchdowns) + num(g.rushing?.rushingTouchdowns),
   pass_interceptions: (g) => num(g.passing?.interceptions),
   tackles_assists: (g) => num(g.defensive?.totalTackles),
   sacks: (g) => num(g.defensive?.sacks),
@@ -203,7 +204,7 @@ const MARKET_STAT = {
 const STAT_LABEL = {
   receptions: 'rec', receiving_yards: 'rec yds', rushing_yards: 'rush yds', carries: 'carries', passing_yards: 'pass yds',
   rushing_receiving_yards: 'rush+rec yds',
-  pass_completions: 'cmp', pass_attempts: 'att', passing_touchdowns: 'pass TD', pass_interceptions: 'INT',
+  pass_completions: 'cmp', pass_attempts: 'att', passing_touchdowns: 'pass TD', pass_rush_td: 'pass+rush TD', pass_interceptions: 'INT',
   tackles_assists: 'tkl+ast', sacks: 'sacks', field_goals_made: 'FG', kicking_points: 'kick pts', touchdowns: 'TD',
   sacks_taken: 'sacks taken', longest_reception: 'long rec',
 };
@@ -1022,7 +1023,7 @@ WEEK = Number(WEEK);
 // keyed off the leg game_id (nfl_<season>_2_wNN_...); its other weeks' events are loaded too.
 const legWeek = (l) => { const m = String(l?.game_id || '').match(/_w(\d{2})_/); return m ? Number(m[1]) : null; };
 const touchesWeek = (w) => Number(w.week) === WEEK || (w.legs || []).some((l) => legWeek(l) === WEEK);
-const weekTickets = await prepareTrackerWagers(wagers.filter((w) => touchesWeek(w) && !w.is_paper && (w.legs || []).length), ROOT);
+const weekTickets = await prepareTrackerWagers(wagers.filter((w) => (touchesWeek(w) || String(w.status).toUpperCase() === 'PENDING') && !w.is_paper && (w.legs || []).length), ROOT);
 const pending = weekTickets.filter((w) => String(w.status).toUpperCase() === 'PENDING');
 const paperWagers = NO_PAPER ? [] : JSON.parse(await readFile(path.join(ROOT, 'data/official-picks/paper-wagers-2026.json'), 'utf8'));
 const paperAll = paperWagers.filter((w) => touchesWeek(w) && (w.legs || []).length && String(w.status).toUpperCase() === 'PENDING');

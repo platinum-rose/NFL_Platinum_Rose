@@ -1,33 +1,40 @@
-# LAC @ MIA: Week 16 game synthesis, pass `sides`
+# LAC @ MIA: Week 16 game synthesis, pass `sides` (Saturday-night refresh)
 
-- As of: Fri 2026-12-25 (generated 2026-12-25T09:20:24Z, Claude Team 2, written from the packet in one session)
-- Kickoff: Sun 12/27 10:00 AM PT, Hard Rock Stadium (open; about 78F, light wind)
+> **Sunday 8:45 AM update (replaces the call below):** CB Brents is inactive (MIA -1.0 more). Fair line LAC -2.6, edge at +4.5 is 1.9: **downgraded from PLAY to LEAN**. A play only at +5. Njoku and Vidal are active.
+
+- As of: Sat 2026-12-26 11:00 PM PT. Replaces the Friday version (kept in `friday-20261225/`).
+- Kickoff: Sun 12/27 10:00 AM PT, Hard Rock Stadium (78F, 3 mph wind, 20-30% chance of showers)
+
+## Changes vs Friday
+- Miami G Savaiinaea and S Zayne Anderson are OUT, and WR Reagor was downgraded to OUT. The model takes 1 point off Miami.
+- Chargers LB Henley and WR Harris are OUT. Both have missed games already, so the team numbers mostly include that. No credit given to Miami.
+- Fair line moved from LAC -1.6 to LAC -2.1. Edge at +4.5 is 2.4 points, down from 2.9 on the same line.
+- DK Predictions has +4.5 at -108, the best price found.
+- At +4 the edge is 1.9 and this is a LEAN, not a play. Friday it was a play at +4.
 
 ## Recommendation box
-SPREAD: MIA +4 (-108) at Bookmaker is a PLAY. Fair line LAC -1.6, edge 2.4 points. Cover chance 53.3% after shrinking toward the market; break-even is 51.9%.
-TOTAL: thin lean, not a bet, Over 41.5 (-114). The fair total is 42.7, about a point above the market. The two offenses are the weakest pairing of the week, so this is a thin lean.
-MONEYLINE: pass. LAC is the straight-up pick at 62%.
+SPREAD: MIA +4.5 (-114) at DraftKings is a PLAY, small stake. Fair line LAC -2.1 (Friday LAC -1.6), edge 2.4 points. Cover chance 53.7% after shrinking halfway to the market; the price needs 53.3%.
+TOTAL: Over 41.5 (-115) at BetOnline is a thin lean, not a bet. About a point under the fair total of 42.6 at 41.5. Nothing at DraftKings 42.5.
+MONEYLINE: pass.
 
 ## Game script
 This is a matchup of the two worst records in the league, 2-12 against 1-13, with the first pick of the draft in play. The Chargers rank last in EPA per play and the Dolphins 30th, and both quarterbacks take sacks on about one dropback in ten. The Chargers are not built to pull away from anyone on the road. Miami needs Malik Willis's legs and short fields to stay in front. A one-score game in the high teens or low twenties is the central case.
 
-## QB and availability
-- Malik Willis (core/groin) practiced fully Thursday and is confirmed as the starter.
-- Miami WR Jalen Reagor is Doubtful. RBs Jaylen Wright and Ollie Gordon II are Questionable.
-- Chargers OT Isaiah World is out. RB Kimani Vidal and WR Tre Harris are Questionable.
+## Availability (ESPN, Sat 9:40 PM PT)
+OUT: LAC OT World, LB Henley, WR Tre Harris. MIA G Savaiinaea, S Z. Anderson, WR Reagor. Questionable: LAC RB Vidal, TE Njoku; MIA CB Brents, LB T. Moore. Willis, Wright and Gordon have no designation.
 
 ## Market
-Opened LAC -4 and 41.5, and Bookmaker is back at both numbers. DraftKings shows LAC -4.5. Fair line LAC -1.6, so MIA +4 is worth 2.4 points. That is the largest gap on the board and one of only two that clear our two-point standard.
+DraftKings Sat 10:55 PM: LAC -4.5, total 42.5 (over -105, under -114), moneyline LAC -211 / MIA +176. Model adjustments: MIA -0.5, LAC +0.
 
-Availability: Malik Willis (core/groin) practiced fully Thursday and is confirmed as the starter. Miami WR Jalen Reagor is Doubtful. RBs Jaylen Wright and Ollie Gordon II are Questionable. Chargers OT Isaiah World is out. RB Kimani Vidal and WR Tre Harris are Questionable.
+DK Predictions Sat 9:45-9:57 PM: Over 42.5 +108, Under 42.5 -113, LA Chargers ML -223, MIA Dolphins ML +194, LA Chargers -4.5 +104, MIA Dolphins +4.5 -108.
 
 ## Experts
-Context only. Chad Millman (Sharp or Square) and Brandon Kravitz (Action Network) are on Miami. The Action Network podcast has LAC -3.5.
+Context only. Chad Millman has MIA +4.5 and Simon Hunter the Miami moneyline. Steve Czaban made LAC -4.5 his best bet.
 
 ## Counter-case
-Miami has lost eight straight, scores only 14.9 points a game and is 0-6 at home. The betting exchange does not see the same edge: it prices MIA +4 as slightly worse than a coin flip. The Chargers have also played better lately, including a 41-18 win in Las Vegas.
+The exchange has Miami +4.5 at about 51.5%, below the 53.3% the price needs. All of the edge comes from our ratings. If CB Brents sits, the edge falls to 1.9 and this stops being a play. Miami is 0-6 at home.
 
 ## Pre-kickoff checklist
-1. Willis active
-2. Miami running back inactives
-3. MIA +4 or better is a play; +3.5 is a lean
+1. CB Brents: if out, downgrade to a lean
+2. Willis active
+3. +4.5 or better is a play; +4 is a lean; +3.5 is nothing

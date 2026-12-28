@@ -14,21 +14,28 @@ ADJ = {  # W16 WEDNESDAY v0 (Claude Team 2, 12/23). espn-status-w16-20261223-163
     # partial credit when he already started recent games (they are in the team numbers).
     'NE':  (-3.5, 'DeVito (177 db -0.02) for Maye OUT: rule -3.2; Henderson, Lomu IR'),
     'NO':  (-1.5, 'Rattler (113 db +0.03), Shough OUT: rule -1.3'),
-    'MIA': (+0.5, 'Willis back (started W15); McCord games drag the team number: rule +0.8'),
+    'MIA': (-1.5, 'Willis +0.5 (QB rule, unchanged); SAT 12/26 -1.0: SUN CB Brents INACTIVE -1.0; G Savaiinaea (every-week starter) and S Z. Anderson (81% of W15 snaps) newly OUT; Reagor OUT, small role'),
     'LAR': (-1.5, 'CARRIED: Nacua, Adams IR (Adams ruled out for Fri 12/23). RT McClendon hurt 12/13 and already missed W15, so his IR move is not new'),
-    'PIT': (-2.0, 'NEW: Will Howard first start of 2026 (0 db), Rudolph + Rodgers out; judgment'),
-    'CLE': (-0.5, 'CARRIED: Shedeur Sanders: rule -1.0, started W13-15'),
+    'PIT': (-2.5, 'SAT 12/26 -0.5: TE Freiermuth OUT, DT Benton IR, both regulars thru W15. NEW: Will Howard first start of 2026 (0 db), Rudolph + Rodgers out; judgment'),
+    'CLE': (-1.0, 'SAT 12/26 -0.5: CB T. Campbell OUT, OT Howard Q (both left W15 early, full-time before). CARRIED: Shedeur Sanders: rule -1.0, started W13-15'),
     'WAS': (-0.5, 'CARRIED: McLaurin, Payne IR; Daniels ok'),
-    'ATL': (-1.0, 'NEW: Daniel Jones first ATL start (392 db -0.18 with IND): rule -0.9'),
+    'ATL': (-2.5, 'SAT 12/26 -1.5: RB Bijan Robinson -0.75 and WR London -0.75 OUT (both regulars thru W14, hurt W15). NEW: Daniel Jones first ATL start (392 db -0.18 with IND): rule -0.9'),
     'IND': (+1.0, 'NEW: Richardson (103 db +0.05) vs team number built on Jones: rule +2.0, started W13-15; Pierce, Stewart, Allen IR'),
     'DET': (-1.0, 'CARRIED: Sewell IR + OTs Miller, Cochran, Manu OUT'),
-    'BAL': (-1.0, 'CARRIED: Brissett for Lamar IR: rule -1.6, started W12-15'),
+    'BAL': (-1.5, 'SAT 12/26 -0.5: CB Wiggins, S Hawkins OUT, LB Green IR. CARRIED: Brissett for Lamar IR: rule -1.6, started W12-15'),
     'NYG': (-0.5, 'CARRIED: McCarthy: rule -0.8, started W12-15'),
     'PHI': (-1.5, 'McKee (143 db -0.12) for Milton: rule -0.6; Barkley to IR 12/23 (125 car -0.03 EPA vs about -0.13 for Shipley/Pierce/Bigsby; extra -0.5, judgment); Carter DNP Mon-Tue'),
-    'ARI': (-1.5, 'Beck (47 db -0.30): rule -1.1; RB Love, C Froholdt IR'),
-    'LV':  (-1.5, 'NEW: Mendoza (187 db -0.03); Cousins (now MIN) built part of the team number: rule -2.9, partial. W14-15 runs did not carry this'),
+    'ARI': (-1.5, 'Beck (47 db -0.30): rule -1.1; C Froholdt IR; SAT 12/26 no net change: RB Love back on a snap count, OL J. Williams to IR'),
+    'LV':  (-2.0, 'SAT 12/26 -0.5: S Chinn, TE Mayer OUT. NEW: Mendoza (187 db -0.03); Cousins (now MIN) built part of the team number: rule -2.9, partial. W14-15 runs did not carry this'),
+    # SAT 12/26 additions (Claude, ESPN injuries API 21:40 PT + W1-15 snap counts). Only NEW losses count; players out for weeks are already in the team numbers.
+    'TB':  (-1.0, 'SAT 12/26: LT Wirfs -0.5, NT Vea and RB Irving -0.5 (Wirfs, Vea played every week thru W15). S Winfield out since W9 = 0'),
+    'NYJ': (-0.5, 'SAT 12/26: G Parham Doubtful (starter, left W15 early)'),
+    'TEN': (-1.0, 'SAT 12/26: WR Tate OUT -0.75, DL Franklin-Myers and Jones OUT -0.25'),
+    'SF':  (-1.5, 'SAT 12/26: WR Evans + WR Samuel OUT -1.0, G Puni + CB Lenoir OUT -0.5'),
+    'JAX': (-0.5, 'SAT 12/26: OT Van Lanen IR, G Faalele Q'),
 }
-SCEN = {'JAX': [(-5.0, 'Lawrence OUT -> Ewers (Q, concussion; set to practice Wed)')], 'CIN': [(-6.0, 'Burrow OUT -> Flacco (Q, ribs; threw Wed)')], 'LV': [(0.0, 'no Mendoza adjustment')]}
+SCEN = {'MIA': [(-1.5, 'extra -1.0 (CB Brents out too)'), (0.5, 'Friday input, no injury change')], 'JAX': [(-1.5, 'WR/CB Hunter OUT')], 'BAL': [(-2.5, 'S Hamilton and CB Humphrey both OUT')],
+        'LV': [(-3.0, 'DE Crosby OUT')], 'KC': [(-1.0, 'C Humphrey OUT')], 'NE': [(-4.5, 'CB Gonzalez and RB Stevenson both OUT')]}
 
 R = os.path.dirname(os.path.abspath(__file__))
 fix = {'LA': 'LAR', 'WSH': 'WAS', 'JAC': 'JAX'}
@@ -159,7 +166,7 @@ except Exception as e:
     CONS, CONS_META = {}, dict(status=f'unavailable: {type(e).__name__}: {e}')
 for row in rows: row['consensus_info'] = CONS.get(row['game'])
 
-meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), week=16, slate='TNF + Christmas + Sat/Sun/MNF (16 games), Wednesday v0',
+meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), week=16, slate='TNF + Christmas + Sat/Sun/MNF (16 games), Saturday-night injury refresh',
             weights=dict(srs=W_SRS, dvoa=W_DVOA, ypp=W_YPP), shrink=SHRINK, hfa=HFA, srs_weeks=f'1-{WEEKS}', srs_margin_cap=CAP,
             calibration=dict(dvoa_pts_per_pct=round(K_DVOA, 3), dvoa_r=round(R_DVOA, 3), ypp_pts_per_yard=round(K_YPP, 3), ypp_r=round(R_YPP, 3)),
             adjustments={k: dict(pts=v[0], why=v[1]) for k, v in ADJ.items()},
@@ -168,7 +175,7 @@ meta = dict(generated_at=datetime.datetime.now(datetime.timezone.utc).isoformat(
             inputs=dict(team_weeks='data/archive/2026/season/team-weeks.csv', ftn=ftn_dir, ftn_note=FTN_NOTE, market=f"{MKT['source']} {MKT['captured_at']} ({os.path.basename(MKT_P)})",
                         dk_crosscheck='market is DK itself (ESPN scoreboard; see market.captured_at)', bkr_crosscheck=BKR_P, sc=sc_p,
                         podcasts=(DIGP if DIG['picks'] else 'none staged for W16 (Antigravity sweep = Andy)'), qb_epa='data/nflverse/2026/play_by_play_2026.csv.gz (thru W15)',
-                        availability='data/research-intel/source-evidence/espn-status-w16-20261223-1635.json'),
+                        availability='ESPN injuries API Sat 2026-12-26 21:40 PT; snap_counts_2026.csv thru W15'),
             sim='scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with DK no-vig')
 meta['consensus_info'] = CONS_META
 json.dump(dict(meta=meta, games=rows), open(os.path.join(R, os.environ.get('OUT_NAME', 'fair-lines-w16-wed.json') if FTN_METRIC == 'epa' else 'fair-lines-w16-dvoa.json'), 'w'), indent=1)

@@ -1,32 +1,35 @@
-# ARI @ NO: Week 16 game synthesis, pass `sides`
+# ARI @ NO: Week 16 game synthesis, pass `sides` (Saturday-night refresh)
 
-- As of: Fri 2026-12-25 (generated 2026-12-25T09:20:24Z, Claude Team 2, written from the packet in one session)
+- As of: Sat 2026-12-26 11:00 PM PT. Replaces the Friday version (kept in `friday-20261225/`).
 - Kickoff: Sun 12/27 10:00 AM PT, Caesars Superdome (dome)
 
+## Changes vs Friday
+- Line moved from NO -6.5 to -7, the better number Friday asked for.
+- RB Jeremiyah Love is back on a snap count, which splits work with Allgeier. OL Jayden Williams went on injured reserve. The two cancel out in the model.
+- Saints CB Emerson went on injured reserve. He had not played since Week 12, so no change.
+
 ## Recommendation box
-SPREAD: ARI +6.5 (-113) at Bookmaker is a LEAN. Fair line NO -6.1, edge 0.4 points. Cover chance 51.1% after shrinking toward the market; break-even is 53.1%.
-TOTAL: thin lean, not a bet, Over 45 (-104). The fair total is 45.9. Both defenses are poor and there is no weather, but both sides are starting backup quarterbacks.
-MONEYLINE: pass. NO is the straight-up pick at 70%.
+SPREAD: ARI +7 (-105) at DraftKings / BetOnline is a LEAN, not a bet at this price. Fair line NO -6.4 (Friday NO -6.1), edge 0.6 points. Cover chance 50.4% after shrinking halfway to the market; the price needs 51.2%.
+TOTAL: Over 44.5 (-113) at DraftKings is a thin lean, not a bet. Fair total 45.9, two bad defenses indoors. Two backup quarterbacks argue against it.
+MONEYLINE: pass.
 
 ## Game script
 Two 4-10 teams with backup quarterbacks and bottom-ten defenses, indoors. New Orleans has the better protection and a far better red-zone offense (67% touchdowns against Arizona's 44%). Carson Beck returns for Arizona after Kedon Slovis left last week. Spencer Rattler should find room against a defense that allows 30.2 points a game. New Orleans is the likely winner, but it is 1-6 at home and has a minus-9 turnover margin, which keeps a big number live.
 
-## QB and availability
-- Carson Beck starts for Arizona and Spencer Rattler for New Orleans. Tyler Shough is out.
-- Arizona RB Jeremiyah Love is Questionable. C Hjalte Froholdt is on injured reserve.
-- New Orleans WR Barion Brown is out.
+## Availability (ESPN, Sat 9:40 PM PT)
+OUT: NO QB Shough, WR Barion Brown, LB Jennings. ARI QB Slovis, LB Sharar. IR: NO CB Emerson; ARI C Froholdt, OL J. Williams. Questionable: ARI S Wingard.
 
 ## Market
-Opened NO -4 and 44.5. Now NO -6.5 and 45, a move of two and a half points toward New Orleans. Fair line NO -6.1, so ARI +6.5 is worth 0.4 points. Season ratings favor New Orleans by 5.6 before home field.
+DraftKings Sat 10:55 PM: NO -7.0, total 44.5 (over -113, under -106), moneyline ARI +278 / NO -346. Model adjustments: NO -1.5, ARI -1.5.
 
-Availability: Carson Beck starts for Arizona and Spencer Rattler for New Orleans. Tyler Shough is out. Arizona RB Jeremiyah Love is Questionable. C Hjalte Froholdt is on injured reserve. New Orleans WR Barion Brown is out.
+DK Predictions Sat 9:45-9:57 PM: Over 45.5 +108, Under 45.5 -113, ARI Cardinals ML +257, NO Saints ML -270, NO Saints -7.5 +108, ARI Cardinals +7.5 -113.
 
 ## Experts
-Context only. Chad Millman (Sharp or Square) took ARI +6 as his best bet. Dave Tuley (VSiN) has ARI +6.5. Kyle Murray (Action Network) has Over 44.5.
+Context only. Chad Millman has ARI +6/+6.5; Steve Fezzik has NO -6. Todd Wishnev made Over 44.5 a best bet.
 
 ## Counter-case
-Arizona allows 30.2 points a game and just lost 35-14 at home to the Jets. If Beck turns it over, New Orleans can win by two touchdowns.
+Arizona allows 30.2 points a game and just lost by 21 at home to the Jets.
 
 ## Pre-kickoff checklist
-1. Jeremiyah Love status
-2. ARI +7 is a better number; at +6 there is no lean
+1. ARI +7 only; no lean at +6
+2. Love snap count

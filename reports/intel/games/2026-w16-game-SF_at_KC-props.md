@@ -1,6 +1,16 @@
-# SF @ KC: Week 16 props
+# SF @ KC: Week 16 props (Saturday-night refresh)
 
-Chances are Kalshi midpoints (Thu 12/24 8:59 PM PT), not a player model. Prices: Bookmaker Thu 9:21 PM PT.
+As of Sat 2026-12-26 11:00 PM PT. Chances are Kalshi midpoints from 10:48 PM PT, not a player model. DK Predictions prices 9:45-9:57 PM, BetOnline 9:43 PM, Bookmaker 10:52 PM. A prop is a PLAY only at 4+ points over the book's no-vig price.
 
-- Brock Purdy Under 22.5 pass completions (-122): Under in 9 of 13 games. Kalshi puts this at about 55%; the price needs 55%. Risk: He has completed at least 20 in every one of his last five.
-- Brock Purdy Over 1.5 passing TDs (-134): Over in 11 of 13 games. Kalshi puts this at about 56%; the price needs 57%. Risk: Kansas City allows only 17.1 points a game.
+## Changes vs Friday
+- Evans and Samuel are out, so Kittle, McCaffrey, Keenan Allen and Demarcus Robinson gain targets.
+- Brock Purdy Under 22.5 pass completions: exchange 55% Friday, 58.0% now; -122 needs 55.0%. Still a lean at that price.
+- Brock Purdy Over 1.5 passing TDs: exchange 56% Friday, 55.5% now; -134 needs 57.3%. No longer clears the price. Dropped.
+
+## Best prices now
+- Christian McCaffrey 54+ rushing yards (-114, Bookmaker): **lean**. Exchange 57.3%, price needs 53.3%.
+- Emmett Johnson Under 11.5 rushing yards (-115, BetOnline): **PLAY**. Exchange 56.0%, price needs 53.5%, +6.0 points over no-vig.
+- Christian McCaffrey Over 39.5 receiving yards (-115, BetOnline): **PLAY**. Exchange 54.5%, price needs 53.5%, +4.5 points over no-vig.
+- Kenneth Walker Over 14.5 longest rush (-115, BetOnline): **PLAY**. Exchange 54.5%, price needs 53.5%, +4.5 points over no-vig.
+- Keenan Allen 60+ receiving yards (+203, DK Predictions): **lean**. Exchange 33.5%, price needs 33.0%.
+- George Kittle anytime TD (+150, DK Predictions): **lean**. Exchange 40.5%, price needs 40.0%.

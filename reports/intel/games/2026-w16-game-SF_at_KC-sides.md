@@ -1,33 +1,37 @@
-# SF @ KC: Week 16 game synthesis, pass `sides`
+# SF @ KC: Week 16 game synthesis, pass `sides` (Saturday-night refresh)
 
-- As of: Fri 2026-12-25 (generated 2026-12-25T09:20:24Z, Claude Team 2, written from the packet in one session)
-- Kickoff: Sun 12/27 1:25 PM PT, Arrowhead Stadium (open; about 44F, gusts near 23 mph)
+- As of: Sat 2026-12-26 11:00 PM PT. Replaces the Friday version (kept in `friday-20261225/`).
+- Kickoff: Sun 12/27 1:25 PM PT, Arrowhead Stadium (46F falling to 39F, calm)
+
+## Changes vs Friday
+- 49ers WRs Evans and Samuel, G Puni and CB Lenoir are all OUT. The model takes 1.5 points off San Francisco.
+- Fair line moved from SF -2.4 to -1.6.
+- The market dipped to SF -2.5 and is back at -3. KC +3 is worth 1.4 points.
+- Wind forecast is calm. Friday showed gusts near 23 mph.
 
 ## Recommendation box
-SPREAD: KC +3 (-106) at Bookmaker is a LEAN. Fair line SF -2.4, edge 0.6 points. Cover chance 50.6% after shrinking toward the market; break-even is 51.5%.
-TOTAL: thin lean, not a bet, Under 47 (-109). The fair total is 46.7. Gusty conditions and a top-five Kansas City defense support the Under, but sustained wind is just below our threshold.
-MONEYLINE: pass. SF is the straight-up pick at 60%.
+SPREAD: KC +3 (-107) at Bookmaker, Sat 10:52 PM is a LEAN. Fair line SF -1.6 (Friday SF -2.4), edge 1.4 points. Cover chance 52.0% after shrinking halfway to the market; the price needs 51.7%.
+TOTAL: Under 47 (-110) at BetOnline is a thin lean, not a bet. Fair total 45.7 with San Francisco missing its top two receivers. The wind case is gone, so it cannot be a play.
+MONEYLINE: pass.
 
 ## Game script
-The game of the day. San Francisco is 13-1 with the best offense in the league by a wide margin (0.197 EPA per play, 3.08 points per drive). Kansas City answers with the 4th-ranked defense and allows only 17.1 points a game. San Francisco has ten days of rest; Kansas City played Monday night and has lost two straight. The 49ers should move the ball with Christian McCaffrey and George Kittle. Patrick Mahomes at home, getting points, is the counterweight.
+San Francisco is 13-1 with the best offense in the league, but it plays this one without its top two receivers and its right guard. That puts more on Christian McCaffrey, George Kittle and Keenan Allen. Kansas City has the 4th-ranked defense and allows 17.1 points a game, and Mahomes is getting points at home. The rest edge belongs to San Francisco: ten days against six.
 
-## QB and availability
-- Patrick Mahomes and Brock Purdy both start.
-- San Francisco WRs Mike Evans and Deebo Samuel are Questionable. RB Isaac Guerendo is out.
-- Kansas City C Creed Humphrey and CB L'Jarius Sneed are Questionable.
+## Availability (ESPN, Sat 9:40 PM PT)
+OUT: SF WR Evans, WR Samuel, G Puni, CB Lenoir, RB Guerendo; KC DT Norman-Lott, DE Anudike-Uzomah. Questionable: KC C Humphrey; SF LB Greenlaw. CB Sneed has no designation.
 
 ## Market
-Opened SF -2.5 and 48.5. Now SF -3 and 47: the total has dropped a point and a half. Fair line SF -2.4, so KC +3 is worth 0.6 points. The model does not adjust for the rest gap.
+DraftKings Sat 10:55 PM: SF -3.0, total 46.5 (over -119, under -101), moneyline SF -156 / KC +132. Model adjustments: KC +0, SF -1.5.
 
-Availability: Patrick Mahomes and Brock Purdy both start. San Francisco WRs Mike Evans and Deebo Samuel are Questionable. RB Isaac Guerendo is out. Kansas City C Creed Humphrey and CB L'Jarius Sneed are Questionable.
+DK Predictions Sat 9:45-9:57 PM: Over 48.5 +117, Under 48.5 -122, SF 49ers ML -144, KC Chiefs ML +138, SF 49ers -2.5 -113, KC Chiefs +2.5 +108.
 
 ## Experts
-Context only. Both Sharp or Square hosts have KC +3.5. Steve Fezzik, Andrew Erickson, Ryan Wormeli and Doug Ziefel are on San Francisco, mostly citing rest.
+Context only. Most San Francisco picks were made before the receivers were ruled out. Sharp or Square has KC +3/+3.5.
 
 ## Counter-case
-San Francisco has won seven straight and has four extra days of rest. Kansas City scored 20 or fewer in four of its last five, and only beat Arizona and the Rams in that stretch.
+San Francisco has won seven straight. If KC center Humphrey sits, the edge falls to about 0.9.
 
 ## Pre-kickoff checklist
-1. Mike Evans and Creed Humphrey status
-2. Sustained wind above 15 km/h moves the Under toward a play
-3. KC +3 only; no lean at +2.5
+1. Creed Humphrey
+2. Greenlaw
+3. KC +3 preferred; +2.5 is a thinner lean

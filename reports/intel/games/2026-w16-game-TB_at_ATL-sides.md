@@ -1,33 +1,36 @@
-# TB @ ATL: Week 16 game synthesis, pass `sides`
+# TB @ ATL: Week 16 game synthesis, pass `sides` (Saturday-night refresh)
 
-- As of: Fri 2026-12-25 (generated 2026-12-25T09:20:24Z, Claude Team 2, written from the packet in one session)
+- As of: Sat 2026-12-26 11:00 PM PT. Replaces the Friday version (kept in `friday-20261225/`).
 - Kickoff: Sun 12/27 10:00 AM PT, Mercedes-Benz Stadium (roof)
 
+## Changes vs Friday
+- Bijan Robinson and Drake London are both OUT (Friday: Questionable). The model takes 1.5 points off Atlanta.
+- Tampa Bay now carries a 1-point cut for LT Wirfs, NT Vea and Bucky Irving. Friday had none.
+- DraftKings went to TB -3.5 and back to -3. The total fell from 42.5 to 40.5.
+- Friday said to drop the Atlanta lean if both players sat. At +3 it is dropped. Only +3.5 leaves anything (0.7 points).
+
 ## Recommendation box
-SPREAD: ATL +3 (-116) at Bookmaker is a LEAN. Fair line TB -2.6, edge 0.4 points. Cover chance 51.5% after shrinking toward the market; break-even is 53.7%.
-TOTAL: thin lean, not a bet, Over 42.5 (-108). The fair total is 43.4, about a point above the market. That is a model number only, with no injury or matchup reason behind it.
-MONEYLINE: pass. TB is the straight-up pick at 59%.
+SPREAD: ATL +3.5 (-118) at Bookmaker, Sat 10:52 PM (DraftKings back to +3) is a thin lean, not a bet. Fair line TB -2.8 (Friday TB -2.6), edge 0.7 points. Cover chance 50.9% after shrinking halfway to the market; the price needs 54.1%.
+TOTAL: Over 40.5 (-116) at DraftKings is a thin lean, not a bet. A model number only. Atlanta lost its two best skill players, so there is no football reason for it.
+MONEYLINE: pass.
 
 ## Game script
-Both teams are out of it, and both offenses sit near the bottom: Tampa Bay is 24th in EPA per play and Atlanta is 27th. The real gap is on defense, where Tampa Bay ranks 6th and Atlanta 19th. Atlanta has named Jones, the former Colts starter, to make his first start for the team, possibly without its best runner. Tampa Bay should lean on Sean Tucker and its pass rush to protect a small lead. Expect a close, stop-and-start game settled by a field goal or a late turnover.
+Tampa Bay is the healthier team on offense but not by much: it starts without its left tackle and lead back. Atlanta is down to Brian Robinson at running back, with Kyle Pitts, Jahan Dotson and Zachariah Branch catching passes from Daniel Jones in his first start for the team. The real gap is still on defense, where Tampa Bay ranks 6th in EPA per play and Atlanta 19th. Expect a low-scoring game that Tampa Bay leads late.
 
-## QB and availability
-- Jones, signed from the practice squad after Indianapolis released him, makes his first Atlanta start.
-- Atlanta RB Bijan Robinson (knee) missed Thursday practice and is Questionable. WR Drake London and TE Kyle Pitts are also listed Questionable.
-- Tampa Bay RB Bucky Irving is Doubtful, so Sean Tucker leads the backfield. OT Tristan Wirfs and DT Vita Vea are on injured reserve.
+## Availability (ESPN, Sat 9:40 PM PT)
+OUT: ATL RB Bijan Robinson, WR London, CB Bowman. TB RB Irving, S Winfield. IR: TB LT Wirfs, NT Vea. Questionable: TB LB Anzalone, ATL CB Henderson. Kyle Pitts has no designation.
 
 ## Market
-Opened TB -2.5 and 42.5. Now TB -3 at Bookmaker, with the total unchanged. Fair line TB -2.6, so ATL +3 is worth about 0.4 points. Season ratings favor Tampa Bay by 3.5 points and yards per play favors Atlanta by the same amount.
+DraftKings Sat 10:55 PM: TB -3.0, total 40.5 (over -116, under -103), moneyline TB -172 / ATL +145. Model adjustments: ATL -2.5, TB -1.
 
-Availability: Jones, signed from the practice squad after Indianapolis released him, makes his first Atlanta start. Atlanta RB Bijan Robinson (knee) missed Thursday practice and is Questionable. WR Drake London and TE Kyle Pitts are also listed Questionable. Tampa Bay RB Bucky Irving is Doubtful, so Sean Tucker leads the backfield. OT Tristan Wirfs and DT Vita Vea are on injured reserve.
+DK Predictions Sat 9:45-9:57 PM: Over 42.5 +117, Under 42.5 -127, TB Buccaneers ML -170, ATL Falcons ML +163, TB Buccaneers -3.5 +104, ATL Falcons +3.5 -113.
 
 ## Experts
-Context only. Simon Hunter made a small play on TB -2.5 and did not want -3. Dave Tuley (VSiN) teases Atlanta to +9. Doug Ziefel (Action Network) has Over 42.5.
+Context only. The Favorites have ATL +2.5; Simon Hunter has TB -2.5. John Hansen likes Egbuka over 34.5 and Josh Williams over 16.5 receiving yards.
 
 ## Counter-case
-Tampa Bay has the better defense, and Atlanta is 1-6 at home. If Robinson and London both sit, Jones has very little to work with and TB -3 is the right side.
+Tampa Bay has the better defense and Atlanta is 1-6 at home. The exchange has TB covering 3.5 about 47.5% of the time.
 
 ## Pre-kickoff checklist
-1. Bijan Robinson and Drake London status
-2. If both are out, drop the Atlanta lean
-3. ATL +2.5: no lean
+1. Anzalone and Henderson active?
+2. ATL +3.5 only; no lean at +3
