@@ -1,7 +1,7 @@
 {
   "schema": "pickem_pools_v1",
   "season": 2026,
-  "updated_at": "2026-12-22T15:09:44Z",
+  "updated_at": "2026-12-29T15:15:00Z",
   "notes": "Andy's pick'em / confidence pools. Games lock at each game's kickoff in all three. Strategy profiles drive scripts/pickem-card.mjs; standings are filled in from Andy's leaderboard screenshots.",
   "pools": [
     {
@@ -191,11 +191,11 @@
         "max_ev_cost": 2.5
       },
       "standings": {
-        "as_of": "2026-12-22 Week 15 final",
-        "rank": 21,
-        "pts": 1186,
-        "leader": "Eagles Green 1237",
-        "gap_to_leader": 51,
+        "as_of": "2026-12-29 Week 16 final",
+        "rank": 14,
+        "pts": 1295,
+        "leader": "Eagles Green 1357",
+        "gap_to_leader": 62,
         "by_week": {
           "1": 90,
           "2": 85,
@@ -211,11 +211,12 @@
           "12": 96,
           "13": 69,
           "14": 101,
-          "15": 75
+          "15": 75,
+          "16": 109
         },
         "dropped_pts": 61,
-        "dropped_note": "Yahoo drops one lowest week; Week 7 (61) is the dropped week. by_week sum 1247 - 61 = 1186 season total (matches API).",
-        "source": "data/pickem/yahoo-472-g-4087-2026-w15.json",
+        "dropped_note": "Yahoo drops one lowest week; Week 7 (61) is the dropped week. by_week sum 1356 - 61 = 1295 season total (matches API).",
+        "source": "data/pickem/yahoo-472-g-4087-2026-w16.json",
         "week8_rank": 11,
         "week8_pts": 88,
         "week8_record": "11-3",
@@ -243,7 +244,11 @@
         "week15_rank": 32,
         "week15_pts": 75,
         "week15_record": "8-7",
-        "week15_leader": "DeVonta's Inferno 96"
+        "week15_leader": "DeVonta's Inferno 96",
+        "week16_rank": 10,
+        "week16_pts": 109,
+        "week16_record": "11-5",
+        "week16_leader": "Eagles Green 120"
       },
       "entry_name": "Fat Lazy American",
       "url": "https://football.fantasysports.yahoo.com/pickem/4087/12",
