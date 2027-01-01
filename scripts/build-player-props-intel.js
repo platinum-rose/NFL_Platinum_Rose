@@ -101,6 +101,22 @@ export function calculateParlayOdds(oddsArray) {
 const ROSTER_CACHE_DIR = path.join(ROOT, 'data', 'nfl-rosters');
 const ROSTER_CACHE_PATH = path.join(ROSTER_CACHE_DIR, 'roster-map-latest.json');
 const ROSTER_CACHE_MAX_AGE_MS = 12 * 60 * 60 * 1000; // 12h
+const FULL_ROSTER_PATH = path.join(ROSTER_CACHE_DIR, 'espn-full-rosters-latest.json');
+
+/** Offensive players from the all-team snapshot kept by npm run roster:vet -- --fetch. Same shape as the ESPN map. */
+function rosterMapFromFullSnapshot() {
+  const map = new Map();
+  try {
+    const { players } = JSON.parse(fs.readFileSync(FULL_ROSTER_PATH, 'utf8'));
+    for (const [name, rows] of Object.entries(players || {})) {
+      const offense = rows.filter((r) => r.group === 'offense');
+      if (offense.length === 1) map.set(name, { team: offense[0].team === 'WAS' ? 'WSH' : offense[0].team, position: offense[0].position });
+    }
+  } catch (err) {
+    console.warn(`⚠️ Warning: no usable full roster snapshot: ${err.message}`);
+  }
+  return map;
+}
 
 const ESPN_TEAM_SLUGS = {
   ARI: 'ari', ATL: 'atl', BAL: 'bal', BUF: 'buf', CAR: 'car', CHI: 'chi',
@@ -155,6 +171,16 @@ async function loadPlayerRosterMap() {
     for (const p of teamPlayers) {
       map.set(p.name, { team: p.team, position: p.position });
     }
+  }
+
+  // 2026-12-30: ESPN refused all 32 calls (HTTP 403) and an EMPTY map replaced the good cache, so every prop was dropped.
+  // A failed or partial fetch now falls back to the local 32-team snapshot and never writes over the cache.
+  const failedTeams = results.filter((r) => r.length === 0).length;
+  if (failedTeams > 0) {
+    const fallback = rosterMapFromFullSnapshot();
+    console.warn(`⚠️ Warning: ${failedTeams} team roster fetch(es) failed; using ${FULL_ROSTER_PATH} (${fallback.size} players). Cache left unchanged.`);
+    for (const [name, info] of map) fallback.set(name, info);
+    return fallback;
   }
 
   try {

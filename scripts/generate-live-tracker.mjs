@@ -6561,7 +6561,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
             } else if (market.includes('pass') && /yard|yds/.test(market)) {
               currentVal = stats.passYds || 0;
             } else if (market.includes('pass') && (market.includes('td') || market.includes('touchdown'))) {
-              currentVal = stats.passTd || 0;
+              currentVal = (stats.passTd || 0) + (market.includes('rush') ? (stats.rushTd || 0) : 0); // pass_rush_td = thrown + rushing TDs
             } else if ((market.includes('interception') && (market.includes('thrown') || market.includes('pass'))) || /pass_?ints?\b/.test(market)) {
               currentVal = stats.passInt || 0;
             } else if (market.includes('interception')) {
@@ -6725,7 +6725,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
           } else if (market.includes('pass') && /yard|yds/.test(market)) {
             currentVal = stats.passYds || 0;
           } else if (market.includes('pass') && (market.includes('td') || market.includes('touchdown'))) {
-            currentVal = stats.passTd || 0;
+            currentVal = (stats.passTd || 0) + (market.includes('rush') ? (stats.rushTd || 0) : 0); // pass_rush_td = thrown + rushing TDs
           } else if ((market.includes('interception') && (market.includes('thrown') || market.includes('pass'))) || /pass_?ints?\b/.test(market)) {
             currentVal = stats.passInt || 0;
           } else if (market.includes('interception')) {
@@ -7823,7 +7823,7 @@ export async function generateLiveTracker({ week = DEFAULT_WEEK, outPaths = [DEF
             } else if (rawMarket.includes('pass') && /yard|yds/.test(rawMarket)) {
               currentVal = stats.passYds || 0;
             } else if (rawMarket.includes('pass') && (rawMarket.includes('td') || rawMarket.includes('touchdown'))) {
-              currentVal = stats.passTd || 0;
+              currentVal = (stats.passTd || 0) + (rawMarket.includes('rush') ? (stats.rushTd || 0) : 0); // pass_rush_td = thrown + rushing TDs
             } else if ((rawMarket.includes('interception') && (rawMarket.includes('thrown') || rawMarket.includes('pass'))) || /pass_?ints?\b/.test(rawMarket)) {
               currentVal = stats.passInt || 0;
             } else if (rawMarket.includes('interception')) {
@@ -10429,7 +10429,9 @@ function applyPartnerView(html, { partner, week, allWagers, isPartnerWager, toPa
   const css = `<meta name="robots" content="noindex, nofollow"><style>
     #total-promo-risk, .ticker-box:has(#total-promo-risk), #btn-grade-settle, #btn-perf-drawer, #tab-btn-supercontest, #tab-btn-fantasy, #tab-btn-futures,
     #alejandro-ledger-box, .btn-alejandro-toggle, button[onclick="setFilter('promo')"], button[onclick="setFilter('alejandro')"], button[onclick="setFilter('cash')"],
-    #tab-supercontest-wrap, #tab-fantasy-wrap, #tab-futures-wrap, .source-tag { display: none !important; }
+    #tab-supercontest-wrap, #tab-fantasy-wrap, #tab-futures-wrap, .source-tag, .sidebar-right,
+    label:has(#chk-hide-paper), button[onclick*="xportMarks"] { display: none !important; }
+    @media (min-width: 901px) { .app-layout { grid-template-columns: 290px minmax(0, 1fr) !important; } }
     .partner-ledger { background:#111A2B; border:1px solid #273752; border-radius:10px; padding:10px 12px; margin:14px 0; font-size:0.8rem; }
     .partner-ledger summary { cursor:pointer; font-weight:700; } .partner-ledger table { width:100%; border-collapse:collapse; margin-top:8px; }
     .partner-ledger th, .partner-ledger td { text-align:left; padding:5px 6px; border-bottom:1px solid #1E293B; vertical-align:top; } .partner-ledger th { color:#94A3B8; font-size:0.7rem; text-transform:uppercase; }

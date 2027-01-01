@@ -1,0 +1,1562 @@
+{
+ "meta": {
+  "generated_at": "2026-12-30T03:12:03+00:00",
+  "week": 17,
+  "slate": "TNF 12/31 + Sat/Sun/MNF (16 games), Tuesday-evening v1",
+  "weights": {
+   "srs": 0.4,
+   "dvoa": 0.4,
+   "ypp": 0.2
+  },
+  "shrink": 0.5,
+  "hfa": 1.5,
+  "srs_weeks": "1-16",
+  "srs_margin_cap": 24,
+  "calibration": {
+   "dvoa_pts_per_pct": 47.33,
+   "dvoa_r": 0.948,
+   "ypp_pts_per_yard": 6.896,
+   "ypp_r": 0.789
+  },
+  "adjustments": {
+   "NE": {
+    "pts": -3.5,
+    "why": "DeVito (193 db -0.06) for Maye OUT: rule -3.2; Henderson, Lomu IR carried"
+   },
+   "NO": {
+    "pts": -1.0,
+    "why": "Rattler (144 db +0.10), Shough OUT: rule -0.9"
+   },
+   "MIA": {
+    "pts": -1.5,
+    "why": "NEW: McCord (195 db -0.22), Willis out for the season: rule -1.2; Savaiinaea, Z. Anderson, Brents OUT, one game already in the numbers -0.3"
+   },
+   "LAR": {
+    "pts": -1.5,
+    "why": "CARRIED: Nacua, Adams IR; RT McClendon IR"
+   },
+   "PIT": {
+    "pts": -2.0,
+    "why": "NEW: Allar first start (8 db): rule about 0, first-start judgment -1.25; TE Freiermuth, DT Benton -0.75"
+   },
+   "CLE": {
+    "pts": -1.5,
+    "why": "Sanders (191 db +0.03): rule -1.1, started W13-16; NEW DT Collins Achilles; CB T. Campbell OUT"
+   },
+   "WAS": {
+    "pts": -0.5,
+    "why": "CARRIED: McLaurin, Payne IR; Daniels ok"
+   },
+   "ATL": {
+    "pts": -2.0,
+    "why": "Jones (427 db -0.19): rule -0.9; RB Bijan Robinson, WR London listed OUT but day-to-day, one missed game in the numbers -1.1"
+   },
+   "IND": {
+    "pts": 0.5,
+    "why": "Richardson (139 db -0.02): rule +1.7, but four of his starts are in the numbers; Stewart, Allen IR"
+   },
+   "DET": {
+    "pts": -2.0,
+    "why": "TUE: OT Hubbard (Sewell fill-in) out for the season -0.5; S Branch concussion/back, uphill battle -0.5; Sewell IR carried. RB Gibbs expected to play"
+   },
+   "BAL": {
+    "pts": -2.0,
+    "why": "TUE: Hamilton, Humphrey, LT Stanley DNP again, S Hawkins IR: midpoint until Wed designations; CB Wiggins full. Brissett rule -1.4 (carried)"
+   },
+   "CIN": {
+    "pts": -0.75,
+    "why": "NEW (added 12/29 12:25 AM): CB Dax Hill in concussion protocol, DNP Mon, unlikely Thu -0.5; DEs Stewart and C. Johnson week-to-week -0.25. RB Chase Brown trending back"
+   },
+   "NYG": {
+    "pts": -3.0,
+    "why": "TUE: McCarthy OUT (thumb), Winston starts (189 db -0.10): rule -2.7, minus CBs Adebo/Banks, G Runyan part -0.3"
+   },
+   "PHI": {
+    "pts": -1.5,
+    "why": "McKee (173 db -0.17): rule -0.8; Barkley IR -0.5; NEW LB Trotter ACL"
+   },
+   "ARI": {
+    "pts": -2.0,
+    "why": "Beck (85 db -0.38): rule -1.6; C Froholdt, OL J. Williams, Gaines out"
+   },
+   "LV": {
+    "pts": -3.0,
+    "why": "Mendoza (227 db -0.01): rule -2.6, partial -1.5; NEW C Linderbaum done for the year -0.5; DE Crosby OUT, S Chinn, TE Mayer OUT -1.0"
+   },
+   "TB": {
+    "pts": -1.0,
+    "why": "LT Wirfs, NT Vea IR, RB Irving out: one game in the numbers; NEW LB J. Trotter ACL"
+   },
+   "NYJ": {
+    "pts": -1.5,
+    "why": "QB UNRESOLVED: G. Smith (MCL) vs Klubnik (57 db +0.30, rule -2.0), midpoint -1.0; G Parham, C Meredith out -0.5"
+   },
+   "TEN": {
+    "pts": -0.75,
+    "why": "WR Tate OUT, one game in the numbers; TUE CB Alontae Taylor IR"
+   },
+   "SF": {
+    "pts": -1.0,
+    "why": "WR Evans, WR Samuel, G Puni, CB Lenoir listed OUT but Shanahan has not ruled the WRs out; one game in the numbers; DE Height MCL"
+   },
+   "JAX": {
+    "pts": -1.5,
+    "why": "WR/CB Hunter OUT -0.75 (back by the playoffs); OT Van Lanen IR, G Faalele OUT -0.75. Thomas, Bates unresolved -> scenario"
+   },
+   "DAL": {
+    "pts": -0.5,
+    "why": "WR Lamb in concussion protocol: midpoint; CB Revel OUT"
+   }
+  },
+  "scenarios": {
+   "CIN": [
+    {
+     "pts": -0.25,
+     "label": "Hill clears protocol"
+    }
+   ],
+   "BAL": [
+    {
+     "pts": -1.5,
+     "label": "Hamilton, Humphrey and Stanley all play"
+    },
+    {
+     "pts": -3.0,
+     "label": "Hamilton, Humphrey and LT Stanley OUT"
+    }
+   ],
+   "DAL": [
+    {
+     "pts": -1.25,
+     "label": "Lamb OUT"
+    },
+    {
+     "pts": 0.0,
+     "label": "Lamb plays"
+    }
+   ],
+   "NYJ": [
+    {
+     "pts": -0.5,
+     "label": "G. Smith plays"
+    },
+    {
+     "pts": -2.5,
+     "label": "Klubnik starts"
+    }
+   ],
+   "JAX": [
+    {
+     "pts": -2.5,
+     "label": "WR Thomas and S Bates OUT"
+    }
+   ],
+   "ATL": [
+    {
+     "pts": -1.0,
+     "label": "Bijan and London both play"
+    }
+   ],
+   "SF": [
+    {
+     "pts": 0.0,
+     "label": "Evans and Samuel play"
+    }
+   ],
+   "MIN": [
+    {
+     "pts": 0.5,
+     "label": "Cousins rule: his MIN starts since W10 are only part of the team number"
+    }
+   ]
+  },
+  "srs": {
+   "BUF": 8.62,
+   "SF": 8.54,
+   "JAX": 7.27,
+   "CHI": 7.22,
+   "KC": 6.85,
+   "SEA": 6.64,
+   "DET": 5.52,
+   "MIN": 4.39,
+   "CIN": 3.96,
+   "GB": 3.16,
+   "LAR": 3.08,
+   "CAR": 2.94,
+   "DEN": 2.87,
+   "NE": 1.48,
+   "HOU": 0.69,
+   "TB": 0.44,
+   "PIT": 0.25,
+   "NYJ": -0.96,
+   "CLE": -2.01,
+   "NYG": -2.03,
+   "DAL": -2.18,
+   "WAS": -2.5,
+   "NO": -2.85,
+   "LV": -3.92,
+   "BAL": -4.17,
+   "ATL": -4.65,
+   "IND": -6.55,
+   "LAC": -7.18,
+   "PHI": -7.66,
+   "TEN": -8.25,
+   "MIA": -8.26,
+   "ARI": -10.74
+  },
+  "inputs": {
+   "team_weeks": "data/archive/2026/season/team-weeks.csv",
+   "ftn": "data/research-intel/source-evidence/2026-12-23-ftn-stats-iq",
+   "ftn_note": "EPA/PLY from data/research-intel/source-evidence/2026-12-23-ftn-stats-iq",
+   "market": "BetOnline board (betonline-movement snapshot; ESPN/DK blocked 403) 2026-12-30T02:09:47.088Z (beo-lines-2026-12-29-1810.json)",
+   "dk_crosscheck": "see market source",
+   "bkr_crosscheck": "data/generated/props/bookmaker-gamelines-2026-12-29-week17.raw.txt",
+   "sc": "data/supercontest/week-17-lines.json",
+   "podcasts": "none staged for W17 (Antigravity sweep = Andy)",
+   "qb_epa": "data/nflverse/2026/play_by_play_2026.csv.gz (thru W16)",
+   "availability": "ESPN injuries API Mon 2026-12-28 23:27 PT + NFL.com/team reports Tue 12/29 PM; snap_counts_2026.csv thru W16 (NYG@DET snaps pending)"
+  },
+  "sim": "scripts/intel/margin-simulator.mjs analyzeGame; blend = 50/50 with DK no-vig",
+  "consensus_info": {
+   "status": "INFORMATION ONLY: not an input to fair_line, edge or any gate",
+   "script": "scripts/intel/consensus_market.py",
+   "reference": [
+    "DK",
+    "AN49",
+    "AN69",
+    "AN71",
+    "AN75"
+   ],
+   "shop": [
+    "BKR",
+    "BEO",
+    "DK"
+   ],
+   "min_reference_books": 3,
+   "captured": {
+    "AN": null,
+    "DK": "2026-12-30T02:09:47.088Z",
+    "BKR": "2026-12-30T03:09:49.729Z",
+    "BEO": "2026-12-30T02:09:47.088Z"
+   },
+   "note": "books captured at different times: re-check any positive EV against live prices"
+  }
+ },
+ "games": [
+  {
+   "game": "BAL@CIN",
+   "kickoff_utc": "2027-01-01T01:15:00.000Z",
+   "market_home_line": -10.5,
+   "market_total": 51.5,
+   "market_prices": {
+    "home_spread": -105,
+    "away_spread": -115,
+    "over": -115,
+    "under": -105,
+    "ml_home": -510,
+    "ml_away": 390
+   },
+   "dk_schedule_home_line": -8.5,
+   "dk_schedule_total": 51.5,
+   "bkr_home_line": -10.5,
+   "bkr_total": 51.5,
+   "edge_vs_bkr_pts": -1.5,
+   "components": {
+    "srs": 8.13,
+    "dvoa_pts": 4.64,
+    "ypp_pts": -2.21,
+    "hfa": 1.5,
+    "adj_home": -0.75,
+    "adj_away": -2.0
+   },
+   "model_line": -7.4,
+   "fair_line": -9.0,
+   "edge_pts": -1.5,
+   "base_total": 47.5,
+   "fair_total": 49.5,
+   "total_edge": -2.0,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "CIN",
+     "scenario": "Hill clears protocol",
+     "adj": -0.25,
+     "fair_line": -9.2,
+     "edge_pts": -1.3
+    },
+    {
+     "team": "BAL",
+     "scenario": "Hamilton, Humphrey and Stanley all play",
+     "adj": -1.5,
+     "fair_line": -8.7,
+     "edge_pts": -1.8
+    },
+    {
+     "team": "BAL",
+     "scenario": "Hamilton, Humphrey and LT Stanley OUT",
+     "adj": -3.0,
+     "fair_line": -9.5,
+     "edge_pts": -1.0
+    }
+   ],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "BAL",
+   "sim_market": {
+    "home_cover": 0.456,
+    "away_cover": 0.544,
+    "push": 0,
+    "over": 0.44,
+    "under": 0.56,
+    "home_win": 0.765,
+    "mean_margin": 10.0,
+    "mean_total": 49.53
+   },
+   "novig": {
+    "home_cover": 0.489,
+    "over": 0.511
+   },
+   "blend": {
+    "home_cover": 0.472,
+    "over": 0.476
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "WAS@JAX",
+   "kickoff_utc": "2027-01-02T21:30:00.000Z",
+   "market_home_line": -6.5,
+   "market_total": 43.5,
+   "market_prices": {
+    "home_spread": -112,
+    "away_spread": -108,
+    "over": -110,
+    "under": -110,
+    "ml_home": -305,
+    "ml_away": 249
+   },
+   "dk_schedule_home_line": -7,
+   "dk_schedule_total": 45.5,
+   "bkr_home_line": -6.5,
+   "bkr_total": 43.5,
+   "edge_vs_bkr_pts": 1.3,
+   "components": {
+    "srs": 9.77,
+    "dvoa_pts": 11.03,
+    "ypp_pts": 1.06,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": -0.5
+   },
+   "model_line": -9.0,
+   "fair_line": -7.8,
+   "edge_pts": 1.3,
+   "base_total": 43.0,
+   "fair_total": 43.2,
+   "total_edge": -0.2,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "JAX",
+     "scenario": "WR Thomas and S Bates OUT",
+     "adj": -2.5,
+     "fair_line": -7.3,
+     "edge_pts": 0.8
+    }
+   ],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "JAX",
+   "sim_market": {
+    "home_cover": 0.535,
+    "away_cover": 0.465,
+    "push": 0,
+    "over": 0.492,
+    "under": 0.508,
+    "home_win": 0.725,
+    "mean_margin": 8.28,
+    "mean_total": 43.26
+   },
+   "novig": {
+    "home_cover": 0.504,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.52,
+    "over": 0.496
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "KC@LAC",
+   "kickoff_utc": "2027-01-03T01:00:00.000Z",
+   "market_home_line": 7.5,
+   "market_total": 43.5,
+   "market_prices": {
+    "home_spread": -120,
+    "away_spread": 100,
+    "over": -105,
+    "under": -115,
+    "ml_home": 296,
+    "ml_away": -370
+   },
+   "dk_schedule_home_line": 7,
+   "dk_schedule_total": 43.5,
+   "bkr_home_line": 7.5,
+   "bkr_total": 43.0,
+   "edge_vs_bkr_pts": -3.1,
+   "components": {
+    "srs": -14.04,
+    "dvoa_pts": -17.32,
+    "ypp_pts": -13.38,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 13.7,
+   "fair_line": 10.6,
+   "edge_pts": -3.1,
+   "base_total": 42.3,
+   "fair_total": 42.9,
+   "total_edge": -0.6,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "KC",
+   "sim_market": {
+    "home_cover": 0.413,
+    "away_cover": 0.587,
+    "push": 0,
+    "over": 0.482,
+    "under": 0.518,
+    "home_win": 0.179,
+    "mean_margin": -11.93,
+    "mean_total": 42.93
+   },
+   "novig": {
+    "home_cover": 0.522,
+    "over": 0.489
+   },
+   "blend": {
+    "home_cover": 0.467,
+    "over": 0.486
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "BUF@MIA",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": 17.0,
+   "market_total": 43.5,
+   "market_prices": {
+    "home_spread": -109,
+    "away_spread": -111,
+    "over": -110,
+    "under": -110,
+    "ml_home": 1041,
+    "ml_away": -2000
+   },
+   "dk_schedule_home_line": 16.5,
+   "dk_schedule_total": 43.5,
+   "bkr_home_line": 17.0,
+   "bkr_total": 44.0,
+   "edge_vs_bkr_pts": 1.4,
+   "components": {
+    "srs": -16.88,
+    "dvoa_pts": -13.87,
+    "ypp_pts": -9.98,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": 0
+   },
+   "model_line": 14.3,
+   "fair_line": 15.6,
+   "edge_pts": 1.4,
+   "base_total": 45.7,
+   "fair_total": 44.6,
+   "total_edge": 1.1,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "MIA",
+   "sim_market": {
+    "home_cover": 0.542,
+    "away_cover": 0.458,
+    "push": 0.027,
+    "over": 0.534,
+    "under": 0.466,
+    "home_win": 0.117,
+    "mean_margin": -15.79,
+    "mean_total": 44.62
+   },
+   "novig": {
+    "home_cover": 0.498,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.52,
+    "over": 0.517
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "IND@CLE",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": -4.5,
+   "market_total": 40.5,
+   "market_prices": {
+    "home_spread": -112,
+    "away_spread": -108,
+    "over": -115,
+    "under": -105,
+    "ml_home": -225,
+    "ml_away": 189
+   },
+   "dk_schedule_home_line": -4.5,
+   "dk_schedule_total": 40.5,
+   "bkr_home_line": -5.5,
+   "bkr_total": 40.5,
+   "edge_vs_bkr_pts": -0.7,
+   "components": {
+    "srs": 4.53,
+    "dvoa_pts": 5.49,
+    "ypp_pts": 7.82,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": 0.5
+   },
+   "model_line": -5.1,
+   "fair_line": -4.8,
+   "edge_pts": 0.3,
+   "base_total": 42.0,
+   "fair_total": 41.3,
+   "total_edge": 0.8,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.508,
+    "away_cover": 0.492,
+    "push": 0,
+    "over": 0.523,
+    "under": 0.477,
+    "home_win": 0.659,
+    "mean_margin": 5.76,
+    "mean_total": 41.29
+   },
+   "novig": {
+    "home_cover": 0.504,
+    "over": 0.511
+   },
+   "blend": {
+    "home_cover": 0.506,
+    "over": 0.517
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "LAR@TB",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": 3.5,
+   "market_total": 40.5,
+   "market_prices": {
+    "home_spread": -106,
+    "away_spread": -114,
+    "over": -105,
+    "under": -115,
+    "ml_home": 170,
+    "ml_away": -195
+   },
+   "dk_schedule_home_line": 3.5,
+   "dk_schedule_total": 40.5,
+   "bkr_home_line": 3.5,
+   "bkr_total": 40.5,
+   "edge_vs_bkr_pts": 0.2,
+   "components": {
+    "srs": -2.64,
+    "dvoa_pts": -6.44,
+    "ypp_pts": -6.94,
+    "hfa": 1.5,
+    "adj_home": -1.0,
+    "adj_away": -1.5
+   },
+   "model_line": 3.0,
+   "fair_line": 3.3,
+   "edge_pts": 0.2,
+   "base_total": 41.8,
+   "fair_total": 41.2,
+   "total_edge": 0.7,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.506,
+    "away_cover": 0.494,
+    "push": 0,
+    "over": 0.52,
+    "under": 0.48,
+    "home_win": 0.354,
+    "mean_margin": -4.49,
+    "mean_total": 41.19
+   },
+   "novig": {
+    "home_cover": 0.491,
+    "over": 0.489
+   },
+   "blend": {
+    "home_cover": 0.499,
+    "over": 0.505
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "MIN@NYJ",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": 4.5,
+   "market_total": 37.5,
+   "market_prices": {
+    "home_spread": -115,
+    "away_spread": -105,
+    "over": -110,
+    "under": -110,
+    "ml_home": 183,
+    "ml_away": -215
+   },
+   "dk_schedule_home_line": 4.5,
+   "dk_schedule_total": 37.5,
+   "bkr_home_line": 5.5,
+   "bkr_total": 37.5,
+   "edge_vs_bkr_pts": 2.3,
+   "components": {
+    "srs": -5.35,
+    "dvoa_pts": -0.85,
+    "ypp_pts": 2.71,
+    "hfa": 1.5,
+    "adj_home": -1.5,
+    "adj_away": 0
+   },
+   "model_line": 1.9,
+   "fair_line": 3.2,
+   "edge_pts": 1.3,
+   "base_total": 39.0,
+   "fair_total": 38.2,
+   "total_edge": 0.7,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "NYJ",
+     "scenario": "G. Smith plays",
+     "adj": -0.5,
+     "fair_line": 2.7,
+     "edge_pts": 1.8
+    },
+    {
+     "team": "NYJ",
+     "scenario": "Klubnik starts",
+     "adj": -2.5,
+     "fair_line": 3.7,
+     "edge_pts": 0.8
+    },
+    {
+     "team": "MIN",
+     "scenario": "Cousins rule: his MIN starts since W10 are only part of the team number",
+     "adj": 0.5,
+     "fair_line": 3.5,
+     "edge_pts": 1.0
+    }
+   ],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "NYJ",
+   "sim_market": {
+    "home_cover": 0.534,
+    "away_cover": 0.466,
+    "push": 0,
+    "over": 0.522,
+    "under": 0.478,
+    "home_win": 0.357,
+    "mean_margin": -4.38,
+    "mean_total": 38.27
+   },
+   "novig": {
+    "home_cover": 0.511,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.523,
+    "over": 0.511
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "NO@ATL",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": 3.0,
+   "market_total": 45.0,
+   "market_prices": {
+    "home_spread": -110,
+    "away_spread": -110,
+    "over": -108,
+    "under": -112,
+    "ml_home": 145,
+    "ml_away": -165
+   },
+   "dk_schedule_home_line": 3,
+   "dk_schedule_total": 44.5,
+   "bkr_home_line": 3.0,
+   "bkr_total": 45.0,
+   "edge_vs_bkr_pts": 1.4,
+   "components": {
+    "srs": -1.81,
+    "dvoa_pts": -1.47,
+    "ypp_pts": 2.8,
+    "hfa": 1.5,
+    "adj_home": -2.0,
+    "adj_away": -1.0
+   },
+   "model_line": 0.2,
+   "fair_line": 1.6,
+   "edge_pts": 1.4,
+   "base_total": 44.9,
+   "fair_total": 44.9,
+   "total_edge": -0.1,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "ATL",
+     "scenario": "Bijan and London both play",
+     "adj": -1.0,
+     "fair_line": 1.1,
+     "edge_pts": 1.9
+    }
+   ],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "ATL",
+   "sim_market": {
+    "home_cover": 0.539,
+    "away_cover": 0.461,
+    "push": 0.083,
+    "over": 0.498,
+    "under": 0.502,
+    "home_win": 0.422,
+    "mean_margin": -2.16,
+    "mean_total": 44.94
+   },
+   "novig": {
+    "home_cover": 0.5,
+    "over": 0.496
+   },
+   "blend": {
+    "home_cover": 0.52,
+    "over": 0.497
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "NYG@DAL",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": -3.5,
+   "market_total": 53.5,
+   "market_prices": {
+    "home_spread": -108,
+    "away_spread": -112,
+    "over": -110,
+    "under": -110,
+    "ml_home": -185,
+    "ml_away": 161
+   },
+   "dk_schedule_home_line": -3,
+   "dk_schedule_total": 53.5,
+   "bkr_home_line": -3.5,
+   "bkr_total": 53.5,
+   "edge_vs_bkr_pts": 0.3,
+   "components": {
+    "srs": -0.15,
+    "dvoa_pts": 0.05,
+    "ypp_pts": 0.37,
+    "hfa": 1.5,
+    "adj_home": -0.5,
+    "adj_away": -3.0
+   },
+   "model_line": -4.0,
+   "fair_line": -3.8,
+   "edge_pts": 0.3,
+   "base_total": 49.5,
+   "fair_total": 51.5,
+   "total_edge": -2.0,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "DAL",
+     "scenario": "Lamb OUT",
+     "adj": -1.25,
+     "fair_line": -3.4,
+     "edge_pts": -0.1
+    },
+    {
+     "team": "DAL",
+     "scenario": "Lamb plays",
+     "adj": 0.0,
+     "fair_line": -4.0,
+     "edge_pts": 0.5
+    }
+   ],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.507,
+    "away_cover": 0.493,
+    "push": 0,
+    "over": 0.439,
+    "under": 0.561,
+    "home_win": 0.636,
+    "mean_margin": 4.93,
+    "mean_total": 51.5
+   },
+   "novig": {
+    "home_cover": 0.496,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.501,
+    "over": 0.47
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "PIT@TEN",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": 2.0,
+   "market_total": 38.0,
+   "market_prices": {
+    "home_spread": -107,
+    "away_spread": -113,
+    "over": -110,
+    "under": -110,
+    "ml_home": 115,
+    "ml_away": -135
+   },
+   "dk_schedule_home_line": 1.5,
+   "dk_schedule_total": 37.5,
+   "bkr_home_line": 1.0,
+   "bkr_total": 37.5,
+   "edge_vs_bkr_pts": -2.0,
+   "components": {
+    "srs": -8.5,
+    "dvoa_pts": -5.02,
+    "ypp_pts": -6.44,
+    "hfa": 1.5,
+    "adj_home": -0.75,
+    "adj_away": -2.0
+   },
+   "model_line": 3.9,
+   "fair_line": 3.0,
+   "edge_pts": -1.0,
+   "base_total": 40.4,
+   "fair_total": 39.2,
+   "total_edge": 1.2,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "PIT",
+   "sim_market": {
+    "home_cover": 0.474,
+    "away_cover": 0.526,
+    "push": 0.024,
+    "over": 0.537,
+    "under": 0.463,
+    "home_win": 0.414,
+    "mean_margin": -2.42,
+    "mean_total": 39.2
+   },
+   "novig": {
+    "home_cover": 0.494,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.484,
+    "over": 0.518
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "SEA@CAR",
+   "kickoff_utc": "2027-01-03T18:00:00.000Z",
+   "market_home_line": 3.5,
+   "market_total": 45.0,
+   "market_prices": {
+    "home_spread": -110,
+    "away_spread": -110,
+    "over": -110,
+    "under": -110,
+    "ml_home": 170,
+    "ml_away": -195
+   },
+   "dk_schedule_home_line": 3,
+   "dk_schedule_total": 45.5,
+   "bkr_home_line": 3.5,
+   "bkr_total": 45.5,
+   "edge_vs_bkr_pts": 0.6,
+   "components": {
+    "srs": -3.7,
+    "dvoa_pts": -2.7,
+    "ypp_pts": -6.3,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": 2.3,
+   "fair_line": 2.9,
+   "edge_pts": 0.6,
+   "base_total": 46.9,
+   "fair_total": 45.9,
+   "total_edge": 0.9,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "CAR",
+   "sim_market": {
+    "home_cover": 0.516,
+    "away_cover": 0.484,
+    "push": 0,
+    "over": 0.529,
+    "under": 0.471,
+    "home_win": 0.363,
+    "mean_margin": -4.18,
+    "mean_total": 45.94
+   },
+   "novig": {
+    "home_cover": 0.5,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.508,
+    "over": 0.515
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "LV@ARI",
+   "kickoff_utc": "2027-01-03T21:05:00.000Z",
+   "market_home_line": 5.5,
+   "market_total": 47.0,
+   "market_prices": {
+    "home_spread": -109,
+    "away_spread": -111,
+    "over": -110,
+    "under": -110,
+    "ml_home": 228,
+    "ml_away": -277
+   },
+   "dk_schedule_home_line": 5.5,
+   "dk_schedule_total": 46.5,
+   "bkr_home_line": 6.0,
+   "bkr_total": 47.0,
+   "edge_vs_bkr_pts": 2.7,
+   "components": {
+    "srs": -6.82,
+    "dvoa_pts": -1.7,
+    "ypp_pts": -1.01,
+    "hfa": 1.5,
+    "adj_home": -2.0,
+    "adj_away": -3.0
+   },
+   "model_line": 1.1,
+   "fair_line": 3.3,
+   "edge_pts": 2.2,
+   "base_total": 47.6,
+   "fair_total": 47.3,
+   "total_edge": 0.3,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "ARI",
+   "sim_market": {
+    "home_cover": 0.559,
+    "away_cover": 0.441,
+    "push": 0,
+    "over": 0.509,
+    "under": 0.491,
+    "home_win": 0.357,
+    "mean_margin": -4.37,
+    "mean_total": 47.3
+   },
+   "novig": {
+    "home_cover": 0.498,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.528,
+    "over": 0.505
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "DET@CHI",
+   "kickoff_utc": "2027-01-03T21:25:00.000Z",
+   "market_home_line": -5.0,
+   "market_total": 49.5,
+   "market_prices": {
+    "home_spread": -113,
+    "away_spread": -107,
+    "over": -110,
+    "under": -110,
+    "ml_home": -235,
+    "ml_away": 195
+   },
+   "dk_schedule_home_line": -4.5,
+   "dk_schedule_total": 50.5,
+   "bkr_home_line": -5.0,
+   "bkr_total": 50.0,
+   "edge_vs_bkr_pts": -1.5,
+   "components": {
+    "srs": 1.69,
+    "dvoa_pts": -0.85,
+    "ypp_pts": -9.43,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": -2.0
+   },
+   "model_line": -2.0,
+   "fair_line": -3.5,
+   "edge_pts": -1.5,
+   "base_total": 47.8,
+   "fair_total": 48.6,
+   "total_edge": -0.9,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "DET",
+   "sim_market": {
+    "home_cover": 0.458,
+    "away_cover": 0.542,
+    "push": 0.025,
+    "over": 0.474,
+    "under": 0.526,
+    "home_win": 0.625,
+    "mean_margin": 4.56,
+    "mean_total": 48.65
+   },
+   "novig": {
+    "home_cover": 0.506,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.482,
+    "over": 0.487
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "PHI@SF",
+   "kickoff_utc": "2027-01-03T21:25:00.000Z",
+   "market_home_line": -17.0,
+   "market_total": 40.5,
+   "market_prices": {
+    "home_spread": -110,
+    "away_spread": -110,
+    "over": -110,
+    "under": -110,
+    "ml_home": -2000,
+    "ml_away": 1041
+   },
+   "dk_schedule_home_line": -17.5,
+   "dk_schedule_total": 41.5,
+   "bkr_home_line": -17.0,
+   "bkr_total": 40.5,
+   "edge_vs_bkr_pts": 1.6,
+   "components": {
+    "srs": 16.2,
+    "dvoa_pts": 21.58,
+    "ypp_pts": 15.03,
+    "hfa": 1.5,
+    "adj_home": -1.0,
+    "adj_away": -1.5
+   },
+   "model_line": -20.1,
+   "fair_line": -18.6,
+   "edge_pts": 1.6,
+   "base_total": 44.9,
+   "fair_total": 42.7,
+   "total_edge": 2.2,
+   "sc_home_line": null,
+   "scenarios": [
+    {
+     "team": "SF",
+     "scenario": "Evans and Samuel play",
+     "adj": 0.0,
+     "fair_line": -19.1,
+     "edge_pts": 2.1
+    }
+   ],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "SF",
+   "sim_market": {
+    "home_cover": 0.548,
+    "away_cover": 0.452,
+    "push": 0.026,
+    "over": 0.566,
+    "under": 0.434,
+    "home_win": 0.909,
+    "mean_margin": 18.81,
+    "mean_total": 42.71
+   },
+   "novig": {
+    "home_cover": 0.5,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.524,
+    "over": 0.533
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "DEN@NE",
+   "kickoff_utc": "2027-01-04T01:20:00.000Z",
+   "market_home_line": 2.5,
+   "market_total": 38.0,
+   "market_prices": {
+    "home_spread": -105,
+    "away_spread": -115,
+    "over": -112,
+    "under": -108,
+    "ml_home": 125,
+    "ml_away": -145
+   },
+   "dk_schedule_home_line": 3,
+   "dk_schedule_total": 38.5,
+   "bkr_home_line": 3.0,
+   "bkr_total": 38.0,
+   "edge_vs_bkr_pts": 0.2,
+   "components": {
+    "srs": -1.39,
+    "dvoa_pts": -1.37,
+    "ypp_pts": -0.09,
+    "hfa": 1.5,
+    "adj_home": -3.5,
+    "adj_away": 0
+   },
+   "model_line": 3.1,
+   "fair_line": 2.8,
+   "edge_pts": -0.3,
+   "base_total": 42.4,
+   "fair_total": 40.2,
+   "total_edge": 2.2,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": null,
+   "sim_market": {
+    "home_cover": 0.492,
+    "away_cover": 0.508,
+    "push": 0,
+    "over": 0.568,
+    "under": 0.432,
+    "home_win": 0.419,
+    "mean_margin": -2.25,
+    "mean_total": 40.2
+   },
+   "novig": {
+    "home_cover": 0.489,
+    "over": 0.504
+   },
+   "blend": {
+    "home_cover": 0.49,
+    "over": 0.536
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  },
+  {
+   "game": "HOU@GB",
+   "kickoff_utc": "2027-01-05T01:15:00.000Z",
+   "market_home_line": -3.5,
+   "market_total": 41.5,
+   "market_prices": {
+    "home_spread": -107,
+    "away_spread": -113,
+    "over": -110,
+    "under": -110,
+    "ml_home": -187,
+    "ml_away": 163
+   },
+   "dk_schedule_home_line": -3.5,
+   "dk_schedule_total": 43.5,
+   "bkr_home_line": -3.0,
+   "bkr_total": 41.5,
+   "edge_vs_bkr_pts": 1.0,
+   "components": {
+    "srs": 2.47,
+    "dvoa_pts": 3.03,
+    "ypp_pts": 4.46,
+    "hfa": 1.5,
+    "adj_home": 0,
+    "adj_away": 0
+   },
+   "model_line": -4.6,
+   "fair_line": -4.0,
+   "edge_pts": 0.5,
+   "base_total": 44.7,
+   "fair_total": 43.1,
+   "total_edge": 1.6,
+   "sc_home_line": null,
+   "scenarios": [],
+   "expert_votes": {},
+   "dissent_flag": false,
+   "model_side": "GB",
+   "sim_market": {
+    "home_cover": 0.515,
+    "away_cover": 0.485,
+    "push": 0,
+    "over": 0.548,
+    "under": 0.452,
+    "home_win": 0.643,
+    "mean_margin": 5.18,
+    "mean_total": 43.11
+   },
+   "novig": {
+    "home_cover": 0.494,
+    "over": 0.5
+   },
+   "blend": {
+    "home_cover": 0.504,
+    "over": 0.524
+   },
+   "consensus_info": {
+    "use": "INFORMATION ONLY: never a reason for a pick and never changes PLAY/LEAN; re-check prices live",
+    "ml": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "spread": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    },
+    "total": {
+     "n_ref": 1,
+     "refs": [
+      "DK"
+     ]
+    }
+   }
+  }
+ ]
+}
